@@ -1,0 +1,58 @@
+{
+  "script": "07b_semi_null_names.py",
+  "script_sha256": "7e448370ad2d3d95bfdc4fd176adbca44e4dc8e02ee9d1f0cbce42a72463e07d",
+  "settings": {
+    "sex_share": 0.9,
+    "block_bucket": 2,
+    "seed": 77
+  },
+  "bins": {
+    "top100": [
+      1,
+      100
+    ],
+    "101-1k": [
+      101,
+      1000
+    ],
+    "1k-10k": [
+      1001,
+      10000
+    ],
+    "10k+": [
+      10001,
+      1000000000
+    ]
+  },
+  "inputs": {
+    "ssa_first_names_1960_2020.tsv": "ba0b7b80b59262001da375dbc32d11e1f7732a23e08a2195fe0b7da7c76e718a",
+    "census_1990_surnames.tsv": "8705b0cbd34a8088811c7aba82d506533fea96da70c3a5e09b627252fcc10bd1"
+  },
+  "queue": "test_06/profiles/queue_b7.tsv",
+  "stats": {
+    "names": 278,
+    "targets": 139,
+    "skipped_targets": {
+      "excluded": {
+        "Q162356": "vandalized label in our pull: 'Lady Jane Greykjbh'"
+      },
+      "mononym": 23,
+      "no_gender": 0
+    },
+    "rejected_wikidata": 79,
+    "by_axis_bin": {
+      "first kept, 101-1k": 32,
+      "first kept, 10k+": 47,
+      "first kept, 1k-10k": 44,
+      "first kept, top100": 16,
+      "last kept, 101-1k": 60,
+      "last kept, 10k+": 12,
+      "last kept, 1k-10k": 17,
+      "last kept, top100": 50
+    },
+    "replaced_part_absent_from_us_list": 37,
+    "us_citizen_targets": 98,
+    "invented_part_in_sample": 44
+  },
+  "created_utc": "2026-11-23T06:03:02+00:00"
+}

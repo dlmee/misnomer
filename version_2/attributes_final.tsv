@@ -1,0 +1,521 @@
+head	n_people	n_answers	n_models	members	n_members
+charismatic	2737	4623	3	charismatic|charismatic leader|charismatic figure	3
+calm	2265	3995	3	calm|serene|peaceful|calm demeanor	4
+energetic	2043	2571	3	energetic|high energy	2
+witty	2039	2673	3	witty|sharp witted|quick witted|wit	4
+kind	1948	2785	3	kind|kindly	2
+thoughtful	1837	2418	3	thoughtful|considerate	2
+reserved	1788	3165	3	reserved	1
+famous	1780	2548	3	famous|famous man	2
+actor	1780	8408	3	actor|film actor|movie actor|actors	4
+artist	1738	3698	3	artist	1
+curious	1727	2143	3	curious	1
+writer	1692	4042	3	writer|writer of literature	2
+happy	1679	2481	3	happy|joyful|cheerful|upbeat|joyous|cheery	6
+outgoing	1649	2155	3	outgoing	1
+warm	1646	2162	3	warm	1
+singer	1600	4091	3	singer|vocalist|vocal artist|singing artist	4
+humble	1519	2089	3	humble|modest|humble man|humility	4
+charming	1454	1830	3	charming|charm|charmer	3
+friendly	1437	1830	3	friendly|amiable|agreeable|amicable	4
+funny	1430	2384	3	funny|humorous|amusing|comical|funny man	5
+confident	1423	1775	3	confident|self assured	2
+quiet	1388	1854	3	quiet|quiet man	2
+warm hearted	1381	1677	3	warm hearted|kind hearted|warmhearted|kindhearted|open hearted|good hearted|kind hearted friend|warmhearted soul	8
+politician	1378	4421	3	politician	1
+passionate	1353	1648	3	passionate	1
+playful	1329	1551	3	playful	1
+american	1057	2285	3	american	1
+actress	1054	7244	3	actress	1
+spirited	1034	1241	3	spirited	1
+determined	993	1162	3	determined	1
+creative	977	1194	3	creative	1
+enigmatic	966	1314	3	enigmatic|enigma	2
+intelligent	949	1102	3	intelligent|smart	2
+musician	911	1571	3	musician|musicians	2
+gentle	895	1137	3	gentle|mild mannered	2
+author	857	1736	3	author|author of|book author|book writer|writer of books	5
+footballer	853	3450	3	footballer|football player|soccer player	3
+fun	830	980	3	fun|fun loving	2
+poet	772	2046	3	poet|poetess|poetry writer|writer of poems	4
+dancer	762	1216	3	dancer	1
+resilient	748	869	3	resilient	1
+vibrant	739	801	3	vibrant|colorful|vivid	3
+good	728	856	3	good|positive	2
+vivacious	703	782	3	vivacious|viva	2
+strong	686	970	3	strong|powerful|mighty	3
+model	683	1649	3	model|fashion model|vogue model	3
+comedian	682	1503	3	comedian|humorist	2
+compassionate	682	791	3	compassionate	1
+shy	681	858	3	shy	1
+generous	660	920	3	generous|charitable|benevolent|giving	4
+genuine	648	750	3	genuine|sincere|authentic	3
+composed	646	813	3	composed	1
+mysterious	638	747	3	mysterious	1
+loyal	631	781	3	loyal|devoted|faithful	3
+painter	615	1477	3	painter	1
+empathetic	602	648	3	empathetic	1
+singer songwriter	597	1065	3	singer songwriter|songwriter	2
+adventurous	597	643	3	adventurous|daring|adventurous spirit|adventurous soul	4
+director	593	1248	3	director	1
+intense	579	756	3	intense	1
+athlete	560	808	3	athlete|sportsperson|sportswoman|sports athlete	4
+engaging	558	593	3	engaging	1
+ambitious	556	717	3	ambitious	1
+intellectual	548	701	3	intellectual	1
+introverted	542	629	3	introverted	1
+dedicated	535	577	3	dedicated|dedicated professional	2
+legendary	531	720	3	legendary|legend|legendary figure	3
+optimistic	519	549	3	optimistic|hopeful	2
+bold	507	599	3	bold	1
+talented	501	597	3	talented|talent	2
+activist	493	887	3	activist|social activist	2
+brave	492	680	3	brave|courageous|fearless	3
+approachable	485	507	3	approachable	1
+complex	469	567	3	complex	1
+lively	465	486	3	lively	1
+introspective	462	571	3	introspective|contemplative|deeply thoughtful|deeply introspective	4
+unpredictable	461	576	3	unpredictable	1
+composer	460	1369	3	composer|composers|music composer	3
+journalist	457	938	3	journalist|reporter|newspaper reporter	3
+quirky	455	722	3	quirky|quirk	2
+celebrity	444	585	3	celebrity|famous person|celebrity figure|celebrity personality|famous figure|famous personality|celebrity star|famous face|famous star|popular star	10
+artistic	426	457	3	artistic	1
+graceful	421	493	3	graceful	1
+eccentric	419	676	3	eccentric	1
+relaxed	418	491	3	relaxed|laid back|mellow|chill|laidback|chilled|chilled out	7
+former footballer	414	718	2	former footballer|former player|former football player|ex player|former professional footballer|ex footballer|former soccer player|former professional football player|former professional soccer player	9
+sweet	407	488	3	sweet|nice|good natured|sweet natured	4
+visionary	406	502	3	visionary|visionary thinker	2
+enthusiastic	382	410	3	enthusiastic|eager|excited	3
+british	382	1163	3	british	1
+grounded	376	435	3	grounded	1
+performer	375	531	3	performer|entertainer|performers	3
+notorious	368	490	3	notorious|infamous|notorious figure|infamous figure	4
+easygoing	365	400	3	easygoing|easy going	2
+star	358	474	3	star	1
+beautiful	355	469	3	beautiful|gorgeous|beautiful woman	3
+producer	352	572	3	producer	1
+leader	352	531	3	leader|chief	2
+hero	350	543	3	hero|heroic|heroes|heroic figure	4
+indian	336	2020	3	indian	1
+african	335	537	3	african	1
+dramatic	323	388	3	dramatic	1
+elegant	320	358	3	elegant	1
+reliable	320	376	3	reliable|dependable|trustworthy|trusted	4
+insightful	313	319	3	insightful	1
+wise	311	396	3	wise|wise man	2
+focused	309	359	3	focused|focus	2
+diplomat	306	481	3	diplomat	1
+stoic	304	441	3	stoic	1
+proud	304	333	3	proud	1
+playwright	300	572	3	playwright|dramatist	2
+serious	297	336	3	serious	1
+inspiring	293	333	3	inspiring|inspirational	2
+rich	291	477	3	rich|wealthy|wealthy man	3
+astronaut	289	490	3	astronaut|cosmonaut|space explorer	3
+pop star	285	437	3	pop star|pop icon|pop idol|music star|popular idol|popstar|famous pop star|famous idol	8
+french	283	1886	3	french	1
+king	278	787	3	king|kings	2
+lawyer	275	471	3	lawyer|attorney	2
+caring	274	295	3	caring	1
+hardworking	273	297	3	hardworking|hard working|hard worker	3
+scholar	273	506	3	scholar	1
+melancholic	272	321	3	melancholic|melancholy	2
+open minded	270	289	3	open minded	1
+novelist	267	464	3	novelist|fiction writer|novelists|fiction author|novel writer|writer of fiction|writer of novels	7
+japanese	265	1368	3	japanese	1
+observant	254	266	3	observant|watchful	2
+private	253	314	3	private	1
+sensitive	249	292	3	sensitive	1
+soloist	247	297	3	soloist|solo artist|solo singer|solo performer	4
+respected	245	275	3	respected	1
+businessman	243	421	3	businessman|businessperson	2
+designer	241	476	3	designer	1
+strong willed	238	252	3	strong willed|tough minded|strong minded	3
+guitarist	236	369	3	guitarist|guitar player	2
+notable	235	279	3	notable|notable figure|prominent|prominent figure|illustrious	5
+italian	233	1510	3	italian	1
+simple	233	259	3	simple|plain|straightforward	3
+voice actor	232	496	3	voice actor|voice artist|voice talent|voiceover artist	4
+dignified	231	320	3	dignified|dignity	2
+president	231	584	3	president	1
+spanish	228	1402	3	spanish	1
+pragmatic	226	297	3	pragmatic|pragmatist	2
+mexican	225	772	3	mexican	1
+doctor	224	480	3	doctor|physician|dr|medical doctor	4
+independent	221	255	3	independent	1
+driven	219	233	3	driven	1
+down to earth	216	246	2	down to earth	1
+scientist	215	348	3	scientist	1
+outspoken	215	260	3	outspoken	1
+filmmaker	213	352	3	filmmaker|film maker|filmaker	3
+sly	212	230	3	sly	1
+pretty	211	275	3	pretty|pretty girl	2
+academic	210	306	3	academic	1
+blessed	208	232	3	blessed	1
+german	206	1147	3	german	1
+film director	206	311	3	film director|movie director|cinema director|director of films	4
+sociable	205	213	3	sociable|social	2
+philosopher	204	601	3	philosopher|natural philosopher	2
+founder	201	330	3	founder|creator of|founder of	3
+tall	201	224	3	tall	1
+public figure	201	213	3	public figure	1
+screenwriter	199	280	3	screenwriter|screenplay writer	2
+brazilian	199	1097	3	brazilian	1
+inquisitive	198	210	3	inquisitive	1
+statesman	196	306	3	statesman|statesmanlike	2
+bubbly	196	215	3	bubbly	1
+dead	195	348	3	dead	1
+diplomatic	194	219	3	diplomatic	1
+earnest	194	199	2	earnest	1
+teacher	193	318	3	teacher|educator	2
+polite	192	216	3	polite	1
+cool	190	239	3	cool	1
+dynamic	190	198	3	dynamic	1
+chinese	189	799	3	chinese	1
+honest	189	207	3	honest	1
+principled	188	240	2	principled|principled leader	2
+tv host	187	277	3	tv host|television host|tv presenter|television presenter|presenter|tv show host	6
+political figure	184	233	3	political figure|notable politician|prominent politician	3
+famous actor	183	279	3	famous actor|renowned actor|celebrated actor|famous performer|well known actor	5
+ruthless	181	253	3	ruthless	1
+criminal	180	256	3	criminal	1
+bright	179	186	3	bright	1
+steady	179	208	3	steady|stable	2
+amazing	178	188	3	amazing|incredible|awesome	3
+historian	178	434	3	historian	1
+coach	178	337	3	coach	1
+deceased	177	272	3	deceased|died|passed away	3
+patient	175	190	3	patient	1
+sultan	174	268	2	sultan	1
+english	170	358	3	english	1
+famous actress	170	246	3	famous actress|celebrated actress|celebrity actress	3
+fiery	166	246	3	fiery	1
+rapper	164	351	3	rapper|rap artist|hip hop artist|rap singer	4
+former minister	163	204	2	former minister	1
+entrepreneur	163	223	3	entrepreneur|entrepreneurial	2
+pious	161	315	3	pious|devout|pious man	3
+creator	161	278	3	creator	1
+unassuming	160	170	3	unassuming	1
+blond	159	181	2	blond|blonde	2
+friend	159	194	3	friend	1
+solo	159	181	1	solo	1
+former mp	158	201	3	former mp|former politician|former member of parliament	3
+innovative	157	174	3	innovative|inventive|innovative thinker	3
+sultry	156	166	2	sultry	1
+celebrated	155	169	2	celebrated	1
+architect	154	450	3	architect	1
+whimsical	153	167	3	whimsical	1
+silent	153	176	2	silent	1
+fighter	152	260	3	fighter|fighters	2
+engineer	151	261	3	engineer	1
+inspired	150	170	1	inspired	1
+egyptian	149	512	3	egyptian	1
+collected	149	176	2	collected	1
+flamboyant	148	173	3	flamboyant	1
+brilliant	147	169	3	brilliant	1
+bassist	147	255	3	bassist|bass player|bass guitarist	3
+television personality	147	185	3	television personality|tv personality|tv star|television star	4
+controversial	146	194	3	controversial	1
+senator	146	324	3	senator|u.s. senator|us senator	3
+mischievous	146	165	3	mischievous	1
+player	145	183	3	player	1
+icon	145	178	3	icon	1
+disciplined	145	164	3	disciplined	1
+innocent	145	156	3	innocent	1
+swimmer	145	319	3	swimmer	1
+political activist	144	172	3	political activist	1
+imaginative	142	152	3	imaginative	1
+young	141	168	3	young|youthful	2
+rebellious	141	175	3	rebellious|rebel|rebels	3
+basketball player	141	329	3	basketball player|basketballer	2
+general	140	369	3	general	1
+arrogant	140	186	3	arrogant	1
+canadian	140	487	3	canadian	1
+great	139	165	3	great|excellent|outstanding	3
+cricketer	138	455	3	cricketer|cricket player	2
+eloquent	137	147	3	eloquent|eloquent speaker	2
+popular	135	148	3	popular|popular figure	2
+soldier	135	209	3	soldier|soldiers	2
+master	134	186	3	master	1
+strategic	133	137	3	strategic	1
+austrian	133	187	3	austrian	1
+australian	132	392	3	australian	1
+smooth	132	160	3	smooth	1
+bizarre	132	149	2	bizarre	1
+volatile	130	169	2	volatile	1
+scholarly	130	154	3	scholarly	1
+calculating	129	157	2	calculating	1
+pop singer	129	168	3	pop singer|popular singer|pop musician|popular musician	4
+professional	129	145	3	professional	1
+bad	129	158	3	bad|no good	2
+iconic	128	142	3	iconic	1
+cautious	126	155	3	cautious|careful	2
+clever	124	129	3	clever	1
+jovial	123	127	3	jovial	1
+champion	123	154	3	champion|champ|champions	3
+revolutionary	122	195	3	revolutionary|revolutionist	2
+dumb	122	172	2	dumb|stupid	2
+warrior	122	182	3	warrior	1
+explorer	121	215	3	explorer	1
+unusual	121	126	2	unusual|uncommon|rare	3
+goalkeeper	120	301	3	goalkeeper|goalie|goaltender|soccer goalkeeper	4
+inventor	120	189	3	inventor	1
+shrewd	119	161	3	shrewd|shrewd businessman|shrewd politician	3
+physicist	119	301	3	physicist	1
+renowned	117	125	3	renowned|well known|famed|big name|widely known|widely recognized	6
+swedish	116	413	3	swedish	1
+aggressive	116	143	3	aggressive	1
+reflective	116	125	3	reflective	1
+man	115	127	3	man	1
+chef	115	278	3	chef|chefs	2
+mathematician	115	417	3	mathematician	1
+cunning	114	134	3	cunning	1
+movie star	114	143	3	movie star|film star|hollywood actor|hollywood star	4
+official	114	135	3	official	1
+striker	113	192	3	striker|goal scorer|goalscorer	3
+resolute	113	130	3	resolute	1
+authoritarian	112	211	3	authoritarian	1
+fierce	112	134	3	fierce	1
+african american	112	167	2	african american	1
+queen	112	283	3	queen	1
+cold	112	141	3	cold	1
+successful	112	122	3	successful	1
+defender	112	180	3	defender	1
+football coach	111	170	3	football coach|soccer coach	2
+famous singer	110	132	3	famous singer|famous vocalist	2
+diligent	109	113	3	diligent	1
+sculptor	109	249	3	sculptor|sculptress	2
+pianist	108	171	3	pianist|piano player	2
+good looking	108	128	3	good looking|attractive	2
+boring	108	134	3	boring|dull|bland	3
+influential	107	114	3	influential|influential figure	2
+professor	107	168	3	professor|university professor	2
+philanthropist	107	176	3	philanthropist|philanthropic	2
+saint	106	261	3	saint|sant	2
+former nfl player	105	180	1	former nfl player|former american football player|retired nfl player	3
+enchanting	104	112	1	enchanting	1
+cute	103	118	3	cute|adorable	2
+russian	103	520	3	russian	1
+misunderstood	103	111	3	misunderstood	1
+steadfast	102	107	3	steadfast	1
+mild	102	105	3	mild|slight	2
+loving	101	109	3	loving|affectionate	2
+cynical	100	126	3	cynical	1
+brooding	100	121	2	brooding	1
+doubtful	100	106	3	doubtful|skeptical	2
+perceptive	100	100	1	perceptive	1
+analytical	100	111	3	analytical	1
+pioneer	99	107	3	pioneer	1
+unconventional	99	107	3	unconventional	1
+aloof	98	123	3	aloof	1
+dutch	98	503	3	dutch	1
+baseball player	97	173	3	baseball player|professional baseball player|baseballer	3
+noteworthy	97	103	2	noteworthy|noted	2
+terrorist	96	239	3	terrorist	1
+syrian	96	332	3	syrian	1
+adaptable	96	96	3	adaptable|adaptive	2
+american football player	96	151	3	american football player|nfl player	2
+soccer star	95	122	3	soccer star|basketball star|football star|baseball star|star player	5
+ruler	95	132	3	ruler	1
+calculated	95	117	3	calculated	1
+athletic	95	122	3	athletic|sporty|sporting|athletic</blockquote>	4
+glamorous	95	127	3	glamorous|glamour|glam|glamorous figure	4
+voice actress	94	210	3	voice actress	1
+astronomer	93	227	3	astronomer	1
+famous writer	93	131	3	famous writer|famous author|famous novelist|renowned author|celebrated writer|renowned writer	6
+auntie	92	125	2	auntie|aunt	2
+articulate	92	96	2	articulate	1
+resourceful	91	91	2	resourceful	1
+stunning	91	93	2	stunning|dazzling|astonishing|spectacular|breathtaking	5
+radiant	91	97	3	radiant|luminous	2
+runner	91	144	3	runner	1
+innovator	90	108	3	innovator	1
+historical figure	90	122	3	historical figure|figure of history	2
+human rights activist	89	123	3	human rights activist|human rights defender|human rights advocate	3
+noble	89	100	3	noble	1
+poetic	89	99	3	poetic	1
+dictator	88	388	3	dictator|autocrat	2
+film producer	88	119	2	film producer|movie producer	2
+impatient	88	105	2	impatient	1
+genius	88	109	3	genius|brilliant mind	2
+poised	87	97	3	poised	1
+photographer	87	200	3	photographer	1
+reclusive	86	91	3	reclusive|recluse	2
+respectful	86	89	3	respectful	1
+bard	85	96	3	bard	1
+assertive	84	87	3	assertive	1
+selfless	84	92	2	selfless|self sacrificing	2
+influencer	84	95	3	influencer|social media influencer	2
+tough	84	114	3	tough|hard	2
+unpopular	84	118	3	unpopular	1
+manipulative	83	95	3	manipulative	1
+royal	83	121	3	royal|regal	2
+football legend	83	106	3	football legend|legendary player|legendary athlete|legendary footballer|legendary star|soccer legend	6
+sophisticated	83	90	3	sophisticated	1
+saudi	83	438	3	saudi	1
+black	83	110	3	black|negro	2
+wrestler	82	152	3	wrestler	1
+researcher	81	96	3	researcher	1
+professional athlete	81	91	2	professional athlete|professional sportsman	2
+voice	81	94	3	voice	1
+woman	81	97	3	woman	1
+comedic	80	89	3	comedic	1
+pensive	80	82	3	pensive	1
+romantic	79	90	3	romantic	1
+sunny	79	80	3	sunny	1
+stylish	79	97	3	stylish|fashionable|stylish man	3
+fast	79	126	3	fast|quick|speedy|rapid	4
+boisterous	79	85	2	boisterous	1
+ugly	79	105	2	ugly|unattractive	2
+essayist	78	98	2	essayist	1
+handsome	78	117	3	handsome	1
+ceo	78	135	3	ceo|chief executive|chief executive officer	3
+patriot	78	87	3	patriot|patriotic	2
+former prime minister	78	119	3	former prime minister|former pm|former premier|ex prime minister	4
+collaborative	78	84	1	collaborative	1
+sad	78	119	3	sad|unhappy	2
+average	77	89	3	average	1
+professional footballer	77	111	2	professional footballer|professional soccer player|professional football player	3
+indonesian	77	569	3	indonesian	1
+cuban	76	152	3	cuban	1
+commander	76	93	3	commander	1
+rising	76	88	3	rising|rising star|rising talent	3
+korean	75	199	3	korean	1
+governor	75	118	3	governor	1
+midfielder	74	119	3	midfielder	1
+lawmaker	74	106	3	lawmaker|legislator|congressman|u.s. representative	4
+prince	74	160	3	prince	1
+blogger	74	84	2	blogger	1
+former	74	90	2	former	1
+silly	74	86	3	silly|goofy	2
+decisive	74	86	3	decisive|decisive leader	2
+lovable	73	74	3	lovable|endearing	2
+prime minister	73	168	3	prime minister|pm	2
+ballet dancer	73	103	2	ballet dancer|classical dancer	2
+boxer	73	203	3	boxer|boxing fighter	2
+free spirited	72	82	3	free spirited|free spirit|independent spirit	3
+fashion designer	71	111	3	fashion designer	1
+drummer	70	142	3	drummer|percussionist	2
+supportive	70	72	3	supportive	1
+bald	70	76	2	bald	1
+martyr	70	96	3	martyr	1
+judge	70	112	3	judge	1
+distant	70	83	3	distant	1
+restless	69	75	1	restless	1
+skilled	69	72	3	skilled|skilled player|skillful	3
+pirate	69	93	2	pirate|pirates	2
+cheeky	69	77	3	cheeky	1
+visionary leader	69	76	3	visionary leader	1
+literary figure	69	75	2	literary figure	1
+able	69	74	3	able|capable|competent	3
+monarch	69	99	3	monarch|sovereign|king of england	3
+singing	69	78	3	singing	1
+former president	69	125	3	former president|ex president|former president of the|former head of state	4
+polish	68	395	3	polish	1
+pitcher	68	162	3	pitcher|baseball pitcher|mlb pitcher	3
+impressive	68	71	2	impressive	1
+conservative	68	103	3	conservative	1
+political	67	78	3	political|político	2
+nigerian	67	347	3	nigerian	1
+famous artist	66	89	3	famous artist|famous painter|celebrated artist|renowned artist	4
+diva	66	101	3	diva	1
+public servant	66	74	3	public servant|public official|civil servant|government official	4
+economist	66	281	3	economist	1
+hated	65	67	3	hated	1
+scottish	65	230	3	scottish	1
+palestinian	65	192	2	palestinian	1
+vulnerable	64	77	3	vulnerable	1
+dj	64	135	3	dj	1
+alive	64	75	3	alive|still alive|living	3
+meticulous	64	70	3	meticulous	1
+tennis player	64	236	3	tennis player|tennis athlete	2
+political leader	64	73	3	political leader	1
+sportsman	63	65	3	sportsman|great sportsman	2
+nobel laureate	63	110	3	nobel laureate|nobel prize winner	2
+former us representative	62	99	1	former us representative|former u.s. representative|former congressman|former legislator|former us congressman|former lawmaker|former u.s. congressman	7
+chemist	62	172	3	chemist	1
+billionaire	62	80	3	billionaire	1
+gracious	62	66	3	gracious	1
+spiritual	62	78	3	spiritual	1
+arab	62	81	3	arab	1
+fat	62	102	1	fat|fatso	2
+responsible	61	65	3	responsible	1
+dictatorial	61	102	3	dictatorial|authoritarian leader|tyrannical|autocratic|authoritarian ruler|authoritarian figure	6
+untrustworthy	61	69	3	untrustworthy|unscrupulous	2
+distinguished	61	66	2	distinguished	1
+violent	61	71	3	violent	1
+dashing	60	63	3	dashing	1
+israeli	60	388	3	israeli	1
+sharp	60	66	3	sharp	1
+irish	59	285	3	irish	1
+expressive	59	62	2	expressive	1
+knight	59	76	2	knight	1
+intriguing	59	59	2	intriguing|fascinating	2
+former nba player	59	100	1	former nba player|former basketball player|former professional basketball player	3
+aristocrat	58	93	3	aristocrat|nobleman|aristocratic figure	3
+short	58	71	2	short	1
+dark	58	69	3	dark	1
+gymnast	58	92	3	gymnast	1
+rock star	58	111	3	rock star|rock artist	2
+unrelated	58	70	2	unrelated	1
+military	58	76	3	military	1
+greek	58	299	3	greek	1
+gold medalist	58	77	3	gold medalist|olympic champion|olympic gold medalist	3
+mp	57	76	3	mp|member of parliament|parliamentarian	3
+military leader	57	69	3	military leader	1
+open	57	58	3	open	1
+swiss	57	248	3	swiss	1
+animator	57	117	3	animator	1
+cyclist	56	148	3	cyclist|road cyclist	2
+flirty	56	62	3	flirty|flirtatious|flirting	3
+controversial figure	56	76	3	controversial figure|controversial leader|controversial politician|figure of controversy	4
+freedom fighter	56	82	3	freedom fighter|independence fighter	2
+ambassador	56	61	3	ambassador|envoy	2
+competitive	56	64	3	competitive	1
+stand up comedian	56	72	3	stand up comedian|stand up comic	2
+famous poet	55	67	2	famous poet|famous poetess	2
+temperamental	55	84	3	temperamental	1
+reformer	55	70	3	reformer|social reformer	2
+relatable	55	58	3	relatable	1
+versatile	55	64	3	versatile|versatile performer|all rounder|multitalented|versatile actor|multitalented performer|all around player|versatile player	8
+joker	55	68	2	joker	1
+stubborn	54	72	3	stubborn	1
+former senator	54	78	1	former senator|former u.s. senator|former us senator	3
+princess	54	169	3	princess	1
+grateful	54	55	2	grateful	1
+peruvian	54	173	2	peruvian	1
+chatty	54	54	3	chatty|talkative	2
+soviet	54	120	3	soviet	1
+defensive midfielder	54	67	2	defensive midfielder	1
+authoritative	54	57	3	authoritative	1
+unyielding	54	62	3	unyielding|unwavering|unflinching	3
+cruel	54	72	3	cruel	1
+sarcastic	53	70	3	sarcastic	1
+iconic figure	52	57	3	iconic figure|iconic actor|iconic performer|iconic star	4
+austere	52	60	3	austere	1
+portuguese	52	143	3	portuguese	1
+groundbreaking	52	60	3	groundbreaking|pioneering|pioneering scientist	3
+unreal	52	58	3	unreal	1
+fashion icon	52	70	3	fashion icon|style icon	2
+professional wrestler	52	85	2	professional wrestler|pro wrestler	2
+ice hockey player	51	134	2	ice hockey player|hockey player|nhl player	3
+world champion	51	67	3	world champion	1
+murderer	51	81	3	murderer	1
+crazy	51	52	2	crazy	1
+stranger	51	53	2	stranger	1
+unique	51	55	3	unique|distinctive	2
+computer scientist	51	174	3	computer scientist	1
+manga artist	51	85	3	manga artist	1
+brutal	51	57	3	brutal|harsh	2
+soulful	51	62	3	soulful	1
+revolutionary leader	51	77	3	revolutionary leader	1
+villain	51	62	3	villain	1
+bohemian	50	52	2	bohemian	1
+argentine	50	193	3	argentine	1
+tv actor	50	55	2	tv actor|television actor	2
+nba player	50	81	3	nba player|professional basketball player|nba basketball player	3
+idol	50	62	3	idol	1
+vain	50	57	3	vain|vainglorious	2
+killer	50	71	3	killer	1

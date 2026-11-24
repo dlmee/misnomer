@@ -1,0 +1,584 @@
+target_qid	target	member_qid	member	kind	axis	shared_name	target_bucket	member_bucket	gap	raw_spearman	dev_cosine	own_rank	n_targets	own_pct	shared
+Q151269	Robert Lewandowski	Q165557	Robert E. Lee	namesake	first	Robert	1	1	0	0.298	-0.028	142	163	0.87	iconic figure|hero|iconic|legendary|notable|public figure|leader|unyielding
+Q151269	Robert Lewandowski	Q253090	Robert Urich	namesake	first	Robert	1	2	1	0.012	0.101	45	163	0.272	former footballer|goalkeeper|professional footballer|austrian|defensive midfielder|intense|brutal|dashing
+Q151269	Robert Lewandowski	Q7343237	Robert Cuccioli	namesake	first	Robert	1	3	2	0.023	0.198	6	163	0.031	football legend|former footballer|professional footballer|footballer|football coach|soccer star|goalkeeper|italian
+Q151269	Robert Lewandowski	Q1409655	Robert Nardelli	namesake	first	Robert	1	4	3	0.157	0.197	34	163	0.204	ruthless|football legend|professional footballer|football coach|ambitious|former footballer|leader|tough
+Q151269	Robert Lewandowski	Q7344611	Robert G. Frank	namesake	first	Robert	1	5	4	-0.025	-0.289	142	163	0.87	argentine|groundbreaking|doctor|nobel laureate|analytical|brutal|influential|mathematician
+Q151269	Robert Lewandowski	Q16000329	Robert Colin Marshall	namesake	first	Robert	1	6	5	0.032	-0.234	137	163	0.84	statesman|businessman|analytical|strategic|mathematician|influential|astronomer|architect
+Q151269	Robert Lewandowski	Q96193858	Bruce Lewandowski	namesake	last	Lewandowski	1	4	3	0.088	-0.025	70	163	0.426	former footballer|professional footballer|football legend|football coach|footballer|soccer star|basketball player|defensive midfielder
+Q151269	Robert Lewandowski	Q131142709	Krzysztof Lewandowski	namesake	last	Lewandowski	1	5	4	0.064	0.102	36	163	0.216	polish|professional footballer|former footballer|footballer|football legend|football coach|striker|defensive midfielder
+Q151269	Robert Lewandowski	Q937309	Jozef Lewandowski	namesake	last	Lewandowski	1	6	5	-0.015	-0.121	89	163	0.543	polish|former footballer|professional footballer|footballer|football legend|patriot|businessman|mathematician
+Q187033	Sally Field	Q7405241	Sally Nugent	namesake	first	Sally	1	2	1	0.423	0.24	70	163	0.426	vivacious|relatable|spirited|down to earth|engaging|poised|bubbly|approachable
+Q187033	Sally Field	Q4975217	Sally Rogers	namesake	first	Sally	1	3	2	0.444	0.338	9	163	0.049	down to earth|spirited|relatable|free spirited|vivacious|icon|lively|bubbly
+Q187033	Sally Field	Q23762846	Sally Mapstone	namesake	first	Sally	1	4	3	0.233	-0.032	118	163	0.722	complex|strong willed|influential|poised|distinguished|sly|iconic figure|elegant
+Q187033	Sally Field	Q28147506	Sally McConnell-Ginet	namesake	first	Sally	1	5	4	0.191	-0.124	122	163	0.747	influential|articulate|renowned|bright|groundbreaking|pioneer|respected
+Q187033	Sally Field	Q125746783	Sally Jane Norman	namesake	first	Sally	1	6	5	0.328	0.128	30	163	0.179	iconic|icon|iconic figure|spirited|free spirited|lively|eccentric|whimsical
+Q187033	Sally Field	Q4772506	Anthony Field	namesake	last	Field	1	2	1	-0.043	-0.242	101	163	0.617	down to earth|distinguished|philanthropist|star|jovial|boisterous|humble|hardworking
+Q187033	Sally Field	Q1902746	Marshall Field	namesake	last	Field	1	3	2	0.183	0.077	121	163	0.741	iconic|icon|renowned|legendary|american|iconic figure|successful|celebrated
+Q187033	Sally Field	Q50418263	Gregg Field	namesake	last	Field	1	4	3	0.019	-0.307	95	163	0.58	down to earth|witty|legendary|quirky|influential|engaging|jovial|renowned
+Q187033	Sally Field	Q84042	Robert W. Field	namesake	last	Field	1	5	4	-0.184	-0.377	157	163	0.963	american|renowned|influential|distinguished|philanthropist|respected|professional|groundbreaking
+Q187033	Sally Field	Q7407462	Sam Field	namesake	last	Field	1	6	5	0.049	-0.282	106	163	0.648	down to earth|quirky|easygoing|sly|witty|funny|humble|jovial
+Q375590	Rami Malek	Q7289534	Rami Reddy	namesake	first	Rami	1	3	2	0.094	-0.169	83	163	0.506	cuban|african american|syrian|israeli|public figure|actor|successful|distinguished
+Q375590	Rami Malek	Q3418473	Rami al-Ali	namesake	first	Rami	1	4	3	0.258	0.005	64	163	0.389	artist|performer|famous artist|syrian|artistic|palestinian|expressive|actor
+Q375590	Rami Malek	Q7289535	Rami Serry	namesake	first	Rami	1	5	4	0.148	-0.181	79	163	0.481	syrian|palestinian|cuban|actor|israeli|famous actor|arab|austrian
+Q375590	Rami Malek	Q12411395	Rami Meiri	namesake	first	Rami	1	6	5	0.172	-0.115	72	163	0.438	palestinian|israeli|actor|syrian|arab|famous actor|cuban|charismatic
+Q375590	Rami Malek	Q115788776	Vivek Malek	namesake	last	Malek	1	4	3	0.095	-0.157	84	163	0.512	public figure|palestinian|articulate|israeli|indian|eloquent|charismatic|notable
+Q375590	Rami Malek	Q5679746	Hassan Malek	namesake	last	Malek	1	5	4	0.255	0.051	60	163	0.364	palestinian|professional|talented|israeli|eloquent|arab|adaptable|articulate
+Q375590	Rami Malek	Q21064287	Sue Malek	namesake	last	Malek	1	6	5	0.284	0.091	35	163	0.21	palestinian|syrian|israeli|arab|mexican|complex|indian|famous artist
+Q426582	Anthony Bourdain	Q314924	Anthony Edwards	namesake	first	Anthony	1	1	0	0.409	0.073	124	163	0.759	charismatic|unpredictable|bold|down to earth|passionate|outspoken|rebellious|icon
+Q426582	Anthony Bourdain	Q573959	Anthony Salerno	namesake	first	Anthony	1	2	1	0.128	0.083	80	163	0.488	controversial|deceased|dead|controversial figure|former|cynical|notorious|tough
+Q426582	Anthony Bourdain	Q24073962	Anthony Ralston	namesake	first	Anthony	1	3	2	0.133	-0.214	93	163	0.568	deceased|author|dead|visionary|principled|influential|philosopher|rebellious
+Q426582	Anthony Bourdain	Q4772328	Lord Anthony Crichton-Stuart	namesake	first	Anthony	1	4	3	0.284	0.224	58	163	0.352	influential|eccentric|controversial|controversial figure|intellectual|essayist|journalist|deceased
+Q426582	Anthony Bourdain	Q20486912	Anthony J. Genovesi	namesake	first	Anthony	1	5	4	0.079	-0.33	118	163	0.722	journalist|author|former|deceased|essayist|public figure|intellectual|writer
+Q426582	Anthony Bourdain	Q55939601	Anthony Richards Manser	namesake	first	Anthony	1	6	5	0.123	-0.08	66	163	0.401	literary figure|controversial figure|dead|intellectual|deceased|explorer|essayist|philosopher
+Q485508	Charles Manson	Q1035	Charles Darwin	namesake	first	Charles	1	1	0	0.164	0.425	11	163	0.062	historical figure|controversial figure|controversial|revolutionary
+Q485508	Charles Manson	Q122473	Charles Shaughnessy	namesake	first	Charles	1	2	1	0.112	0.303	39	163	0.235	historical figure|eccentric
+Q485508	Charles Manson	Q5079684	Charles Kay	namesake	first	Charles	1	3	2	0.049	0.021	41	163	0.247	historical figure|controversial figure|controversial|eccentric|revolutionary|terrorist|leader|violent
+Q485508	Charles Manson	Q1648376	Charles Becker	namesake	first	Charles	1	4	3	0.426	0.621	1	163	0.0	criminal|notorious|murderer|killer|controversial figure|controversial|historical figure|villain
+Q485508	Charles Manson	Q5082941	Charles Thorp	namesake	first	Charles	1	5	4	0.114	0.36	6	163	0.031	historical figure|eccentric
+Q485508	Charles Manson	Q94696260	Charles Noakes	namesake	first	Charles	1	6	5	0.06	-0.147	76	163	0.463	historical figure|leader|cruel|aggressive|villain|revolutionary|dead|terrorist
+Q485508	Charles Manson	Q186327	Marilyn Manson	namesake	last	Manson	1	1	0	0.559	0.547	15	163	0.086	controversial|notorious|controversial figure|dark|bizarre|unpredictable|villain|eccentric
+Q485508	Charles Manson	Q234104	Shirley Manson	namesake	last	Manson	1	2	1	0.236	0.021	137	163	0.84	eccentric|charismatic|unpredictable|dramatic|dark|controversial|crazy|volatile
+Q485508	Charles Manson	Q27704915	Mark Manson	namesake	last	Manson	1	3	2	0.308	0.669	7	163	0.037	controversial|controversial figure|brutal
+Q485508	Charles Manson	Q436982	Jeane Manson	namesake	last	Manson	1	4	3	0.117	0.009	134	163	0.821	controversial|controversial figure|notorious|charismatic|dramatic|manipulative|public figure|crazy
+Q485508	Charles Manson	Q6138896	James Manson	namesake	last	Manson	1	5	4	0.226	-0.06	48	163	0.29	controversial figure|controversial|manipulative|murderer|notorious|terrorist|historical figure|villain
+Q485508	Charles Manson	Q21078492	Harold Manson	namesake	last	Manson	1	6	5	0.232	0.668	3	163	0.012	murderer|notorious|historical figure|eccentric|villain|manipulative|calculating|dead
+Q19878	Muammar Gaddafi	Q28481203	Muammar Z.A.	namesake	first	Muammar	1	5	4	0.701	0.829	1	163	0.0	dictator|authoritarian|former president|dictatorial|political leader|brutal|controversial figure|ruler
+Q19878	Muammar Gaddafi	Q316974	Mutassim Gaddafi	namesake	last	Gaddafi	1	3	2	0.802	0.884	1	163	0.0	dictator|authoritarian|politician|controversial figure|controversial|political figure|historical figure|dead
+Q205707	Bradley Cooper	Q352180	Bradley Whitford	namesake	first	Bradley	1	1	0	0.321	0.29	39	163	0.235	actor|famous actor|tv actor|unassuming|dashing|movie star|performer|earnest
+Q205707	Bradley Cooper	Q29913355	Bradley Chubb	namesake	first	Bradley	1	2	1	0.261	0.138	44	163	0.265	star|american|intense|talented|successful|dynamic|professional|hardworking
+Q205707	Bradley Cooper	Q324646	Bradley Stryker	namesake	first	Bradley	1	3	2	0.162	0.004	95	163	0.58	dashing|hero|american|former president|brooding|intense|driven|athletic
+Q205707	Bradley Cooper	Q4954961	Bradley Jones, Jr.	namesake	first	Bradley	1	4	3	0.23	-0.041	58	163	0.352	actor|hero|former president|down to earth|famous actor|dashing|american|smooth
+Q205707	Bradley Cooper	Q4954925	Bradley Gaskin	namesake	first	Bradley	1	5	4	0.055	-0.341	98	163	0.599	director|filmmaker|former president|film director|actor|public figure|american|man
+Q205707	Bradley Cooper	Q41759468	Bradley Beaumont	namesake	first	Bradley	1	6	5	0.261	0.11	41	163	0.247	dashing|actor|famous actor|hero|charming|tv actor|smooth|brooding
+Q205707	Bradley Cooper	Q316997	Anderson Cooper	namesake	last	Cooper	1	1	0	0.565	0.345	55	163	0.333	celebrity|famous|engaging|american|charismatic|public figure|successful|icon
+Q205707	Bradley Cooper	Q1689012	Jilly Cooper	namesake	last	Cooper	1	2	1	0.428	0.177	47	163	0.284	relatable|lovable|flirty|down to earth|engaging|charming|complex|enchanting
+Q205707	Bradley Cooper	Q973737	Jim Cooper	namesake	last	Cooper	1	3	2	0.187	-0.108	65	163	0.395	down to earth|easygoing|hero|funny|smooth|dashing|unassuming|icon
+Q205707	Bradley Cooper	Q1871464	Colin Campbell Cooper	namesake	last	Cooper	1	4	3	0.032	-0.271	132	163	0.809	former president|distinguished|man|public figure|director|notable|actor|hero
+Q205707	Bradley Cooper	Q22017455	William Prentice Cooper	namesake	last	Cooper	1	5	4	-0.009	-0.227	119	163	0.728	american|notable|public figure|distinguished|man|famous actor|patriot
+Q205707	Bradley Cooper	Q7173380	Peter Cooper	namesake	last	Cooper	1	6	5	0.113	-0.12	93	163	0.568	icon|creative|american|down to earth|former president|successful|iconic|adaptable
+Q3713655	Donald Trump Jr.	Q103784	Donald Sutherland	namesake	first	Donald	1	1	0	0.24	0.133	126	163	0.772	celebrity|eccentric|famous|dramatic|public figure|notable|complex|american
+Q3713655	Donald Trump Jr.	Q111940627	Donald Cline	namesake	first	Donald	1	2	1	-0.016	0.027	56	163	0.34	former|american
+Q3713655	Donald Trump Jr.	Q1240303	Donald Rusk Currey	namesake	first	Donald	1	3	2	0.383	0.494	8	163	0.043	political figure|politician|controversial figure|political|controversial|political leader|political activist|public figure
+Q3713655	Donald Trump Jr.	Q25206278	Donald Stewart	namesake	first	Donald	1	4	3	0.069	-0.069	37	163	0.222	businessman|political figure|lawyer|dj|politician|former|conservative|political leader
+Q3713655	Donald Trump Jr.	Q5295214	Donald Tandy	namesake	first	Donald	1	5	4	0.143	0.242	39	163	0.235	former
+Q3713655	Donald Trump Jr.	Q5294081	Donald Bruce, Baron Bruce of Donington	namesake	first	Donald	1	6	5	0.244	0.343	33	163	0.198	political figure|politician|public figure|political|conservative|controversial figure|notable|businessman
+Q3713655	Donald Trump Jr.	Q242351	Ivana Trump	namesake	last	Trump	1	1	0	0.66	0.73	3	163	0.012	controversial|controversial figure|notorious|public figure|outspoken|volatile|manipulative|ambitious
+Q3713655	Donald Trump Jr.	Q42682724	Fred Trump Jr.	namesake	last	Trump	1	2	1	0.665	0.653	8	163	0.043	businessman|controversial|controversial figure|political figure|entrepreneur|criminal|public figure|complex
+Q3713655	Donald Trump Jr.	Q27804586	Blaine Trump	namesake	last	Trump	1	3	2	0.486	0.417	37	163	0.222	controversial figure|controversial|bizarre
+Q3713655	Donald Trump Jr.	Q27832616	Charles S. Trump	namesake	last	Trump	1	4	3	0.36	0.46	24	163	0.142	controversial figure|controversial|political figure|businessman|politician|former president|public figure|notorious
+Q3713655	Donald Trump Jr.	Q125146237	John Trump	namesake	last	Trump	1	5	4	0.433	0.541	20	163	0.117	controversial figure|controversial|businessman|political figure|politician|american|complex|political leader
+Q3713655	Donald Trump Jr.	Q6522001	Len Trump	namesake	last	Trump	1	6	5	0.617	0.452	11	163	0.062	controversial|controversial figure|businessman|notorious|outspoken|television personality|flamboyant|public figure
+Q35332	Brad Pitt	Q241378	Brad Friedel	namesake	first	Brad	1	2	1	-0.067	-0.113	69	163	0.42	legendary|producer|player|icon|respected|influential|distinguished|controversial figure
+Q35332	Brad Pitt	Q55605862	Brad Keller	namesake	first	Brad	1	3	2	-0.003	-0.132	110	163	0.673	film producer|producer|down to earth|easygoing|businessman|former|film director|man
+Q35332	Brad Pitt	Q108777527	Brad Perez	namesake	first	Brad	1	4	3	0.101	-0.045	53	163	0.321	down to earth|easygoing|player|approachable|smooth|athletic|professional|alive
+Q35332	Brad Pitt	Q106405742	Brad Cook	namesake	first	Brad	1	5	4	0.085	0.032	58	163	0.352	icon|legendary|iconic|iconic figure|down to earth|hero|celebrated|american
+Q35332	Brad Pitt	Q109604372	Brad Agoos	namesake	first	Brad	1	6	5	-0.021	-0.126	106	163	0.648	down to earth|player|legendary|easygoing|respected|humble|hardworking|distinguished
+Q35332	Brad Pitt	Q16196651	Douglas Pitt	namesake	last	Pitt	1	2	1	-0.004	-0.211	95	163	0.58	controversial figure|film producer|actor|dashing|film director|controversial|businessman|former
+Q35332	Brad Pitt	Q17386561	Turia Pitt	namesake	last	Pitt	1	3	2	0.292	0.193	54	163	0.327	adventurous|artist|icon|fashion icon|free spirited|hero|iconic figure|legendary
+Q35332	Brad Pitt	Q10432811	Richie Pitt	namesake	last	Pitt	1	4	3	0.096	-0.062	64	163	0.389	down to earth|easygoing|complex|player|legendary|lovable|fun|restless
+Q35332	Brad Pitt	Q28939087	Anne Pitt	namesake	last	Pitt	1	5	4	0.239	0.104	111	163	0.679	complex|free spirited|enigmatic|intriguing|adventurous|restless|dignified|rebellious
+Q35332	Brad Pitt	Q4910503	Bill Pitt	namesake	last	Pitt	1	6	5	0.02	-0.065	88	163	0.537	dashing|american|artist|film producer|fashion icon|controversial figure|mischievous|businessman
+Q313696	Joseph P. Kennedy Sr.	Q177311	Joseph Gordon-Levitt	namesake	first	Joseph	1	1	0	-0.015	-0.11	160	162	0.988	public figure|american|successful|famous|dynamic|charismatic|energetic|resourceful
+Q18162913	Callum Turner	Q87551839	Callum Woodhouse	namesake	first	Callum	1	2	1	0.643	0.404	1	163	0.0	scottish|cricketer|cheeky|dashing|former footballer|knight|australian|sarcastic
+Q18162913	Callum Turner	Q551558	Callum Keith Rennie	namesake	first	Callum	1	3	2	0.598	0.083	125	163	0.765	actor|famous actor|scottish|tv actor|performer|engaging|movie star|australian
+Q18162913	Callum Turner	Q28147551	Callum Brittain	namesake	first	Callum	1	4	3	0.82	0.847	1	163	0.0	actor|cricketer|scottish|famous actor|voice actor|tv actor|professional footballer|comedian
+Q18162913	Callum Turner	Q116769395	Callum Watson	namesake	first	Callum	1	5	4	0.741	0.583	1	163	0.0	cricketer|scottish|professional footballer|former footballer|australian|midfielder|british|drummer
+Q18162913	Callum Turner	Q135851003	Callum Duke	namesake	first	Callum	1	6	5	0.713	0.644	1	163	0.0	cricketer|scottish|professional footballer|former footballer|footballer|drummer|midfielder|australian
+Q18162913	Callum Turner	Q131814	Tina Turner	namesake	last	Turner	1	1	0	0.246	0.279	63	163	0.383	singer|voice|famous singer|performer|charismatic|engaging|stylish|pop star
+Q18162913	Callum Turner	Q16235922	Trea Turner	namesake	last	Turner	1	2	1	0.676	0.48	3	163	0.012	voice actress|relatable|cheeky|down to earth|pop singer|stand up comedian|sultry|rapper
+Q18162913	Callum Turner	Q2791020	Fred L. Turner	namesake	last	Turner	1	3	2	0.049	-0.625	163	163	1.0	thoughtful|analytical|philosopher|teacher
+Q18162913	Callum Turner	Q6198617	Jim Turner	namesake	last	Turner	1	4	3	0.561	0.482	2	163	0.006	cricketer|former footballer|stand up comedian|drummer|guitarist|comedian|singer songwriter|former mp
+Q18162913	Callum Turner	Q6152858	Jane Turner	namesake	last	Turner	1	5	4	0.444	0.079	122	163	0.747	cheeky|dramatic|sensitive|relatable|down to earth|romantic|sarcastic|witty
+Q18162913	Callum Turner	Q5482631	Francis Turner	namesake	last	Turner	1	6	5	0.289	-0.339	162	163	0.994	charismatic|engaging|eloquent|british|former mp|scottish|bright|english
+Q39829	Stephen King	Q352159	Stephen Curry	namesake	first	Stephen	1	1	0	0.402	0.035	129	163	0.79	iconic|icon|influential|legendary|famous|celebrated|iconic figure|master
+Q39829	Stephen King	Q504164	Stephen Macht	namesake	first	Stephen	1	2	1	0.289	0.265	6	163	0.031	author|writer|novelist|creator|master
+Q39829	Stephen King	Q452142	Stephen Maguire	namesake	first	Stephen	1	3	2	0.349	0.094	95	163	0.58	master|legendary|talented|celebrated|renowned|successful|king|intense
+Q39829	Stephen King	Q28113209	Stephen Paster	namesake	first	Stephen	1	4	3	0.539	0.69	2	163	0.006	writer|famous writer|literary figure|author|artist|novelist|influential|imaginative
+Q39829	Stephen King	Q7609981	Stephen Menheniott	namesake	first	Stephen	1	5	4	0.221	0.053	23	163	0.136	master
+Q39829	Stephen King	Q64577142	Stephen Bisse	namesake	first	Stephen	1	6	5	0.339	0.477	2	163	0.006	artist|famous artist|author|influential|writer|visionary|american|master
+Q39829	Stephen King	Q8027	Martin Luther King Jr.	namesake	last	King	1	1	0	0.293	0.146	64	163	0.389	icon|influential|iconic|iconic figure|famous|legendary|king|american
+Q39829	Stephen King	Q512896	Erik King	namesake	last	King	1	2	1	0.079	-0.514	158	163	0.969	king|legendary|master|successful|bard|american|visionary|icon
+Q39829	Stephen King	Q4737931	Alveda King	namesake	last	King	1	3	2	0.328	-0.157	120	163	0.735	literary figure|famous writer|author|novelist|icon|writer|iconic figure|iconic
+Q39829	Stephen King	Q4893323	Bernard King	namesake	last	King	1	4	3	0.234	-0.21	115	163	0.704	creator|icon|influential|iconic|legendary|iconic figure|king|master
+Q39829	Stephen King	Q19974792	Kathleen King	namesake	last	King	1	5	4	0.376	-0.235	114	163	0.698	novelist|author|writer|literary figure|famous writer|king|creator|visionary
+Q39829	Stephen King	Q23613368	Hanford L. King, Jr.	namesake	last	King	1	6	5	0.229	-0.216	109	163	0.667	influential|king|american|visionary|iconic figure|legendary|renowned|successful
+Q191084	Val Kilmer	Q7909128	Val Plumwood	namesake	first	Val	1	3	2	0.286	0.368	28	163	0.167	outspoken
+Q191084	Val Kilmer	Q7909072	Val Biro	namesake	first	Val	1	4	3	0.27	0.051	98	163	0.599	iconic|icon|iconic figure|palestinian|legendary|distinguished|bohemian|renowned
+Q191084	Val Kilmer	Q17306008	Val Hennessy	namesake	first	Val	1	5	4	0.421	-0.037	131	163	0.802	enigmatic|charming|dashing|private|bohemian|actor|misunderstood|intriguing
+Q191084	Val Kilmer	Q7909068	Val Anthony	namesake	first	Val	1	6	5	0.381	-0.113	126	163	0.772	enigmatic|guitarist|player|misunderstood|dashing|american|star|alive
+Q191084	Val Kilmer	Q17486552	Jack Kilmer	namesake	last	Kilmer	1	2	1	0.12	0.243	39	163	0.235	american|celebrated|legendary|renowned|successful|icon|notable|iconic figure
+Q191084	Val Kilmer	Q4912843	Billy Kilmer	namesake	last	Kilmer	1	3	2	0.31	-0.064	85	163	0.519	guitarist|player|legendary|dashing|american|misunderstood|cool|alive
+Q191084	Val Kilmer	Q4726760	Aline Murray Kilmer	namesake	last	Kilmer	1	4	3	0.292	0.095	52	163	0.315	famous artist|celebrated|distinguished|iconic figure|notable|public figure|renowned|american
+Q191084	Val Kilmer	Q8022112	Willis Sharpe Kilmer	namesake	last	Kilmer	1	5	4	0.301	-0.163	106	163	0.648	american|legendary|voice actor|iconic|distinguished|iconic figure|notable|celebrated
+Q191084	Val Kilmer	Q67003364	Misha Kilmer	namesake	last	Kilmer	1	6	5	0.429	0.093	28	163	0.167	voice actor|artist|guitarist|performer|outspoken|creative|enigmatic|artistic
+Q179414	Kate Beckinsale	Q636	Kate Bush	namesake	first	Kate	1	1	0	0.327	0.163	92	163	0.562	versatile|icon|enchanting|iconic|performer|british|iconic figure|talented
+Q179414	Kate Beckinsale	Q3700231	Kate Garraway	namesake	first	Kate	1	2	1	0.559	0.436	41	163	0.247	celebrity|famous|charismatic|star|public figure|celebrated|british|charming
+Q179414	Kate Beckinsale	Q521621	Kate Linder	namesake	first	Kate	1	3	2	0.34	0.108	48	163	0.29	fashion icon|stylish|poised|elegant|model|engaging|actress|glamorous
+Q179414	Kate Beckinsale	Q6375682	Kate Nesbitt	namesake	first	Kate	1	4	3	0.21	-0.09	90	163	0.549	vivacious|private|resourceful|english|spirited|strong|adventurous|poised
+Q179414	Kate Beckinsale	Q47482096	Kate Gilmore	namesake	first	Kate	1	5	4	0.233	-0.138	104	163	0.636	public figure|fierce|fighter|brave|fiery|strong|dynamic|engaging
+Q179414	Kate Beckinsale	Q39328625	Kate Breckenridge Karpeles	namesake	first	Kate	1	6	5	0.277	0.123	83	163	0.506	artist
+Q179414	Kate Beckinsale	Q678439	Richard Beckinsale	namesake	last	Beckinsale	1	2	1	0.048	0.022	88	163	0.537	professional|renowned
+Q179414	Kate Beckinsale	Q6779028	Mary Beckinsale	namesake	last	Beckinsale	1	6	5	0.212	-0.067	91	163	0.556	british|celebrated|english|iconic|fashion icon|renowned|inspired|actress
+Q4616	Marilyn Monroe	Q186327	Marilyn Manson	namesake	first	Marilyn	1	1	0	0.469	0.399	52	163	0.315	controversial|icon|performer|controversial figure|notorious|iconic|fashion icon|pop star
+Q4616	Marilyn Monroe	Q220693	Marilyn Chambers	namesake	first	Marilyn	1	2	1	0.2	0.121	25	163	0.148	resilient|spirited|pioneer|iconic figure|radiant|vivacious|glamorous|legendary
+Q4616	Marilyn Monroe	Q6763535	Marilyn Ghigliotti	namesake	first	Marilyn	1	3	2	0.374	0.291	43	163	0.259	notorious|controversial figure|controversial|complex|deceased|glamorous|public figure|sultry
+Q4616	Marilyn Monroe	Q57954578	Marilyn Lima	namesake	first	Marilyn	1	4	3	0.228	0.065	101	163	0.617	lively|vivacious|pop singer|spirited|expressive|vibrant|complex|performer
+Q4616	Marilyn Monroe	Q6763619	Marilyn Rowe	namesake	first	Marilyn	1	5	4	0.178	0.087	34	163	0.204	resilient|fashion icon|iconic figure|spirited|legendary|pioneer|vivacious|iconic
+Q4616	Marilyn Monroe	Q108897531	Marilyn R. Rosenberg	namesake	first	Marilyn	1	6	5	0.142	-0.081	111	163	0.679	influential|pioneer|actress|groundbreaking|iconic figure|renowned|iconic|famous actress
+Q4616	Marilyn Monroe	Q112669126	Blake Monroe	namesake	last	Monroe	1	2	1	0.248	0.309	17	163	0.099	enigmatic|complex|misunderstood|mysterious|intriguing|mischievous|free spirited|unpredictable
+Q4616	Marilyn Monroe	Q611372	Greg Monroe	namesake	last	Monroe	1	3	2	0.107	0.003	136	163	0.833	misunderstood|controversial|controversial figure|american|complex|versatile|adaptable|hardworking
+Q4616	Marilyn Monroe	Q16301419	Betty Monroe	namesake	last	Monroe	1	4	3	0.404	0.589	2	163	0.006	icon|spirited|iconic figure|movie star|glamorous|television personality|iconic|free spirited
+Q4616	Marilyn Monroe	Q42119149	James W. Monroe	namesake	last	Monroe	1	5	4	-0.07	-0.088	144	163	0.883	public figure|influential|american|historical figure|ambitious|notable|pioneer|celebrated
+Q4616	Marilyn Monroe	Q30323385	Kent Monroe	namesake	last	Monroe	1	6	5	0.031	-0.134	125	163	0.765	enigmatic|actor|mischievous|approachable|deceased|easygoing|sly|restless
+Q80069	Megan Fox	Q59268408	Megan Thee Stallion	namesake	first	Megan	1	1	0	0.503	0.381	38	163	0.228	icon|charismatic|iconic|celebrity|fierce|star|iconic figure|fiery
+Q80069	Megan Fox	Q122875216	Megan Bayne	namesake	first	Megan	1	2	1	0.19	0.118	47	163	0.284	controversial|performer|public figure|controversial figure|celebrity|influencer|vivacious|star
+Q80069	Megan Fox	Q22279140	Megan McKenna	namesake	first	Megan	1	3	2	0.588	0.52	10	163	0.056	controversial|controversial figure|fierce|actress|celebrity|performer|fiery|vivacious
+Q80069	Megan Fox	Q123741726	Megan Northam	namesake	first	Megan	1	4	3	0.009	-0.167	94	163	0.574	vivacious|fierce|lively|public figure|dynamic|playful|strong|pop star
+Q80069	Megan Fox	Q21266484	Megan Marsden	namesake	first	Megan	1	5	4	0.07	-0.006	108	163	0.66	vivacious|spirited|playful|poised|free spirited|genuine|lovable|lively
+Q80069	Megan Fox	Q6808665	Megan Hall	namesake	first	Megan	1	6	5	0.033	-0.087	84	163	0.512	actress|vivacious|tv actor|influencer|radiant|lively|playful|expressive
+Q80069	Megan Fox	Q395274	Michael J. Fox	namesake	last	Fox	1	1	0	0.469	0.454	63	163	0.383	movie star|famous actor|icon|actor|star|celebrity|famous|iconic
+Q80069	Megan Fox	Q231807	Jorja Fox	namesake	last	Fox	1	2	1	0.264	0.455	11	163	0.062	actress|glamorous|vivacious|enchanting|famous actress|icon|free spirited|fashion icon
+Q80069	Megan Fox	Q20979718	Robin Fox	namesake	last	Fox	1	3	2	0.159	0.221	23	163	0.136	mischievous|sly|free spirited|enigmatic|playful|misunderstood|unpredictable|actor
+Q80069	Megan Fox	Q2468583	Virginia Fox	namesake	last	Fox	1	4	3	0.273	0.376	15	163	0.086	enigmatic|free spirited|vivacious|intriguing|enchanting|misunderstood|fashion icon|elegant
+Q80069	Megan Fox	Q7150706	Paul Fox	namesake	last	Fox	1	5	4	-0.188	-0.262	98	163	0.599	actor|famous actor|dashing|controversial figure|movie star|smooth|former|egyptian
+Q80069	Megan Fox	Q18593581	William Fox	namesake	last	Fox	1	6	5	-0.048	-0.083	77	163	0.469	controversial figure|controversial|notorious|public figure|fiery|mischievous|rebellious|sly
+Q23844	George Clooney	Q2643	George Harrison	namesake	first	George	1	1	0	0.377	0.194	62	163	0.377	icon|legendary|performer|iconic|iconic figure|versatile|celebrated|talented
+Q23844	George Clooney	Q28964312	George T. Conway III	namesake	first	George	1	2	1	0.068	-0.179	133	163	0.815	statesman|public figure|distinguished|respected|american|principled|renowned|influential
+Q23844	George Clooney	Q122311613	George Trepal	namesake	first	George	1	3	2	-0.056	-0.374	153	163	0.938	greek|bohemian|brazilian|russian|polish|scholarly|egyptian|stranger
+Q23844	George Clooney	Q5546644	George Zimmer	namesake	first	George	1	4	3	0.272	0.03	124	163	0.759	philanthropist|genuine|influencer|approachable|public figure|inspiring|charismatic|engaging
+Q23844	George Clooney	Q3101790	George Nichols	namesake	first	George	1	5	4	-0.052	-0.335	130	163	0.796	businessman|soldier|lawyer|american|jovial|patriot|statesman|pirate
+Q23844	George Clooney	Q20311045	George Marston	namesake	first	George	1	6	5	0.106	-0.138	136	163	0.833	actor|famous actor|dramatic|witty|knight|mischievous|dashing|english
+Q23844	George Clooney	Q16769592	Amal Clooney	namesake	last	Clooney	1	1	0	0.469	0.398	12	163	0.068	distinguished|celebrated|public figure|renowned|eloquent|successful|glamorous|elegant
+Q23844	George Clooney	Q4208528	Francis Xavier Clooney	namesake	last	Clooney	1	4	3	0.229	-0.177	143	163	0.877	respected|articulate|distinguished|renowned|eloquent|influential|celebrated|intelligent
+Q1058	Narendra Modi	Q19542375	Narendra Gupta	namesake	first	Narendra	1	3	2	0.326	0.397	5	163	0.025	prime minister|former prime minister|former minister|statesman|indian|former mp|political figure|political leader
+Q1058	Narendra Modi	Q29664	Narendra Karmarkar	namesake	first	Narendra	1	4	3	0.304	0.063	64	163	0.389	indian|renowned|former prime minister|prime minister|statesman|celebrated|distinguished|groundbreaking
+Q1058	Narendra Modi	Q19665879	Narendra Prasad	namesake	first	Narendra	1	5	4	0.308	0.409	11	163	0.062	former prime minister|prime minister|statesman|former minister|indian|president|political figure|political leader
+Q1058	Narendra Modi	Q6965770	Narendra Bahadur Kunwor	namesake	first	Narendra	1	6	5	0.289	0.157	54	163	0.327	political figure|political leader|former mp|political activist|former minister|public servant|politician|prime minister
+Q1058	Narendra Modi	Q16947607	Jashodaben Narendrabhai Modi	namesake	last	Modi	1	2	1	0.402	0.133	113	163	0.691	controversial|controversial figure|public figure|political figure|influencer|television personality|politician|celebrity
+Q1058	Narendra Modi	Q19667539	Asit Kumarr Modi	namesake	last	Modi	1	3	2	0.401	0.318	9	163	0.049	political figure|politician|former minister|political activist|political|statesman|lawmaker|controversial figure
+Q1058	Narendra Modi	Q71427925	Indravadan Modi	namesake	last	Modi	1	4	3	0.626	0.505	22	163	0.13	former prime minister|prime minister|political leader|political figure|controversial figure|politician|controversial|statesman
+Q1058	Narendra Modi	Q19937619	Neena Modi	namesake	last	Modi	1	5	4	0.633	0.54	3	163	0.012	influential|public figure|political figure|successful|ambitious|shrewd|controversial|diplomat
+Q1058	Narendra Modi	Q104640298	Shrikrishan Modi	namesake	last	Modi	1	6	5	0.42	0.462	10	163	0.056	political figure|former minister|politician|controversial figure|controversial|political leader|political|political activist
+Q305177	Jensen Huang	Q193513	Jensen Ackles	namesake	first	Jensen	1	1	0	0.203	0.051	154	163	0.944	public figure|american|charismatic|famous|professional|successful|celebrated|dynamic
+Q305177	Jensen Huang	Q106464283	Jensen McRae	namesake	first	Jensen	1	3	2	0.123	-0.085	61	163	0.37	legendary|rock star|king|bizarre|general|american|commander|businessman
+Q305177	Jensen Huang	Q43771799	Jensen Weir	namesake	first	Jensen	1	4	3	0.147	-0.066	40	163	0.241	doctor|scientist|statesman|distinguished|insightful|computer scientist|businessman|physicist
+Q305177	Jensen Huang	Q126284783	Jensen Castle	namesake	first	Jensen	1	5	4	0.152	-0.011	124	163	0.759	impressive|legendary|iconic|unique|former|distinguished|brooding|noteworthy
+Q305177	Jensen Huang	Q24451009	Jensen Kyra	namesake	first	Jensen	1	6	5	0.108	0.053	138	163	0.846	insightful|idol|unique|bright|unusual|intense|wise|visionary
+Q305177	Jensen Huang	Q5336136	Eddie Huang	namesake	last	Huang	1	2	1	0.264	0.049	120	163	0.735	creator|groundbreaking|insightful|public figure|charismatic|revolutionary|dynamic|flamboyant
+Q305177	Jensen Huang	Q701194	Huang Xiaoming	namesake	last	Huang	1	3	2	0.186	0.142	122	163	0.747	stylish|icon|renowned|successful|fashion icon|public figure|iconic figure|flamboyant
+Q305177	Jensen Huang	Q14948726	Yasheng Huang	namesake	last	Huang	1	4	3	0.522	0.429	5	163	0.025	businessman|founder|entrepreneur|computer scientist|ceo|innovator|visionary|billionaire
+Q305177	Jensen Huang	Q16729949	Yonggang Huang	namesake	last	Huang	1	5	4	0.282	0.184	8	163	0.043	chinese|computer scientist|businessman|statesman|entrepreneur|engineer|visionary leader|master
+Q305177	Jensen Huang	Q11177363	Huang Jiasi	namesake	last	Huang	1	6	5	0.224	0.176	7	163	0.037	chinese|statesman|businessman|visionary leader|commander|master|shrewd|computer scientist
+Q223117	Stanley Tucci	Q2001	Stanley Kubrick	namesake	first	Stanley	1	1	0	0.432	0.306	39	163	0.235	artist|legendary|renowned|iconic|famous|versatile|talented|icon
+Q223117	Stanley Tucci	Q766106	Stanley Ann Dunham	namesake	first	Stanley	1	2	1	0.41	0.218	71	163	0.432	public figure|american|intriguing|adaptable|notable|deceased|engaging
+Q223117	Stanley Tucci	Q7599873	Stanley Plotkin	namesake	first	Stanley	1	3	2	0.023	-0.245	98	163	0.599	eccentric|american|meticulous|master|quirky|distinguished|renowned|observant
+Q223117	Stanley Tucci	Q130347	Stanley Miller	namesake	first	Stanley	1	4	3	0.081	0.088	67	163	0.407	renowned|american|celebrated|iconic figure|famous|iconic|man|genius
+Q223117	Stanley Tucci	Q15463534	Stanley Henig	namesake	first	Stanley	1	5	4	-0.006	-0.353	123	163	0.753	eccentric|quirky|american|master|deceased|actor|meticulous|legendary
+Q223117	Stanley Tucci	Q57894091	Stanley Tomlinson	namesake	first	Stanley	1	6	5	0.029	-0.299	96	163	0.586	british|english|scottish|legendary|actor|deceased|eccentric|smooth
+Q223117	Stanley Tucci	Q1172681	Michael Tucci	namesake	last	Tucci	1	3	2	0.059	-0.191	70	163	0.426	actor|master|italian|smooth|professional|performer|artist|collaborative
+Q223117	Stanley Tucci	Q22704599	Maria Tucci	namesake	last	Tucci	1	4	3	0.217	-0.041	83	163	0.506	artist|artistic|performer|expressive|enchanting|italian|famous artist|gracious
+Q223117	Stanley Tucci	Q8019547	William Tucci	namesake	last	Tucci	1	5	4	-0.039	-0.26	89	163	0.543	actor|italian|famous actor|famous artist|artist|master|distinguished|irish
+Q223117	Stanley Tucci	Q63456657	Debara L. Tucci	namesake	last	Tucci	1	6	5	0.072	-0.25	90	163	0.549	distinguished|italian|famous artist|respected|public figure|renowned|tv actor|notable
+Q1033016	Halle Berry	Q65028269	Halle Bailey	namesake	first	Halle	1	2	1	0.828	0.777	2	163	0.006	actress|famous actress|performer|actor|movie star|famous actor|artist|versatile
+Q1033016	Halle Berry	Q115492134	Halle Houssein	namesake	first	Halle	1	4	3	0.178	0.178	22	163	0.13	actress|famous actress|artist|performer|public figure|fashion icon|iconic figure|actor
+Q1033016	Halle Berry	Q113499137	Halle Hilton	namesake	first	Halle	1	5	4	0.283	0.022	97	163	0.593	actress|spirited|enchanting|free spirited|sultry|vivacious|imaginative|intriguing
+Q1033016	Halle Berry	Q1571439	Halle Janemar	namesake	first	Halle	1	6	5	-0.03	-0.188	140	163	0.858	pioneer|groundbreaking|renowned|austrian|notable|genius|distinguished
+Q1033016	Halle Berry	Q1814311	Nick Berry	namesake	last	Berry	1	2	1	0.242	0.222	57	163	0.346	actor|charming|famous actor|performer|relatable|lovable|engaging|charismatic
+Q1033016	Halle Berry	Q225089	Steve Berry	namesake	last	Berry	1	3	2	-0.049	-0.235	152	163	0.932	imaginative|actor|adaptable|adventurous|intriguing|distinguished|engaging|collected
+Q1033016	Halle Berry	Q96384116	James Berry	namesake	last	Berry	1	4	3	-0.049	-0.317	109	163	0.667	down to earth|actor|humble|african|grounded|sad|american|stoic
+Q1033016	Halle Berry	Q16003998	James E. Berry	namesake	last	Berry	1	5	4	-0.08	-0.307	132	163	0.809	pioneer|american|african american|influential|renowned|distinguished|groundbreaking|respected
+Q1033016	Halle Berry	Q21068852	Edward Elhanan Berry	namesake	last	Berry	1	6	5	-0.094	-0.269	132	163	0.809	pioneer|renowned|african american|american|influential|articulate|distinguished|groundbreaking
+Q79031	Mike Tyson	Q185724	Mike Myers	namesake	first	Mike	1	1	0	0.228	0.032	133	163	0.815	iconic|celebrity|icon|famous|public figure|iconic figure|eccentric|american
+Q79031	Mike Tyson	Q3090378	Mike Trout	namesake	first	Mike	1	2	1	0.432	0.42	10	163	0.056	professional athlete|athlete|champion|icon|legendary|athletic|competitive|driven
+Q79031	Mike Tyson	Q2418766	Mike Pilavachi	namesake	first	Mike	1	3	2	-0.066	-0.106	70	163	0.426	influential|businessman|public figure|dynamic|world champion|passionate|charismatic|master
+Q79031	Mike Tyson	Q6848347	Mike Paxman	namesake	first	Mike	1	4	3	0.158	0.009	79	163	0.481	controversial figure|controversial|former|public figure|outspoken|fiery|sharp|unpopular
+Q79031	Mike Tyson	Q6846288	Mike Cawley	namesake	first	Mike	1	5	4	0.027	-0.158	79	163	0.481	businessman|former|wrestler|rapper|sportsman|professional wrestler|fat|controversial figure
+Q79031	Mike Tyson	Q39079103	Mike Lang	namesake	first	Mike	1	6	5	0.179	0.047	66	163	0.401	legendary|icon|performer|cuban|influential|celebrated|american|iconic
+Q79031	Mike Tyson	Q310903	Neil deGrasse Tyson	namesake	last	Tyson	1	1	0	0.153	0.081	127	163	0.778	celebrity|icon|iconic figure|famous|american|public figure|renowned|performer
+Q79031	Mike Tyson	Q238081	Cicely Tyson	namesake	last	Tyson	1	2	1	0.193	0.143	124	163	0.759	legendary|icon|iconic|iconic figure|famous|celebrity|public figure|american
+Q79031	Mike Tyson	Q1189410	Richard Tyson	namesake	last	Tyson	1	3	2	-0.061	-0.182	100	163	0.611	historical figure|controversial figure|reclusive|businessman|murderer|pious|patient|dead
+Q79031	Mike Tyson	Q115129580	John R. Tyson	namesake	last	Tyson	1	4	3	-0.047	-0.114	43	163	0.259	wrestler|controversial figure|historical figure|professional wrestler|businessman|american|controversial|african american
+Q79031	Mike Tyson	Q19577787	Nicola Tyson	namesake	last	Tyson	1	5	4	-0.049	-0.163	146	163	0.895	television personality|public figure|eccentric|renowned|inspiring|influencer|outspoken|businessman
+Q79031	Mike Tyson	Q6915962	Moses Tyson	namesake	last	Tyson	1	6	5	0.103	-0.033	83	163	0.506	controversial figure|african american|historical figure|black|influential|hero|controversial|rapper
+Q41351	Jodie Foster	Q16567346	Jodie Comer	namesake	first	Jodie	1	1	0	0.831	0.795	15	163	0.086	actress|famous actress|actor|famous actor|versatile|movie star|performer|star
+Q41351	Jodie Foster	Q63514190	Jodie Turner-Smith	namesake	first	Jodie	1	2	1	0.489	0.597	12	163	0.068	actress|actor|famous actress|famous actor|public figure|performer|movie star|celebrity
+Q41351	Jodie Foster	Q272417	Jodie Marsh	namesake	first	Jodie	1	3	2	0.416	0.24	91	163	0.556	outspoken|celebrity|public figure|performer|icon|free spirited|engaging|famous
+Q41351	Jodie Foster	Q601526	Jodie Resther	namesake	first	Jodie	1	4	3	0.463	0.507	17	163	0.099	actress|famous actress|actor|famous actor|movie star|performer|free spirited|iconic
+Q41351	Jodie Foster	Q49841458	Jodie Mack	namesake	first	Jodie	1	5	4	0.455	0.277	21	163	0.123	actress|famous actress|pioneer|artist|famous actor|icon|actor|influential
+Q41351	Jodie Foster	Q21176514	Jodie Whire	namesake	first	Jodie	1	6	5	0.448	0.464	4	163	0.019	actress|famous actress|pioneer|actor|famous actor|performer|artist|movie star
+Q41351	Jodie Foster	Q3011954	Sutton Foster	namesake	last	Foster	1	1	0	0.633	0.606	24	163	0.142	actress|performer|famous actress|artist|versatile|actor|celebrated|expressive
+Q41351	Jodie Foster	Q237897	Sara Michael Foster	namesake	last	Foster	1	2	1	0.297	0.063	21	163	0.123	actress|famous artist|famous actress|inspiring|spirited|celebrity|american|icon
+Q41351	Jodie Foster	Q887932	Bob Foster	namesake	last	Foster	1	3	2	0.138	-0.172	154	163	0.944	honest|shrewd|hardworking|principled|resourceful|responsible|humble|grounded
+Q41351	Jodie Foster	Q436735	Ruthie Foster	namesake	last	Foster	1	4	3	0.369	0.048	73	163	0.444	free spirited|complex|resilient|spirited|performer|inspiring|enchanting|expressive
+Q41351	Jodie Foster	Q75570252	Alison Foster	namesake	last	Foster	1	5	4	0.382	0.123	27	163	0.16	spirited|perceptive|actress|poised|thoughtful|grounded|sensitive|principled
+Q41351	Jodie Foster	Q5534611	Geoffrey Foster	namesake	last	Foster	1	6	5	0.022	-0.36	139	163	0.852	film director|famous actor|enigmatic|distinguished|master|legendary|complex|notable
+Q38222	George Lucas	Q2643	George Harrison	namesake	first	George	1	1	0	0.523	0.366	23	163	0.136	artist|influential|creative|icon|famous artist|legendary|iconic|iconic figure
+Q10132	Rafael Nadal	Q1442404	Rafael Caro Quintero	namesake	first	Rafael	1	2	1	0.145	-0.121	142	163	0.87	former|ruthless|mexican|killer|aggressive|hated|dark|bad
+Q10132	Rafael Nadal	Q2339046	Rafael Furcal	namesake	first	Rafael	1	3	2	0.07	0.135	11	163	0.062	professional athlete|spanish|tennis player|player|athlete|sportsman|defender|striker
+Q10132	Rafael Nadal	Q363895	Rafael Guastavino	namesake	first	Rafael	1	4	3	0.094	-0.011	131	163	0.802	master|pioneer|celebrated|spanish|renowned|groundbreaking|iconic|brazilian
+Q2263	Tom Hanks	Q37079	Tom Cruise	namesake	first	Tom	1	1	0	0.541	0.618	16	163	0.093	actor|famous actor|movie star|icon|performer|iconic|charismatic|versatile
+Q2263	Tom Hanks	Q494393	Tom Everett Scott	namesake	first	Tom	1	2	1	0.503	0.475	50	163	0.302	actor|famous actor|movie star|performer|charming|celebrity|engaging|star
+Q2263	Tom Hanks	Q7794795	Tom Wolf	namesake	first	Tom	1	3	2	0.067	-0.086	64	163	0.389	jovial|unassuming|hero|funny|comedic|actor|comedian|man
+Q2263	Tom Hanks	Q7816411	Tom Keene	namesake	first	Tom	1	4	3	0.094	-0.085	140	163	0.858	influential|american|public figure|successful|distinguished|articulate|man|notable
+Q2263	Tom Hanks	Q115802918	Tom Woods	namesake	first	Tom	1	5	4	0.117	-0.144	65	163	0.395	man|renowned|hero|down to earth|master|jovial|optimistic|reliable
+Q2263	Tom Hanks	Q7817055	Tom Norris	namesake	first	Tom	1	6	5	0.171	0.02	43	163	0.259	jovial|actor|down to earth|unassuming|comedic|funny|easygoing|comedian
+Q2263	Tom Hanks	Q318134	Colin Hanks	namesake	last	Hanks	1	1	0	0.702	0.564	39	163	0.235	actor|famous actor|versatile|performer|movie star|approachable|down to earth|charming
+Q2263	Tom Hanks	Q725250	Jim Hanks	namesake	last	Hanks	1	2	1	0.756	0.739	9	163	0.049	actor|famous actor|movie star|down to earth|lovable|easygoing|versatile|humble
+Q2263	Tom Hanks	Q29642811	Larry Hanks	namesake	last	Hanks	1	3	2	0.181	-0.137	69	163	0.42	influential|comedian|comedic|witty|easygoing|down to earth|statesman|legendary
+Q2263	Tom Hanks	Q6765165	Marion D. Hanks	namesake	last	Hanks	1	4	3	0.345	-0.017	81	163	0.494	compassionate|empathetic|respected|thoughtful|public figure|collaborative|influential|caring
+Q2263	Tom Hanks	Q63242014	Tyla Hanks	namesake	last	Hanks	1	5	4	0.361	0.117	110	163	0.673	artist|performer|celebrity|public figure|relatable|famous artist|enchanting|icon
+Q2263	Tom Hanks	Q16031756	Joseph Hanks	namesake	last	Hanks	1	6	5	0.052	-0.2	113	163	0.691	statesman
+Q9696	John F. Kennedy	Q244234	John Turturro	namesake	first	John	1	1	0	0.225	-0.074	151	163	0.926	engaging|charming|complex|charismatic|american|approachable|adaptable|enchanting
+Q9696	John F. Kennedy	Q85154	John Banner	namesake	first	John	1	2	1	0.118	-0.028	80	163	0.488	hero|performer|irish|rock star|historical figure|soldier|legendary|dashing
+Q9696	John F. Kennedy	Q6225500	John Cassisi	namesake	first	John	1	3	2	0.093	-0.195	76	163	0.463	lawyer|american|controversial figure|historical figure|diplomat|irish|rock star|martyr
+Q9696	John F. Kennedy	Q3182465	John Skeaping	namesake	first	John	1	4	3	0.189	-0.048	73	163	0.444	historical figure|reformer|controversial figure|statesman|public servant|lawyer|governor|diplomat
+Q9696	John F. Kennedy	Q6260878	John Timon	namesake	first	John	1	5	4	0.195	0.003	32	163	0.191	controversial figure|controversial|political|former senator|outspoken|political figure|political activist|public figure
+Q9696	John F. Kennedy	Q85771799	John Wood	namesake	first	John	1	6	5	0.111	-0.12	52	163	0.315	historical figure|statesman|reformer|lawyer|irish|distinguished|governor|prince
+Q9696	John F. Kennedy	Q1352872	Robert F. Kennedy Jr.	namesake	last	Kennedy	1	1	0	0.568	0.322	41	163	0.247	political figure|politician|controversial figure|political|controversial|political leader|public figure|statesman
+Q9696	John F. Kennedy	Q237207	Kathleen Kennedy	namesake	last	Kennedy	1	2	1	0.505	0.424	9	163	0.049	visionary leader|leader|political leader|influential|political figure|visionary|public servant|public figure
+Q9696	John F. Kennedy	Q7422480	Sarah Kennedy	namesake	last	Kennedy	1	3	2	0.292	0.038	47	163	0.284	spirited|approachable|resilient|principled|poised|free spirited|determined|engaging
+Q9696	John F. Kennedy	Q111175018	Edward Dean Kennedy	namesake	last	Kennedy	1	4	3	0.574	0.577	3	163	0.012	politician|public servant|statesman|political figure|political|political leader|historical figure|diplomat
+Q9696	John F. Kennedy	Q3048675	Edward Shirley Kennedy	namesake	last	Kennedy	1	5	4	0.244	0.141	10	163	0.056	historical figure|reformer|eloquent|influential|public servant|articulate|statesman|irish
+Q9696	John F. Kennedy	Q19874895	Del Kennedy	namesake	last	Kennedy	1	6	5	0.22	0.13	27	163	0.16	dashing|irish|controversial figure|principled|free spirited|legendary|deceased|pragmatic
+Q165219	Robert Downey Jr.	Q1352872	Robert F. Kennedy Jr.	namesake	first	Robert	1	1	0	0.259	-0.044	135	163	0.827	eccentric|complex|controversial|unconventional|public figure|controversial figure|intriguing|american
+Q165219	Robert Downey Jr.	Q191999	Robert McNamara	namesake	first	Robert	1	2	1	-0.004	-0.064	137	163	0.84	controversial|public figure|complex|controversial figure|american|influential|notorious|shrewd
+Q165219	Robert Downey Jr.	Q7344265	Robert Farquharson	namesake	first	Robert	1	3	2	-0.105	-0.317	153	163	0.938	controversial figure|pioneer|ambassador|businessman|distinguished|military|former|king
+Q165219	Robert Downey Jr.	Q822657	Robert M. Kimmitt	namesake	first	Robert	1	4	3	-0.145	-0.292	149	163	0.914	american|distinguished|public figure|respected|businessman|influential|professional|controversial figure
+Q165219	Robert Downey Jr.	Q7348167	Robert Orton	namesake	first	Robert	1	5	4	0.095	-0.044	116	163	0.71	actor|famous actor|tv actor|performer|movie star|film producer|producer|influential
+Q165219	Robert Downey Jr.	Q7346306	Robert Kelly	namesake	first	Robert	1	6	5	0.013	0.035	26	163	0.154	controversial figure|comedian|dj|controversial|notorious|comedic|actor|famous actor
+Q165219	Robert Downey Jr.	Q433157	Susan Downey	namesake	last	Downey	1	2	1	0.198	-0.083	119	163	0.728	actor|tv actor|famous actor|public figure|approachable|film producer|producer|vivacious
+Q165219	Robert Downey Jr.	Q3865974	Morton Downey	namesake	last	Downey	1	3	2	0.525	0.321	53	163	0.321	charismatic|flamboyant|celebrity|controversial|performer|public figure|engaging|volatile
+Q165219	Robert Downey Jr.	Q6759053	Marg Downey	namesake	last	Downey	1	4	3	0.165	0.077	29	163	0.173	cheeky|vivacious|lovable|lively|jovial|witty|joker|resilient
+Q165219	Robert Downey Jr.	Q16728647	Gordon Downey	namesake	last	Downey	1	5	4	-0.005	-0.306	153	163	0.938	renowned|innovator|businessman|british|influential|comedian|brilliant|quirky
+Q165219	Robert Downey Jr.	Q21662825	Karrie Downey	namesake	last	Downey	1	6	5	0.261	0.158	58	163	0.352	vivacious|free spirited|lively|movie star|tv actor|playful|sunny|flirty
+Q18735049	Mia Khalifa	Q202725	Mia Farrow	namesake	first	Mia	1	1	0	0.501	0.469	15	163	0.086	controversial|controversial figure|public figure|notorious|celebrity|famous|performer|movie star
+Q18735049	Mia Khalifa	Q253487	Mia Sara	namesake	first	Mia	1	2	1	0.454	0.084	107	163	0.654	movie star|actress|performer|icon|glamorous|celebrity|iconic|star
+Q18735049	Mia Khalifa	Q11112119	Mia Love	namesake	first	Mia	1	3	2	0.188	-0.457	150	163	0.92	icon|influencer|entrepreneur|glamorous|performer|star|charismatic|influential
+Q18735049	Mia Khalifa	Q67147026	Mia Risa Gomez	namesake	first	Mia	1	4	3	0.239	-0.193	134	163	0.821	actress|performer|influencer|famous actress|television personality|charismatic|public figure|movie star
+Q18735049	Mia Khalifa	Q6827103	Mia Costello	namesake	first	Mia	1	5	4	0.248	-0.171	153	163	0.938	flirty|glamorous|sultry|movie star|intriguing|stunning|confident|actress
+Q18735049	Mia Khalifa	Q458306	Mia De Vits	namesake	first	Mia	1	6	5	0.339	-0.073	115	163	0.704	actress|icon|iconic|performer|iconic figure|model|glamorous|celebrity
+Q18735049	Mia Khalifa	Q117139	Wiz Khalifa	namesake	last	Khalifa	1	2	1	0.496	0.447	30	163	0.179	celebrity|performer|famous|influencer|icon|public figure|star|successful
+Q18735049	Mia Khalifa	Q12780	Rashad Khalifa	namesake	last	Khalifa	1	3	2	0.246	0.669	7	163	0.037	controversial|controversial figure|notorious|unrelated|palestinian
+Q18735049	Mia Khalifa	Q7407744	Sam Khalifa	namesake	last	Khalifa	1	4	3	0.108	-0.002	86	163	0.525	entrepreneur|syrian|public figure|influencer|successful|influential|charismatic|notable
+Q18735049	Mia Khalifa	Q135447069	Amin Abu Khalifa	namesake	last	Khalifa	1	5	4	0.02	0.017	56	163	0.34	syrian|public figure|controversial figure|unrelated|notable|entrepreneur|influential|iconic figure
+Q18735049	Mia Khalifa	Q11774595	Ahmed Samy Khalifa	namesake	last	Khalifa	1	6	5	-0.02	-0.156	105	163	0.642	public figure|entrepreneur|iconic figure|influential|successful|controversial figure|renowned|unrelated
+Q168847	Brittany Murphy	Q229975	Brittany Snow	namesake	first	Brittany	1	3	2	0.64	0.487	27	163	0.16	actress|famous actress|actor|spirited|famous actor|vivacious|celebrity|sultry
+Q168847	Brittany Murphy	Q19572136	Brittany Howard	namesake	first	Brittany	1	4	3	0.301	-0.019	132	163	0.809	performer|expressive|spirited|outspoken|public figure|vibrant|icon|fierce
+Q168847	Brittany Murphy	Q22069536	Brittany Raymond	namesake	first	Brittany	1	5	4	0.515	0.286	41	163	0.247	spirited|bubbly|actress|vivacious|free spirited|celebrity|performer|lively
+Q168847	Brittany Murphy	Q61966974	Brittany Reinbolt	namesake	first	Brittany	1	6	5	0.472	0.398	28	163	0.167	vivacious|bubbly|television personality|public figure|spirited|lively|actress|private
+Q168847	Brittany Murphy	Q202589	Cillian Murphy	namesake	last	Murphy	1	1	0	0.465	0.358	70	163	0.426	actor|famous actor|movie star|celebrity|dramatic|performer|expressive|iconic
+Q168847	Brittany Murphy	Q316844	Ryan Murphy	namesake	last	Murphy	1	2	1	0.568	0.392	19	163	0.111	controversial|controversial figure|outspoken|diva|flamboyant|dramatic|volatile|expressive
+Q168847	Brittany Murphy	Q559074	Charlie Murphy	namesake	last	Murphy	1	3	2	0.687	0.45	14	163	0.08	actor|famous actor|outspoken|controversial figure|boisterous|controversial|sarcastic|performer
+Q168847	Brittany Murphy	Q370441	Elliott Murphy	namesake	last	Murphy	1	4	3	0.413	0.004	57	163	0.346	comedic|actor|performer|comedian|sarcastic|cheeky|quirky|eccentric
+Q168847	Brittany Murphy	Q2557751	Carolyn Murphy	namesake	last	Murphy	1	5	4	0.344	-0.019	92	163	0.562	actress|television personality|vivacious|outspoken|actor|tv actor|spirited|engaging
+Q168847	Brittany Murphy	Q725625	Robert Cushman Murphy	namesake	last	Murphy	1	6	5	-0.042	-0.13	90	163	0.549	controversial figure|american|irish|former|unrelated
+Q39792	Jack Nicholson	Q151304	Jack Antonoff	namesake	first	Jack	1	2	1	0.509	0.1	112	163	0.685	versatile|artist|talented|creative|famous artist|artistic|imaginative|expressive
+Q39792	Jack Nicholson	Q1190693	Jack Huston	namesake	first	Jack	1	3	2	0.328	0.065	113	163	0.691	actor|famous actor|movie star|versatile|performer|artist|celebrity|brooding
+Q39792	Jack Nicholson	Q1088413	Jack Owen	namesake	first	Jack	1	4	3	0.125	0.115	14	163	0.08	comedian|cheeky|joker|jovial|actor|comedic|dashing|quirky
+Q39792	Jack Nicholson	Q639121	Jack Delano	namesake	first	Jack	1	5	4	0.364	0.36	9	163	0.049	artist|free spirited|bohemian|icon|creative|famous artist|unconventional|controversial figure
+Q39792	Jack Nicholson	Q3805539	Jack Ahearn	namesake	first	Jack	1	6	5	0.121	0.03	53	163	0.321	controversial figure|notorious|eccentric|bizarre|enigmatic|villain|killer|quirky
+Q39792	Jack Nicholson	Q259663	Julianne Nicholson	namesake	last	Nicholson	1	3	2	0.438	0.246	79	163	0.481	actor|famous actor|movie star|performer|celebrity|engaging|charming|vivacious
+Q39792	Jack Nicholson	Q32171739	Shamar Nicholson	namesake	last	Nicholson	1	4	3	0.103	-0.257	123	163	0.753	controversial figure|cheeky|enigmatic|actor|brutal|mysterious|distinguished|sarcastic
+Q39792	Jack Nicholson	Q600859	Rob Nicholson	namesake	last	Nicholson	1	5	4	-0.095	-0.208	141	163	0.864	distinguished|responsible|man|easygoing|stubborn|boring|saudi|president
+Q39792	Jack Nicholson	Q17621317	Mallorie Nicholson	namesake	last	Nicholson	1	6	5	0.262	-0.049	127	163	0.778	spirited|enigmatic|imaginative|mysterious|whimsical|intriguing|complex|enchanting
+Q192218	Ted Bundy	Q381203	Ted Danson	namesake	first	Ted	1	2	1	0.328	0.204	106	163	0.648	charming|good looking|charismatic|handsome|smooth|sly|american|articulate
+Q192218	Ted Bundy	Q2036942	Ted Cruz	namesake	first	Ted	1	3	2	0.452	0.409	17	163	0.099	notorious|controversial|untrustworthy|brutal|controversial figure|ruthless|lawyer|manipulative
+Q192218	Ted Bundy	Q62852	Ted Nelson	namesake	first	Ted	1	4	3	0.129	0.404	21	163	0.123	historical figure|deceased|american
+Q192218	Ted Bundy	Q3982507	Ted Dabney	namesake	first	Ted	1	5	4	0.016	-0.099	43	163	0.259	controversial figure|controversial|lawyer|bizarre|deceased|judge|shrewd|notorious
+Q192218	Ted Bundy	Q7693488	Ted Mann	namesake	first	Ted	1	6	5	0.016	-0.137	100	163	0.611	shrewd|american|articulate|historical figure|man|charismatic|strategic|lawyer
+Q192218	Ted Bundy	Q732671	King Kong Bundy	namesake	last	Bundy	1	4	3	0.423	0.509	4	163	0.019	notorious|brutal|villain|violent|bad|controversial|ruthless|controversial figure
+Q192218	Ted Bundy	Q3058043	Olivia Newton Bundy	namesake	last	Bundy	1	5	4	0.653	0.849	2	163	0.006	criminal|murderer|killer|notorious|villain|violent|brutal|controversial
+Q192218	Ted Bundy	Q766025	Dylan Bundy	namesake	last	Bundy	1	6	5	0.245	0.537	2	163	0.006	murderer|controversial figure|criminal|controversial|notorious|killer|villain|complex
+Q17380672	Margaret Qualley	Q7416	Margaret Thatcher	namesake	first	Margaret	1	1	0	0.033	-0.152	156	163	0.957	complex|public figure|famous|intense|spirited|celebrated|charismatic|dramatic
+Q17380672	Margaret Qualley	Q183492	Margaret Atwood	namesake	first	Margaret	1	2	1	0.41	0.373	29	163	0.173	artist|artistic|famous|versatile|introspective|celebrated|thoughtful|insightful
+Q17380672	Margaret Qualley	Q5402192	Margaret Keane	namesake	first	Margaret	1	3	2	0.606	0.518	25	163	0.148	expressive|artist|artistic|soulful|famous|sensitive|enchanting|relatable
+Q17380672	Margaret Qualley	Q975648	Margaret Whitton	namesake	first	Margaret	1	4	3	0.61	0.758	2	163	0.006	actress|famous actress|actor|famous actor|tv actor|movie star|performer|spirited
+Q17380672	Margaret Qualley	Q535633	Margaret Sheridan	namesake	first	Margaret	1	5	4	0.459	0.174	23	163	0.136	spirited|sensitive|complex|unassuming|introspective|vivacious|private|poised
+Q17380672	Margaret Qualley	Q6760013	Margaret Wenig	namesake	first	Margaret	1	6	5	0.292	0.104	29	163	0.173	actress|thoughtful|artist|insightful|unassuming|introspective|reserved
+Q17380672	Margaret Qualley	Q15069886	Rainey Qualley	namesake	last	Qualley	1	2	1	0.335	-0.103	122	163	0.747	performer|soulful|artist|sultry|enchanting|enigmatic|unconventional|vivacious
+Q190162	Zoe Saldaña	Q41328988	Zoe Perry	namesake	first	Zoe	1	2	1	0.545	0.281	50	163	0.302	actress|spirited|vivacious|famous actress|tv actor|expressive|actor|famous actor
+Q190162	Zoe Saldaña	Q218210	Zoe Kazan	namesake	first	Zoe	1	3	2	0.583	0.708	12	163	0.068	actress|actor|famous actress|famous actor|performer|versatile|expressive|spirited
+Q190162	Zoe Saldaña	Q29033917	Zoe Boyle	namesake	first	Zoe	1	4	3	0.427	0.118	63	163	0.383	spirited|vivacious|lively|expressive|playful|vibrant|adventurous|enchanting
+Q190162	Zoe Saldaña	Q96119730	Zoe Wees	namesake	first	Zoe	1	5	4	0.615	0.379	28	163	0.167	actress|famous actress|actor|famous actor|performer|vivacious|vibrant|expressive
+Q190162	Zoe Saldaña	Q218217	Zoe Lofgren	namesake	first	Zoe	1	6	5	0.283	0.119	67	163	0.407	public figure|american|professional|fierce|notable|strong willed|resilient|noteworthy
+Q190162	Zoe Saldaña	Q5749709	Carlos Aparicio Saldaña	namesake	last	Saldaña	1	4	3	0.254	-0.066	63	163	0.383	mexican|peruvian|cuban|celebrated|spanish|athletic|graceful|famous
+Q190162	Zoe Saldaña	Q16493545	José María Fernández Saldaña	namesake	last	Saldaña	1	5	4	0.007	-0.186	99	163	0.605	mexican|peruvian|spanish|public figure|argentine|actor|renowned|notable
+Q190162	Zoe Saldaña	Q5658029	Adolfo González Saldaña	namesake	last	Saldaña	1	6	5	0.064	0.027	70	163	0.426	mexican|spanish|public figure|renowned|celebrated|argentine|peruvian|notable
+Q36301	Anne Hathaway	Q4583	Anne Frank	namesake	first	Anne	1	1	0	0.368	0.301	38	163	0.228	iconic|icon|iconic figure|public figure|resilient|woman|determined|spirited
+Q36301	Anne Hathaway	Q270276	Anne Igartiburu	namesake	first	Anne	1	2	1	0.596	0.156	50	163	0.302	elegant|public figure|celebrity|spirited|actress|vivacious|witty|iconic
+Q36301	Anne Hathaway	Q565692	Anne Parillaud	namesake	first	Anne	1	3	2	0.417	-0.05	43	163	0.259	actress|famous actress|spirited|actor|tv actor|artist|performer|movie star
+Q36301	Anne Hathaway	Q4768197	Anne Burrell	namesake	first	Anne	1	4	3	0.582	0.146	22	163	0.13	spirited|resilient|determined|historical figure|diligent|literary figure|brave|hardworking
+Q36301	Anne Hathaway	Q48473792	Anne Panther	namesake	first	Anne	1	5	4	0.576	0.312	27	163	0.16	spirited|resilient|enchanting|elegant|private|vivacious|determined|intriguing
+Q36301	Anne Hathaway	Q1322292	Anne Pressly	namesake	first	Anne	1	6	5	0.433	-0.234	114	163	0.698	spirited|public figure|resilient|renowned|determined|historical figure|diligent|literary figure
+Q36301	Anne Hathaway	Q266458	Noah Hathaway	namesake	last	Hathaway	1	3	2	0.325	0.217	55	163	0.333	private|resilient|dignified|determined|intriguing|unassuming|gentle|talented
+Q36301	Anne Hathaway	Q457250	Henry Hathaway	namesake	last	Hathaway	1	4	3	0.405	0.345	34	163	0.204	actor|famous actor|movie star|tv actor|historical figure|american|unrelated
+Q36301	Anne Hathaway	Q2695159	Lalah Hathaway	namesake	last	Hathaway	1	5	4	0.581	0.298	66	163	0.401	performer|celebrity|elegant|celebrated|charming|famous|enchanting|icon
+Q36301	Anne Hathaway	Q105336079	Amalie J. Hathaway	namesake	last	Hathaway	1	6	5	0.625	0.336	28	163	0.167	historical figure|spirited|literary figure|actress|private
+Q20882479	Anya Taylor-Joy	Q28132523	Anya Olsen	namesake	first	Anya	1	3	2	0.338	0.357	10	163	0.056	introspective|enigmatic|pensive|poised|complex|reserved|whimsical|misunderstood
+Q20882479	Anya Taylor-Joy	Q2857861	Anya Seton	namesake	first	Anya	1	5	4	0.225	0.244	43	163	0.259	imaginative|creative|unconventional|artist|inspired
+Q20882479	Anya Taylor-Joy	Q24263583	Anya von Bremzen	namesake	first	Anya	1	6	5	0.198	0.066	26	163	0.154	complex|curious|vivacious|polish|sharp|introspective|russian|enigmatic
+Q8016	Winston Churchill	Q27045579	Winston Duke	namesake	first	Winston	1	3	2	0.153	0.043	120	163	0.735	dignified|public figure|charismatic|famous|articulate|distinguished|eloquent|celebrated
+Q8016	Winston Churchill	Q5947669	Winston Llenas	namesake	first	Winston	1	4	3	0.117	0.137	9	163	0.049	freedom fighter|diplomat|revolutionary leader|political figure|president|controversial figure|former mp|political leader
+Q8016	Winston Churchill	Q125465736	Winston Chinchón Bunting	namesake	first	Winston	1	5	4	0.211	0.105	29	163	0.173	freedom fighter|historical figure|diplomat|military|former mp|soldier|controversial figure|military leader
+Q8016	Winston Churchill	Q1281039	Winston Cenac	namesake	first	Winston	1	6	5	0.077	0.02	12	163	0.068	diplomat|freedom fighter|former mp|former minister|mp|political figure|political leader|statesman
+Q8016	Winston Churchill	Q263454	Clementine Churchill	namesake	last	Churchill	1	3	2	0.315	0.02	126	163	0.772	complex|deceased|historical figure|resilient|controversial|aristocrat|controversial figure|dignified
+Q8016	Winston Churchill	Q19176	Sarah Churchill, Duchess of Marlborough	namesake	last	Churchill	1	4	3	0.783	0.706	4	163	0.019	historical figure|politician|political figure|political leader|influential|political|public servant|strategic
+Q8016	Winston Churchill	Q463574	Caryl Churchill	namesake	last	Churchill	1	5	4	0.366	-0.127	144	163	0.883	influential|celebrated|british|bold|outspoken|controversial|political|english
+Q8016	Winston Churchill	Q5925825	James Morss Churchill	namesake	last	Churchill	1	6	5	0.351	0.018	97	163	0.593	historical figure|controversial figure|former prime minister|statesman|dead|prime minister|deceased|former mp
+Q81328	Harrison Ford	Q509259	Harrison Young	namesake	first	Harrison	1	4	3	0.079	-0.167	95	163	0.58	groundbreaking|influential|renowned|distinguished|hero|celebrated|iconic figure|inspiring
+Q81328	Harrison Ford	Q1586301	Harrison White	namesake	first	Harrison	1	5	4	0.063	-0.158	71	163	0.432	groundbreaking|eccentric|hero|influential|american|distinguished|stranger|quirky
+Q81328	Harrison Ford	Q16234489	Harrison Delbridge	namesake	first	Harrison	1	6	5	0.14	-0.045	90	163	0.549	dashing|hero|stranger|eccentric|enigmatic|steadfast|quirky|private
+Q81328	Harrison Ford	Q8768	Henry Ford	namesake	last	Ford	1	2	1	0.299	0.182	59	163	0.358	icon|iconic|iconic figure|american|successful|public figure|famous|strong willed
+Q81328	Harrison Ford	Q163211	Lita Ford	namesake	last	Ford	1	3	2	0.604	0.616	25	163	0.148	movie star|actor|famous actor|icon|iconic|celebrity|performer|free spirited
+Q81328	Harrison Ford	Q956150	Robben Ford	namesake	last	Ford	1	4	3	0.109	-0.109	62	163	0.377	rebellious|complex|brave|hero|resilient|american|misunderstood|tough
+Q81328	Harrison Ford	Q1257887	Aleksander Ford	namesake	last	Ford	1	5	4	-0.031	-0.277	90	163	0.549	patriot|american|actor|king|rock star|villain|dashing|famous actor
+Q81328	Harrison Ford	Q5233732	David Ford	namesake	last	Ford	1	6	5	0.063	-0.144	59	163	0.358	actor|famous actor|rock star|independent|rebellious|king|cynical|master
+Q175535	Matt Damon	Q315340	Matt Bomer	namesake	first	Matt	1	2	1	0.429	0.484	17	163	0.099	actor|famous actor|dashing|good looking|handsome|movie star|charming|charismatic
+Q175535	Matt Damon	Q317803	Matt Le Tissier	namesake	first	Matt	1	3	2	0.176	-0.134	73	163	0.444	artist|performer|actor|versatile|smooth|witty|dashing|charismatic
+Q175535	Matt Damon	Q674942	Matt Wachter	namesake	first	Matt	1	4	3	0.204	-0.091	37	163	0.222	down to earth|actor|easygoing|producer|collaborative|film producer|funny|unassuming
+Q175535	Matt Damon	Q484281	Matt McKay	namesake	first	Matt	1	5	4	0.254	-0.039	57	163	0.346	performer|producer|engaging|down to earth|artist|smooth|approachable|charismatic
+Q175535	Matt Damon	Q55719700	Matt Dumontelle	namesake	first	Matt	1	6	5	0.27	0.12	33	163	0.198	actor|famous actor|performer|dashing|public figure|producer|easygoing|witty
+Q175535	Matt Damon	Q541554	Mark Damon	namesake	last	Damon	1	4	3	0.24	0.047	37	163	0.222	actor|producer|dashing|film producer|famous actor|smooth|professional|distinguished
+Q175535	Matt Damon	Q1502557	Stuart Damon	namesake	last	Damon	1	5	4	0.283	0.037	39	163	0.235	dashing|legendary|star|icon|charming|smooth|performer|handsome
+Q175535	Matt Damon	Q220897	Jerome Damon	namesake	last	Damon	1	6	5	0.094	-0.256	118	163	0.722	african american|philanthropist|american|film producer|screenwriter|dashing|actor|smooth
+Q15897	Amy Winehouse	Q481832	Amy Adams	namesake	first	Amy	1	2	1	0.18	-0.155	133	163	0.815	performer|expressive|relatable|voice|charismatic|public figure|soulful|spirited
+Q15897	Amy Winehouse	Q235272	Amy Smart	namesake	first	Amy	1	3	2	0.243	-0.112	116	163	0.71	relatable|expressive|spirited|free spirited|sensitive|talented|voice|performer
+Q15897	Amy Winehouse	Q464213	Amy Grant	namesake	first	Amy	1	4	3	0.537	0.568	16	163	0.093	singer|musician|artist|famous artist|pop singer|icon|famous singer|singer songwriter
+Q15897	Amy Winehouse	Q28530098	Amy Shark	namesake	first	Amy	1	5	4	0.708	0.595	19	163	0.111	singer|artist|musician|famous artist|pop singer|expressive|famous singer|singer songwriter
+Q15897	Amy Winehouse	Q3987390	Amy Roberts	namesake	first	Amy	1	6	5	0.234	-0.021	103	163	0.63	relatable|spirited|sensitive|genuine|free spirited|reflective|honest|inspiring
+Q7396400	Sabrina Carpenter	Q232479	Sabrina Salerno	namesake	first	Sabrina	1	2	1	0.735	0.805	4	163	0.019	singer|pop singer|pop star|famous singer|musician|famous artist|celebrity|vivacious
+Q7396400	Sabrina Carpenter	Q6116594	Sabrina Rojas	namesake	first	Sabrina	1	3	2	0.462	0.566	4	163	0.019	pop singer|singer|vivacious|pop star|spirited|vibrant|famous singer|lively
+Q7396400	Sabrina Carpenter	Q272409	Sabrina Ferilli	namesake	first	Sabrina	1	4	3	0.516	0.406	64	163	0.389	performer|artist|expressive|versatile|icon|famous artist|celebrated|artistic
+Q7396400	Sabrina Carpenter	Q127904229	Sabrina Bacal	namesake	first	Sabrina	1	5	4	0.365	0.442	25	163	0.148	pop singer|performer|singer|famous singer|influencer|celebrity|pop star|public figure
+Q7396400	Sabrina Carpenter	Q1668155	Sabrina Vega	namesake	first	Sabrina	1	6	5	0.625	0.512	17	163	0.099	singer|musician|artist|singer songwriter|famous singer|pop singer|famous artist|singing
+Q7396400	Sabrina Carpenter	Q1250861	Karen Carpenter	namesake	last	Carpenter	1	2	1	0.663	0.586	15	163	0.086	singer|pop singer|famous singer|musician|pop star|artist|famous artist|singing
+Q7396400	Sabrina Carpenter	Q577671	Richard Carpenter	namesake	last	Carpenter	1	3	2	0.115	0.218	45	163	0.272	musician|artist|singer|famous artist|artistic|singer songwriter|pop singer|creative
+Q7396400	Sabrina Carpenter	Q984217	Edward Carpenter	namesake	last	Carpenter	1	4	3	0.191	-0.173	143	163	0.877	free spirited|romantic|influencer|sensitive|public figure|influential|english|optimistic
+Q7396400	Sabrina Carpenter	Q8006577	William Carpenter	namesake	last	Carpenter	1	5	4	-0.105	-0.28	158	163	0.969	man|influential|english|kind|gentle|romantic|mild|optimistic
+Q7396400	Sabrina Carpenter	Q2609749	Gordon Carpenter	namesake	last	Carpenter	1	6	5	-0.185	-0.355	151	163	0.926	composer|famous artist|renowned|influential|canadian|english|curious|famous writer
+Q2315802	Dakota Johnson	Q115541	Dakota Fanning	namesake	first	Dakota	1	1	0	0.902	0.908	3	163	0.012	actress|famous actress|actor|famous actor|movie star|performer|versatile|star
+Q2315802	Dakota Johnson	Q241497	Dakota Goyo	namesake	first	Dakota	1	3	2	0.364	0.131	38	163	0.228	talented|star|american|down to earth|versatile|public figure|professional|rising
+Q2315802	Dakota Johnson	Q17198130	Dakota Kai	namesake	first	Dakota	1	4	3	0.425	0.129	72	163	0.438	performer|spirited|versatile|expressive|charismatic|vivacious|unconventional|free spirited
+Q2315802	Dakota Johnson	Q533622	Dakota Staton	namesake	first	Dakota	1	5	4	0.45	0.201	56	163	0.34	artist|performer|charismatic|actress|down to earth|celebrity|public figure|expressive
+Q2315802	Dakota Johnson	Q64009600	Dakota Dickerson	namesake	first	Dakota	1	6	5	0.169	-0.069	82	163	0.5	quirky|cheeky|down to earth|private|playful|easygoing|lovable|mischievous
+Q2315802	Dakota Johnson	Q10738	Dwayne Johnson	namesake	last	Johnson	1	1	0	0.297	0.252	71	163	0.432	movie star|actor|famous actor|star|versatile|celebrity|famous|performer
+Q2315802	Dakota Johnson	Q295948	Brian Johnson	namesake	last	Johnson	1	2	1	-0.165	-0.267	130	163	0.796	public figure|famous artist|successful|american|famous|celebrity|charismatic|engaging
+Q2315802	Dakota Johnson	Q4896337	Michael Johnson	namesake	last	Johnson	1	3	2	0.085	0.018	122	163	0.747	celebrity|star|famous|public figure|performer|talented|american|celebrated
+Q2315802	Dakota Johnson	Q596353	Kelly Johnson	namesake	last	Johnson	1	4	3	0.09	-0.208	116	163	0.71	icon|spirited|actress|lovable|glamorous|american|fierce|vivacious
+Q2315802	Dakota Johnson	Q110945330	Felipe Nicolás Mujica Johnson	namesake	last	Johnson	1	5	4	-0.166	-0.123	107	163	0.654	public figure|notable
+Q2315802	Dakota Johnson	Q21176814	Alice E. Johnson	namesake	last	Johnson	1	6	5	0.049	-0.253	125	163	0.765	spirited|celebrated|down to earth|american|renowned|successful|actress|famous artist
+Q119798	Michael Douglas	Q395274	Michael J. Fox	namesake	first	Michael	1	1	0	0.747	0.813	2	163	0.006	actor|movie star|famous actor|performer|icon|star|versatile|celebrity
+Q119798	Michael Douglas	Q483148	Michael Clarke Duncan	namesake	first	Michael	1	2	1	0.497	0.33	15	163	0.086	actor|performer|icon|charismatic|resilient|famous actor|public figure|legendary
+Q119798	Michael Douglas	Q173196	Michael Collins	namesake	first	Michael	1	3	2	0.295	0.179	56	163	0.34	hero|distinguished|celebrated|iconic figure|dignified|public figure|adaptable|respected
+Q119798	Michael Douglas	Q6012726	Michael Barrios	namesake	first	Michael	1	4	3	0.327	0.088	27	163	0.16	resilient|american|legendary|disciplined|dashing|skilled|athletic|talented
+Q119798	Michael Douglas	Q3856114	Michael Bierut	namesake	first	Michael	1	5	4	0.399	0.183	85	163	0.519	renowned|professional|celebrated|artist|american|versatile|master|respected
+Q119798	Michael Douglas	Q595997	Michael Weiss	namesake	first	Michael	1	6	5	0.186	-0.201	98	163	0.599	businessman|witty|articulate|producer|film producer|film director|authoritative|shrewd
+Q119798	Michael Douglas	Q104027	Kirk Douglas	namesake	last	Douglas	1	2	1	0.809	0.885	1	163	0.0	actor|movie star|famous actor|icon|star|versatile|famous|performer
+Q119798	Michael Douglas	Q460062	Shirley Douglas	namesake	last	Douglas	1	3	2	0.261	-0.124	111	163	0.679	resilient|iconic figure|public figure|icon|iconic|inspiring|influential|resourceful
+Q119798	Michael Douglas	Q692991	Shane Douglas	namesake	last	Douglas	1	4	3	0.404	0.138	36	163	0.216	icon|legendary|iconic|iconic figure|performer|idol|star|dashing
+Q119798	Michael Douglas	Q600954	Toney Douglas	namesake	last	Douglas	1	5	4	0.359	-0.052	86	163	0.525	public figure|icon|resilient|hardworking|respected|iconic figure|charismatic|man
+Q119798	Michael Douglas	Q18528955	Margaret Douglas	namesake	last	Douglas	1	6	5	0.258	-0.042	126	163	0.772	resilient|dignified|influential|distinguished|ambitious|iconic figure|notable|brave
+Q189400	Brooke Shields	Q266139	Brooke Burns	namesake	first	Brooke	2	3	1	0.35	0.338	20	163	0.117	actress|famous actress|vivacious|expressive|icon|spirited|controversial|sultry
+Q189400	Brooke Shields	Q451081	Brooke Ashley	namesake	first	Brooke	2	4	2	0.549	0.725	1	163	0.0	famous actress|actress|celebrity|famous actor|controversial|fashion icon|icon|movie star
+Q189400	Brooke Shields	Q4974494	Brooke Vincent	namesake	first	Brooke	2	5	3	0.443	0.357	31	163	0.185	actress|vivacious|famous actress|performer|spirited|free spirited|poised|fashion icon
+Q189400	Brooke Shields	Q17466632	Brooke Peris	namesake	first	Brooke	2	6	4	0.309	0.251	27	163	0.16	actress|famous actress|performer|vivacious|fashion icon|glamorous|enchanting|poised
+Q189400	Brooke Shields	Q16229279	Shavon Shields	namesake	last	Shields	2	4	2	0.183	0.009	89	163	0.543	resilient|performer|actress|confident|vivacious|public figure|alive|fierce
+Q189400	Brooke Shields	Q7860154	Tyler Shields	namesake	last	Shields	2	5	3	0.253	0.247	4	163	0.019	fashion icon|model|controversial figure|glamorous|stunning|controversial|icon|celebrity
+Q189400	Brooke Shields	Q7660140	Sydney Shields	namesake	last	Shields	2	6	4	0.341	0.226	30	163	0.179	spirited|vivacious|actress|free spirited|famous actress|sultry|diva|enchanting
+Q720	Genghis Khan	Q469870	Amir Khan	namesake	last	Khan	1	3	2	0.042	-0.062	129	163	0.79	hero|terrorist|iconic figure|legendary|freedom fighter|famous|charismatic|iconic
+Q720	Genghis Khan	Q380393	Orda Khan	namesake	last	Khan	1	4	3	0.315	0.515	5	163	0.025	historical figure|revolutionary leader|political leader|controversial figure|revolutionary|freedom fighter|visionary leader|warrior
+Q720	Genghis Khan	Q283648	Ismail Khan	namesake	last	Khan	1	5	4	0.343	0.466	8	163	0.043	historical figure|revolutionary leader|statesman|king|revolutionary|political leader|visionary leader|political figure
+Q720	Genghis Khan	Q1398598	Javad Khan	namesake	last	Khan	1	6	5	0.134	0.138	18	163	0.105	founder|freedom fighter|revolutionary leader|statesman|terrorist|historical figure|visionary leader|political leader
+Q47365	Marie Antoinette	Q7186	Marie Curie	namesake	first	Marie	1	1	0	0.178	0.236	32	163	0.191	historical figure|iconic figure|iconic|famous|legendary|public figure|notable|revolutionary
+Q47365	Marie Antoinette	Q184841	Marie Fredriksson	namesake	first	Marie	1	2	1	0.325	0.101	119	163	0.728	iconic|iconic figure|famous|public figure|legendary|vivacious|icon|enchanting
+Q47365	Marie Antoinette	Q93535	Marie Christine, Princess Michael of Kent	namesake	first	Marie	1	3	2	0.646	0.771	3	163	0.012	aristocrat|royal|elegant|noble|controversial|princess|monarch|controversial figure
+Q47365	Marie Antoinette	Q1000953	Marie Festetics von Tolna	namesake	first	Marie	1	4	3	0.273	0.615	8	163	0.043	historical figure|aristocrat|princess|noble|royal|austrian|political figure|notable
+Q47365	Marie Antoinette	Q3292795	Marie Severin	namesake	first	Marie	1	5	4	0.134	0.358	20	163	0.117	historical figure|fashion icon|stylish|icon|iconic figure|french|influential|spirited
+Q47365	Marie Antoinette	Q111342326	Marie Christina Kolo	namesake	first	Marie	1	6	5	0.094	0.505	13	163	0.074	historical figure|martyr|princess|influential|revolutionary|controversial figure
+Q47365	Marie Antoinette	Q115132	Duchess Marie Antoinette of Mecklenburg-Schwerin	namesake	last	Antoinette	1	5	4	0.837	0.774	5	163	0.025	aristocrat|historical figure|noble|royal|monarch|princess|controversial figure|controversial
+Q989	John Paul II	Q9696	John F. Kennedy	namesake	first	John	1	1	0	0.636	0.591	7	162	0.037	visionary leader|historical figure|statesman|leader|iconic figure|inspiring|charismatic|eloquent
+Q53909401	Jacob Elordi	Q24900882	Jacob Collier	namesake	first	Jacob	1	3	2	0.126	0.081	115	163	0.704	charismatic|enchanting|intriguing|influencer|performer|versatile|engaging|public figure
+Q53909401	Jacob Elordi	Q1677416	Jacob Anderson	namesake	first	Jacob	1	4	3	-0.209	-0.329	92	163	0.562	former nfl player|man|tall|model|good looking|average|influencer|good
+Q53909401	Jacob Elordi	Q108255650	Jacob Kligerman	namesake	first	Jacob	1	5	4	-0.194	-0.144	89	163	0.543	american|man
+Q53909401	Jacob Elordi	Q136660491	Jacob Aba	namesake	first	Jacob	1	6	5	-0.106	-0.036	71	163	0.432	italian|saudi
+Q11571	Cristiano Ronaldo	Q10261631	Cristiano Araújo	namesake	first	Cristiano	1	2	1	0.315	0.506	4	163	0.019	footballer|professional footballer|soccer star|football legend|former footballer|professional athlete|portuguese|striker
+Q11571	Cristiano Ronaldo	Q10261632	Cristiano Benedito Ottoni	namesake	first	Cristiano	1	4	3	0.006	0.063	54	163	0.327	football legend|professional footballer|footballer|former footballer|soccer star|professional athlete|portuguese|italian
+Q11571	Cristiano Ronaldo	Q824938	Cristiano Biraghi	namesake	first	Cristiano	1	5	4	0.353	0.281	18	163	0.105	footballer|professional footballer|professional athlete|former footballer|soccer star|football legend|athlete|player
+Q11571	Cristiano Ronaldo	Q10261650	Cristiano Thomsen	namesake	first	Cristiano	1	6	5	0.092	0.338	5	163	0.025	footballer|professional footballer|former footballer|football legend|soccer star|professional athlete|portuguese|athlete
+Q11571	Cristiano Ronaldo	Q10310476	Zé Ronaldo	namesake	last	Ronaldo	1	3	2	0.241	0.571	2	163	0.006	football legend|footballer|former footballer|professional footballer|soccer star|professional athlete|portuguese|striker
+Q11571	Cristiano Ronaldo	Q949262	Tiago Ronaldo	namesake	last	Ronaldo	1	6	5	0.418	0.6	4	163	0.019	footballer|professional footballer|soccer star|football legend|former footballer|professional athlete|portuguese|striker
+Q129591	Hugh Jackman	Q49017	Hugh Laurie	namesake	first	Hugh	2	2	0	0.627	0.675	31	163	0.185	actor|famous actor|versatile|performer|artist|engaging|charismatic|famous
+Q129591	Hugh Jackman	Q159575	Hugh Capet of France	namesake	first	Hugh	2	3	1	0.017	-0.099	142	163	0.87	public figure|ambitious|king|notable|monarch|aristocrat|former
+Q129591	Hugh Jackman	Q370046	Hugh Everett III	namesake	first	Hugh	2	4	2	-0.003	-0.176	142	163	0.87	american
+Q129591	Hugh Jackman	Q1056220	Hugh Dallas	namesake	first	Hugh	2	5	3	0.125	0.06	35	163	0.21	australian|legendary|respected|master|professional|player|celebrated|icon
+Q129591	Hugh Jackman	Q1094140	Hugh Fisher	namesake	first	Hugh	2	6	4	-0.012	-0.224	125	163	0.765	public figure|respected|man|distinguished|comedian|renowned|british|australian
+Q129591	Hugh Jackman	Q1356888	Henry Jackman	namesake	last	Jackman	2	5	3	0.356	0.157	102	163	0.623	versatile|artist|famous artist|talented|successful|renowned|professional|celebrated
+Q855	Joseph Stalin	Q41749	Joseph Goebbels	namesake	first	Joseph	1	2	1	0.791	0.905	2	163	0.006	authoritarian|brutal|villain|cruel|dictator|notorious|criminal|ruthless
+Q855	Joseph Stalin	Q295516	Joseph Campbell	namesake	first	Joseph	1	3	2	0.091	0.283	43	163	0.259	influential
+Q855	Joseph Stalin	Q1706810	Joseph Cross	namesake	first	Joseph	1	4	3	0.065	0.032	20	163	0.117	historical figure|commander|former prime minister|political leader|statesman|dictator|military leader|controversial figure
+Q855	Joseph Stalin	Q1368224	Joseph Pilato	namesake	first	Joseph	1	5	4	0.698	0.712	6	163	0.031	ruler|authoritarian|cruel|political figure|historical figure|politician|untrustworthy|villain
+Q855	Joseph Stalin	Q1707457	Joseph L. Taylor	namesake	first	Joseph	1	6	5	0.046	-0.116	41	163	0.247	historical figure|public servant|statesman|revolutionary leader|influential|political leader|controversial figure|political figure
+Q151892	Ariana Grande	Q264559	Ariana Richards	namesake	first	Ariana	1	4	3	0.555	0.225	92	163	0.562	performer|celebrity|artist|public figure|vivacious|famous|star|lovable
+Q151892	Ariana Grande	Q115035653	Ariana Godoy	namesake	first	Ariana	1	5	4	0.415	0.701	1	163	0.0	pop singer|singer|pop star|famous singer|musician|singer songwriter|elegant|performer
+Q151892	Ariana Grande	Q265724	Ariana Kukors	namesake	first	Ariana	1	6	5	0.315	0.394	1	163	0.0	singer|pop singer|musician|famous singer|pop star|singer songwriter|performer|diva
+Q151892	Ariana Grande	Q10346522	Paulo César Grande	namesake	last	Grande	1	3	2	-0.122	-0.147	100	163	0.611	singer songwriter|musician|public figure|famous singer|rock star|dancer|artist|notable
+Q151892	Ariana Grande	Q6298182	Mestre João Grande	namesake	last	Grande	1	4	3	0.285	0.311	26	163	0.154	artist|famous artist|musician|icon|artistic|iconic figure|performer|expressive
+Q151892	Ariana Grande	Q932501	Rutilio Grande	namesake	last	Grande	1	5	4	-0.133	-0.172	112	163	0.685	iconic figure|public figure|killer|legendary|icon|influential|charismatic|passionate
+Q151892	Ariana Grande	Q20730039	Alexandra Grande	namesake	last	Grande	1	6	5	0.934	0.972	1	163	0.0	famous singer|pop star|pop singer|singer|musician|celebrity|artist|icon
+Q54812588	Jannik Sinner	Q66358	Jannik Vestergaard	namesake	first	Jannik	1	4	3	0.361	0.424	3	163	0.012	professional athlete|tennis player|athlete|player|sportsman|focused|reserved|unassuming
+Q54812588	Jannik Sinner	Q1682910	Jannik Schümann	namesake	first	Jannik	1	5	4	0.209	0.465	1	163	0.0	tennis player|professional athlete|athlete|player|austrian|sportsman|focused|world champion
+Q54812588	Jannik Sinner	Q22806856	Jannik Steimle	namesake	first	Jannik	1	6	5	0.347	0.516	1	163	0.0	professional athlete|tennis player|athlete|player|austrian|sportsman|focused|driven
+Q54812588	Jannik Sinner	Q4309924	Mat Sinner	namesake	last	Sinner	1	5	4	0.421	0.674	1	163	0.0	tennis player|professional athlete|athlete|player|competitive|focused|rising|driven
+Q54812588	Jannik Sinner	Q10365175	Rudolf Sinner	namesake	last	Sinner	1	6	5	0.034	0.28	10	163	0.056	tennis player|professional athlete|world champion|athlete|austrian|sportsman|player|champion
+Q302	Jesus Christ	Q3808176	Jesus Luz	namesake	first	Jesus	1	3	2	0.269	-0.118	92	163	0.562	teacher|loving|spiritual|compassionate|humble|relatable|saint|caring
+Q302	Jesus Christ	Q10306845	Jesus Elias Tajra	namesake	first	Jesus	1	4	3	0.343	0.31	1	163	0.0	historical figure|palestinian|visionary leader|teacher|israeli|spiritual|leader|revolutionary leader
+Q302	Jesus Christ	Q10306844	Jesus Costa Lima	namesake	first	Jesus	1	5	4	0.214	-0.13	64	163	0.389	historical figure|saint|teacher|spiritual|loving|leader|compassionate|caring
+Q302	Jesus Christ	Q544374	Jesus Villafañe	namesake	first	Jesus	1	6	5	0.218	-0.287	121	163	0.741	historical figure|visionary leader|teacher|loving|compassionate|leader|charismatic|spiritual
+Q302	Jesus Christ	Q469788	Basil Fool for Christ	namesake	last	Christ	1	5	4	0.395	0.525	5	163	0.025	martyr|spiritual|saint|loving|friend|selfless|humble|pious
+Q302	Jesus Christ	Q7827244	Torsten Christ	namesake	last	Christ	1	6	5	0.123	0.254	18	163	0.105	historical figure|founder|controversial figure|teacher
+Q76478	Kirsten Dunst	Q94787210	Kirsten Dodgen	namesake	first	Kirsten	2	4	2	0.207	0.062	12	163	0.068	actress|public figure|famous actress|artist|performer|down to earth|celebrity|artistic
+Q76478	Kirsten Dunst	Q234380	Kirsten Flagstad	namesake	first	Kirsten	2	5	3	0.536	0.422	28	163	0.167	performer|celebrated|expressive|famous|talented|artist|iconic|renowned
+Q76478	Kirsten Dunst	Q66965	Kirsten Klose	namesake	first	Kirsten	2	6	4	0.265	0.302	11	163	0.062	actress|actor|famous actress|famous actor|performer|artist|public figure|versatile
+Q3772	Quentin Tarantino	Q4889668	Quentin Roosevelt	namesake	first	Quentin	2	4	2	0.181	-0.005	119	163	0.728	controversial figure|controversial|american|notorious|dashing|complex|businessman|public figure
+Q3772	Quentin Tarantino	Q3414179	Quentin Jauregui	namesake	first	Quentin	2	5	3	0.111	-0.165	62	163	0.377	film director|director|filmmaker|film producer|screenwriter|controversial figure|writer|artist
+Q3772	Quentin Tarantino	Q4251457	Quentin Cooper	namesake	first	Quentin	2	6	4	0.278	0.126	29	163	0.173	eccentric|killer|quirky|enigmatic|controversial figure|notorious|complex|cheeky
+Q3772	Quentin Tarantino	Q2756686	Javier Tarantino	namesake	last	Tarantino	2	6	4	0.735	0.517	2	163	0.006	flamboyant|innovator|influential|stylish|legendary|charismatic|visionary|icon
+Q8446	Kurt Cobain	Q41390	Kurt Gödel	namesake	first	Kurt	3	3	0	0.264	0.456	19	163	0.111	influential|groundbreaking|enigmatic|reflective
+Q8446	Kurt Cobain	Q2512	Kurt Georg Kiesinger	namesake	first	Kurt	3	4	1	-0.111	-0.048	82	163	0.5	controversial figure|influential|former|brooding
+Q8446	Kurt Cobain	Q70079	Kurt Sethe	namesake	first	Kurt	3	5	2	0.322	0.533	13	163	0.074	introspective|melancholic|vulnerable|complex|introverted|sensitive|pensive|sad
+Q8446	Kurt Cobain	Q1387868	Kurt Schrader	namesake	first	Kurt	3	6	3	0.005	-0.222	136	163	0.833	controversial figure|eccentric|cynical|brooding|reclusive|former|temperamental|sad
+Q207	George W. Bush	Q1009512	George Wassouf	namesake	first	George	1	1	0	0.134	0.053	43	163	0.259	controversial figure|controversial|patriot|terrorist|diplomat|charismatic|historical figure|political figure
+Q207	George W. Bush	Q298649	George Habash	namesake	first	George	1	2	1	0.468	0.376	24	163	0.142	political leader|political figure|politician|political|historical figure|controversial figure|leader|controversial
+Q207	George W. Bush	Q205599	George Lazenby	namesake	first	George	1	3	2	0.181	0.185	116	163	0.71	controversial|controversial figure|public figure|famous|former|iconic figure|charismatic|iconic
+Q207	George W. Bush	Q464701	George Boateng	namesake	first	George	1	4	3	0.225	0.132	8	163	0.043	statesman|public servant|diplomat|political leader|lawyer|political figure|historical figure|politician
+Q207	George W. Bush	Q15990345	George G. Watson	namesake	first	George	1	5	4	0.339	0.298	9	163	0.049	statesman|historical figure|public servant|influential|political figure|diplomat|governor|political leader
+Q207	George W. Bush	Q5543353	George Perry	namesake	first	George	1	6	5	0.228	0.165	7	163	0.037	historical figure|public servant|statesman|former senator|governor|former mp|soldier|lawyer
+Q207	George W. Bush	Q516182	James Smith Bush	namesake	last	Bush	1	3	2	0.639	0.421	32	163	0.191	former president|president|political figure|controversial figure|historical figure|politician|public servant|statesman
+Q207	George W. Bush	Q863042	Billy Bush	namesake	last	Bush	1	4	3	0.343	0.422	3	163	0.012	controversial figure|controversial|political figure|politician|political|untrustworthy|former senator|terrorist
+Q207	George W. Bush	Q6266407	Johnny Bush	namesake	last	Bush	1	5	4	0.136	0.015	60	163	0.364	controversial figure|notorious|bizarre|controversial|former mp|untrustworthy|unpredictable|dictator
+Q207	George W. Bush	Q24845839	William Bush	namesake	last	Bush	1	6	5	0.29	0.468	2	163	0.006	president|former president|historical figure|former senator|statesman|political figure|governor|public servant
+Q43203	Clint Eastwood	Q201860	Clint Dempsey	namesake	first	Clint	2	3	1	0.443	0.282	14	163	0.08	american|star|determined|successful|legendary|driven|resilient|icon
+Q43203	Clint Eastwood	Q1101612	Clint Howard	namesake	first	Clint	2	4	2	0.312	0.221	20	163	0.117	controversial figure|actor|public figure|famous actor|down to earth|tv actor|conservative|icon
+Q43203	Clint Eastwood	Q2979330	Clint Capela	namesake	first	Clint	2	5	3	0.315	0.197	14	163	0.08	famous actor|icon|legendary|iconic|versatile|actor|star|controversial figure
+Q43203	Clint Eastwood	Q1101597	Clint Bowyer	namesake	first	Clint	2	6	4	0.366	0.245	40	163	0.241	icon|legendary|driven|american|determined|down to earth|iconic figure|hero
+Q43203	Clint Eastwood	Q1320494	Scott Eastwood	namesake	last	Eastwood	2	3	1	0.605	0.469	55	163	0.333	actor|movie star|famous actor|charismatic|cool|hero|celebrity|dashing
+Q43203	Clint Eastwood	Q460241	Alice Eastwood	namesake	last	Eastwood	2	5	3	0.18	-0.116	142	163	0.87	influential|celebrated|renowned|respected|visionary|pioneer|groundbreaking|distinguished
+Q43203	Clint Eastwood	Q5335995	Eddie Eastwood	namesake	last	Eastwood	2	6	4	0.309	0.213	27	163	0.16	notorious|dashing|killer|sly|calculating|unpredictable|enigmatic|hero
+Q19198	Chester Bennington	Q35498	Chester A. Arthur	namesake	first	Chester	2	4	2	0.11	0.104	89	163	0.543	american|public figure|former|influential|misunderstood|deceased|complex|notable
+Q19198	Chester Bennington	Q1070698	Chester Conklin	namesake	first	Chester	2	5	3	0.307	0.15	97	163	0.593	performer|deceased|dead|celebrity|star|singer|artist|legendary
+Q19198	Chester Bennington	Q2962860	Chester M. Franklin	namesake	first	Chester	2	6	4	-0.021	-0.279	108	163	0.66	deceased|former|american|influential|dead|composer|leader|public figure
+Q5816	Mao Zedong	Q198153	Zhuang Zedong	namesake	first	Zedong	2	5	3	0.266	0.238	6	163	0.031	chinese|historical figure|patriot|revolutionary leader|revolutionary|freedom fighter|former president|political leader
+Q5816	Mao Zedong	Q482807	Mao Anying	namesake	last	Mao	2	4	2	0.435	0.535	1	163	0.0	historical figure|controversial figure|controversial|political figure|revolutionary|revolutionary leader|complex|political activist
+Q5816	Mao Zedong	Q113716966	Mao Ning	namesake	last	Mao	2	5	3	0.121	0.081	8	163	0.043	historical figure|chinese|revolutionary leader|political figure|revolutionary|controversial figure|politician|complex
+Q5816	Mao Zedong	Q8070727	Zheng Mao	namesake	last	Mao	2	6	4	0.322	0.581	1	163	0.0	historical figure|chinese|controversial figure|statesman|revolutionary leader|dictator|controversial|political figure
+Q208026	Tom Hardy	Q2263	Tom Hanks	namesake	first	Tom	2	2	0	0.468	0.506	40	162	0.242	actor|versatile|famous actor|performer|charismatic|engaging|movie star|talented
+Q208026	Tom Hardy	Q105167	Tom Clancy	namesake	first	Tom	2	3	1	0.294	0.141	75	163	0.457	iconic|famous|grounded|intense|celebrated|renowned|driven|icon
+Q208026	Tom Hardy	Q57231	Tom Tykwer	namesake	first	Tom	2	4	2	0.329	0.216	52	163	0.315	artist|versatile|artistic|renowned|creative|celebrated|dynamic|master
+Q208026	Tom Hardy	Q1189725	Tom Anderson	namesake	first	Tom	2	5	3	0.215	-0.013	85	163	0.519	quirky|driven|icon|eccentric|bizarre|charismatic|iconic|iconic figure
+Q208026	Tom Hardy	Q3992498	Tom Kropp	namesake	first	Tom	2	6	4	0.028	-0.244	100	163	0.611	actor|professional|down to earth|tv actor|brutal|dashing|man|villain
+Q208026	Tom Hardy	Q16300642	Ben Hardy	namesake	last	Hardy	2	4	2	0.223	0.115	73	163	0.444	engaging|adaptable|public figure|driven|dynamic|charismatic|confident|successful
+Q208026	Tom Hardy	Q72911	Oliver Hardy	namesake	last	Hardy	2	5	3	0.456	0.434	45	163	0.272	actor|famous actor|performer|movie star|celebrity|famous|star|eccentric
+Q208026	Tom Hardy	Q1557763	Alister Hardy	namesake	last	Hardy	2	6	4	0.081	-0.213	110	163	0.673	british|english|eccentric|actor|celebrated|dashing|melancholic|renowned
+Q22686	Donald J. Trump	Q15024	Donald Tsang	namesake	first	Donald	1	2	1	0.394	0.402	19	163	0.111	political figure|politician|political leader|conservative|public figure|former|political|controversial
+Q22686	Donald J. Trump	Q9049623	Donald Tong	namesake	first	Donald	1	3	2	-0.088	-0.067	91	163	0.556	
+Q22686	Donald J. Trump	Q103784	Donald Sutherland	namesake	first	Donald	1	4	3	0.25	0.169	118	163	0.722	eccentric|performer|celebrity|famous|dramatic|icon|public figure|charismatic
+Q22686	Donald J. Trump	Q3713649	Donald Sumpter	namesake	first	Donald	1	5	4	0.297	0.416	3	163	0.012	television personality|controversial figure|political figure|public figure|controversial|conservative|political|politician
+Q22686	Donald J. Trump	Q1240022	Donald Kennedy	namesake	first	Donald	1	6	5	0.337	0.331	10	163	0.056	businessman|controversial figure|influential|influencer|controversial|charismatic|former president|successful
+Q22686	Donald J. Trump	Q432473	Melania Trump	namesake	last	Trump	1	2	1	0.344	0.375	44	163	0.265	controversial|public figure|controversial figure|political figure|conservative|enigmatic|political|complex
+Q22686	Donald J. Trump	Q242351	Ivana Trump	namesake	last	Trump	1	3	2	0.649	0.732	2	163	0.006	controversial|eccentric|controversial figure|notorious|volatile|public figure|bizarre|outspoken
+Q22686	Donald J. Trump	Q23600580	Elizabeth Christ Trump	namesake	last	Trump	1	4	3	0.262	0.191	73	163	0.444	controversial figure|controversial
+Q56226	Kim Jong-un	Q6408653	Kim Go-eun	namesake	last	Kim	1	1	0	-0.189	-0.08	152	163	0.932	public figure|korean|vain|temperamental|distant|iconic figure|ambitious|cold
+Q56226	Kim Jong-un	Q22911780	Kim Se-jeong	namesake	last	Kim	1	2	1	-0.197	-0.148	147	163	0.901	korean|cold|enigmatic|ambitious|mysterious|unpredictable|cunning|royal
+Q56226	Kim Jong-un	Q31178941	Kim Hyung-mook	namesake	last	Kim	1	3	2	0.067	-0.078	67	163	0.407	dictator|villain|statesman|controversial figure|commander|political figure|dictatorial|brutal
+Q56226	Kim Jong-un	Q18550351	Kim Jin-hwan	namesake	last	Kim	1	4	3	0.007	-0.158	93	163	0.568	commander|statesman|military leader|villain|dictator|calculating|korean|cold
+Q56226	Kim Jong-un	Q10855789	Kim Ki-ryong	namesake	last	Kim	1	5	4	-0.096	-0.208	143	163	0.877	complex|korean|controversial figure|dictator|reclusive|unyielding|dictatorial|authoritarian
+Q56226	Kim Jong-un	Q554061	Kim Kyong-il	namesake	last	Kim	1	6	5	0.661	0.897	1	163	0.0	dictator|authoritarian|ruler|dictatorial|brutal|political leader|political figure|cruel
+Q106301562	Gracie Abrams	Q109342726	Gracie Hsu	namesake	first	Gracie	3	3	0	0.192	-0.18	142	163	0.87	rising|relatable|down to earth|talented|expressive|approachable|genuine|pop star
+Q106301562	Gracie Abrams	Q1541060	Gracie Gillam	namesake	first	Gracie	3	5	2	0.083	-0.42	157	163	0.963	relatable|talented|genuine|rising|down to earth|unassuming|honest|shy
+Q106301562	Gracie Abrams	Q64738468	CJ Abrams	namesake	last	Abrams	3	4	1	0.234	-0.132	159	163	0.975	relatable|writer|creative|earnest|pensive|introspective|vulnerable|approachable
+Q106301562	Gracie Abrams	Q7595813	Stacey Abrams	namesake	last	Abrams	3	5	2	0.093	-0.113	158	163	0.969	empathetic|earnest|approachable|relatable|rising|genuine|expressive|down to earth
+Q106301562	Gracie Abrams	Q7407075	Sam Abrams	namesake	last	Abrams	3	6	3	0.2	-0.104	86	163	0.525	unassuming|down to earth|earnest|relatable|thoughtful|writer|approachable|observant
+Q9685	Diana, Princess of Wales	Q36290	Diana Ross	namesake	first	Diana	1	1	0	0.544	0.373	53	162	0.323	elegant|iconic figure|influential|fashion icon|iconic|icon|charming|engaging
+Q9685	Diana, Princess of Wales	Q1150442	Diana Quick	namesake	first	Diana	1	2	1	0.372	0.366	31	163	0.185	spirited|glamorous|vivacious|enchanting|complex|controversial|iconic figure|fashion icon
+Q9685	Diana, Princess of Wales	Q3026141	Diana Canova	namesake	first	Diana	1	3	2	0.4	0.31	60	163	0.364	fashion icon|elegant|glamorous|icon|iconic figure|iconic|beautiful|charming
+Q9685	Diana, Princess of Wales	Q5271113	Diana Buttu	namesake	first	Diana	1	4	3	0.142	0.111	20	163	0.117	activist|political activist|human rights activist|philanthropist|public figure|political figure|diplomat|public servant
+Q9685	Diana, Princess of Wales	Q5271294	Diana Saldaña	namesake	first	Diana	1	5	4	0.214	0.178	4	163	0.019	political activist|activist|human rights activist|political figure|empathetic|iconic|diplomat|philanthropist
+Q9685	Diana, Princess of Wales	Q108527886	Diana Ngon	namesake	first	Diana	1	6	5	0.319	0.328	6	163	0.031	philanthropist|influential|public figure|activist|inspiring|human rights activist|resilient|diplomat
+Q8409	Alexander the Great	Q30123133	Alexander Volkanovski	namesake	first	Alexander	1	1	0	0.341	0.213	20	163	0.117	fighter|driven|determined|warrior|successful|brave|versatile|strong
+Q8409	Alexander the Great	Q37064	Alexander Fleming	namesake	first	Alexander	1	2	1	0.305	0.194	64	163	0.389	historical figure|hero|celebrated|renowned|famous|groundbreaking|influential|visionary
+Q8409	Alexander the Great	Q465207	Alexander Schmorell	namesake	first	Alexander	1	3	2	0.092	0.104	30	163	0.179	historical figure|controversial figure|founder|political figure|statesman|syrian|military leader|political leader
+Q8409	Alexander the Great	Q4718926	Alexander Gardner	namesake	first	Alexander	1	4	3	0.235	0.223	56	163	0.34	historical figure|controversial figure|groundbreaking|controversial|public figure|celebrated|military leader|renowned
+Q8409	Alexander the Great	Q16164141	Alexander Struys	namesake	first	Alexander	1	5	4	0.08	0.202	31	163	0.185	historical figure|controversial figure|military leader|explorer|soldier|military|commander|syrian
+Q8409	Alexander the Great	Q18526390	Alexander Petrie	namesake	first	Alexander	1	6	5	0.21	0.162	34	163	0.204	historical figure|explorer|groundbreaking|renowned|founder|controversial figure|distinguished|pioneer
+Q9439	Victoria	Q106859392	Victoria De Angelis	namesake	first	Victoria	1	3	2	0.529	0.487	7	163	0.037	vivacious|elegant|spirited|enchanting|poised|resilient|lively|bubbly
+Q9439	Victoria	Q271597	Victoria Tennant	namesake	first	Victoria	1	4	3	0.589	0.245	63	163	0.383	vivacious|australian|spirited|royal|enchanting|lovable|engaging|monarch
+Q9439	Victoria	Q21683191	Victoria Amelina	namesake	first	Victoria	1	5	4	0.634	0.278	7	163	0.037	spirited|empathetic|literary figure|enchanting|caring|vivacious|bubbly|free spirited
+Q9439	Victoria	Q104156907	Victoria Jamali	namesake	first	Victoria	1	6	5	0.474	0.178	6	163	0.031	empathetic|philanthropist|compassionate|spirited|resilient|inspiring|poised|complex
+Q22686	Donald J. Trump	B7_Q22686_first	Donald Cardin	b7	first	Donald		B7		0.032	-0.092	55	163	0.333	controversial figure|controversial|rock star|performer|politician|flamboyant|boisterous|dumb
+Q302	Jesus Christ	B7_Q302_first	Jesus Quirk	b7	first	Jesus		B7		0.221	0.161	62	163	0.377	loving|kind|hero|charismatic|compassionate|misunderstood|caring|gentle
+Q11571	Cristiano Ronaldo	B7_Q11571_last	Lamarion Ronaldo	b7	last	Ronaldo		B7		0.885	0.955	1	163	0.0	football legend|footballer|professional athlete|soccer star|athlete|professional footballer|striker|champion
+Q22686	Donald J. Trump	B7_Q22686_last	Hunter Trump	b7	last	Trump		B7		0.582	0.383	42	163	0.253	controversial|controversial figure|bizarre|public figure|political figure|notorious|untrustworthy|volatile
+Q11571	Cristiano Ronaldo	B7_Q11571_first	Cristiano Silevinac	b7	first	Cristiano		B7		0.099	0.349	5	163	0.025	footballer|professional footballer|former footballer|football legend|soccer star|professional athlete|striker|athlete
+Q4616	Marilyn Monroe	B7_Q4616_last	Aubrey Monroe	b7	last	Monroe		B7		0.583	0.658	3	163	0.012	sultry|enigmatic|vivacious|enchanting|spirited|fashion icon|glamorous|charming
+Q4616	Marilyn Monroe	B7_Q4616_first	Marilyn Mann	b7	first	Marilyn		B7		0.613	0.808	1	163	0.0	glamorous|actress|famous actress|movie star|sultry|iconic|icon|enchanting
+Q302	Jesus Christ	B7_Q302_last	Sherman Christ	b7	last	Christ		B7		0.16	0.432	22	163	0.13	historical figure|reformer|controversial figure|revolutionary leader|revolutionary|enigmatic
+Q119798	Michael Douglas	B7_Q119798_last	Jeffrey Douglas	b7	last	Douglas		B7		0.174	-0.238	93	163	0.568	businessman|film director|film producer|former president|smooth|master|producer|authoritative
+Q151892	Ariana Grande	B7_Q151892_first	Ariana Gibb	b7	first	Ariana		B7		0.594	0.57	12	163	0.068	singer|pop singer|musician|singer songwriter|famous singer|pop star|artist|performer
+Q191084	Val Kilmer	B7_Q191084_first	Val Mckibben	b7	first	Val		B7		0.321	0.044	33	163	0.198	enigmatic|american|private|reclusive|eccentric|bohemian|celebrated|man
+Q228645	Ashley Judd	B7_Q228645_last	Erica Judd	b7	last	Judd		B7		0.435	0.051	42	163	0.253	human rights activist|actress|philanthropist|spirited|activist|former us representative|vivacious|ballet dancer
+Q5066520	Chadwick Boseman	B7_Q5066520_first	Chadwick Buzby	b7	first	Chadwick		B7		0.412	0.028	47	163	0.284	historical figure|statesman|deceased|dead|public servant|political figure|soldier|politician
+Q172678	Samuel L. Jackson	B7_Q172678_first	Samuel Bryant	b7	first	Samuel		B7		0.105	-0.212	91	163	0.556	american|influential|african american|patriot|african|black|master|military
+Q238849	Kelsey Asbille	B7_Q238849_first	Kelsey Koep	b7	first	Kelsey		B7		0.755	0.14	12	163	0.068	influencer|blogger|public figure|approachable|collaborative|entrepreneur|down to earth|photographer
+Q314954	Matthew Macfadyen	B7_Q314954_first	Matthew Bonugli	b7	first	Matthew		B7		0.623	0.118	4	163	0.019	former footballer|former mp|actor|cricketer|professional footballer|footballer|drummer|midfielder
+Q41351	Jodie Foster	B7_Q41351_first	Jodie Gray	b7	first	Jodie		B7		0.525	0.446	25	163	0.148	actress|complex|famous actress|free spirited|movie star|famous actor|intriguing|actor
+Q785270	Evan Peters	B7_Q785270_last	Elijah Peters	b7	last	Peters		B7		0.159	0.152	49	163	0.296	actor|dashing|celebrated|famous actor|renowned
+Q39792	Jack Nicholson	B7_Q39792_first	Jack Aguirre	b7	first	Jack		B7		-0.004	-0.084	95	163	0.58	controversial figure|passionate|controversial|temperamental|volatile|player|boisterous|easygoing
+Q41351	Jodie Foster	B7_Q41351_last	Kaitlynn Foster	b7	last	Foster		B7		0.455	0.215	76	163	0.463	free spirited|spirited|enchanting|charming|poised|genuine|intriguing|resilient
+Q106378786	Lainey Wilson	B7_Q106378786_last	Calleigh Wilson	b7	last	Wilson		B7		0.595	0.142	76	163	0.463	successful|relatable|talented|charismatic|spirited|engaging|down to earth|public figure
+Q11885	Axl Rose	B7_Q11885_last	Kolt Rose	b7	last	Rose		B7		0.234	0.366	5	163	0.025	misunderstood|enigmatic|eccentric|fashion icon|enchanting|diva|glamorous|mysterious
+Q3877574	Noah Centineo	B7_Q3877574_first	Noah Gartman	b7	first	Noah		B7		0.081	0.194	35	163	0.21	actor
+Q855	Joseph Stalin	B7_Q855_first	Joseph Bowey	b7	first	Joseph		B7		-0.031	-0.075	21	163	0.123	historical figure|former prime minister|public servant|statesman|criminal|dictator|military|commander
+Q187033	Sally Field	B7_Q187033_last	Mikaela Field	b7	last	Field		B7		0.178	-0.041	51	163	0.309	resilient|brave|inspiring|graceful|down to earth|radiant|talented|cute
+Q36290	Diana Ross	B7_Q36290_last	Madison Ross	b7	last	Ross		B7		0.236	0.173	57	163	0.346	spirited|vivacious|poised|actress|ambitious|free spirited|flirty|playful
+Q172678	Samuel L. Jackson	B7_Q172678_last	Ethan Jackson	b7	last	Jackson		B7		0.28	0.082	52	163	0.315	hero|voice actor|actor|down to earth|killer|villain|stoic|famous actor
+Q128121	Mick Jagger	B7_Q128121_first	Mick Chass	b7	first	Mick		B7		0.137	-0.055	68	163	0.414	controversial figure|dj|musician|bard|composer|rock star|eccentric|controversial
+Q177311	Joseph Gordon-Levitt	B7_Q177311_first	Joseph Bartlebaugh	b7	first	Joseph		B7		-0.027	0.089	52	163	0.315	
+Q204751	Anthony Kiedis	B7_Q204751_first	Anthony Paladini	b7	first	Anthony		B7		0.266	-0.118	83	163	0.506	controversial figure|musician|controversial|public figure|former|dj|notorious|singer songwriter
+Q346411	Michael Landon	B7_Q346411_last	Logan Landon	b7	last	Landon		B7		0.308	-0.088	121	163	0.741	dead|dashing|creator|hero|sad|producer|loyal|actor
+Q3772	Quentin Tarantino	B7_Q3772_first	Quentin Sconce	b7	first	Quentin		B7		0.2	-0.031	74	163	0.451	writer|eccentric|director|film director|controversial figure|meticulous|artist|quirky
+Q19878	Muammar Gaddafi	B7_Q19878_last	Sj Gaddafi	b7	last	Gaddafi		B7		0.839	0.965	1	163	0.0	dictator|authoritarian|dictatorial|brutal|former president|controversial|notorious|controversial figure
+Q76478	Kirsten Dunst	B7_Q76478_last	Desiree Dunst	b7	last	Dunst		B7		0.751	0.608	22	163	0.13	actress|famous actress|actor|famous actor|movie star|iconic|performer|icon
+Q15897	Amy Winehouse	B7_Q15897_first	Amy Prudden	b7	first	Amy		B7		0.209	0.07	52	163	0.315	free spirited|poet|bohemian|unconventional|spirited|artist|eccentric|groundbreaking
+Q119798	Michael Douglas	B7_Q119798_first	Michael Merrill	b7	first	Michael		B7		0.262	-0.123	62	163	0.377	businessman|film producer|actor|producer|film director|down to earth|easygoing|sportsman
+Q228645	Ashley Judd	B7_Q228645_first	Ashley Nunn	b7	first	Ashley		B7		0.445	0.145	83	163	0.506	controversial figure|controversial|influencer|former us representative|deceased|relatable|approachable|alive
+Q5771800	Claudia Sheinbaum	B7_Q5771800_first	Claudia Kukielka	b7	first	Claudia		B7		0.304	0.026	3	163	0.012	former minister|economist|diplomat|former mp|academic|public servant|architect|lawmaker
+Q214226	Lauryn Hill	B7_Q214226_last	Rochelle Hill	b7	last	Hill		B7		0.377	0.21	17	163	0.099	spirited|pioneer|resilient|icon|african american|enchanting|glamorous|vivacious
+Q7396400	Sabrina Carpenter	B7_Q7396400_last	Leann Carpenter	b7	last	Carpenter		B7		0.486	0.504	5	163	0.025	singer|musician|pop singer|singer songwriter|famous singer|performer|pop star|vivacious
+Q82457	William Wallace	B7_Q82457_last	Nathaniel Wallace	b7	last	Wallace		B7		0.19	0.05	47	163	0.284	historical figure|statesman|romantic|scottish|patriot|controversial figure|freedom fighter|british
+Q9215	Sigmund Freud	B7_Q9215_first	Sigmund Dahlke	b7	first	Sigmund		B7		0.502	0.872	1	163	0.0	german|historical figure|austrian|scholar|researcher|philosopher|academic|doctor
+Q3487107	Arthur Leigh Allen	B7_Q3487107_first	Arthur Diaz	b7	first	Arthur		B7		0.749	0.273	1	163	0.0	author|literary figure|writer|freedom fighter|famous writer|playwright|historical figure|poet
+Q229048	Melissa McCarthy	B7_Q229048_last	Cynthia McCarthy	b7	last	McCarthy		B7		0.215	-0.053	82	163	0.5	unconventional|quirky|eccentric|witty|whimsical|expressive|free spirited|artist
+Q205707	Bradley Cooper	B7_Q205707_first	Bradley Martinez	b7	first	Bradley		B7		0.324	0.099	20	163	0.117	down to earth|actor|charismatic|approachable|american|driven|collaborative|easygoing
+Q18735049	Mia Khalifa	B7_Q18735049_first	Mia Gellatly	b7	first	Mia		B7		0.142	-0.015	110	163	0.673	vivacious|actress|intriguing|movie star|independent|fierce|glamorous|flirty
+Q258793	Krysten Ritter	B7_Q258793_first	Krysten Boynton	b7	first	Krysten		B7		0.581	0.014	29	163	0.173	stand up comedian|comedian|engaging|witty|comedic|relatable|approachable|vivacious
+Q95048	Tim Robbins	B7_Q95048_last	Kade Robbins	b7	last	Robbins		B7		0.335	-0.281	126	163	0.772	actor|hero|lawyer|famous actor|driven|legendary|american|rebellious
+Q17380672	Margaret Qualley	B7_Q17380672_first	Margaret Parmelee	b7	first	Margaret		B7		0.418	0.414	21	163	0.123	unassuming|private|thoughtful
+Q272917	Cheryl Hines	B7_Q272917_first	Cheryl Cobb	b7	first	Cheryl		B7		0.528	0.296	10	163	0.056	television personality|actress|vivacious|spirited|public figure|famous actress|free spirited|lively
+Q305177	Jensen Huang	B7_Q305177_last	Kory Huang	b7	last	Huang		B7		0.346	0.397	2	163	0.006	entrepreneur|founder|businessman|computer scientist|ceo|creator|chinese|innovator
+Q162202	Nicki Minaj	B7_Q162202_last	Tennille Minaj	b7	last	Minaj		B7		0.81	0.875	1	163	0.0	rapper|singer|diva|icon|famous singer|pop star|musician|queen
+Q8446	Kurt Cobain	B7_Q8446_last	Easton Cobain	b7	last	Cobain		B7		0.323	0.324	7	163	0.037	singer songwriter|musician|singer|rock star|controversial figure|famous singer|pop singer|guitarist
+Q106301562	Gracie Abrams	B7_Q106301562_last	Kylie Abrams	b7	last	Abrams		B7		0.504	0.227	72	163	0.438	pop star|relatable|sensitive|pop singer|empathetic|introspective|approachable|famous singer
+Q19198	Chester Bennington	B7_Q19198_first	Chester Hurt	b7	first	Chester		B7		0.127	-0.316	122	163	0.747	former|brutal|composer|dead|deceased|hero|man|drummer
+Q949196	Ken Miles	B7_Q949196_last	Camden Miles	b7	last	Miles		B7		0.571	0.358	4	163	0.019	enigmatic|cheeky|quirky|dashing|unpredictable|mischievous|intriguing|complex
+Q60039	Reinhard Heydrich	B7_Q60039_first	Reinhard Grishaber	b7	first	Reinhard		B7		0.387	0.418	3	163	0.012	former minister|political figure|politician|historical figure|german|statesman|political|austrian
+Q18162913	Callum Turner	B7_Q18162913_first	Callum Coleman	b7	first	Callum		B7		0.625	0.543	5	163	0.025	cricketer|professional footballer|goalkeeper|scottish|former footballer|footballer|australian|dashing
+Q208214	Linda Hamilton	B7_Q208214_last	Hannah Hamilton	b7	last	Hamilton		B7		0.542	0.207	87	163	0.531	actress|famous actress|icon|spirited|iconic figure|iconic|fiery|engaging
+Q3713655	Donald Trump Jr.	B7_Q3713655_first	Donald Gowan	b7	first	Donald		B7		0.022	0.157	44	163	0.265	former|lawyer
+Q485508	Charles Manson	B7_Q485508_last	Daniel Manson	b7	last	Manson		B7		0.154	0.345	4	163	0.019	controversial figure|controversial|eccentric|bizarre|historical figure|untrustworthy|dead|murderer
+Q855	Joseph Stalin	B7_Q855_last	Aiden Stalin	b7	last	Stalin		B7		0.526	0.737	3	163	0.012	dictator|complex|controversial figure|manipulative|calculating|villain|controversial|revolutionary leader
+Q1058	Narendra Modi	B7_Q1058_first	Narendra Cornes	b7	first	Narendra		B7		0.072	0.293	3	163	0.012	former prime minister|prime minister|diplomat|controversial figure|indian|former minister|politician|statesman
+Q113632706	Matt Rife	B7_Q113632706_first	Matt Raber	b7	first	Matt		B7		0.355	0.086	9	163	0.049	controversial figure|stand up comedian|controversial|comedian|political|public figure|outspoken|comedic
+Q36301	Anne Hathaway	B7_Q36301_first	Anne Wolfenbarger	b7	first	Anne		B7		0.378	-0.047	77	163	0.469	resilient|historical figure|public figure|spirited|strong willed|brave|unrelated|diligent
+Q71243	Clark Gable	B7_Q71243_first	Clark Daily	b7	first	Clark		B7		0.346	0.189	69	163	0.42	flirty|dashing|sly|mischievous|cynical|witty|hero|professional
+Q162202	Nicki Minaj	B7_Q162202_first	Nicki Vanleer	b7	first	Nicki		B7		0.288	0.265	53	163	0.321	rapper|controversial figure|icon|diva|fashion icon|controversial|flamboyant|glamorous

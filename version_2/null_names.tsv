@@ -1,0 +1,501 @@
+id	name	kind	first	last	sex	cell	first_bin	last_bin	first_rank	first_births	first_sex_share	last_rank	last_pct	first_in_sample_best_bucket	last_in_sample_best_bucket
+NULL0001	Brittany Hughes	null	Brittany	Hughes	F	top100 x top100	top100	top100	43	359108	0.997	88	0.092	1	
+NULL0002	Chiquita Martin	null	Chiquita	Martin	F	1k-10k x top100	1k-10k	top100	1804	5538	0.999	16	0.273		2
+NULL0003	Alexandra Stremel	null	Alexandra	Stremel	F	top100 x 10k+	top100	10k+	86	234017	0.996	59941	0.0	6	
+NULL0004	Melisia Daniel	null	Melisia	Daniel	F	10k+ x 101-1k	10k+	101-1k	20991	122	1.0	334	0.033		5
+NULL0005	Georgeanne Croom	null	Georgeanne	Croom	F	10k+ x 1k-10k	10k+	1k-10k	11549	364	1.0	6000	0.002		
+NULL0006	Christie Morgan	null	Christie	Morgan	F	101-1k x top100	101-1k	top100	474	39395	0.993	57	0.118		2
+NULL0007	Catherine Cash	null	Catherine	Cash	F	top100 x 101-1k	top100	101-1k	75	251863	0.997	947	0.013	1	
+NULL0008	Erica Geary	null	Erica	Geary	F	top100 x 1k-10k	top100	1k-10k	87	228517	0.996	2703	0.005		
+NULL0009	Lanelle Groth	null	Lanelle	Groth	F	1k-10k x 1k-10k	1k-10k	1k-10k	8603	577	1.0	6265	0.002		
+NULL0010	Denesha Collar	null	Denesha	Collar	F	1k-10k x 10k+	1k-10k	10k+	6249	907	1.0	14371	0.001		
+NULL0011	Luna Rosenblum	null	Luna	Rosenblum	F	101-1k x 1k-10k	101-1k	1k-10k	414	47529	0.999	6631	0.002		
+NULL0012	Janie Stone	null	Janie	Stone	F	101-1k x 101-1k	101-1k	101-1k	746	20725	0.995	158	0.059		5
+NULL0013	Cara Attwell	null	Cara	Attwell	F	101-1k x 10k+	101-1k	10k+	404	49466	0.999	88311	0.0		
+NULL0014	Anayeli Gregory	null	Anayeli	Gregory	F	1k-10k x 101-1k	1k-10k	101-1k	3398	2214	1.0	284	0.038		
+NULL0015	Celica Hewgley	null	Celica	Hewgley	F	10k+ x 10k+	10k+	10k+	17084	183	1.0	51375	0.0		
+NULL0016	Tamitha Sanders	null	Tamitha	Sanders	F	10k+ x top100	10k+	top100	10076	454	1.0	75	0.1		2
+NULL0017	Ian Gonzales	null	Ian	Gonzales	M	top100 x top100	top100	top100	93	232607	0.997	94	0.087	5	
+NULL0018	Darold Mitchell	null	Darold	Mitchell	M	1k-10k x top100	1k-10k	top100	3514	1212	1.0	41	0.16		5
+NULL0019	William Doolan	null	William	Doolan	M	top100 x 10k+	top100	10k+	8	1538005	0.996	18254	0.001	1	
+NULL0020	Vader Paul	null	Vader	Paul	M	10k+ x 101-1k	10k+	101-1k	38655	5	1.0	408	0.027		0
+NULL0021	Burdett Zink	null	Burdett	Zink	M	10k+ x 1k-10k	10k+	1k-10k	31908	6	1.0	4735	0.003		
+NULL0022	Hudson Bryant	null	Hudson	Bryant	M	101-1k x top100	101-1k	top100	273	72601	0.981	95	0.087		
+NULL0023	Stephen Hoover	null	Stephen	Hoover	M	top100 x 101-1k	top100	101-1k	42	493183	0.996	571	0.021	0	2
+NULL0024	Patrick Falgoust	null	Patrick	Falgoust	M	top100 x 1k-10k	top100	1k-10k	43	490257	0.996	6320	0.002	4	
+NULL0025	Blayze Easter	null	Blayze	Easter	M	1k-10k x 1k-10k	1k-10k	1k-10k	3859	1054	0.948	2712	0.005		
+NULL0026	Lamark Hackmeyer	null	Lamark	Hackmeyer	M	1k-10k x 10k+	1k-10k	10k+	6399	473	1.0	84165	0.0		
+NULL0027	Felipe Brawner	null	Felipe	Brawner	M	101-1k x 1k-10k	101-1k	1k-10k	563	24283	0.995	6098	0.002	0	
+NULL0028	Finn Clayton	null	Finn	Clayton	M	101-1k x 101-1k	101-1k	101-1k	547	25240	0.986	468	0.024	2	
+NULL0029	Colin Hoerr	null	Colin	Hoerr	M	101-1k x 10k+	101-1k	10k+	167	122597	0.996	17728	0.001	1	
+NULL0030	Reuel Guzman	null	Reuel	Guzman	M	1k-10k x 101-1k	1k-10k	101-1k	7294	385	1.0	317	0.034		
+NULL0031	Zeidan Dachs	null	Zeidan	Dachs	M	10k+ x 10k+	10k+	10k+	38983	5	1.0	86327	0.0		
+NULL0032	Garlon Gonzales	null	Garlon	Gonzales	M	10k+ x top100	10k+	top100	22759	27	1.0	94	0.087		
+NULL0033	Heather Rodriguez	null	Heather	Rodriguez	F	top100 x top100	top100	top100	20	517173	0.997	22	0.229		2
+NULL0034	Fraidy Williams	null	Fraidy	Williams	F	1k-10k x top100	1k-10k	top100	6297	899	1.0	3	0.699		4
+NULL0035	Rachel Bosma	null	Rachel	Bosma	F	top100 x 10k+	top100	10k+	21	491168	0.997	26783	0.0	5	
+NULL0036	Mickinzie Zimmerman	null	Mickinzie	Zimmerman	F	10k+ x 101-1k	10k+	101-1k	59912	5	1.0	441	0.026		
+NULL0037	Marneshia Durfee	null	Marneshia	Durfee	F	10k+ x 1k-10k	10k+	1k-10k	59675	5	1.0	7156	0.002		
+NULL0038	Anahi Scott	null	Anahi	Scott	F	101-1k x top100	101-1k	top100	880	16451	0.998	34	0.185		2
+NULL0039	Leah Justice	null	Leah	Justice	F	top100 x 101-1k	top100	101-1k	97	210047	0.998	933	0.013		
+NULL0040	Cynthia Wyman	null	Cynthia	Wyman	F	top100 x 1k-10k	top100	1k-10k	39	371198	0.996	2520	0.005	5	
+NULL0041	Kolleen Amos	null	Kolleen	Amos	F	1k-10k x 1k-10k	1k-10k	1k-10k	6769	813	1.0	1266	0.01		
+NULL0042	Raechel Cheeseboro	null	Raechel	Cheeseboro	F	1k-10k x 10k+	1k-10k	10k+	3353	2260	1.0	74204	0.0		
+NULL0043	Madelyn Mclellan	null	Madelyn	Mclellan	F	101-1k x 1k-10k	101-1k	1k-10k	241	87227	1.0	5050	0.002		
+NULL0044	Mona Alvarado	null	Mona	Alvarado	F	101-1k x 101-1k	101-1k	101-1k	864	16992	0.999	425	0.027		
+NULL0045	Lilah Withiam	null	Lilah	Withiam	F	101-1k x 10k+	101-1k	10k+	896	15984	1.0	59081	0.0		
+NULL0046	Kirsty Monroe	null	Kirsty	Monroe	F	1k-10k x 101-1k	1k-10k	101-1k	6076	945	1.0	523	0.022		1
+NULL0047	Aera Coriaty	null	Aera	Coriaty	F	10k+ x 10k+	10k+	10k+	36057	28	1.0	86513	0.0		
+NULL0048	Idali Diaz	null	Idali	Diaz	F	10k+ x top100	10k+	top100	14148	257	1.0	99	0.084		
+NULL0049	Luke Cox	null	Luke	Cox	M	top100 x top100	top100	top100	75	277396	0.998	64	0.11	3	
+NULL0050	Lehi Hughes	null	Lehi	Hughes	M	1k-10k x top100	1k-10k	top100	8021	329	1.0	88	0.092		
+NULL0051	Mark Dillenburg	null	Mark	Dillenburg	M	top100 x 10k+	top100	10k+	21	900825	0.996	35955	0.0	1	
+NULL0052	Treymane Guthrie	null	Treymane	Guthrie	M	10k+ x 101-1k	10k+	101-1k	38525	5	1.0	985	0.012		
+NULL0053	Stalyn Dana	null	Stalyn	Dana	M	10k+ x 1k-10k	10k+	1k-10k	30519	10	1.0	7161	0.002		
+NULL0054	Ramiro Hall	null	Ramiro	Hall	M	101-1k x top100	101-1k	top100	642	19861	0.999	26	0.2		6
+NULL0055	Timothy Cochran	null	Timothy	Cochran	M	top100 x 101-1k	top100	101-1k	24	821419	0.996	507	0.023	1	
+NULL0056	Gary Summerlin	null	Gary	Summerlin	M	top100 x 1k-10k	top100	1k-10k	63	307395	0.995	4541	0.003	2	
+NULL0057	Niel Therrien	null	Niel	Therrien	M	1k-10k x 1k-10k	1k-10k	1k-10k	5243	653	1.0	5355	0.002		
+NULL0058	Thayne Jardell	null	Thayne	Jardell	M	1k-10k x 10k+	1k-10k	10k+	3787	1088	1.0	51201	0.0		
+NULL0059	Sylvester Overstreet	null	Sylvester	Overstreet	M	101-1k x 1k-10k	101-1k	1k-10k	886	10827	0.995	2435	0.005		
+NULL0060	Dane Vincent	null	Dane	Vincent	M	101-1k x 101-1k	101-1k	101-1k	517	28441	0.988	579	0.02		2
+NULL0061	Malik Escanlar	null	Malik	Escanlar	M	101-1k x 10k+	101-1k	10k+	384	45679	0.994	73176	0.0		
+NULL0062	Atom Hart	null	Atom	Hart	M	1k-10k x 101-1k	1k-10k	101-1k	4361	858	1.0	179	0.054		
+NULL0063	Raykwan Maglio	null	Raykwan	Maglio	M	10k+ x 10k+	10k+	10k+	33059	6	1.0	18588	0.001		
+NULL0064	Glean Bennett	null	Glean	Bennett	M	10k+ x top100	10k+	top100	28703	11	1.0	77	0.099		3
+NULL0065	Crystal King	null	Crystal	King	F	top100 x top100	top100	top100	54	316459	0.996	30	0.19		1
+NULL0066	Magdalyn Allen	null	Magdalyn	Allen	F	1k-10k x top100	1k-10k	top100	8469	590	1.0	27	0.199		1
+NULL0067	Katherine Hemmelgarn	null	Katherine	Hemmelgarn	F	top100 x 10k+	top100	10k+	31	402218	0.997	83894	0.0		
+NULL0068	Dileydi Payne	null	Dileydi	Payne	F	10k+ x 101-1k	10k+	101-1k	52040	6	1.0	166	0.057		
+NULL0069	Rachelann Whittemore	null	Rachelann	Whittemore	F	10k+ x 1k-10k	10k+	1k-10k	19245	146	1.0	5722	0.002		
+NULL0070	Carolina Bennett	null	Carolina	Bennett	F	101-1k x top100	101-1k	top100	484	38240	0.997	77	0.099	0	3
+NULL0071	Kristen Glass	null	Kristen	Glass	F	top100 x 101-1k	top100	101-1k	95	214487	0.991	644	0.018		
+NULL0072	Vanessa Houser	null	Vanessa	Houser	F	top100 x 1k-10k	top100	1k-10k	82	236924	0.996	1466	0.008		
+NULL0073	Celina Islas	null	Celina	Islas	F	1k-10k x 1k-10k	1k-10k	1k-10k	1012	13411	1.0	8729	0.001		
+NULL0074	Adaline Umholtz	null	Adaline	Umholtz	F	1k-10k x 10k+	1k-10k	10k+	1271	9755	1.0	53691	0.0		
+NULL0075	Cheyanne Fries	null	Cheyanne	Fries	F	101-1k x 1k-10k	101-1k	1k-10k	930	15092	1.0	4449	0.003		
+NULL0076	Harmony Hines	null	Harmony	Hines	F	101-1k x 101-1k	101-1k	101-1k	590	29647	0.999	337	0.032		1
+NULL0077	Alisa Scrabeck	null	Alisa	Scrabeck	F	101-1k x 10k+	101-1k	10k+	557	31918	0.999	42165	0.0		
+NULL0078	Tamiah Le	null	Tamiah	Le	F	1k-10k x 101-1k	1k-10k	101-1k	7113	763	1.0	975	0.012		
+NULL0079	Josianne Blumenkranz	null	Josianne	Blumenkranz	F	10k+ x 10k+	10k+	10k+	39977	20	1.0	74860	0.0		
+NULL0080	Navreet Walker	null	Navreet	Walker	F	10k+ x top100	10k+	top100	29333	54	1.0	25	0.219		
+NULL0081	Travis Russell	null	Travis	Russell	M	top100 x top100	top100	top100	72	289438	0.994	97	0.085		
+NULL0082	Binh Long	null	Binh	Long	M	1k-10k x top100	1k-10k	top100	6330	482	0.927	86	0.092		
+NULL0083	Richard Maske	null	Richard	Maske	M	top100 x 10k+	top100	10k+	20	903489	0.995	14835	0.001	1	
+NULL0084	Zell Short	null	Zell	Short	M	10k+ x 101-1k	10k+	101-1k	16576	72	1.0	550	0.021		
+NULL0085	Manase Gallman	null	Manase	Gallman	M	10k+ x 1k-10k	10k+	1k-10k	20069	41	1.0	8483	0.001		
+NULL0086	Jax Adams	null	Jax	Adams	M	101-1k x top100	101-1k	top100	651	19141	0.992	36	0.174		0
+NULL0087	Douglas Camacho	null	Douglas	Camacho	M	top100 x 101-1k	top100	101-1k	76	277344	0.996	712	0.017	2	
+NULL0088	Zachary Edge	null	Zachary	Edge	M	top100 x 1k-10k	top100	1k-10k	40	538275	0.997	3010	0.004	3	
+NULL0089	Ryatt Winburn	null	Ryatt	Winburn	M	1k-10k x 1k-10k	1k-10k	1k-10k	3758	1102	0.933	9753	0.001		
+NULL0090	Gonzalo Pirkl	null	Gonzalo	Pirkl	M	1k-10k x 10k+	1k-10k	10k+	1033	8365	1.0	49988	0.0		
+NULL0091	Kelvin Campuzano	null	Kelvin	Campuzano	M	101-1k x 1k-10k	101-1k	1k-10k	394	44732	0.994	9464	0.001		
+NULL0092	Colby Woodard	null	Colby	Woodard	M	101-1k x 101-1k	101-1k	101-1k	350	51108	0.93	586	0.02		
+NULL0093	Eli Taj	null	Eli	Taj	M	101-1k x 10k+	101-1k	10k+	169	122174	0.993	49105	0.0	3	
+NULL0094	Josejuan Hurst	null	Josejuan	Hurst	M	1k-10k x 101-1k	1k-10k	101-1k	9338	254	1.0	660	0.018		
+NULL0095	Kione Parkes	null	Kione	Parkes	M	10k+ x 10k+	10k+	10k+	21882	31	1.0	12360	0.001		
+NULL0096	Shameer Rivera	null	Shameer	Rivera	M	10k+ x top100	10k+	top100	13601	117	1.0	61	0.113		
+NULL0097	Melanie Richardson	null	Melanie	Richardson	F	top100 x top100	top100	top100	90	226220	0.997	63	0.112		
+NULL0098	Eugenia Bailey	null	Eugenia	Bailey	F	1k-10k x top100	1k-10k	top100	1363	8776	0.999	60	0.115		2
+NULL0099	Patricia Apadaca	null	Patricia	Apadaca	F	top100 x 10k+	top100	10k+	34	394802	0.996	88457	0.0		
+NULL0100	Kdence Strickland	null	Kdence	Strickland	F	10k+ x 101-1k	10k+	101-1k	43372	15	1.0	374	0.03		
+NULL0101	Makella Kilmer	null	Makella	Kilmer	F	10k+ x 1k-10k	10k+	1k-10k	25146	80	1.0	5122	0.002		1
+NULL0102	Doreen Kelly	null	Doreen	Kelly	F	101-1k x top100	101-1k	top100	765	19904	0.998	74	0.102		6
+NULL0103	Teresa Ellis	null	Teresa	Ellis	F	top100 x 101-1k	top100	101-1k	73	254529	0.997	114	0.077	2	
+NULL0104	Emily Camargo	null	Emily	Camargo	F	top100 x 1k-10k	top100	1k-10k	8	776529	0.998	9860	0.001		
+NULL0105	Keely Broderick	null	Keely	Broderick	F	1k-10k x 1k-10k	1k-10k	1k-10k	1093	12105	0.998	3150	0.004		
+NULL0106	Inaaya Mayrant	null	Inaaya	Mayrant	F	1k-10k x 10k+	1k-10k	10k+	4948	1284	1.0	37417	0.0		
+NULL0107	Mikayla Whitmire	null	Mikayla	Whitmire	F	101-1k x 1k-10k	101-1k	1k-10k	371	54576	1.0	3869	0.003		
+NULL0108	Kylee Horn	null	Kylee	Horn	F	101-1k x 101-1k	101-1k	101-1k	411	48469	0.99	581	0.02		
+NULL0109	Hanna Rishel	null	Hanna	Rishel	F	101-1k x 10k+	101-1k	10k+	495	37271	0.996	18021	0.001		
+NULL0110	Cerenity Wilkinson	null	Cerenity	Wilkinson	F	1k-10k x 101-1k	1k-10k	101-1k	5214	1177	1.0	631	0.019		
+NULL0111	Vinisha Serge	null	Vinisha	Serge	F	10k+ x 10k+	10k+	10k+	23523	95	1.0	42134	0.0		
+NULL0112	Evangelene Wright	null	Evangelene	Wright	F	10k+ x top100	10k+	top100	17438	176	1.0	31	0.189		2
+NULL0113	Alexander Sanders	null	Alexander	Sanders	M	top100 x top100	top100	top100	33	636338	0.993	75	0.1	1	2
+NULL0114	Kellin Jackson	null	Kellin	Jackson	M	1k-10k x top100	1k-10k	top100	4172	931	0.913	13	0.31		1
+NULL0115	Samuel Mashek	null	Samuel	Mashek	M	top100 x 10k+	top100	10k+	37	546768	0.997	62063	0.0	1	
+NULL0116	Kenyin Estes	null	Kenyin	Estes	M	10k+ x 101-1k	10k+	101-1k	25766	17	1.0	707	0.017		
+NULL0117	Aito Pereyra	null	Aito	Pereyra	M	10k+ x 1k-10k	10k+	1k-10k	33631	5	1.0	9411	0.001		
+NULL0118	Uriah Cooper	null	Uriah	Cooper	M	101-1k x top100	101-1k	top100	946	9677	0.924	62	0.113		1
+NULL0119	Andrew Wolf	null	Andrew	Wolf	M	top100 x 101-1k	top100	101-1k	13	1101795	0.996	524	0.022		3
+NULL0120	Jonathan Salo	null	Jonathan	Salo	M	top100 x 1k-10k	top100	1k-10k	25	812264	0.996	9506	0.001	0	
+NULL0121	Ashford Fortney	null	Ashford	Fortney	M	1k-10k x 1k-10k	1k-10k	1k-10k	7477	369	1.0	4940	0.002		
+NULL0122	Sadiq Macugay	null	Sadiq	Macugay	M	1k-10k x 10k+	1k-10k	10k+	5486	606	1.0	62215	0.0		
+NULL0123	Laurence Lollis	null	Laurence	Lollis	M	101-1k x 1k-10k	101-1k	1k-10k	928	9916	0.985	9538	0.001		
+NULL0124	Ramon Alford	null	Ramon	Alford	M	101-1k x 101-1k	101-1k	101-1k	343	51922	0.993	894	0.013		
+NULL0125	Holden Hosfield	null	Holden	Hosfield	M	101-1k x 10k+	101-1k	10k+	543	26042	0.992	83619	0.0		
+NULL0126	Ulric Preston	null	Ulric	Preston	M	1k-10k x 101-1k	1k-10k	101-1k	8434	304	1.0	639	0.019		
+NULL0127	Ziyear Girsh	null	Ziyear	Girsh	M	10k+ x 10k+	10k+	10k+	39019	5	1.0	57042	0.0		
+NULL0128	Ryant Butler	null	Ryant	Butler	M	10k+ x top100	10k+	top100	18561	52	1.0	91	0.091		2
+NULL0129	Mia Lewis	null	Mia	Lewis	F	top100 x top100	top100	top100	74	252863	0.999	23	0.226	1	
+NULL0130	Jaelyn Griffin	null	Jaelyn	Griffin	F	1k-10k x top100	1k-10k	top100	1014	13358	0.915	98	0.084		
+NULL0131	Linda Lekberg	null	Linda	Lekberg	F	top100 x 10k+	top100	10k+	53	318928	0.996	82126	0.0	1	
+NULL0132	Adriah Horne	null	Adriah	Horne	F	10k+ x 101-1k	10k+	101-1k	30626	47	1.0	777	0.015		
+NULL0133	Domita Kozlowski	null	Domita	Kozlowski	F	10k+ x 1k-10k	10k+	1k-10k	32891	38	1.0	3812	0.003		
+NULL0134	Elaina Evans	null	Elaina	Evans	F	101-1k x top100	101-1k	top100	651	25635	1.0	48	0.141		1
+NULL0135	Elizabeth Bender	null	Elizabeth	Bender	F	top100 x 101-1k	top100	101-1k	3	918409	0.997	836	0.014	1	
+NULL0136	Margaret Fant	null	Margaret	Fant	F	top100 x 1k-10k	top100	1k-10k	91	221614	0.997	6127	0.002	1	3
+NULL0137	Karmin Paine	null	Karmin	Paine	F	1k-10k x 1k-10k	1k-10k	1k-10k	6162	927	1.0	2679	0.005		
+NULL0138	Leea Breitenbach	null	Leea	Breitenbach	F	1k-10k x 10k+	1k-10k	10k+	7772	666	1.0	20368	0.0		
+NULL0139	Marcia Epps	null	Marcia	Epps	F	101-1k x 1k-10k	101-1k	1k-10k	538	33495	0.998	1534	0.008		
+NULL0140	Danica Kennedy	null	Danica	Kennedy	F	101-1k x 101-1k	101-1k	101-1k	906	15654	1.0	137	0.067		1
+NULL0141	Gemma Mazor	null	Gemma	Mazor	F	101-1k x 10k+	101-1k	10k+	866	16914	1.0	50540	0.0		
+NULL0142	Tariah Holmes	null	Tariah	Holmes	F	1k-10k x 101-1k	1k-10k	101-1k	7715	673	1.0	145	0.065		
+NULL0143	Zareth Zoller	null	Zareth	Zoller	F	10k+ x 10k+	10k+	10k+	22205	108	0.9	14700	0.001		
+NULL0144	Lourdez James	null	Lourdez	James	F	10k+ x top100	10k+	top100	23682	93	1.0	71	0.105		5
+NULL0145	Steven Allen	null	Steven	Allen	M	top100 x top100	top100	top100	22	859736	0.996	27	0.199	1	1
+NULL0146	Dalvin Turner	null	Dalvin	Turner	M	1k-10k x top100	1k-10k	top100	2967	1537	1.0	44	0.152		1
+NULL0147	Isaiah Barges	null	Isaiah	Barges	M	top100 x 10k+	top100	10k+	100	220800	0.997	30779	0.0		
+NULL0148	Lauritz Tillman	null	Lauritz	Tillman	M	10k+ x 101-1k	10k+	101-1k	30155	10	1.0	792	0.015		
+NULL0149	Bristan Denton	null	Bristan	Denton	M	10k+ x 1k-10k	10k+	1k-10k	34136	5	1.0	1215	0.01		
+NULL0150	Zachery Hernandez	null	Zachery	Hernandez	M	101-1k x top100	101-1k	top100	508	29410	0.999	29	0.192		5
+NULL0151	Adam Mcbride	null	Adam	Mcbride	M	top100 x 101-1k	top100	101-1k	38	542172	0.996	433	0.026	1	
+NULL0152	Hunter Buzzell	null	Hunter	Buzzell	M	top100 x 1k-10k	top100	1k-10k	87	242939	0.95	6612	0.002		
+NULL0153	Rayshun Nance	null	Rayshun	Nance	M	1k-10k x 1k-10k	1k-10k	1k-10k	7711	352	1.0	1185	0.01		
+NULL0154	Colbert Goldfine	null	Colbert	Goldfine	M	1k-10k x 10k+	1k-10k	10k+	8582	295	1.0	51614	0.0		
+NULL0155	Major Ange	null	Major	Ange	M	101-1k x 1k-10k	101-1k	1k-10k	856	11663	0.996	9871	0.001		
+NULL0156	Kory Blanchard	null	Kory	Blanchard	M	101-1k x 101-1k	101-1k	101-1k	777	13966	0.917	742	0.016		
+NULL0157	Herbert Mowan	null	Herbert	Mowan	M	101-1k x 10k+	101-1k	10k+	502	29881	0.994	80811	0.0	5	
+NULL0158	Maleki Buck	null	Maleki	Buck	M	1k-10k x 101-1k	1k-10k	101-1k	9976	225	1.0	755	0.016		
+NULL0159	Fawad Breslauer	null	Fawad	Breslauer	M	10k+ x 10k+	10k+	10k+	23195	25	1.0	65364	0.0		
+NULL0160	Rayyaan Cooper	null	Rayyaan	Cooper	M	10k+ x top100	10k+	top100	22618	28	1.0	62	0.113		1
+NULL0161	Stephanie Robinson	null	Stephanie	Robinson	F	top100 x top100	top100	top100	13	687804	0.996	20	0.233	2	4
+NULL0162	Jannett Patterson	null	Jannett	Patterson	F	1k-10k x top100	1k-10k	top100	8526	584	1.0	87	0.092		4
+NULL0163	Donna Okerson	null	Donna	Okerson	F	top100 x 10k+	top100	10k+	61	284480	0.997	80341	0.0	5	
+NULL0164	Gabreilla Mayo	null	Gabreilla	Mayo	F	10k+ x 101-1k	10k+	101-1k	28849	56	1.0	845	0.014		
+NULL0165	Apple Lakey	null	Apple	Lakey	F	10k+ x 1k-10k	10k+	1k-10k	10472	426	1.0	7267	0.002		
+NULL0166	Kiera Coleman	null	Kiera	Coleman	F	101-1k x top100	101-1k	top100	749	20633	0.999	82	0.095		5
+NULL0167	Andrea Mcknight	null	Andrea	Mcknight	F	top100 x 101-1k	top100	101-1k	37	386529	0.987	754	0.016		
+NULL0168	Lauren Candelaria	null	Lauren	Candelaria	F	top100 x 1k-10k	top100	1k-10k	24	460389	0.994	4099	0.003	4	
+NULL0169	Lisamarie Demello	null	Lisamarie	Demello	F	1k-10k x 1k-10k	1k-10k	1k-10k	3883	1820	1.0	7219	0.002		
+NULL0170	Briyanna Jeschke	null	Briyanna	Jeschke	F	1k-10k x 10k+	1k-10k	10k+	7238	742	1.0	23725	0.0		
+NULL0171	Brooklynn Covarrubias	null	Brooklynn	Covarrubias	F	101-1k x 1k-10k	101-1k	1k-10k	531	34118	0.999	5796	0.002	3	
+NULL0172	Britney Cobb	null	Britney	Cobb	F	101-1k x 101-1k	101-1k	101-1k	526	34805	0.998	400	0.028		
+NULL0173	Tasha Gravlin	null	Tasha	Gravlin	F	101-1k x 10k+	101-1k	10k+	520	35323	0.997	56955	0.0		
+NULL0174	Morgana Cunningham	null	Morgana	Cunningham	F	1k-10k x 101-1k	1k-10k	101-1k	8350	602	1.0	180	0.054		
+NULL0175	Zorie Frymoyer	null	Zorie	Frymoyer	F	10k+ x 10k+	10k+	10k+	25572	77	1.0	72798	0.0		
+NULL0176	Madolin Scott	null	Madolin	Scott	F	10k+ x top100	10k+	top100	42631	16	1.0	34	0.185		2
+NULL0177	Cody Rivera	null	Cody	Rivera	M	top100 x top100	top100	top100	73	284917	0.983	61	0.113	0	
+NULL0178	Alim Foster	null	Alim	Foster	M	1k-10k x top100	1k-10k	top100	5013	697	1.0	93	0.091		1
+NULL0179	Aiden Buchinski	null	Aiden	Buchinski	M	top100 x 10k+	top100	10k+	98	223591	0.991	52640	0.0		
+NULL0180	Sathwik Mcleod	null	Sathwik	Mcleod	M	10k+ x 101-1k	10k+	101-1k	30455	10	1.0	958	0.013		5
+NULL0181	Keiontay Napolitano	null	Keiontay	Napolitano	M	10k+ x 1k-10k	10k+	1k-10k	36293	5	1.0	5813	0.002		
+NULL0182	Luther Morris	null	Luther	Morris	M	101-1k x top100	101-1k	top100	849	11791	0.999	53	0.125		
+NULL0183	Jeremy Houston	null	Jeremy	Houston	M	top100 x 101-1k	top100	101-1k	48	437772	0.995	434	0.026	5	
+NULL0184	Caleb Rabinowitz	null	Caleb	Rabinowitz	M	top100 x 1k-10k	top100	1k-10k	70	293909	0.998	8360	0.001	1	
+NULL0185	Mattix Cardin	null	Mattix	Cardin	M	1k-10k x 1k-10k	1k-10k	1k-10k	6659	444	1.0	7693	0.001		
+NULL0186	Kawhi Gradert	null	Kawhi	Gradert	M	1k-10k x 10k+	1k-10k	10k+	8736	285	1.0	56972	0.0		
+NULL0187	Jayce Lien	null	Jayce	Lien	M	101-1k x 1k-10k	101-1k	1k-10k	469	33979	0.956	5870	0.002		
+NULL0188	Zayden Farley	null	Zayden	Farley	M	101-1k x 101-1k	101-1k	101-1k	586	23023	0.993	826	0.015		1
+NULL0189	Denzel Partman	null	Denzel	Partman	M	101-1k x 10k+	101-1k	10k+	929	9905	0.999	80057	0.0		
+NULL0190	Izaak Moon	null	Izaak	Moon	M	1k-10k x 101-1k	1k-10k	101-1k	2064	2620	1.0	756	0.016		
+NULL0191	Malix Stierwalt	null	Malix	Stierwalt	M	10k+ x 10k+	10k+	10k+	30812	9	1.0	26010	0.0		
+NULL0192	Ayedan Clark	null	Ayedan	Clark	M	10k+ x top100	10k+	top100	28444	11	1.0	21	0.231		
+NULL0193	Tiffany Alexander	null	Tiffany	Alexander	F	top100 x top100	top100	top100	49	337128	0.996	96	0.085		
+NULL0194	Catina Morris	null	Catina	Morris	F	1k-10k x top100	1k-10k	top100	2194	4167	0.998	53	0.125		
+NULL0195	Brenda Landaverde	null	Brenda	Landaverde	F	top100 x 10k+	top100	10k+	65	280839	0.995	15152	0.001		
+NULL0196	Ambreanna Bentley	null	Ambreanna	Bentley	F	10k+ x 101-1k	10k+	101-1k	54737	5	1.0	794	0.015		
+NULL0197	Elzabeth Deyoung	null	Elzabeth	Deyoung	F	10k+ x 1k-10k	10k+	1k-10k	32897	38	1.0	4784	0.002		
+NULL0198	Shana Barnes	null	Shana	Barnes	F	101-1k x top100	101-1k	top100	601	29100	0.996	79	0.097		2
+NULL0199	Tina Mcintyre	null	Tina	Mcintyre	F	top100 x 101-1k	top100	101-1k	77	249007	0.997	782	0.015	1	
+NULL0200	Tammy Natal	null	Tammy	Natal	F	top100 x 1k-10k	top100	1k-10k	58	302157	0.996	9001	0.001		
+NULL0201	Sama Plourde	null	Sama	Plourde	F	1k-10k x 1k-10k	1k-10k	1k-10k	5431	1112	1.0	5359	0.002		
+NULL0202	Earlene Vangemert	null	Earlene	Vangemert	F	1k-10k x 10k+	1k-10k	10k+	3945	1789	1.0	59443	0.0		
+NULL0203	Chelsie Huggins	null	Chelsie	Huggins	F	101-1k x 1k-10k	101-1k	1k-10k	996	13755	1.0	1359	0.009		
+NULL0204	Itzel Drake	null	Itzel	Drake	F	101-1k x 101-1k	101-1k	101-1k	846	17613	0.994	458	0.025		
+NULL0205	Abby Artus	null	Abby	Artus	F	101-1k x 10k+	101-1k	10k+	352	57226	0.998	48425	0.0		
+NULL0206	Promise Love	null	Promise	Love	F	1k-10k x 101-1k	1k-10k	101-1k	2064	4609	0.941	311	0.035		3
+NULL0207	Kyoko Dreibelbis	null	Kyoko	Dreibelbis	F	10k+ x 10k+	10k+	10k+	15602	216	1.0	27769	0.0		
+NULL0208	Equasia Coleman	null	Equasia	Coleman	F	10k+ x top100	10k+	top100	56833	5	1.0	82	0.095		5
+NULL0209	Kevin Price	null	Kevin	Price	M	top100 x top100	top100	top100	17	1002329	0.996	76	0.099	2	
+NULL0210	Loki Kelly	null	Loki	Kelly	M	1k-10k x top100	1k-10k	top100	3124	1424	0.96	74	0.102		6
+NULL0211	Nicholas Kingma	null	Nicholas	Kingma	M	top100 x 10k+	top100	10k+	23	834529	0.997	51040	0.0		
+NULL0212	Ravindra Guy	null	Ravindra	Guy	M	10k+ x 101-1k	10k+	101-1k	13807	113	1.0	876	0.014		
+NULL0213	Terrone Menendez	null	Terrone	Menendez	M	10k+ x 1k-10k	10k+	1k-10k	33270	6	1.0	3599	0.003		
+NULL0214	Carlo James	null	Carlo	James	M	101-1k x top100	101-1k	top100	927	9963	0.992	71	0.105	0	5
+NULL0215	Jacob Farmer	null	Jacob	Farmer	M	top100 x 101-1k	top100	101-1k	19	910802	0.998	357	0.03	0	
+NULL0216	Carlos Childress	null	Carlos	Childress	M	top100 x 1k-10k	top100	1k-10k	83	257016	0.994	1065	0.011	0	
+NULL0217	Sherwin Oreilly	null	Sherwin	Oreilly	M	1k-10k x 1k-10k	1k-10k	1k-10k	2551	1922	0.995	3584	0.003		
+NULL0218	Tomy Kolikas	null	Tomy	Kolikas	M	1k-10k x 10k+	1k-10k	10k+	8501	300	1.0	82749	0.0	0	
+NULL0219	Declan Halsey	null	Declan	Halsey	M	101-1k x 1k-10k	101-1k	1k-10k	404	43379	0.994	4420	0.003		
+NULL0220	Adriel Vang	null	Adriel	Vang	M	101-1k x 101-1k	101-1k	101-1k	671	18055	0.948	1000	0.012		
+NULL0221	Ross Magierski	null	Ross	Magierski	M	101-1k x 10k+	101-1k	10k+	361	49435	0.995	55756	0.0	6	
+NULL0222	Keion Clarke	null	Keion	Clarke	M	1k-10k x 101-1k	1k-10k	101-1k	2057	2638	0.996	482	0.024		2
+NULL0223	Armstead Decent	null	Armstead	Decent	M	10k+ x 10k+	10k+	10k+	23153	25	1.0	44125	0.0		
+NULL0224	Jayco Jones	null	Jayco	Jones	M	10k+ x top100	10k+	top100	16535	72	1.0	4	0.621		1
+NULL0225	Barbara Torres	null	Barbara	Torres	F	top100 x top100	top100	top100	80	238302	0.997	67	0.108	2	
+NULL0226	Denita Russell	null	Denita	Russell	F	1k-10k x top100	1k-10k	top100	3220	2382	1.0	97	0.085		
+NULL0227	Christina Czerkies	null	Christina	Czerkies	F	top100 x 10k+	top100	10k+	27	436503	0.996	64772	0.0		
+NULL0228	Adaisia Cantu	null	Adaisia	Cantu	F	10k+ x 101-1k	10k+	101-1k	50300	7	1.0	787	0.015		
+NULL0229	Farm Madore	null	Farm	Madore	F	10k+ x 1k-10k	10k+	1k-10k	34119	34	1.0	6802	0.002		
+NULL0230	Eileen Perry	null	Eileen	Perry	F	101-1k x top100	101-1k	top100	394	50619	0.998	84	0.094		1
+NULL0231	April Marsh	null	April	Marsh	F	top100 x 101-1k	top100	101-1k	89	226533	0.997	457	0.025	0	3
+NULL0232	Sara Unger	null	Sara	Unger	F	top100 x 1k-10k	top100	1k-10k	52	323219	0.997	2427	0.005	2	
+NULL0233	Rosella Mireles	null	Rosella	Mireles	F	1k-10k x 1k-10k	1k-10k	1k-10k	3660	1988	1.0	3057	0.004		
+NULL0234	Kalyn Hessee	null	Kalyn	Hessee	F	1k-10k x 10k+	1k-10k	10k+	1514	7303	0.951	63356	0.0		
+NULL0235	Carla Cammack	null	Carla	Cammack	F	101-1k x 1k-10k	101-1k	1k-10k	189	107168	0.997	9995	0.001	3	
+NULL0236	Loretta Adkins	null	Loretta	Adkins	F	101-1k x 101-1k	101-1k	101-1k	481	38377	0.998	394	0.029		
+NULL0237	Sophie Weast	null	Sophie	Weast	F	101-1k x 10k+	101-1k	10k+	264	79097	0.999	19877	0.0	0	
+NULL0238	Kalli Carson	null	Kalli	Carson	F	1k-10k x 101-1k	1k-10k	101-1k	1944	5041	1.0	472	0.024		
+NULL0239	Jahnavi Heholt	null	Jahnavi	Heholt	F	10k+ x 10k+	10k+	10k+	10502	425	1.0	72087	0.0		
+NULL0240	Lingxi Murphy	null	Lingxi	Murphy	F	10k+ x top100	10k+	top100	48770	10	1.0	59	0.117		1
+NULL0241	Adrian Watson	null	Adrian	Watson	M	top100 x top100	top100	top100	90	234135	0.946	72	0.103		2
+NULL0242	Edwyn Martinez	null	Edwyn	Martinez	M	1k-10k x top100	1k-10k	top100	5572	592	1.0	19	0.234		
+NULL0243	Anthony Crowden	null	Anthony	Crowden	M	top100 x 10k+	top100	10k+	12	1117240	0.995	22362	0.0	1	
+NULL0244	Toben Townsend	null	Toben	Townsend	M	10k+ x 101-1k	10k+	101-1k	13370	122	1.0	375	0.03		3
+NULL0245	Rashiem Neary	null	Rashiem	Neary	M	10k+ x 1k-10k	10k+	1k-10k	19489	45	1.0	6898	0.002		
+NULL0246	Otto Edwards	null	Otto	Edwards	M	101-1k x top100	101-1k	top100	955	9551	1.0	49	0.137		1
+NULL0247	Derek Oneal	null	Derek	Oneal	M	top100 x 101-1k	top100	101-1k	96	227076	0.996	540	0.022		
+NULL0248	Evan Elswick	null	Evan	Elswick	M	top100 x 1k-10k	top100	1k-10k	80	265158	0.985	9033	0.001	1	
+NULL0249	Ved Dittmer	null	Ved	Dittmer	M	1k-10k x 1k-10k	1k-10k	1k-10k	3481	1224	1.0	9457	0.001		
+NULL0250	Amilio Modgling	null	Amilio	Modgling	M	1k-10k x 10k+	1k-10k	10k+	9704	235	1.0	69954	0.0		
+NULL0251	Rhys Shealy	null	Rhys	Shealy	M	101-1k x 1k-10k	101-1k	1k-10k	926	10050	0.941	6151	0.002		
+NULL0252	Dominick Montgomery	null	Dominick	Montgomery	M	101-1k x 101-1k	101-1k	101-1k	382	45832	0.994	211	0.049		1
+NULL0253	Conrad Baller	null	Conrad	Baller	M	101-1k x 10k+	101-1k	10k+	696	16790	1.0	44632	0.0		
+NULL0254	Jospeh Wynn	null	Jospeh	Wynn	M	1k-10k x 101-1k	1k-10k	101-1k	3217	1359	1.0	909	0.013		
+NULL0255	Canai Papich	null	Canai	Papich	M	10k+ x 10k+	10k+	10k+	31927	6	1.0	69313	0.0		
+NULL0256	Nehimiah Hill	null	Nehimiah	Hill	M	10k+ x top100	10k+	top100	27611	13	1.0	33	0.187		1
+NULL0257	Susan Young	null	Susan	Young	F	top100 x top100	top100	top100	29	426052	0.997	28	0.193	2	1
+NULL0258	Andreanna Perry	null	Andreanna	Perry	F	1k-10k x top100	1k-10k	top100	6466	867	1.0	84	0.094		1
+NULL0259	Sarah Douillet	null	Sarah	Douillet	F	top100 x 10k+	top100	10k+	6	834068	0.997	85764	0.0	0	
+NULL0260	Letanya Cotton	null	Letanya	Cotton	F	10k+ x 101-1k	10k+	101-1k	23793	92	1.0	856	0.014		
+NULL0261	Alexzia Pepe	null	Alexzia	Pepe	F	10k+ x 1k-10k	10k+	1k-10k	17480	175	1.0	7464	0.002		
+NULL0262	Tiana Roberts	null	Tiana	Roberts	F	101-1k x top100	101-1k	top100	625	27421	1.0	43	0.153		0
+NULL0263	Laura Gilbert	null	Laura	Gilbert	F	top100 x 101-1k	top100	101-1k	19	530606	0.997	237	0.045	1	
+NULL0264	Sandra Mcbroom	null	Sandra	Mcbroom	F	top100 x 1k-10k	top100	1k-10k	55	309740	0.996	5610	0.002	4	
+NULL0265	Raelene Kibler	null	Raelene	Kibler	F	1k-10k x 1k-10k	1k-10k	1k-10k	4029	1736	1.0	6312	0.002		
+NULL0266	Cherish Budzyna	null	Cherish	Budzyna	F	1k-10k x 10k+	1k-10k	10k+	1202	10575	1.0	87252	0.0		
+NULL0267	Karla Geer	null	Karla	Geer	F	101-1k x 1k-10k	101-1k	1k-10k	283	74436	0.996	4395	0.003		
+NULL0268	Audrey Rutledge	null	Audrey	Rutledge	F	101-1k x 101-1k	101-1k	101-1k	126	159342	0.995	920	0.013		
+NULL0269	Melinda Failor	null	Melinda	Failor	F	101-1k x 10k+	101-1k	10k+	191	107044	0.997	38064	0.0		
+NULL0270	Karmen Charles	null	Karmen	Charles	F	1k-10k x 101-1k	1k-10k	101-1k	1660	6385	0.998	537	0.022		
+NULL0271	Sharalyn Ambrister	null	Sharalyn	Ambrister	F	10k+ x 10k+	10k+	10k+	16961	186	1.0	88564	0.0		
+NULL0272	Jynessa Thompson	null	Jynessa	Thompson	F	10k+ x top100	10k+	top100	34475	33	1.0	17	0.269		
+NULL0273	Shawn Stewart	null	Shawn	Stewart	M	top100 x top100	top100	top100	69	297196	0.912	51	0.133	1	4
+NULL0274	Lipa Price	null	Lipa	Price	M	1k-10k x top100	1k-10k	top100	4137	943	0.995	76	0.099		
+NULL0275	Kenneth Echoles	null	Kenneth	Echoles	M	top100 x 10k+	top100	10k+	39	542170	0.995	38120	0.0	4	
+NULL0276	Chachi Leonard	null	Chachi	Leonard	M	10k+ x 101-1k	10k+	101-1k	30758	9	1.0	324	0.034		
+NULL0277	Givonni Lay	null	Givonni	Lay	M	10k+ x 1k-10k	10k+	1k-10k	28702	11	1.0	1530	0.008		
+NULL0278	Mack Campbell	null	Mack	Campbell	M	101-1k x top100	101-1k	top100	846	11830	0.999	46	0.149		2
+NULL0279	Bryan Sampson	null	Bryan	Sampson	M	top100 x 101-1k	top100	101-1k	57	355878	0.995	817	0.015		
+NULL0280	Luis Earnest	null	Luis	Earnest	M	top100 x 1k-10k	top100	1k-10k	82	258199	0.995	4754	0.003	6	
+NULL0281	Truong Moton	null	Truong	Moton	M	1k-10k x 1k-10k	1k-10k	1k-10k	9700	236	1.0	7259	0.002		
+NULL0282	Antone Urmston	null	Antone	Urmston	M	1k-10k x 10k+	1k-10k	10k+	2210	2392	0.996	66898	0.0		
+NULL0283	Allan Risner	null	Allan	Risner	M	101-1k x 1k-10k	101-1k	1k-10k	443	36895	0.997	7306	0.002		
+NULL0284	Kristofer Weeks	null	Kristofer	Weeks	M	101-1k x 101-1k	101-1k	101-1k	956	9550	1.0	711	0.017	4	
+NULL0285	Otis Marzili	null	Otis	Marzili	M	101-1k x 10k+	101-1k	10k+	721	15967	0.993	81470	0.0		
+NULL0286	Hannibal Haney	null	Hannibal	Haney	M	1k-10k x 101-1k	1k-10k	101-1k	5789	558	1.0	966	0.012	1	
+NULL0287	Aazil Kubica	null	Aazil	Kubica	M	10k+ x 10k+	10k+	10k+	31698	6	1.0	71123	0.0		
+NULL0288	Jaxel Rodriguez	null	Jaxel	Rodriguez	M	10k+ x top100	10k+	top100	17251	64	1.0	22	0.229		2
+NULL0289	Ashley Wilson	null	Ashley	Wilson	F	top100 x top100	top100	top100	5	849720	0.985	8	0.339	1	1
+NULL0290	Marquesha Roberts	null	Marquesha	Roberts	F	1k-10k x top100	1k-10k	top100	9827	471	1.0	43	0.153		0
+NULL0291	Victoria Mulready	null	Victoria	Mulready	F	top100 x 10k+	top100	10k+	32	400651	0.998	80778	0.0	1	
+NULL0292	Michille Morrison	null	Michille	Morrison	F	10k+ x 101-1k	10k+	101-1k	20249	132	1.0	221	0.048		
+NULL0293	Annakaren Jasso	null	Annakaren	Jasso	F	10k+ x 1k-10k	10k+	1k-10k	31076	45	1.0	4932	0.002		
+NULL0294	Destinee Baker	null	Destinee	Baker	F	101-1k x top100	101-1k	top100	882	16425	1.0	37	0.171		
+NULL0295	Chloe Weiss	null	Chloe	Weiss	F	top100 x 101-1k	top100	101-1k	93	218284	0.998	662	0.018		6
+NULL0296	Sharon Gorman	null	Sharon	Gorman	F	top100 x 1k-10k	top100	1k-10k	85	235750	0.994	1175	0.01	5	
+NULL0297	Kiva Belk	null	Kiva	Belk	F	1k-10k x 1k-10k	1k-10k	1k-10k	7191	748	0.969	5462	0.002		
+NULL0298	Chanell Maglione	null	Chanell	Maglione	F	1k-10k x 10k+	1k-10k	10k+	2857	2852	1.0	17256	0.001		
+NULL0299	Lorena Middlebrooks	null	Lorena	Middlebrooks	F	101-1k x 1k-10k	101-1k	1k-10k	593	29415	0.993	6260	0.002		
+NULL0300	Brenna Valencia	null	Brenna	Valencia	F	101-1k x 101-1k	101-1k	101-1k	609	28513	1.0	977	0.012		
+NULL0301	Stella Goud	null	Stella	Goud	F	101-1k x 10k+	101-1k	10k+	294	71920	0.999	63719	0.0		
+NULL0302	Keonna Stark	null	Keonna	Stark	F	1k-10k x 101-1k	1k-10k	101-1k	3873	1827	1.0	858	0.014		
+NULL0303	Lonniesha Woolston	null	Lonniesha	Woolston	F	10k+ x 10k+	10k+	10k+	59298	5	1.0	20433	0.0		
+NULL0304	Lilygrace Rogers	null	Lilygrace	Rogers	F	10k+ x top100	10k+	top100	19800	138	1.0	54	0.123		1
+NULL0305	Tyler Hayes	null	Tyler	Hayes	M	top100 x top100	top100	top100	35	591232	0.972	100	0.083	2	
+NULL0306	Braydin Cox	null	Braydin	Cox	M	1k-10k x top100	1k-10k	top100	3896	1038	0.99	64	0.11		
+NULL0307	James Mcclimon	null	James	Mcclimon	M	top100 x 10k+	top100	10k+	3	2046164	0.995	37404	0.0	0	
+NULL0308	Yakir Nunez	null	Yakir	Nunez	M	10k+ x 101-1k	10k+	101-1k	16941	68	1.0	430	0.026		0
+NULL0309	Ramondo Trott	null	Ramondo	Trott	M	10k+ x 1k-10k	10k+	1k-10k	15269	89	1.0	5762	0.002		
+NULL0310	Landen Nelson	null	Landen	Nelson	M	101-1k x top100	101-1k	top100	548	25207	0.992	39	0.162		3
+NULL0311	Jesse Roy	null	Jesse	Roy	M	top100 x 101-1k	top100	101-1k	68	297373	0.967	446	0.025	1	5
+NULL0312	David Griego	null	David	Griego	M	top100 x 1k-10k	top100	1k-10k	2	2122156	0.996	5618	0.002	2	
+NULL0313	Ethin Scarbrough	null	Ethin	Scarbrough	M	1k-10k x 1k-10k	1k-10k	1k-10k	8492	300	1.0	3506	0.003		
+NULL0314	Jihad Harapat	null	Jihad	Harapat	M	1k-10k x 10k+	1k-10k	10k+	2527	1949	0.997	72176	0.0		
+NULL0315	Curtis Wunderlich	null	Curtis	Wunderlich	M	101-1k x 1k-10k	101-1k	1k-10k	152	140501	0.994	8230	0.001		
+NULL0316	Brennen Klein	null	Brennen	Klein	M	101-1k x 101-1k	101-1k	101-1k	996	8862	0.98	436	0.026		
+NULL0317	Lewis Buhl	null	Lewis	Buhl	M	101-1k x 10k+	101-1k	10k+	434	38138	0.994	12467	0.001	6	
+NULL0318	Nirvaan Grant	null	Nirvaan	Grant	M	1k-10k x 101-1k	1k-10k	101-1k	7307	384	1.0	154	0.06		2
+NULL0319	Suveer Evansky	null	Suveer	Evansky	M	10k+ x 10k+	10k+	10k+	29270	11	1.0	73141	0.0		
+NULL0320	Meison Garcia	null	Meison	Garcia	M	10k+ x top100	10k+	top100	25403	18	1.0	18	0.254		5
+NULL0321	Allison Sanchez	null	Allison	Sanchez	F	top100 x top100	top100	top100	59	299573	0.996	52	0.13		
+NULL0322	Mireya Hayes	null	Mireya	Hayes	F	1k-10k x top100	1k-10k	top100	1343	8910	1.0	100	0.083		
+NULL0323	Karen Harvilla	null	Karen	Harvilla	F	top100 x 10k+	top100	10k+	23	468957	0.996	63484	0.0	1	
+NULL0324	Blaykelee Vega	null	Blaykelee	Vega	F	10k+ x 101-1k	10k+	101-1k	55435	5	1.0	360	0.03		0
+NULL0325	Muniza Lombardi	null	Muniza	Lombardi	F	10k+ x 1k-10k	10k+	1k-10k	60042	5	1.0	2757	0.004		
+NULL0326	Macie Mitchell	null	Macie	Mitchell	F	101-1k x top100	101-1k	top100	842	17711	1.0	41	0.16		5
+NULL0327	Maria Huber	null	Maria	Huber	F	top100 x 101-1k	top100	101-1k	36	390386	0.993	987	0.012	4	
+NULL0328	Diana Melcher	null	Diana	Melcher	F	top100 x 1k-10k	top100	1k-10k	96	213264	0.996	7953	0.001	1	
+NULL0329	Biridiana Caro	null	Biridiana	Caro	F	1k-10k x 1k-10k	1k-10k	1k-10k	9074	533	1.0	3918	0.003		
+NULL0330	Beronica Chieng	null	Beronica	Chieng	F	1k-10k x 10k+	1k-10k	10k+	5806	1010	1.0	86785	0.0		
+NULL0331	Allie Bustos	null	Allie	Bustos	F	101-1k x 1k-10k	101-1k	1k-10k	542	32852	0.987	4206	0.003		5
+NULL0332	Stacie Powers	null	Stacie	Powers	F	101-1k x 101-1k	101-1k	101-1k	491	37873	0.995	314	0.035		3
+NULL0333	Tiffani Noey	null	Tiffani	Noey	F	101-1k x 10k+	101-1k	10k+	937	14890	1.0	80493	0.0		
+NULL0334	Sharlyn Lynch	null	Sharlyn	Lynch	F	1k-10k x 101-1k	1k-10k	101-1k	6044	953	1.0	235	0.045		
+NULL0335	Elizabeta Pahls	null	Elizabeta	Pahls	F	10k+ x 10k+	10k+	10k+	39923	20	1.0	61365	0.0		
+NULL0336	Myna Harris	null	Myna	Harris	F	10k+ x top100	10k+	top100	23918	91	1.0	15	0.275		1
+NULL0337	Noah Foster	null	Noah	Foster	M	top100 x top100	top100	top100	50	421236	0.994	93	0.091	1	1
+NULL0338	Amias Reed	null	Amias	Reed	M	1k-10k x top100	1k-10k	top100	3427	1249	1.0	55	0.122		
+NULL0339	Edward Tredway	null	Edward	Tredway	M	top100 x 10k+	top100	10k+	53	391453	0.995	28211	0.0	1	
+NULL0340	Tome Emerson	null	Tome	Emerson	M	10k+ x 101-1k	10k+	101-1k	38457	5	1.0	926	0.013		
+NULL0341	Draedon Boudreaux	null	Draedon	Boudreaux	M	10k+ x 1k-10k	10k+	1k-10k	32129	6	1.0	1976	0.006		
+NULL0342	Xander Ward	null	Xander	Ward	M	101-1k x top100	101-1k	top100	486	31645	0.998	66	0.108		3
+NULL0343	Brandon Thornton	null	Brandon	Thornton	M	top100 x 101-1k	top100	101-1k	29	760392	0.995	354	0.031	2	
+NULL0344	Isaac Pulido	null	Isaac	Pulido	M	top100 x 1k-10k	top100	1k-10k	79	266220	0.998	3320	0.004	0	
+NULL0345	Sahil Bloomer	null	Sahil	Bloomer	M	1k-10k x 1k-10k	1k-10k	1k-10k	1962	2845	1.0	6410	0.002		
+NULL0346	Primitivo Cenat	null	Primitivo	Cenat	M	1k-10k x 10k+	1k-10k	10k+	6977	413	1.0	65069	0.0		
+NULL0347	Kurt Brazell	null	Kurt	Brazell	M	101-1k x 1k-10k	101-1k	1k-10k	310	61573	0.997	9736	0.001	1	
+NULL0348	Jonathon Lawson	null	Jonathon	Lawson	M	101-1k x 101-1k	101-1k	101-1k	304	63271	0.996	200	0.051		
+NULL0349	Forrest Paglialunga	null	Forrest	Paglialunga	M	101-1k x 10k+	101-1k	10k+	598	22280	0.986	69366	0.0		
+NULL0350	Kerim Armstrong	null	Kerim	Armstrong	M	1k-10k x 101-1k	1k-10k	101-1k	8563	296	1.0	188	0.053		
+NULL0351	Luisito Hammang	null	Luisito	Hammang	M	10k+ x 10k+	10k+	10k+	26938	15	1.0	84112	0.0		
+NULL0352	Armonte Wilson	null	Armonte	Wilson	M	10k+ x top100	10k+	top100	10505	204	1.0	8	0.339		1
+NULL0353	Erin Butler	null	Erin	Butler	F	top100 x top100	top100	top100	57	308840	0.972	91	0.091		2
+NULL0354	Eboney Ward	null	Eboney	Ward	F	1k-10k x top100	1k-10k	top100	7199	747	1.0	66	0.108		3
+NULL0355	Wendy Renko	null	Wendy	Renko	F	top100 x 10k+	top100	10k+	98	209640	0.996	45720	0.0		
+NULL0356	Charvette David	null	Charvette	David	F	10k+ x 101-1k	10k+	101-1k	37782	24	1.0	873	0.014		
+NULL0357	Wina Sullins	null	Wina	Sullins	F	10k+ x 1k-10k	10k+	1k-10k	44736	13	1.0	7178	0.002		
+NULL0358	Sherry Simmons	null	Sherry	Simmons	F	101-1k x top100	101-1k	top100	168	124386	0.996	92	0.091	5	
+NULL0359	Brianna Hudson	null	Brianna	Hudson	F	top100 x 101-1k	top100	101-1k	71	256555	0.998	162	0.058		
+NULL0360	Lisa Waldo	null	Lisa	Waldo	F	top100 x 1k-10k	top100	1k-10k	4	866529	0.997	6888	0.002	1	
+NULL0361	Avri Saechao	null	Avri	Saechao	F	1k-10k x 1k-10k	1k-10k	1k-10k	9487	496	0.943	9507	0.001		
+NULL0362	Nyoka Starrick	null	Nyoka	Starrick	F	1k-10k x 10k+	1k-10k	10k+	9497	496	1.0	41987	0.0		
+NULL0363	Vera Copper	null	Vera	Copper	F	101-1k x 1k-10k	101-1k	1k-10k	711	22355	1.0	6270	0.002		
+NULL0364	Joy Rosa	null	Joy	Rosa	F	101-1k x 101-1k	101-1k	101-1k	285	74126	0.989	865	0.014	3	
+NULL0365	Sheila Glassett	null	Sheila	Glassett	F	101-1k x 10k+	101-1k	10k+	176	119122	0.997	63802	0.0		
+NULL0366	Theressa Beach	null	Theressa	Beach	F	1k-10k x 101-1k	1k-10k	101-1k	6592	843	1.0	945	0.013		
+NULL0367	Aditri Hosie	null	Aditri	Hosie	F	10k+ x 10k+	10k+	10k+	16361	198	1.0	63224	0.0		
+NULL0368	Antanique Bell	null	Antanique	Bell	F	10k+ x top100	10k+	top100	33417	36	1.0	58	0.117		3
+NULL0369	Bradley Lee	null	Bradley	Lee	M	top100 x top100	top100	top100	78	269861	0.994	24	0.22	1	0
+NULL0370	Hamed Young	null	Hamed	Young	M	1k-10k x top100	1k-10k	top100	6079	516	1.0	28	0.193		1
+NULL0371	Mason Pridham	null	Mason	Pridham	M	top100 x 10k+	top100	10k+	66	300205	0.99	61049	0.0		
+NULL0372	Nealon Cortez	null	Nealon	Cortez	M	10k+ x 101-1k	10k+	101-1k	25419	18	1.0	481	0.024		
+NULL0373	Juniel Bannister	null	Juniel	Bannister	M	10k+ x 1k-10k	10k+	1k-10k	10738	195	1.0	3381	0.004		
+NULL0374	Kason Ramirez	null	Kason	Ramirez	M	101-1k x top100	101-1k	top100	841	11949	0.996	70	0.105		0
+NULL0375	Henry Avila	null	Henry	Avila	M	top100 x 101-1k	top100	101-1k	84	254760	0.996	609	0.019	2	
+NULL0376	George Stacy	null	George	Stacy	M	top100 x 1k-10k	top100	1k-10k	61	317926	0.994	1619	0.008	1	
+NULL0377	Quince Beene	null	Quince	Beene	M	1k-10k x 1k-10k	1k-10k	1k-10k	8211	317	1.0	8594	0.001		
+NULL0378	Keylon Burrous	null	Keylon	Burrous	M	1k-10k x 10k+	1k-10k	10k+	6702	440	1.0	44366	0.0		
+NULL0379	Tristan Lavalley	null	Tristan	Lavalley	M	101-1k x 1k-10k	101-1k	1k-10k	177	116923	0.948	5704	0.002		
+NULL0380	German Pearson	null	German	Pearson	M	101-1k x 101-1k	101-1k	101-1k	985	9082	0.999	255	0.042	6	
+NULL0381	Johnathan Marcoguisepp	null	Johnathan	Marcoguisepp	M	101-1k x 10k+	101-1k	10k+	222	93861	0.996	81525	0.0	6	
+NULL0382	Heith Villarreal	null	Heith	Villarreal	M	1k-10k x 101-1k	1k-10k	101-1k	5702	572	1.0	672	0.018		
+NULL0383	Trezden Veazie	null	Trezden	Veazie	M	10k+ x 10k+	10k+	10k+	27680	13	1.0	26955	0.0		
+NULL0384	Goodwin Howard	null	Goodwin	Howard	M	10k+ x top100	10k+	top100	25285	18	1.0	65	0.11		2
+NULL0385	Dawn Lopez	null	Dawn	Lopez	F	top100 x top100	top100	top100	84	236030	0.997	32	0.187		
+NULL0386	Elyce Johnson	null	Elyce	Johnson	F	1k-10k x top100	1k-10k	top100	7872	655	1.0	2	0.81		0
+NULL0387	Olivia Goetzinger	null	Olivia	Goetzinger	F	top100 x 10k+	top100	10k+	25	460141	0.999	21562	0.0	4	
+NULL0388	Jasime Bray	null	Jasime	Bray	F	10k+ x 101-1k	10k+	101-1k	21487	116	1.0	819	0.015		
+NULL0389	Mykila Cheeks	null	Mykila	Cheeks	F	10k+ x 1k-10k	10k+	1k-10k	50131	8	1.0	6093	0.002		
+NULL0390	Ayanna Bell	null	Ayanna	Bell	F	101-1k x top100	101-1k	top100	922	15344	1.0	58	0.117		3
+NULL0391	Megan Graham	null	Megan	Graham	F	top100 x 101-1k	top100	101-1k	28	435925	0.997	104	0.082	1	
+NULL0392	Michelle Weatherspoon	null	Michelle	Weatherspoon	F	top100 x 1k-10k	top100	1k-10k	10	759803	0.996	5140	0.002	0	
+NULL0393	Kaydee Stepp	null	Kaydee	Stepp	F	1k-10k x 1k-10k	1k-10k	1k-10k	3307	2299	1.0	2586	0.005		
+NULL0394	Mesa Llewlyn	null	Mesa	Llewlyn	F	1k-10k x 10k+	1k-10k	10k+	7491	703	1.0	62347	0.0		
+NULL0395	Cristina Hardeman	null	Cristina	Hardeman	F	101-1k x 1k-10k	101-1k	1k-10k	403	49495	0.995	7404	0.002	2	
+NULL0396	Mara Michael	null	Mara	Michael	F	101-1k x 101-1k	101-1k	101-1k	783	19370	0.999	877	0.014		
+NULL0397	Kaitlin Kufner	null	Kaitlin	Kufner	F	101-1k x 10k+	101-1k	10k+	353	57201	0.999	71111	0.0		
+NULL0398	Keyona Herrera	null	Keyona	Herrera	F	1k-10k x 101-1k	1k-10k	101-1k	2834	2878	1.0	266	0.04		0
+NULL0399	Michole Suther	null	Michole	Suther	F	10k+ x 10k+	10k+	10k+	19523	142	1.0	24172	0.0		
+NULL0400	Syndia Adams	null	Syndia	Adams	F	10k+ x top100	10k+	top100	62025	5	1.0	36	0.174		0
+NULL0401	Elijah Walker	null	Elijah	Walker	M	top100 x top100	top100	top100	62	307949	0.996	25	0.219		
+NULL0402	Kenta Taylor	null	Kenta	Taylor	M	1k-10k x top100	1k-10k	top100	5040	693	0.993	10	0.311		2
+NULL0403	Chad Weishaupt	null	Chad	Weishaupt	M	top100 x 10k+	top100	10k+	89	237546	0.996	22537	0.0	4	
+NULL0404	Kensyn George	null	Kensyn	George	M	10k+ x 101-1k	10k+	101-1k	36339	5	1.0	230	0.046		
+NULL0405	Colgan Ledesma	null	Colgan	Ledesma	M	10k+ x 1k-10k	10k+	1k-10k	26704	15	1.0	2922	0.004		
+NULL0406	Esteban Baker	null	Esteban	Baker	M	101-1k x top100	101-1k	top100	500	30147	0.999	37	0.171	3	
+NULL0407	Liam Maddox	null	Liam	Maddox	M	top100 x 101-1k	top100	101-1k	85	253437	0.998	752	0.016		
+NULL0408	Nathaniel Searles	null	Nathaniel	Searles	M	top100 x 1k-10k	top100	1k-10k	94	229689	0.996	5853	0.002		
+NULL0409	Raynaldo Purifoy	null	Raynaldo	Purifoy	M	1k-10k x 1k-10k	1k-10k	1k-10k	4005	992	1.0	9197	0.001		
+NULL0410	Brinson Pallares	null	Brinson	Pallares	M	1k-10k x 10k+	1k-10k	10k+	8382	306	0.981	33107	0.0		
+NULL0411	Bryon Weintraub	null	Bryon	Weintraub	M	101-1k x 1k-10k	101-1k	1k-10k	818	12783	0.999	7930	0.001		
+NULL0412	Freddie Curtis	null	Freddie	Curtis	M	101-1k x 101-1k	101-1k	101-1k	584	23088	0.966	270	0.04		
+NULL0413	Jeff Kitelinger	null	Jeff	Kitelinger	M	101-1k x 10k+	101-1k	10k+	245	82329	0.997	82900	0.0	3	
+NULL0414	Derrion Kim	null	Derrion	Kim	M	1k-10k x 101-1k	1k-10k	101-1k	3164	1402	0.969	233	0.045		0
+NULL0415	Hanssel Mechler	null	Hanssel	Mechler	M	10k+ x 10k+	10k+	10k+	31309	7	1.0	50461	0.0		
+NULL0416	Lochlain Thomas	null	Lochlain	Thomas	M	10k+ x top100	10k+	top100	25800	17	1.0	12	0.311		2
+NULL0417	Jasmine Hill	null	Jasmine	Hill	F	top100 x top100	top100	top100	76	250162	0.995	33	0.187		1
+NULL0418	Karmyn Edwards	null	Karmyn	Edwards	F	1k-10k x top100	1k-10k	top100	3910	1806	1.0	49	0.137		1
+NULL0419	Julia Klebanoff	null	Julia	Klebanoff	F	top100 x 10k+	top100	10k+	68	260198	0.997	62824	0.0	3	
+NULL0420	Rithanya Chandler	null	Rithanya	Chandler	F	10k+ x 101-1k	10k+	101-1k	28153	60	1.0	322	0.034		6
+NULL0421	Feliza Barraza	null	Feliza	Barraza	F	10k+ x 1k-10k	10k+	1k-10k	22045	109	1.0	3341	0.004		
+NULL0422	Kaitlynn King	null	Kaitlynn	King	F	101-1k x top100	101-1k	top100	889	16173	1.0	30	0.19		1
+NULL0423	Abigail Fisher	null	Abigail	Fisher	F	top100 x 101-1k	top100	101-1k	38	380129	0.998	113	0.077		5
+NULL0424	Amy Perron	null	Amy	Perron	F	top100 x 1k-10k	top100	1k-10k	14	637463	0.997	4241	0.003	1	
+NULL0425	Deirdra Bogan	null	Deirdra	Bogan	F	1k-10k x 1k-10k	1k-10k	1k-10k	5577	1072	1.0	3518	0.003		
+NULL0426	Lakelynn Kruzewski	null	Lakelynn	Kruzewski	F	1k-10k x 10k+	1k-10k	10k+	7216	746	1.0	56146	0.0		
+NULL0427	Annette Read	null	Annette	Read	F	101-1k x 1k-10k	101-1k	1k-10k	249	84073	0.997	1957	0.006		
+NULL0428	Shauna Harrison	null	Shauna	Harrison	F	101-1k x 101-1k	101-1k	101-1k	648	25792	0.998	115	0.076		1
+NULL0429	Chanel Wischman	null	Chanel	Wischman	F	101-1k x 10k+	101-1k	10k+	836	17868	0.998	59089	0.0		
+NULL0430	Marchelle Barrera	null	Marchelle	Barrera	F	1k-10k x 101-1k	1k-10k	101-1k	4725	1372	1.0	898	0.013		
+NULL0431	Kielynn Anwar	null	Kielynn	Anwar	F	10k+ x 10k+	10k+	10k+	28494	58	1.0	15282	0.001		
+NULL0432	Noreene Brown	null	Noreene	Brown	F	10k+ x top100	10k+	top100	60409	5	1.0	5	0.621		3
+NULL0433	Eric Perez	null	Eric	Perez	M	top100 x top100	top100	top100	26	806124	0.995	42	0.155	3	4
+NULL0434	Dalten Richardson	null	Dalten	Richardson	M	1k-10k x top100	1k-10k	top100	7564	363	1.0	63	0.112		
+NULL0435	Justin Denery	null	Justin	Denery	M	top100 x 10k+	top100	10k+	28	774111	0.995	73666	0.0		
+NULL0436	Qualan Navarro	null	Qualan	Navarro	M	10k+ x 101-1k	10k+	101-1k	28175	12	1.0	596	0.02		
+NULL0437	Kabe Gullett	null	Kabe	Gullett	M	10k+ x 1k-10k	10k+	1k-10k	15665	83	1.0	5992	0.002		
+NULL0438	Judah Torres	null	Judah	Torres	M	101-1k x top100	101-1k	top100	557	24868	0.975	67	0.108	3	
+NULL0439	Jack Morales	null	Jack	Morales	M	top100 x 101-1k	top100	101-1k	67	297752	0.998	136	0.067	1	
+NULL0440	Daniel Bigley	null	Daniel	Bigley	M	top100 x 1k-10k	top100	1k-10k	9	1451828	0.995	9262	0.001	3	
+NULL0441	Reinaldo Letourneau	null	Reinaldo	Letourneau	M	1k-10k x 1k-10k	1k-10k	1k-10k	1775	3291	1.0	5264	0.002		
+NULL0442	Marcellous Safron	null	Marcellous	Safron	M	1k-10k x 10k+	1k-10k	10k+	4325	872	1.0	78853	0.0		
+NULL0443	Samson Lawler	null	Samson	Lawler	M	101-1k x 1k-10k	101-1k	1k-10k	967	9307	1.0	2213	0.006	0	
+NULL0444	Ty Clemons	null	Ty	Clemons	M	101-1k x 101-1k	101-1k	101-1k	387	45056	0.985	908	0.013		
+NULL0445	Aron Jarnutowski	null	Aron	Jarnutowski	M	101-1k x 10k+	101-1k	10k+	714	16176	0.979	83341	0.0		
+NULL0446	Reyli Delaney	null	Reyli	Delaney	M	1k-10k x 101-1k	1k-10k	101-1k	4639	785	0.984	929	0.013		
+NULL0447	Kaevion Banis	null	Kaevion	Banis	M	10k+ x 10k+	10k+	10k+	15809	81	1.0	75229	0.0		
+NULL0448	Smiley Anderson	null	Smiley	Anderson	M	10k+ x top100	10k+	top100	22862	27	1.0	11	0.311		2
+NULL0449	Kathryn Murphy	null	Kathryn	Murphy	F	top100 x top100	top100	top100	88	228000	0.997	59	0.117	1	1
+NULL0450	Anitra Campbell	null	Anitra	Campbell	F	1k-10k x top100	1k-10k	top100	2221	4084	1.0	46	0.149		2
+NULL0451	Deborah Stockhausen	null	Deborah	Stockhausen	F	top100 x 10k+	top100	10k+	67	261655	0.997	34634	0.0	3	
+NULL0452	Sametta Giles	null	Sametta	Giles	F	10k+ x 101-1k	10k+	101-1k	61220	5	1.0	729	0.016		
+NULL0453	Zheneavia Mcnair	null	Zheneavia	Mcnair	F	10k+ x 1k-10k	10k+	1k-10k	42978	16	1.0	1628	0.008		
+NULL0454	Aubree Gray	null	Aubree	Gray	F	101-1k x top100	101-1k	top100	439	44292	0.999	69	0.106		4
+NULL0455	Jacqueline Rush	null	Jacqueline	Rush	F	top100 x 101-1k	top100	101-1k	66	265069	0.996	706	0.017		2
+NULL0456	Julie Geis	null	Julie	Geis	F	top100 x 1k-10k	top100	1k-10k	33	395070	0.997	8738	0.001	5	
+NULL0457	Jenay Chadwell	null	Jenay	Chadwell	F	1k-10k x 1k-10k	1k-10k	1k-10k	6060	947	0.995	8211	0.001		
+NULL0458	Jacqualine Mc	null	Jacqualine	Mc	F	1k-10k x 10k+	1k-10k	10k+	5030	1248	1.0	29994	0.0		
+NULL0459	Justine Chavira	null	Justine	Chavira	F	101-1k x 1k-10k	101-1k	1k-10k	572	30733	0.929	9590	0.001		
+NULL0460	Lindsay Gould	null	Lindsay	Gould	F	101-1k x 101-1k	101-1k	101-1k	166	128490	0.983	815	0.015	6	
+NULL0461	Alana Demeza	null	Alana	Demeza	F	101-1k x 10k+	101-1k	10k+	354	57145	0.999	44087	0.0		
+NULL0462	Tyasia Alston	null	Tyasia	Alston	F	1k-10k x 101-1k	1k-10k	101-1k	3483	2130	1.0	883	0.014		
+NULL0463	Walkiria Noggler	null	Walkiria	Noggler	F	10k+ x 10k+	10k+	10k+	43791	15	1.0	80491	0.0		
+NULL0464	Anielka Flores	null	Anielka	Flores	F	10k+ x top100	10k+	top100	39291	21	1.0	89	0.092		3
+NULL0465	Cameron Patterson	null	Cameron	Patterson	M	top100 x top100	top100	top100	74	284572	0.908	87	0.092		4
+NULL0466	Edvardo Jenkins	null	Edvardo	Jenkins	M	1k-10k x top100	1k-10k	top100	8444	303	1.0	83	0.095		6
+NULL0467	Jeffrey Gudgell	null	Jeffrey	Gudgell	M	top100 x 10k+	top100	10k+	30	756113	0.996	47193	0.0	5	
+NULL0468	Antino Maxwell	null	Antino	Maxwell	M	10k+ x 101-1k	10k+	101-1k	13133	126	1.0	404	0.028		
+NULL0469	Adilson Reich	null	Adilson	Reich	M	10k+ x 1k-10k	10k+	1k-10k	16864	68	1.0	3183	0.004		
+NULL0470	Brenton Lewis	null	Brenton	Lewis	M	101-1k x top100	101-1k	top100	778	13903	0.999	23	0.226		
+NULL0471	Kyle Roach	null	Kyle	Roach	M	top100 x 101-1k	top100	101-1k	46	472739	0.985	762	0.016	4	3
+NULL0472	Gabriel Lafave	null	Gabriel	Lafave	M	top100 x 1k-10k	top100	1k-10k	59	350311	0.981	7746	0.001	2	
+NULL0473	Davonn Wexler	null	Davonn	Wexler	M	1k-10k x 1k-10k	1k-10k	1k-10k	9471	246	1.0	7504	0.001		
+NULL0474	Jadiel Martinex	null	Jadiel	Martinex	M	1k-10k x 10k+	1k-10k	10k+	1482	4386	1.0	42948	0.0		
+NULL0475	Jerome Linden	null	Jerome	Linden	M	101-1k x 1k-10k	101-1k	1k-10k	301	63788	0.993	6431	0.002	5	
+NULL0476	Lorenzo Singleton	null	Lorenzo	Singleton	M	101-1k x 101-1k	101-1k	101-1k	321	56946	0.995	484	0.024		
+NULL0477	Wayne Leitze	null	Wayne	Leitze	M	101-1k x 10k+	101-1k	10k+	196	108706	0.995	70855	0.0		
+NULL0478	Romulus Snyder	null	Romulus	Snyder	M	1k-10k x 101-1k	1k-10k	101-1k	9682	237	1.0	178	0.055		
+NULL0479	Markease Clavelle	null	Markease	Clavelle	M	10k+ x 10k+	10k+	10k+	30226	10	1.0	86668	0.0		
+NULL0480	Mythias Stewart	null	Mythias	Stewart	M	10k+ x top100	10k+	top100	17071	66	1.0	51	0.133		4
+NULL0481	Nicole Wright	null	Nicole	Wright	F	top100 x top100	top100	top100	16	587882	0.997	31	0.189		2
+NULL0482	Angelisa Evans	null	Angelisa	Evans	F	1k-10k x top100	1k-10k	top100	7008	774	1.0	48	0.141		1
+NULL0483	Ava Flippo	null	Ava	Flippo	F	top100 x 10k+	top100	10k+	63	282903	0.999	11871	0.001		
+NULL0484	Shaelea Dejesus	null	Shaelea	Dejesus	F	10k+ x 101-1k	10k+	101-1k	61397	5	1.0	981	0.012		
+NULL0485	Menaal Jardine	null	Menaal	Jardine	F	10k+ x 1k-10k	10k+	1k-10k	18100	164	1.0	7749	0.001		
+NULL0486	Latisha Bryant	null	Latisha	Bryant	F	101-1k x top100	101-1k	top100	823	18288	0.998	95	0.087		
+NULL0487	Christine Carver	null	Christine	Carver	F	top100 x 101-1k	top100	101-1k	45	354896	0.996	818	0.015	0	
+NULL0488	Denise Fontaine	null	Denise	Fontaine	F	top100 x 1k-10k	top100	1k-10k	83	236240	0.996	2470	0.005		
+NULL0489	Viktoria Leavitt	null	Viktoria	Leavitt	F	1k-10k x 1k-10k	1k-10k	1k-10k	3238	2361	1.0	2458	0.005		
+NULL0490	Velma Andoh	null	Velma	Andoh	F	1k-10k x 10k+	1k-10k	10k+	1768	5752	1.0	88522	0.0		
+NULL0491	Hallie Mcgrath	null	Hallie	Mcgrath	F	101-1k x 1k-10k	101-1k	1k-10k	713	22206	0.995	1120	0.011	2	
+NULL0492	Mckenzie Guerrero	null	Mckenzie	Guerrero	F	101-1k x 101-1k	101-1k	101-1k	338	61054	0.967	410	0.027		3
+NULL0493	Kristin Simmions	null	Kristin	Simmions	F	101-1k x 10k+	101-1k	10k+	114	172449	0.991	34705	0.0		
+NULL0494	Seraphina Cabrera	null	Seraphina	Cabrera	F	1k-10k x 101-1k	1k-10k	101-1k	3132	2490	1.0	803	0.015		
+NULL0495	Laruth Samsel	null	Laruth	Samsel	F	10k+ x 10k+	10k+	10k+	58997	5	1.0	15678	0.001		
+NULL0496	Nyvia Nelson	null	Nyvia	Nelson	F	10k+ x top100	10k+	top100	60471	5	1.0	39	0.162		3
+NULL0497	Austin Collins	null	Austin	Collins	M	top100 x top100	top100	top100	52	404245	0.988	50	0.134		2
+NULL0498	Paul Plattsmier	null	Paul	Plattsmier	M	top100 x 10k+	top100	10k+	34	593616	0.996	54892	0.0	3	
+NULL0499	Donald Hood	null	Donald	Hood	M	top100 x 101-1k	top100	101-1k	58	351826	0.995	510	0.023	0	
+NULL0500	Scott Bugg	null	Scott	Bugg	M	top100 x 1k-10k	top100	1k-10k	32	642140	0.996	5835	0.002	1	

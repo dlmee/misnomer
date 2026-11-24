@@ -1,0 +1,214 @@
+target_qid	target_name	member_qid	member_name	axis	shared_name	home_wiki	target_bucket	member_bucket	gap	other_name	other_top_qid	other_top_name	other_top_bucket	other_blocked	other_gap
+Q1405	Augustus	Q770625	Augustus Saint-Gaudens	first	Augustus	en	1	3	2	Saint-Gaudens	Q15999191	Homer Saint-Gaudens	5.0	False	-2.0
+Q1405	Augustus	Q4775740	Augustus Dickens	first	Augustus	en	1	4	3	Dickens	Q5686	Charles Dickens	1.0	True	3.0
+Q1405	Augustus	Q714906	Augustus Desiré Waller	first	Augustus	en	1	5	4	Waller	Q21038865	Darren Waller	2.0	True	3.0
+Q1405	Augustus	Q4821571	Augustus Weismann	first	Augustus	en	1	6	5	Weismann	Q76465	August Weismann	4.0	True	2.0
+Q7495346	Sherrick	Q3481974	Sherrick McManis	first	Sherrick	en	3	5	2	McManis	Q28113139	Wynton McManis	4.0	True	1.0
+Q9685	Diana, Princess of Wales	Q36290	Diana Ross	first	Diana	en	1	1	0	Ross	Q455511	Bob Ross	1.0	False	0.0
+Q9685	Diana, Princess of Wales	Q1150442	Diana Quick	first	Diana	en	1	2	1	Quick	Q4354723	Rebecca Quick	3.0	False	-1.0
+Q9685	Diana, Princess of Wales	Q3026141	Diana Canova	first	Diana	en	1	3	2	Canova	Q5547	Antonio Canova	3.0	False	0.0
+Q9685	Diana, Princess of Wales	Q5271113	Diana Buttu	first	Diana	en	1	4	3	Buttu				False	
+Q9685	Diana, Princess of Wales	Q5271294	Diana Saldaña	first	Diana	en	1	5	4	Saldaña	Q190162	Zoe Saldaña	1.0	True	4.0
+Q9685	Diana, Princess of Wales	Q108527886	Diana Ngon	first	Diana	en	1	6	5	Ngon	Q16117393	Yeng Pway Ngon	5.0	True	1.0
+Q231696	Atia	Q115728447	Atia Boggs	first	Atia	en	3	4	1	Boggs	Q246539	Wade Boggs	2.0	True	2.0
+Q231696	Atia	Q24053483	Atia Abawi	first	Atia	en	3	5	2	Abawi				False	
+Q231696	Atia	Q38086416	Atia Weekes	first	Atia	en	3	6	3	Weekes	Q9286833	Dallon Weekes	3.0	True	3.0
+Q1879459	Potap	Q19630799	Potap Kuzmich Zaikov	first	Potap	en	4	6	2	Zaikov	Q2347545	Sergej Zaikov	6.0	False	0.0
+Q28843759	Rosalía	Q1086680	Rosalía Mera	first	Rosalía	en	1	3	2	Mera	Q18536851	Sandra Ortega Mera	3.0	False	0.0
+Q28843759	Rosalía	Q291543	Rosalía Arteaga Serrano	first	Rosalía	en	1	4	3	Serrano	Q4739763	Amanda Serrano	3.0	True	1.0
+Q28843759	Rosalía	Q2166561	Rosalía Abreu	first	Rosalía	en	1	5	4	Abreu	Q121774922	Wilyer Abreu	3.0	True	2.0
+Q28843759	Rosalía	Q7367289	Rosalía Peredo	first	Rosalía	en	1	6	5	Peredo	Q4350269	Osvaldo Peredo	5.0	True	1.0
+Q361683	Omarion	Q122461052	Omarion Hampton	first	Omarion	en	2	3	1	Hampton	Q1452355	Fred Hampton	2.0	True	1.0
+Q361683	Omarion	Q122890081	Omarion Miller	first	Omarion	en	2	4	2	Miller	Q324726	Mac Miller	1.0	True	3.0
+Q125179837	Livingston	Q6205088	Livingston Taylor	first	Livingston	en	3	3	0	Taylor	Q7708542	Teyana Taylor	1.0	True	2.0
+Q125179837	Livingston	Q109857536	Livingston Stone	first	Livingston	en	3	5	2	Stone	Q147077	Emma Stone	1.0	True	4.0
+Q125179837	Livingston	Q90255698	Livingston Lindsay	first	Livingston	en	3	6	3	Lindsay	Q7405203	Sally Lindsay	2.0	True	4.0
+Q121738811	Princess Ademiluyi	Q23540886	Ademiluyi Ajagun	first	Ademiluyi	en	4	4	0	Ajagun	Q731618	Abdul Jeleel Ajagun	4.0	False	0.0
+Q150782	Empress Elisabeth of Austria	Q207852	Elisabeth Shue	first	Elisabeth	en	1	1	0	Shue	Q507495	Andrew Shue	2.0	False	-1.0
+Q150782	Empress Elisabeth of Austria	Q62681	Elisabeth Röhm	first	Elisabeth	en	1	2	1	Röhm	Q58583	Ernst Röhm	2.0	False	0.0
+Q150782	Empress Elisabeth of Austria	Q229867	Elisabeth Farnese	first	Elisabeth	en	1	3	2	Farnese	Q236243	Giulia Farnese	3.0	False	0.0
+Q150782	Empress Elisabeth of Austria	Q23833714	Elisabeth Rosen	first	Elisabeth	en	1	4	3	Rosen	Q19667275	Josh Rosen	2.0	True	2.0
+Q150782	Empress Elisabeth of Austria	Q70640514	Elisabeth Niggemeyer	first	Elisabeth	en	1	5	4	Niggemeyer	Q1896199	Maria Niggemeyer	6.0	False	-1.0
+Q150782	Empress Elisabeth of Austria	Q28052268	Elisabeth Henschel	first	Elisabeth	en	1	6	5	Henschel	Q372897	Milton George Henschel	4.0	True	2.0
+Q5598	Rembrandt	Q375926	Rembrandt Peale	first	Rembrandt	en	2	3	1	Peale	Q708251	Norman Vincent Peale	3.0	False	0.0
+Q5598	Rembrandt	Q16749782	Rembrandt C. Robinson	first	Rembrandt	en	2	4	2	Robinson	Q221048	Jackie Robinson	1.0	True	3.0
+Q5598	Rembrandt	Q2352851	Rembrandt Frerichs	first	Rembrandt	en	2	5	3	Frerichs	Q94235760	Mark Frerichs	4.0	True	1.0
+Q5598	Rembrandt	Q7311581	Rembrandt McClintock	first	Rembrandt	en	2	6	4	McClintock	Q561676	Eddie McClintock	3.0	True	3.0
+Q15987642	AKA	Q23937543	Aka Akasaka	first	AKA	en	3	3	0	Akasaka	Q7677101	Takako Akasaka	5.0	False	-2.0
+Q15987642	AKA	Q18533898	Aka Chio	first	AKA	en	3	5	2	Chio	Q109817093	Kailin Chio	4.0	True	1.0
+Q15987642	AKA	Q11635295	Aka Plu	first	AKA	en	3	6	3	Plu	Q111083773	Benjamin Plu	6.0	False	0.0
+Q7358028	Yinqi	Q20062674	Wang Yinqi	first	Yinqi	en	5	5	0	Wang	Q112629173	Alexandr Wang	2.0	True	3.0
+Q154920	Prince Edward, Duke of Edinburgh	Q125904	Edward Norton	first	Edward	en	1	1	0	Norton	Q15990205	James Norton	1.0	False	0.0
+Q154920	Prince Edward, Duke of Edinburgh	Q211415	Edward James Olmos	first	Edward	en	1	2	1	Olmos	Q22351214	Giuliana Olmos	4.0	False	-2.0
+Q154920	Prince Edward, Duke of Edinburgh	Q110287976	Edward Harold Bell	first	Edward	en	1	3	2	Bell	Q178882	Kristen Bell	1.0	True	2.0
+Q154920	Prince Edward, Duke of Edinburgh	Q5342717	Edward Earl Carnes	first	Edward	en	1	4	3	Carnes	Q4070	Kim Carnes	2.0	True	2.0
+Q154920	Prince Edward, Duke of Edinburgh	Q5341651	Edward Austin Sheldon	first	Edward	en	1	5	4	Sheldon	Q105118	Sidney Sheldon	3.0	True	2.0
+Q154920	Prince Edward, Duke of Edinburgh	Q15997562	Edward Joseph Tait	first	Edward	en	1	6	5	Tait	Q6203081	Michael Tait	2.0	True	4.0
+Q46780	Aurelian	Q9162298	Aurelian Andreescu	first	Aurelian	en	2	4	2	Andreescu	Q22957410	Bianca Andreescu	2.0	True	2.0
+Q46780	Aurelian	Q4822234	Aurelian Townshend	first	Aurelian	en	2	5	3	Townshend	Q26933	Pete Townshend	2.0	True	3.0
+Q46780	Aurelian	Q112477904	Aurelian Dănilă	first	Aurelian	en	2	6	4	Dănilă	Q12729138	Gheorghe Dănilă	6.0	False	0.0
+Q36456	Hannibal	Q5649155	Hannibal Buress	first	Hannibal	en	1	2	1	Buress				False	
+Q36456	Hannibal	Q361273	Hannibal Muammar Gaddafi	first	Hannibal	en	1	3	2	Gaddafi	Q19878	Muammar Gaddafi	1.0	True	2.0
+Q36456	Hannibal	Q22978412	Hannibal Emery Hamlin	first	Hannibal	en	1	4	3	Hamlin	Q567830	Harry Hamlin	2.0	True	2.0
+Q36456	Hannibal	Q5649177	Hannibal Navies	first	Hannibal	en	1	5	4	Navies				False	
+Q36456	Hannibal	Q5649169	Hannibal Hodges Whitney	first	Hannibal	en	1	6	5	Whitney	Q2004775	Ryan Whitney	2.0	True	4.0
+Q82674	Mary I	Q207873	Mary Elizabeth Winstead	first	Mary	en	1	1	0	Winstead	Q964974	Charles B. Winstead	4.0	False	-3.0
+Q82674	Mary I	Q285483	Mary Martin	first	Mary	en	1	2	1	Martin	Q181677	George R. R. Martin	1.0	True	1.0
+Q82674	Mary I	Q444136	Mary Roach	first	Mary	en	1	3	2	Roach	Q95920109	Law Roach	2.0	True	1.0
+Q82674	Mary I	Q6780992	Mary Wriothesley, Countess of Southampton	first	Mary	en	1	4	3	Wriothesley	Q3723434	Elizabeth Wriothesley, Countess of Southampton	4.0	False	0.0
+Q82674	Mary I	Q54917977	Mary Ellen Pinkham	first	Mary	en	1	5	4	Pinkham	Q16734553	Bryce Pinkham	3.0	True	2.0
+Q82674	Mary I	Q117463460	Mary Jo Arndt	first	Mary	en	1	6	5	Arndt	Q705156	Michael Arndt	3.0	True	3.0
+Q62938826	Prince Archie	Q242702	Archie Panjabi	first	Archie	en	2	2	0	Panjabi	Q6359918	Kamya Panjabi	3.0	False	-1.0
+Q62938826	Prince Archie	Q4786700	Archie Hahn	first	Archie	en	2	3	1	Hahn	Q271986	Kathryn Hahn	1.0	True	2.0
+Q62938826	Prince Archie	Q279077	Archie Randolph Ammons	first	Archie	en	2	4	2	Ammons	Q713291	Gene Ammons	4.0	False	0.0
+Q62938826	Prince Archie	Q4786808	Archie Talley	first	Archie	en	2	5	3	Talley	Q1769264	Jill Talley	3.0	True	2.0
+Q62938826	Prince Archie	Q4786741	Archie McKain	first	Archie	en	2	6	4	McKain	Q606395	Jonathan McKain	5.0	True	1.0
+Q133752292	Zeina	Q144373	Zeina Shaban	first	Zeina	en	3	4	1	Shaban	Q3869782	Nabil Shaban	4.0	False	0.0
+Q133752292	Zeina	Q100805688	Zeina Hashem Beck	first	Zeina	en	3	5	2	Beck	Q192474	Jeff Beck	2.0	True	3.0
+Q133752292	Zeina	Q3575105	Zeina el Tibi	first	Zeina	en	3	6	3	el Tibi				False	
+Q11330762	Gunther	Q65896	Gunther von Hagens	first	Gunther	en	2	3	1	von Hagens	Q55041199	Joseph von Hagens	6.0	False	-3.0
+Q11330762	Gunther	Q5619463	Gunther Kress	first	Gunther	en	2	4	2	Kress	Q317194	Nathan Kress	2.0	True	2.0
+Q11330762	Gunther	Q1462517	Gunther Karsten	first	Gunther	en	2	5	3	Karsten	Q5487631	Frank Karsten	4.0	True	1.0
+Q11330762	Gunther	Q1554992	Gunther Spielvogel	first	Gunther	en	2	6	4	Spielvogel	Q6117177	Jackson J. Spielvogel	4.0	True	2.0
+Q16146076	Baglan	Q16655611	Baglan Inkarbek	first	Baglan	en	5	6	1	Inkarbek				False	
+Q3634230	KK	Q16729392	KK Goswami	first	KK	en	2	3	1	Goswami	Q4794405	Arnab Ranjan Goswami	2.0	True	1.0
+Q3634230	KK	Q123669674	KK Vishnoi	first	KK	en	2	4	2	Vishnoi	Q16979326	Salil Vishnoi	5.0	False	-1.0
+Q3634230	KK	Q84309251	KK Fosu	first	KK	en	2	5	3	Fosu	Q19873328	Tarique Fosu	4.0	True	1.0
+Q233198	Therese of Saxe-Hildburghausen	Q76551	Therese Neumann	first	Therese	en	3	3	0	Neumann	Q34579349	Adam Neumann	2.0	True	1.0
+Q233198	Therese of Saxe-Hildburghausen	Q2686639	Therese Grankvist	first	Therese	en	3	4	1	Grankvist	Q101064608	Magnus Grankvist	6.0	False	-2.0
+Q233198	Therese of Saxe-Hildburghausen	Q461600	Therese Brunsvik	first	Therese	en	3	5	2	Brunsvik	Q1708395	Josephine Brunsvik	4.0	True	1.0
+Q233198	Therese of Saxe-Hildburghausen	Q87259157	Therese Ryder	first	Therese	en	3	6	3	Ryder	Q101797	Winona Ryder	1.0	True	5.0
+Q978418	Marsyas of Pella	Q1902890	Marsyas Painter	first	Marsyas	en	5	6	1	Painter	Q136165378	Owen Painter	3.0	True	3.0
+Q36450	Catherine II of Russia	Q47664	Catherine Zeta-Jones	first	Catherine	en	1	1	0	Zeta-Jones				False	
+Q36450	Catherine II of Russia	Q5052949	Catherine Tresa	first	Catherine	en	1	2	1	Tresa				False	
+Q36450	Catherine II of Russia	Q233277	Catherine Jagellon	first	Catherine	en	1	3	2	Jagellon				False	
+Q36450	Catherine II of Russia	Q106600576	Catherine Văn-Davies	first	Catherine	en	1	4	3	Văn-Davies				False	
+Q36450	Catherine II of Russia	Q532297	Catherine Bernard	first	Catherine	en	1	5	4	Bernard	Q250425	Crystal Bernard	2.0	True	3.0
+Q36450	Catherine II of Russia	Q5052982	Catherine Wolf	first	Catherine	en	1	6	5	Wolf	Q550381	Dick Wolf	2.0	True	4.0
+Q7593283	Govan	Q1396109	Govan Mbeki	first	Govan	en	4	4	0	Mbeki	Q101547	Thabo Mbeki	2.0	True	2.0
+Q335273	Jayavarman VII	Q3163289	Jayavarman IX Parameçvara	first	Jayavarman	en	3	4	1	Parameçvara				False	
+Q335273	Jayavarman VII	Q4160003	Jayavarman Kaundinya	first	Jayavarman	en	3	5	2	Kaundinya				False	
+Q17403436	Shamir	Q16236164	Shamir Fenelon	first	Shamir	en	4	5	1	Fenelon	Q30109763	Ken Fenelon	5.0	False	0.0
+Q17403436	Shamir	Q26844900	Shamir Thomas	first	Shamir	en	4	6	2	Thomas	Q208590	Kristin Scott Thomas	1.0	True	5.0
+Q8581	Saladin	Q108659277	Saladin K. Patterson	first	Saladin	en	1	4	3	Patterson	Q546119	Scott Patterson	2.0	True	2.0
+Q8581	Saladin	Q7403397	Saladin Martin	first	Saladin	en	1	5	4	Martin	Q181677	George R. R. Martin	1.0	True	4.0
+Q8581	Saladin	Q18637146	Saladin Bargicho	first	Saladin	en	1	6	5	Bargicho	Q16236497	Salahadin Bargicho	6.0	False	0.0
+Q606125	Havoc	Q2444944	Havoc Pennington	first	Havoc	en	3	4	1	Pennington	Q557909	Ty Pennington	2.0	True	2.0
+Q66013184	Richer, Bishop of Verdun	Q20735429	Richer Pérez	first	Richer	en	6	6	0	Pérez	Q82805	Sergio Pérez	2.0	True	4.0
+Q151754	Anne, Princess Royal	Q183532	Anne Bancroft	first	Anne	en	1	1	0	Bancroft	Q5024800	Cameron Bancroft	3.0	False	-2.0
+Q151754	Anne, Princess Royal	Q44520	Anne Brontë	first	Anne	en	1	2	1	Brontë	Q80137	Emily Brontë	2.0	False	0.0
+Q151754	Anne, Princess Royal	Q47490001	Anne Hillerman	first	Anne	en	1	3	2	Hillerman	Q181920	Tony Hillerman	2.0	True	1.0
+Q151754	Anne, Princess Royal	Q42571366	Anne Finucane	first	Anne	en	1	4	3	Finucane	Q2579846	Paddy Finucane	3.0	True	1.0
+Q151754	Anne, Princess Royal	Q4768283	Anne Downie	first	Anne	en	1	5	4	Downie	Q5585076	Gord Downie	2.0	True	3.0
+Q151754	Anne, Princess Royal	Q25433321	Anne Nafstad Lyftingsmo	first	Anne	en	1	6	5	Lyftingsmo				False	
+Q152148	Wenceslaus IV of Bohemia	Q448555	Wenceslaus Hollar	first	Wenceslaus	en	2	4	2	Hollar	Q6239609	John Hollar	5.0	False	-1.0
+Q152148	Wenceslaus IV of Bohemia	Q7982317	Wenceslaus Linck	first	Wenceslaus	en	2	5	3	Linck	Q116872137	Léo Linck	5.0	False	0.0
+Q152148	Wenceslaus IV of Bohemia	Q60607877	Wenceslaus Paprocki	first	Wenceslaus	en	2	6	4	Paprocki	Q2425151	Thomas J. Paprocki	4.0	True	2.0
+Q8409	Alexander the Great	Q30123133	Alexander Volkanovski	first	Alexander	en	1	1	0	Volkanovski	Q66459257	Ivan Volkanovski	6.0	False	-5.0
+Q8409	Alexander the Great	Q37064	Alexander Fleming	first	Alexander	en	1	2	1	Fleming	Q82104	Ian Fleming	1.0	True	1.0
+Q8409	Alexander the Great	Q465207	Alexander Schmorell	first	Alexander	en	1	3	2	Schmorell				False	
+Q8409	Alexander the Great	Q4718926	Alexander Gardner	first	Alexander	en	1	4	3	Gardner	Q164487	Ava Gardner	1.0	True	3.0
+Q8409	Alexander the Great	Q16164141	Alexander Struys	first	Alexander	en	1	5	4	Struys	Q4443573	Jan Janszoon Struys	5.0	False	0.0
+Q8409	Alexander the Great	Q18526390	Alexander Petrie	first	Alexander	en	1	6	5	Petrie	Q4727316	Alistair Petrie	2.0	True	4.0
+Q170467	Philip V of Spain	Q171091	Philip K. Dick	first	Philip	es	1	2	1	Dick	Q367094	Andy Dick	4.0	False	-2.0
+Q170467	Philip V of Spain	Q528839	Philip Michael Thomas	first	Philip	es	1	3	2	Thomas	Q208590	Kristin Scott Thomas	3.0	False	0.0
+Q170467	Philip V of Spain	Q1321739	Philip Ahn	first	Philip	es	1	4	3	Ahn	Q24000262	Ahn Hyo-seop	2.0	True	2.0
+Q170467	Philip V of Spain	Q62885	Philip Louis, Count Palatine of Neuburg	first	Philip	es	1	5	4	Louis	Q273206	Joe Louis	3.0	True	2.0
+Q170467	Philip V of Spain	Q4167330	Philip Dowson	first	Philip	es	1	6	5	Dowson	Q1231493	Ernest Dowson	5.0	True	1.0
+Q2287273	Ailyn	Q4697102	Ailyn Pérez	first	Ailyn	es	4	5	1	Pérez	Q11684627	Javier Ruiz Pérez	1.0	True	4.0
+Q531814	Kaká	Q10313638	Kaká Werá	first	Kaká	es	1	6	5	Werá				False	
+Q192371	Polycarp	Q75724206	Polycarp Schmoll	first	Polycarp	es	3	6	3	Schmoll	Q3364510	Milagros Schmoll	4.0	True	2.0
+Q296850	Baldwin IV of Jerusalem	Q57602	Baldwin Spencer	first	Baldwin	es	1	5	4	Spencer	Q221074	Bud Spencer	2.0	True	3.0
+Q296850	Baldwin IV of Jerusalem	Q811187	Baldwin FitzGilbert	first	Baldwin	es	1	6	5	FitzGilbert				False	
+Q936229	Vico C	Q25438601	Vico Escorcia	first	Vico	es	2	4	2	Escorcia	Q22080887	Leonardo Escorcia	5.0	False	-1.0
+Q936229	Vico C	Q1362985	Vico Magistretti	first	Vico	es	2	5	3	Magistretti				False	
+Q936229	Vico C	Q117370	Vico Torriani	first	Vico	es	2	6	4	Torriani	Q3830464	Leonardo Torriani	4.0	True	2.0
+Q6137930	Tadea of Austria	Q123301222	Tadea González Manrique	first	Tadea	es	4	5	1	Manrique	Q581285	César Manrique	2.0	True	3.0
+Q191045	Felipe VI of Spain	Q389491	Felipe Camiroaga	first	Felipe	es	1	2	1	Camiroaga	Q5904878	Humberto Camiroaga	4.0	False	-2.0
+Q191045	Felipe VI of Spain	Q473217	Felipe Huaman Puma de Ayala	first	Felipe	es	1	3	2	de Ayala	Q608974	Pilar López de Ayala	3.0	False	0.0
+Q191045	Felipe VI of Spain	Q126488164	Felipe Leal Fernández	first	Felipe	es	1	4	3	Fernández	Q96105248	Enzo Fernández	1.0	True	3.0
+Q191045	Felipe VI of Spain	Q3391523	Felipe Lazcano y Morales de Setién	first	Felipe	es	1	5	4	de Setién	Q2610077	Enrique Flórez de Setién	4.0	True	1.0
+Q191045	Felipe VI of Spain	Q5858207	Felipe González Vallejo	first	Felipe	es	1	6	5	Vallejo	Q222744	César Vallejo	2.0	True	4.0
+Q102139	Margrethe II of Denmark	Q270820	Margrethe Vestager	first	Margrethe	es	2	4	2	Vestager				False	
+Q102139	Margrethe II of Denmark	Q4961236	Margrethe Lasson	first	Margrethe	es	2	6	4	Lasson				False	
+Q234716	Yanni	Q98076921	Yanni Wetzell	first	Yanni	es	3	5	2	Wetzell	Q7106954	Oskar Wetzell	6.0	False	-1.0
+Q234716	Yanni	Q3571720	Yanni Gourde	first	Yanni	es	3	6	3	Gourde				False	
+Q36174	Charles II of Spain	Q485508	Charles Manson	first	Charles	es	1	1	0	Manson	Q186327	Marilyn Manson	2.0	False	-1.0
+Q36174	Charles II of Spain	Q797945	Charles Aránguiz	first	Charles	es	1	2	1	Aránguiz	Q39083188	Pablo Aránguiz	4.0	False	-2.0
+Q36174	Charles II of Spain	Q1066396	"Charles ""Tex"" Watson"	first	Charles	es	1	3	2	Watson	Q39476	Emma Watson	1.0	True	2.0
+Q36174	Charles II of Spain	Q116995	Charles Dutoit	first	Charles	es	1	4	3	Dutoit	Q23900519	Fernando Sabio Dutoit	5.0	False	-1.0
+Q36174	Charles II of Spain	Q2351059	Charles Henri of Lorraine, Prince of Commercy	first	Charles	es	1	5	4	Henri	Q445056	Louis Henri, Prince of Condé	4.0	True	1.0
+Q36174	Charles II of Spain	Q2520519	Charles Didelot	first	Charles	es	1	6	5	Didelot				False	
+Q39230	Marquinhos	Q47545173	Marquinhos Cipriano	first	Marquinhos	es	2	5	3	Cipriano	Q84598780	Antonio Cipriano	3.0	True	2.0
+Q39230	Marquinhos	Q26692175	Marquinhos Trad	first	Marquinhos	es	2	6	4	Trad	Q10336120	Nelson Trad	6.0	False	0.0
+Q310686	Dionysius the Areopagite	Q274091	Dionysius Exiguus	first	Dionysius	es	3	3	0	Exiguus				False	
+Q310686	Dionysius the Areopagite	Q344124	Dionysius Thrax	first	Dionysius	es	3	4	1	Thrax	Q1777	Maximinus Thrax	3.0	True	1.0
+Q310686	Dionysius the Areopagite	Q905875	Dionysius Lardner	first	Dionysius	es	3	5	2	Lardner	Q728542	Ring Lardner Jr.	5.0	False	0.0
+Q310686	Dionysius the Areopagite	Q3028750	Dionysius Cato	first	Dionysius	es	3	6	3	Cato	Q1372970	Marcus Porcius Cato	5.0	True	1.0
+Q9439	Victoria	Q106859392	Victoria De Angelis	first	Victoria	pt	1	3	2	De Angelis	Q26034812	Matilda De Angelis	3.0	False	0.0
+Q9439	Victoria	Q271597	Victoria Tennant	first	Victoria	pt	1	4	3	Tennant	Q214601	David Tennant	3.0	True	1.0
+Q9439	Victoria	Q21683191	Victoria Amelina	first	Victoria	pt	1	5	4	Amelina				False	
+Q9439	Victoria	Q104156907	Victoria Jamali	first	Victoria	pt	1	6	5	Jamali	Q140144	Zafarullah Khan Jamali	6.0	False	0.0
+Q80398	Pericles	Q1256007	Pericles de Oliveira Ramos	first	Pericles	pt	3	5	2	Ramos	Q954355	Tony Ramos	1.0	True	4.0
+Q275939	Xuxa	Q10394437	Xuxa Lopes	first	Xuxa	pt	1	3	2	Lopes	Q2049893	Leila Lopes	2.0	True	1.0
+Q3810078	Jorginho	Q10308318	Jorginho Melo	first	Jorginho	pt	1	2	1	Melo	Q39667548	Arthur Melo	2.0	False	0.0
+Q3810078	Jorginho	Q3183908	Jorginho do Império	first	Jorginho	pt	1	4	3	do Império	Q16490677	Aniceto do Império	4.0	False	0.0
+Q3810078	Jorginho	Q30935634	Jorginho Araújo	first	Jorginho	pt	1	5	4	Araújo	Q2732423	Taís Araújo	2.0	True	3.0
+Q468925	Prince Gaston, Count of Eu	Q270800	Gaston Bachelard	first	Gaston	pt	2	3	1	Bachelard				False	
+Q468925	Prince Gaston, Count of Eu	Q112193	Gaston Glock	first	Gaston	pt	2	4	2	Glock	Q76719	Timo Glock	4.0	False	0.0
+Q468925	Prince Gaston, Count of Eu	Q2757496	Gaston Berger	first	Gaston	pt	2	5	3	Berger	Q78502	Gerhard Berger	3.0	True	2.0
+Q468925	Prince Gaston, Count of Eu	Q2636800	Gaston Peltier	first	Gaston	pt	2	6	4	Peltier	Q10334268	Márcia Peltier	4.0	True	2.0
+Q298577	Marwan I	Q12242363	Marwan Farhat	first	Marwan	ar	1	2	1	Farhat	Q16119742	Ahmed Farhat	3.0	False	-1.0
+Q298577	Marwan I	Q116501954	Marwan Al-Sahafi	first	Marwan	ar	1	3	2	Al-Sahafi	Q24061914	Ziyad Al-Sahafi	4.0	False	-1.0
+Q298577	Marwan I	Q13416615	Marwan Kabha	first	Marwan	ar	1	4	3	Kabha	Q12408942	Mustafa Kabha	4.0	False	0.0
+Q298577	Marwan I	Q6778557	Marwan Mabrouk	first	Marwan	ar	1	5	4	Mabrouk	Q12188814	Elshahat Mabrouk	2.0	True	3.0
+Q222831	Carlos the Jackal	Q50600	Carlos Tevez	first	Carlos	ar	2	2	0	Tevez				False	
+Q222831	Carlos the Jackal	Q190917	Carlos Alberto Parreira	first	Carlos	ar	2	3	1	Parreira				False	
+Q222831	Carlos the Jackal	Q313793	Carlos Bernard	first	Carlos	ar	2	4	2	Bernard	Q208230	Claude Bernard	3.0	True	1.0
+Q222831	Carlos the Jackal	Q2714525	Carlos Fernando Borja	first	Carlos	ar	2	5	3	Borja	Q4094820	Miguel Borja	4.0	True	1.0
+Q222831	Carlos the Jackal	Q5042666	Carlos Solano	first	Carlos	ar	2	6	4	Solano	Q378005	Nolberto Solano	4.0	True	2.0
+Q311796	Fuad II of Egypt	Q17410819	Fuad Masum	first	Fuad	ar	1	2	1	Masum	Q17198142	Juwan Fouad Masum	4.0	False	-2.0
+Q311796	Fuad II of Egypt	Q96863707	Fuad Shukr	first	Fuad	ar	1	3	2	Shukr	Q129758063	Naser inn Shukr	4.0	False	-1.0
+Q311796	Fuad II of Egypt	Q20403576	Fuad Sharif	first	Fuad	ar	1	4	3	Sharif	Q170515	Omar Sharif	1.0	True	3.0
+Q311796	Fuad II of Egypt	Q520903	Fuad Rouhani	first	Fuad	ar	1	5	4	Rouhani	Q348144	Hassan Rouhani	2.0	True	3.0
+Q311796	Fuad II of Egypt	Q15428039	Fuad Salayev	first	Fuad	ar	1	6	5	Salayev				False	
+Q114749	Ahmed I	Q60575825	Ahmed Al Awady	first	Ahmed	ar	1	1	0	Al Awady	Q139537770	Diaa Al Awady	2.0	False	-1.0
+Q114749	Ahmed I	Q4115204	Ahmed Ramzy	first	Ahmed	ar	1	2	1	Ramzy	Q12217152	Soheir Ramzy	1.0	True	1.0
+Q114749	Ahmed I	Q16119750	Ahmed Fadhl al-Qumindan	first	Ahmed	ar	1	3	2	al-Qumindan				False	
+Q114749	Ahmed I	Q4696055	Ahmed Yousef	first	Ahmed	ar	1	4	3	Yousef	Q131436190	Amjad Yousef	2.0	True	2.0
+Q114749	Ahmed I	Q4696051	Ahmed Usman	first	Ahmed	ar	1	5	4	Usman	Q21290332	Kamaru Usman	3.0	True	2.0
+Q114749	Ahmed I	Q26837951	Ahmed Rizuvan	first	Ahmed	ar	1	6	5	Rizuvan				False	
+Q109299681	Minerva	Q6864485	Minerva Bloom	first	Minerva	ar	3	6	3	Bloom	Q44467	Orlando Bloom	3.0	True	3.0
+Q252087	As-Saffah	Q12188400	as-Saffah at-Taghlibí	first	As-Saffah	ar	1	3	2	at-Taghlibí	Q12185500	al-Jarw ibn Kulayb at-Taghlibí	2.0	True	1.0
+Q314056	Berke	Q105585085	Berke Akçam	first	Berke	ar	2	5	3	Akçam				False	
+Q312458	Jami	Q16048151	Jami Rafati	first	Jami	ar	3	6	3	Rafati	Q18425302	Houshang Rafati	6.0	False	0.0
+Q212486	Faisal I of Iraq	Q5431095	Faisal bin Turki bin Nasser	first	Faisal	ar	1	1	0	bin Nasser	Q7855211	Turki bin Nasser	2.0	False	-1.0
+Q212486	Faisal I of Iraq	Q328211	Prince Faisal bin Hamad of Bahrain	first	Faisal	ar	1	2	1	bin Hamad	Q58140	Salman bin Hamad, Crown Prince of Bahrain	1.0	True	1.0
+Q212486	Faisal I of Iraq	Q1393511	Faisal Bin Shamlan	first	Faisal	ar	1	3	2	Bin Shamlan				False	
+Q212486	Faisal I of Iraq	Q12231675	Faisal Khartash	first	Faisal	ar	1	4	3	Khartash				False	
+Q212486	Faisal I of Iraq	Q50809210	Faisal Mahmud	first	Faisal	ar	1	5	4	Mahmud	Q320871	Abid Hamid Mahmud	2.0	True	3.0
+Q212486	Faisal I of Iraq	Q15987774	Faisal Jeylani Aweys	first	Faisal	ar	1	6	5	Aweys	Q979956	Hassan Dahir Aweys	5.0	True	1.0
+Q181154	Mu'awiya I	Q4147420	Mu'awiya ibn Hudaij	first	Mu'awiya	id	2	5	3	ibn Hudaij				False	
+Q33550	Frederick II of Prussia	Q124832780	Frederick Made Setiawan	first	Frederick	id	4	4	0	Setiawan	Q97208906	Iwan Setiawan	1.0	True	3.0
+Q33550	Frederick II of Prussia	Q297057	Frederick Chiluba	first	Frederick	id	4	5	1	Chiluba				False	
+Q33550	Frederick II of Prussia	Q2938745	Frederick Ashworth	first	Frederick	id	4	6	2	Ashworth				False	
+Q1395632	Latifa	Q51840013	Latifa bint Mohammed Al Maktoum	first	Latifa	id	5	5	0	Al Maktoum	Q57655	Mohammed bin Rashid Al Maktoum	4.0	True	1.0
+Q185152	Puyi	Q30610995	Puyi Ya	first	Puyi	zh	1	6	5	Ya	Q8958454	Joey Ya	3.0	True	3.0
+Q26707663	Lisa	Q18207172	Lisa Su	first	Lisa	zh	1	1	0	Su	Q19825781	Su Chiao-hui	1.0	False	0.0
+Q26707663	Lisa	Q713899	Lisa Lu	first	Lisa	zh	1	3	2	Lu	Q702855	Crowd Lu	1.0	True	2.0
+Q26707663	Lisa	Q233541	Lisa Lopes	first	Lisa	zh	1	4	3	Lopes	Q3743314	Laura Lopes	4.0	False	0.0
+Q26707663	Lisa	Q102184540	Lisa McClain	first	Lisa	zh	1	5	4	McClain	Q13500570	Anne McClain	5.0	False	0.0
+Q26707663	Lisa	Q4103115	Lisa Waltz	first	Lisa	zh	1	6	5	Waltz	Q76819	Christoph Waltz	3.0	True	3.0
+Q34943	Ptolemy	Q168261	Ptolemy I Soter	first	Ptolemy	zh	3	3	0	Soter	Q211488	Antiochus I Soter	5.0	False	-2.0
+Q34943	Ptolemy	Q299387	Ptolemy Ceraunus	first	Ptolemy	zh	3	4	1	Ceraunus	Q3371	Seleucus III Ceraunus	5.0	False	-1.0
+Q34943	Ptolemy	Q1934546	Ptolemy Epigonos	first	Ptolemy	zh	3	5	2	Epigonos				False	
+Q34943	Ptolemy	Q888492	Ptolemy Eupator	first	Ptolemy	zh	3	6	3	Eupator				False	
+Q361010	Emperor Ankō	Q527422	Ankō Itosu	first	Ankō	zh	4	5	1	Itosu				False	
+Q8291894	Li Xi	Q117455388	Li Wangzhi	first	Li	zh	1	2	1	Wangzhi				False	
+Q8291894	Li Xi	Q8986270	Li Xiaoyong	first	Li	zh	1	3	2	Xiaoyong				False	
+Q8291894	Li Xi	Q10958635	Li Wenjin	first	Li	zh	1	4	3	Wenjin	Q614443	Liu Wenjin	5.0	False	-1.0
+Q8291894	Li Xi	Q11095851	Li Shiyu	first	Li	zh	1	5	4	Shiyu	Q110405964	Zhao Shiyu	5.0	False	0.0
+Q8291894	Li Xi	Q11095221	Li Dongfu	first	Li	zh	1	6	5	Dongfu				False	
+Q21055087	KID	Q299138	Kid Cudi	first	KID	zh	2	4	2	Cudi				False	
+Q21055087	KID	Q3196371	Kid Nichols	first	KID	zh	2	5	3	Nichols	Q140181	Rachel Nichols	4.0	True	1.0
+Q21055087	KID	Q6404452	Kid Chan	first	KID	zh	2	6	4	Chan	Q36970	Jackie Chan	1.0	True	5.0

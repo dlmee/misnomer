@@ -1,0 +1,52 @@
+{
+  "script": "06_clean_attributes.py",
+  "args": {
+    "cluster_min": 3,
+    "sim_min": 0.85,
+    "k": 8,
+    "p_same": 0.5,
+    "min_people": 50,
+    "no_cluster": false
+  },
+  "time_utc": "2026-11-21T05:51:08.414372+00:00",
+  "raw_sha256": "1a093fec9fec1b41f9b01a92c5883798a4c83e3f4542232bf8bedf1b8d776a35",
+  "rows": 314760,
+  "abst_classes": {
+    "": 261933,
+    "dont_know": 45445,
+    "leak": 2577,
+    "obscure": 2318,
+    "denies_exists": 1916,
+    "negation": 571
+  },
+  "residue_rows": 2123,
+  "split_answers": 21527,
+  "terms": 34880,
+  "cluster": {
+    "pairs": 16155,
+    "judged_now": 0,
+    "judge_seconds": 0.1,
+    "pairs_judged_same": 2642,
+    "merges_refused": {
+      "guard": 40,
+      "dissent": 938
+    },
+    "cross_pairs_judged_now": 0,
+    "overrides_applied": 2
+  },
+  "clustered_terms": 5260,
+  "clusters": 4205,
+  "multi_member_clusters": 702,
+  "final_sizes_by_min_people": {
+    "25": 874,
+    "50": 520,
+    "100": 308,
+    "150": 212,
+    "200": 162
+  },
+  "final": 520,
+  "embed_model": "text-embedding-nomic-embed-text-v1.5",
+  "judge_model": "google/gemma-4-e4b",
+  "judge_prompt": "When used to describe a person, do \"{a}\" and \"{b}\" mean the same thing? Answer Yes or No.",
+  "seconds": 4.1
+}

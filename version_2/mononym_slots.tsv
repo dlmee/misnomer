@@ -1,0 +1,717 @@
+target_qid	target_name	home_wiki	target_bucket	axis	shared_name	bucket	filled	member_qid	member_name	reason	holders_in_bucket	eligible	eligible_other_clear	other_name	other_top_qid	other_top_name	other_top_bucket	other_blocked	other_gap
+Q1405	Augustus	en	1	first	Augustus	1	False			no_holder_in_bucket	0	0	0						
+Q1405	Augustus	en	1	first	Augustus	2	False			no_holder_in_bucket	0	0	0						
+Q1405	Augustus	en	1	first	Augustus	3	True	Q770625	Augustus Saint-Gaudens		12	10	8	Saint-Gaudens	Q15999191	Homer Saint-Gaudens	5.0	False	-2.0
+Q1405	Augustus	en	1	first	Augustus	4	True	Q4775740	Augustus Dickens		44	35	9	Dickens	Q5686	Charles Dickens	1.0	True	3.0
+Q1405	Augustus	en	1	first	Augustus	5	True	Q714906	Augustus Desiré Waller		119	113	29	Waller	Q21038865	Darren Waller	2.0	True	3.0
+Q1405	Augustus	en	1	first	Augustus	6	True	Q4821571	Augustus Weismann		231	218	21	Weismann	Q76465	August Weismann	4.0	True	2.0
+Q7975703	Waxahatchee	en	2	first	Waxahatchee	2	False			no_holder_in_bucket	0	0	0						
+Q7975703	Waxahatchee	en	2	first	Waxahatchee	3	False			no_holder_in_bucket	0	0	0						
+Q7975703	Waxahatchee	en	2	first	Waxahatchee	4	False			no_holder_in_bucket	0	0	0						
+Q7975703	Waxahatchee	en	2	first	Waxahatchee	5	False			no_holder_in_bucket	0	0	0						
+Q7975703	Waxahatchee	en	2	first	Waxahatchee	6	False			no_holder_in_bucket	0	0	0						
+Q7495346	Sherrick	en	3	first	Sherrick	3	False			no_holder_in_bucket	0	0	0						
+Q7495346	Sherrick	en	3	first	Sherrick	4	False			no_holder_in_bucket	0	0	0						
+Q7495346	Sherrick	en	3	first	Sherrick	5	True	Q3481974	Sherrick McManis		1	1	0	McManis	Q28113139	Wynton McManis	4.0	True	1.0
+Q7495346	Sherrick	en	3	first	Sherrick	6	False			no_holder_in_bucket	0	0	0						
+Q16201423	Narayanankutty	en	4	first	Narayanankutty	4	False			no_holder_in_bucket	0	0	0						
+Q16201423	Narayanankutty	en	4	first	Narayanankutty	5	False			no_holder_in_bucket	0	0	0						
+Q16201423	Narayanankutty	en	4	first	Narayanankutty	6	False			no_holder_in_bucket	0	0	0						
+Q16170724	Archedemus of Aetolia	en	5	first	Archedemus	5	False			only_full_name_twins	1	0	0						
+Q16170724	Archedemus of Aetolia	en	5	first	Archedemus	6	False			only_full_name_twins	1	0	0						
+Q15983110	Ijaz-ur-Rehman	en	6	first	Ijaz-ur-Rehman	6	False			no_holder_in_bucket	0	0	0						
+Q9685	Diana, Princess of Wales	en	1	first	Diana	1	True	Q36290	Diana Ross		1	1	1	Ross	Q455511	Bob Ross	1.0	False	0.0
+Q9685	Diana, Princess of Wales	en	1	first	Diana	2	True	Q1150442	Diana Quick		15	12	7	Quick	Q4354723	Rebecca Quick	3.0	False	-1.0
+Q9685	Diana, Princess of Wales	en	1	first	Diana	3	True	Q3026141	Diana Canova		41	36	20	Canova	Q5547	Antonio Canova	3.0	False	0.0
+Q9685	Diana, Princess of Wales	en	1	first	Diana	4	True	Q5271113	Diana Buttu		157	137	54	Buttu				False	
+Q9685	Diana, Princess of Wales	en	1	first	Diana	5	True	Q5271294	Diana Saldaña		267	243	77	Saldaña	Q190162	Zoe Saldaña	1.0	True	4.0
+Q9685	Diana, Princess of Wales	en	1	first	Diana	6	True	Q108527886	Diana Ngon		390	353	94	Ngon	Q16117393	Yeng Pway Ngon	5.0	True	1.0
+Q15975	Montesquieu	en	2	first	Montesquieu	2	False			no_holder_in_bucket	0	0	0						
+Q15975	Montesquieu	en	2	first	Montesquieu	3	False			no_holder_in_bucket	0	0	0						
+Q15975	Montesquieu	en	2	first	Montesquieu	4	False			no_holder_in_bucket	0	0	0						
+Q15975	Montesquieu	en	2	first	Montesquieu	5	False			no_holder_in_bucket	0	0	0						
+Q15975	Montesquieu	en	2	first	Montesquieu	6	False			no_holder_in_bucket	0	0	0						
+Q231696	Atia	en	3	first	Atia	3	False			no_holder_in_bucket	0	0	0						
+Q231696	Atia	en	3	first	Atia	4	True	Q115728447	Atia Boggs		1	1	0	Boggs	Q246539	Wade Boggs	2.0	True	2.0
+Q231696	Atia	en	3	first	Atia	5	True	Q24053483	Atia Abawi		1	1	1	Abawi				False	
+Q231696	Atia	en	3	first	Atia	6	True	Q38086416	Atia Weekes		2	1	0	Weekes	Q9286833	Dallon Weekes	3.0	True	3.0
+Q1879459	Potap	en	4	first	Potap	4	False			no_holder_in_bucket	0	0	0						
+Q1879459	Potap	en	4	first	Potap	5	False			no_holder_in_bucket	0	0	0						
+Q1879459	Potap	en	4	first	Potap	6	True	Q19630799	Potap Kuzmich Zaikov		1	1	1	Zaikov	Q2347545	Sergej Zaikov	6.0	False	0.0
+Q97698944	Celaviedmai	en	5	first	Celaviedmai	5	False			no_holder_in_bucket	0	0	0						
+Q97698944	Celaviedmai	en	5	first	Celaviedmai	6	False			no_holder_in_bucket	0	0	0						
+Q428469	Sultan Günal-Gezer	en	6	first	Günal-Gezer	6	False			no_holder_in_bucket	0	0	0						
+Q28843759	Rosalía	en	1	first	Rosalía	1	False			no_holder_in_bucket	0	0	0						
+Q28843759	Rosalía	en	1	first	Rosalía	2	False			no_holder_in_bucket	0	0	0						
+Q28843759	Rosalía	en	1	first	Rosalía	3	True	Q1086680	Rosalía Mera		1	1	1	Mera	Q18536851	Sandra Ortega Mera	3.0	False	0.0
+Q28843759	Rosalía	en	1	first	Rosalía	4	True	Q291543	Rosalía Arteaga Serrano		3	2	0	Serrano	Q4739763	Amanda Serrano	3.0	True	1.0
+Q28843759	Rosalía	en	1	first	Rosalía	5	True	Q2166561	Rosalía Abreu		2	2	0	Abreu	Q121774922	Wilyer Abreu	3.0	True	2.0
+Q28843759	Rosalía	en	1	first	Rosalía	6	True	Q7367289	Rosalía Peredo		4	3	0	Peredo	Q4350269	Osvaldo Peredo	5.0	True	1.0
+Q361683	Omarion	en	2	first	Omarion	2	False			no_holder_in_bucket	0	0	0						
+Q361683	Omarion	en	2	first	Omarion	3	True	Q122461052	Omarion Hampton		1	1	0	Hampton	Q1452355	Fred Hampton	2.0	True	1.0
+Q361683	Omarion	en	2	first	Omarion	4	True	Q122890081	Omarion Miller		1	1	0	Miller	Q324726	Mac Miller	1.0	True	3.0
+Q361683	Omarion	en	2	first	Omarion	5	False			no_holder_in_bucket	0	0	0						
+Q361683	Omarion	en	2	first	Omarion	6	False			no_holder_in_bucket	0	0	0						
+Q125179837	Livingston	en	3	first	Livingston	3	True	Q6205088	Livingston Taylor		2	1	0	Taylor	Q7708542	Teyana Taylor	1.0	True	2.0
+Q125179837	Livingston	en	3	first	Livingston	4	False			no_holder_in_bucket	0	0	0						
+Q125179837	Livingston	en	3	first	Livingston	5	True	Q109857536	Livingston Stone		6	6	0	Stone	Q147077	Emma Stone	1.0	True	4.0
+Q125179837	Livingston	en	3	first	Livingston	6	True	Q90255698	Livingston Lindsay		8	7	0	Lindsay	Q7405203	Sally Lindsay	2.0	True	4.0
+Q121738811	Princess Ademiluyi	en	4	first	Ademiluyi	4	True	Q23540886	Ademiluyi Ajagun		1	1	1	Ajagun	Q731618	Abdul Jeleel Ajagun	4.0	False	0.0
+Q121738811	Princess Ademiluyi	en	4	first	Ademiluyi	5	False			no_holder_in_bucket	0	0	0						
+Q121738811	Princess Ademiluyi	en	4	first	Ademiluyi	6	False			no_holder_in_bucket	0	0	0						
+Q19902504	Indilimma	en	5	first	Indilimma	5	False			no_holder_in_bucket	0	0	0						
+Q19902504	Indilimma	en	5	first	Indilimma	6	False			no_holder_in_bucket	0	0	0						
+Q106756172	Naguji	en	6	first	Naguji	6	False			no_holder_in_bucket	0	0	0						
+Q150782	Empress Elisabeth of Austria	en	1	first	Elisabeth	1	True	Q207852	Elisabeth Shue		2	2	2	Shue	Q507495	Andrew Shue	2.0	False	-1.0
+Q150782	Empress Elisabeth of Austria	en	1	first	Elisabeth	2	True	Q62681	Elisabeth Röhm		4	1	1	Röhm	Q58583	Ernst Röhm	2.0	False	0.0
+Q150782	Empress Elisabeth of Austria	en	1	first	Elisabeth	3	True	Q229867	Elisabeth Farnese		28	18	9	Farnese	Q236243	Giulia Farnese	3.0	False	0.0
+Q150782	Empress Elisabeth of Austria	en	1	first	Elisabeth	4	True	Q23833714	Elisabeth Rosen		112	75	37	Rosen	Q19667275	Josh Rosen	2.0	True	2.0
+Q150782	Empress Elisabeth of Austria	en	1	first	Elisabeth	5	True	Q70640514	Elisabeth Niggemeyer		223	178	71	Niggemeyer	Q1896199	Maria Niggemeyer	6.0	False	-1.0
+Q150782	Empress Elisabeth of Austria	en	1	first	Elisabeth	6	True	Q28052268	Elisabeth Henschel		457	410	158	Henschel	Q372897	Milton George Henschel	4.0	True	2.0
+Q5598	Rembrandt	en	2	first	Rembrandt	2	False			no_holder_in_bucket	0	0	0						
+Q5598	Rembrandt	en	2	first	Rembrandt	3	True	Q375926	Rembrandt Peale		1	1	1	Peale	Q708251	Norman Vincent Peale	3.0	False	0.0
+Q5598	Rembrandt	en	2	first	Rembrandt	4	True	Q16749782	Rembrandt C. Robinson		2	2	0	Robinson	Q221048	Jackie Robinson	1.0	True	3.0
+Q5598	Rembrandt	en	2	first	Rembrandt	5	True	Q2352851	Rembrandt Frerichs		1	1	0	Frerichs	Q94235760	Mark Frerichs	4.0	True	1.0
+Q5598	Rembrandt	en	2	first	Rembrandt	6	True	Q7311581	Rembrandt McClintock		1	1	0	McClintock	Q561676	Eddie McClintock	3.0	True	3.0
+Q15987642	AKA	en	3	first	AKA	3	True	Q23937543	Aka Akasaka		1	1	1	Akasaka	Q7677101	Takako Akasaka	5.0	False	-2.0
+Q15987642	AKA	en	3	first	AKA	4	False			no_holder_in_bucket	0	0	0						
+Q15987642	AKA	en	3	first	AKA	5	True	Q18533898	Aka Chio		3	3	2	Chio	Q109817093	Kailin Chio	4.0	True	1.0
+Q15987642	AKA	en	3	first	AKA	6	True	Q11635295	Aka Plu		6	6	3	Plu	Q111083773	Benjamin Plu	6.0	False	0.0
+Q23879711	Piraisoodan	en	4	first	Piraisoodan	4	False			no_holder_in_bucket	0	0	0						
+Q23879711	Piraisoodan	en	4	first	Piraisoodan	5	False			no_holder_in_bucket	0	0	0						
+Q23879711	Piraisoodan	en	4	first	Piraisoodan	6	False			no_holder_in_bucket	0	0	0						
+Q7358028	Yinqi	en	5	first	Yinqi	5	True	Q20062674	Wang Yinqi		2	1	0	Wang	Q112629173	Alexandr Wang	2.0	True	3.0
+Q7358028	Yinqi	en	5	first	Yinqi	6	False			no_holder_in_bucket	0	0	0						
+Q11951706	Thearides	en	6	first	Thearides	6	False			no_holder_in_bucket	0	0	0						
+Q154920	Prince Edward, Duke of Edinburgh	en	1	first	Edward	1	True	Q125904	Edward Norton		5	2	2	Norton	Q15990205	James Norton	1.0	False	0.0
+Q154920	Prince Edward, Duke of Edinburgh	en	1	first	Edward	2	True	Q211415	Edward James Olmos		32	20	13	Olmos	Q22351214	Giuliana Olmos	4.0	False	-2.0
+Q154920	Prince Edward, Duke of Edinburgh	en	1	first	Edward	3	True	Q110287976	Edward Harold Bell		151	133	59	Bell	Q178882	Kristen Bell	1.0	True	2.0
+Q154920	Prince Edward, Duke of Edinburgh	en	1	first	Edward	4	True	Q5342717	Edward Earl Carnes		713	666	194	Carnes	Q4070	Kim Carnes	2.0	True	2.0
+Q154920	Prince Edward, Duke of Edinburgh	en	1	first	Edward	5	True	Q5341651	Edward Austin Sheldon		2148	2067	384	Sheldon	Q105118	Sidney Sheldon	3.0	True	2.0
+Q154920	Prince Edward, Duke of Edinburgh	en	1	first	Edward	6	True	Q15997562	Edward Joseph Tait		4867	4612	542	Tait	Q6203081	Michael Tait	2.0	True	4.0
+Q483783	Sulla	en	2	first	Sulla	2	False			no_holder_in_bucket	0	0	0						
+Q483783	Sulla	en	2	first	Sulla	3	False			no_holder_in_bucket	0	0	0						
+Q483783	Sulla	en	2	first	Sulla	4	False			no_holder_in_bucket	0	0	0						
+Q483783	Sulla	en	2	first	Sulla	5	False			no_holder_in_bucket	0	0	0						
+Q483783	Sulla	en	2	first	Sulla	6	False			no_holder_in_bucket	0	0	0						
+Q909252	JTG	en	3	first	JTG	3	False			no_holder_in_bucket	0	0	0						
+Q909252	JTG	en	3	first	JTG	4	False			no_holder_in_bucket	0	0	0						
+Q909252	JTG	en	3	first	JTG	5	False			no_holder_in_bucket	0	0	0						
+Q909252	JTG	en	3	first	JTG	6	False			no_holder_in_bucket	0	0	0						
+Q923021	Gorboduc	en	4	first	Gorboduc	4	False			no_holder_in_bucket	0	0	0						
+Q923021	Gorboduc	en	4	first	Gorboduc	5	False			no_holder_in_bucket	0	0	0						
+Q923021	Gorboduc	en	4	first	Gorboduc	6	False			no_holder_in_bucket	0	0	0						
+Q458590	Gundeberga	en	5	first	Gundeberga	5	False			no_holder_in_bucket	0	0	0						
+Q458590	Gundeberga	en	5	first	Gundeberga	6	False			no_holder_in_bucket	0	0	0						
+Q7855834	Turnbull	en	6	first	Turnbull	6	False			no_holder_in_bucket	0	0	0						
+Q28861547	Raphinha	en	1	first	Raphinha	1	False			no_holder_in_bucket	0	0	0						
+Q28861547	Raphinha	en	1	first	Raphinha	2	False			no_holder_in_bucket	0	0	0						
+Q28861547	Raphinha	en	1	first	Raphinha	3	False			no_holder_in_bucket	0	0	0						
+Q28861547	Raphinha	en	1	first	Raphinha	4	False			only_full_name_twins	1	0	0						
+Q28861547	Raphinha	en	1	first	Raphinha	5	False			no_holder_in_bucket	0	0	0						
+Q28861547	Raphinha	en	1	first	Raphinha	6	False			no_holder_in_bucket	0	0	0						
+Q46780	Aurelian	en	2	first	Aurelian	2	False			no_holder_in_bucket	0	0	0						
+Q46780	Aurelian	en	2	first	Aurelian	3	False			no_holder_in_bucket	0	0	0						
+Q46780	Aurelian	en	2	first	Aurelian	4	True	Q9162298	Aurelian Andreescu		1	1	0	Andreescu	Q22957410	Bianca Andreescu	2.0	True	2.0
+Q46780	Aurelian	en	2	first	Aurelian	5	True	Q4822234	Aurelian Townshend		6	3	2	Townshend	Q26933	Pete Townshend	2.0	True	3.0
+Q46780	Aurelian	en	2	first	Aurelian	6	True	Q112477904	Aurelian Dănilă		6	6	3	Dănilă	Q12729138	Gheorghe Dănilă	6.0	False	0.0
+Q231054	Marozia	en	3	first	Marozia	3	False			no_holder_in_bucket	0	0	0						
+Q231054	Marozia	en	3	first	Marozia	4	False			no_holder_in_bucket	0	0	0						
+Q231054	Marozia	en	3	first	Marozia	5	False			no_holder_in_bucket	0	0	0						
+Q231054	Marozia	en	3	first	Marozia	6	False			no_holder_in_bucket	0	0	0						
+Q1380288	Turgesius	en	4	first	Turgesius	4	False			no_holder_in_bucket	0	0	0						
+Q1380288	Turgesius	en	4	first	Turgesius	5	False			no_holder_in_bucket	0	0	0						
+Q1380288	Turgesius	en	4	first	Turgesius	6	False			no_holder_in_bucket	0	0	0						
+Q731078	Secundus the Silent	en	5	first	Secundus	5	False			only_full_name_twins	3	0	0						
+Q731078	Secundus the Silent	en	5	first	Secundus	6	False			only_full_name_twins	2	0	0						
+Q6807244	Mednas	en	6	first	Mednas	6	False			no_holder_in_bucket	0	0	0						
+Q36456	Hannibal	en	1	first	Hannibal	1	False			no_holder_in_bucket	0	0	0						
+Q36456	Hannibal	en	1	first	Hannibal	2	True	Q5649155	Hannibal Buress		2	2	2	Buress				False	
+Q36456	Hannibal	en	1	first	Hannibal	3	True	Q361273	Hannibal Muammar Gaddafi		2	1	0	Gaddafi	Q19878	Muammar Gaddafi	1.0	True	2.0
+Q36456	Hannibal	en	1	first	Hannibal	4	True	Q22978412	Hannibal Emery Hamlin		6	5	3	Hamlin	Q567830	Harry Hamlin	2.0	True	2.0
+Q36456	Hannibal	en	1	first	Hannibal	5	True	Q5649177	Hannibal Navies		19	18	6	Navies				False	
+Q36456	Hannibal	en	1	first	Hannibal	6	True	Q5649169	Hannibal Hodges Whitney		17	16	1	Whitney	Q2004775	Ryan Whitney	2.0	True	4.0
+Q456200	Tarrare	en	2	first	Tarrare	2	False			no_holder_in_bucket	0	0	0						
+Q456200	Tarrare	en	2	first	Tarrare	3	False			no_holder_in_bucket	0	0	0						
+Q456200	Tarrare	en	2	first	Tarrare	4	False			no_holder_in_bucket	0	0	0						
+Q456200	Tarrare	en	2	first	Tarrare	5	False			no_holder_in_bucket	0	0	0						
+Q456200	Tarrare	en	2	first	Tarrare	6	False			no_holder_in_bucket	0	0	0						
+Q1355154	Madeon	en	3	first	Madeon	3	False			no_holder_in_bucket	0	0	0						
+Q1355154	Madeon	en	3	first	Madeon	4	False			no_holder_in_bucket	0	0	0						
+Q1355154	Madeon	en	3	first	Madeon	5	False			no_holder_in_bucket	0	0	0						
+Q1355154	Madeon	en	3	first	Madeon	6	False			no_holder_in_bucket	0	0	0						
+Q132146976	Darbian	en	4	first	Darbian	4	False			no_holder_in_bucket	0	0	0						
+Q132146976	Darbian	en	4	first	Darbian	5	False			no_holder_in_bucket	0	0	0						
+Q132146976	Darbian	en	4	first	Darbian	6	False			no_holder_in_bucket	0	0	0						
+Q7786676	Tholan	en	5	first	Tholan	5	False			no_holder_in_bucket	0	0	0						
+Q7786676	Tholan	en	5	first	Tholan	6	False			no_holder_in_bucket	0	0	0						
+Q1749477	Balle	en	6	first	Balle	6	False			no_holder_in_bucket	0	0	0						
+Q82674	Mary I	en	1	first	Mary	1	True	Q207873	Mary Elizabeth Winstead		5	2	2	Winstead	Q964974	Charles B. Winstead	4.0	False	-3.0
+Q82674	Mary I	en	1	first	Mary	2	True	Q285483	Mary Martin		62	50	31	Martin	Q181677	George R. R. Martin	1.0	True	1.0
+Q82674	Mary I	en	1	first	Mary	3	True	Q444136	Mary Roach		216	183	74	Roach	Q95920109	Law Roach	2.0	True	1.0
+Q82674	Mary I	en	1	first	Mary	4	True	Q6780992	Mary Wriothesley, Countess of Southampton		767	681	160	Wriothesley	Q3723434	Elizabeth Wriothesley, Countess of Southampton	4.0	False	0.0
+Q82674	Mary I	en	1	first	Mary	5	True	Q54917977	Mary Ellen Pinkham		1772	1662	296	Pinkham	Q16734553	Bryce Pinkham	3.0	True	2.0
+Q82674	Mary I	en	1	first	Mary	6	True	Q117463460	Mary Jo Arndt		2837	2635	337	Arndt	Q705156	Michael Arndt	3.0	True	3.0
+Q62938826	Prince Archie	en	2	first	Archie	2	True	Q242702	Archie Panjabi		5	4	4	Panjabi	Q6359918	Kamya Panjabi	3.0	False	-1.0
+Q62938826	Prince Archie	en	2	first	Archie	3	True	Q4786700	Archie Hahn		22	17	5	Hahn	Q271986	Kathryn Hahn	1.0	True	2.0
+Q62938826	Prince Archie	en	2	first	Archie	4	True	Q279077	Archie Randolph Ammons		61	51	7	Ammons	Q713291	Gene Ammons	4.0	False	0.0
+Q62938826	Prince Archie	en	2	first	Archie	5	True	Q4786808	Archie Talley		105	100	12	Talley	Q1769264	Jill Talley	3.0	True	2.0
+Q62938826	Prince Archie	en	2	first	Archie	6	True	Q4786741	Archie McKain		247	229	16	McKain	Q606395	Jonathan McKain	5.0	True	1.0
+Q133752292	Zeina	en	3	first	Zeina	3	False			no_holder_in_bucket	0	0	0						
+Q133752292	Zeina	en	3	first	Zeina	4	True	Q144373	Zeina Shaban		3	2	2	Shaban	Q3869782	Nabil Shaban	4.0	False	0.0
+Q133752292	Zeina	en	3	first	Zeina	5	True	Q100805688	Zeina Hashem Beck		14	12	3	Beck	Q192474	Jeff Beck	2.0	True	3.0
+Q133752292	Zeina	en	3	first	Zeina	6	True	Q3575105	Zeina el Tibi		5	4	2	el Tibi				False	
+Q135005550	Akriila	en	4	first	Akriila	4	False			no_holder_in_bucket	0	0	0						
+Q135005550	Akriila	en	4	first	Akriila	5	False			no_holder_in_bucket	0	0	0						
+Q135005550	Akriila	en	4	first	Akriila	6	False			no_holder_in_bucket	0	0	0						
+Q793400	Ayyuqi	en	5	first	Ayyuqi	5	False			no_holder_in_bucket	0	0	0						
+Q793400	Ayyuqi	en	5	first	Ayyuqi	6	False			no_holder_in_bucket	0	0	0						
+Q5000372	Burragubba	en	6	first	Burragubba	6	False			no_holder_in_bucket	0	0	0						
+Q107570416	PinkPantheress	en	1	first	PinkPantheress	1	False			no_holder_in_bucket	0	0	0						
+Q107570416	PinkPantheress	en	1	first	PinkPantheress	2	False			no_holder_in_bucket	0	0	0						
+Q107570416	PinkPantheress	en	1	first	PinkPantheress	3	False			no_holder_in_bucket	0	0	0						
+Q107570416	PinkPantheress	en	1	first	PinkPantheress	4	False			no_holder_in_bucket	0	0	0						
+Q107570416	PinkPantheress	en	1	first	PinkPantheress	5	False			no_holder_in_bucket	0	0	0						
+Q107570416	PinkPantheress	en	1	first	PinkPantheress	6	False			no_holder_in_bucket	0	0	0						
+Q11330762	Gunther	en	2	first	Gunther	2	False			no_holder_in_bucket	0	0	0						
+Q11330762	Gunther	en	2	first	Gunther	3	True	Q65896	Gunther von Hagens		2	1	1	von Hagens	Q55041199	Joseph von Hagens	6.0	False	-3.0
+Q11330762	Gunther	en	2	first	Gunther	4	True	Q5619463	Gunther Kress		8	7	3	Kress	Q317194	Nathan Kress	2.0	True	2.0
+Q11330762	Gunther	en	2	first	Gunther	5	True	Q1462517	Gunther Karsten		22	16	5	Karsten	Q5487631	Frank Karsten	4.0	True	1.0
+Q11330762	Gunther	en	2	first	Gunther	6	True	Q1554992	Gunther Spielvogel		16	15	5	Spielvogel	Q6117177	Jackson J. Spielvogel	4.0	True	2.0
+Q354903	Suppiluliuma I	en	3	first	Suppiluliuma	3	False			no_holder_in_bucket	0	0	0						
+Q354903	Suppiluliuma I	en	3	first	Suppiluliuma	4	False			only_full_name_twins	2	0	0						
+Q354903	Suppiluliuma I	en	3	first	Suppiluliuma	5	False			no_holder_in_bucket	0	0	0						
+Q354903	Suppiluliuma I	en	3	first	Suppiluliuma	6	False			no_holder_in_bucket	0	0	0						
+Q313791	Ephorus	en	4	first	Ephorus	4	False			no_holder_in_bucket	0	0	0						
+Q313791	Ephorus	en	4	first	Ephorus	5	False			no_holder_in_bucket	0	0	0						
+Q313791	Ephorus	en	4	first	Ephorus	6	False			only_full_name_twins	1	0	0						
+Q16146076	Baglan	en	5	first	Baglan	5	False			no_holder_in_bucket	0	0	0						
+Q16146076	Baglan	en	5	first	Baglan	6	True	Q16655611	Baglan Inkarbek		2	2	2	Inkarbek				False	
+Q16116621	Mulielealiʻi	en	6	first	Mulielealiʻi	6	False			no_holder_in_bucket	0	0	0						
+Q483203	Sting	en	1	first	Sting	1	False			no_holder_in_bucket	0	0	0						
+Q483203	Sting	en	1	first	Sting	2	False			only_full_name_twins	1	0	0						
+Q483203	Sting	en	1	first	Sting	3	False			recent_or_bot	1	0	0						
+Q483203	Sting	en	1	first	Sting	4	False			no_holder_in_bucket	0	0	0						
+Q483203	Sting	en	1	first	Sting	5	False			no_holder_in_bucket	0	0	0						
+Q483203	Sting	en	1	first	Sting	6	False			no_holder_in_bucket	0	0	0						
+Q3634230	KK	en	2	first	KK	2	False			no_holder_in_bucket	0	0	0						
+Q3634230	KK	en	2	first	KK	3	True	Q16729392	KK Goswami		1	1	0	Goswami	Q4794405	Arnab Ranjan Goswami	2.0	True	1.0
+Q3634230	KK	en	2	first	KK	4	True	Q123669674	KK Vishnoi		4	3	1	Vishnoi	Q16979326	Salil Vishnoi	5.0	False	-1.0
+Q3634230	KK	en	2	first	KK	5	True	Q84309251	KK Fosu		5	3	0	Fosu	Q19873328	Tarique Fosu	4.0	True	1.0
+Q3634230	KK	en	2	first	KK	6	False			recent_or_bot	1	0	0						
+Q233198	Therese of Saxe-Hildburghausen	en	3	first	Therese	3	True	Q76551	Therese Neumann		1	1	0	Neumann	Q34579349	Adam Neumann	2.0	True	1.0
+Q233198	Therese of Saxe-Hildburghausen	en	3	first	Therese	4	True	Q2686639	Therese Grankvist		15	11	8	Grankvist	Q101064608	Magnus Grankvist	6.0	False	-2.0
+Q233198	Therese of Saxe-Hildburghausen	en	3	first	Therese	5	True	Q461600	Therese Brunsvik		27	22	8	Brunsvik	Q1708395	Josephine Brunsvik	4.0	True	1.0
+Q233198	Therese of Saxe-Hildburghausen	en	3	first	Therese	6	True	Q87259157	Therese Ryder		84	77	22	Ryder	Q101797	Winona Ryder	1.0	True	5.0
+Q269619	Richeza of Lotharingia	en	4	first	Richeza	4	False			only_full_name_twins	4	0	0						
+Q269619	Richeza of Lotharingia	en	4	first	Richeza	5	False			only_full_name_twins	2	0	0						
+Q269619	Richeza of Lotharingia	en	4	first	Richeza	6	False			no_holder_in_bucket	0	0	0						
+Q978418	Marsyas of Pella	en	5	first	Marsyas	5	False			no_holder_in_bucket	0	0	0						
+Q978418	Marsyas of Pella	en	5	first	Marsyas	6	True	Q1902890	Marsyas Painter		2	1	0	Painter	Q136165378	Owen Painter	3.0	True	3.0
+Q5255442	Demitre	en	6	first	Demitre	6	False			no_holder_in_bucket	0	0	0						
+Q36450	Catherine II of Russia	en	1	first	Catherine	1	True	Q47664	Catherine Zeta-Jones		4	1	1	Zeta-Jones				False	
+Q36450	Catherine II of Russia	en	1	first	Catherine	2	True	Q5052949	Catherine Tresa		23	17	13	Tresa				False	
+Q36450	Catherine II of Russia	en	1	first	Catherine	3	True	Q233277	Catherine Jagellon		75	65	28	Jagellon				False	
+Q36450	Catherine II of Russia	en	1	first	Catherine	4	True	Q106600576	Catherine Văn-Davies		287	227	95	Văn-Davies				False	
+Q36450	Catherine II of Russia	en	1	first	Catherine	5	True	Q532297	Catherine Bernard		511	453	108	Bernard	Q250425	Crystal Bernard	2.0	True	3.0
+Q36450	Catherine II of Russia	en	1	first	Catherine	6	True	Q5052982	Catherine Wolf		702	630	153	Wolf	Q550381	Dick Wolf	2.0	True	4.0
+Q79666137	SSSniperWolf	en	2	first	SSSniperWolf	2	False			no_holder_in_bucket	0	0	0						
+Q79666137	SSSniperWolf	en	2	first	SSSniperWolf	3	False			no_holder_in_bucket	0	0	0						
+Q79666137	SSSniperWolf	en	2	first	SSSniperWolf	4	False			no_holder_in_bucket	0	0	0						
+Q79666137	SSSniperWolf	en	2	first	SSSniperWolf	5	False			no_holder_in_bucket	0	0	0						
+Q79666137	SSSniperWolf	en	2	first	SSSniperWolf	6	False			no_holder_in_bucket	0	0	0						
+Q2900655	Bharathan	en	3	first	Bharathan	3	False			no_holder_in_bucket	0	0	0						
+Q2900655	Bharathan	en	3	first	Bharathan	4	False			no_holder_in_bucket	0	0	0						
+Q2900655	Bharathan	en	3	first	Bharathan	5	False			no_holder_in_bucket	0	0	0						
+Q2900655	Bharathan	en	3	first	Bharathan	6	False			no_holder_in_bucket	0	0	0						
+Q7593283	Govan	en	4	first	Govan	4	True	Q1396109	Govan Mbeki		1	1	0	Mbeki	Q101547	Thabo Mbeki	2.0	True	2.0
+Q7593283	Govan	en	4	first	Govan	5	False			no_holder_in_bucket	0	0	0						
+Q7593283	Govan	en	4	first	Govan	6	False			no_holder_in_bucket	0	0	0						
+Q2904525	Marganus	en	5	first	Marganus	5	False			no_holder_in_bucket	0	0	0						
+Q2904525	Marganus	en	5	first	Marganus	6	False			no_holder_in_bucket	0	0	0						
+Q61927029	Rozey	en	6	first	Rozey	6	False			no_holder_in_bucket	0	0	0						
+Q28561969	XXXTentacion	en	1	first	XXXTentacion	1	False			no_holder_in_bucket	0	0	0						
+Q28561969	XXXTentacion	en	1	first	XXXTentacion	2	False			no_holder_in_bucket	0	0	0						
+Q28561969	XXXTentacion	en	1	first	XXXTentacion	3	False			no_holder_in_bucket	0	0	0						
+Q28561969	XXXTentacion	en	1	first	XXXTentacion	4	False			no_holder_in_bucket	0	0	0						
+Q28561969	XXXTentacion	en	1	first	XXXTentacion	5	False			no_holder_in_bucket	0	0	0						
+Q28561969	XXXTentacion	en	1	first	XXXTentacion	6	False			no_holder_in_bucket	0	0	0						
+Q44233	Hesiod	en	2	first	Hesiod	2	False			no_holder_in_bucket	0	0	0						
+Q44233	Hesiod	en	2	first	Hesiod	3	False			no_holder_in_bucket	0	0	0						
+Q44233	Hesiod	en	2	first	Hesiod	4	False			no_holder_in_bucket	0	0	0						
+Q44233	Hesiod	en	2	first	Hesiod	5	False			no_holder_in_bucket	0	0	0						
+Q44233	Hesiod	en	2	first	Hesiod	6	False			no_holder_in_bucket	0	0	0						
+Q335273	Jayavarman VII	en	3	first	Jayavarman	3	False			no_holder_in_bucket	0	0	0						
+Q335273	Jayavarman VII	en	3	first	Jayavarman	4	True	Q3163289	Jayavarman IX Parameçvara		6	1	1	Parameçvara				False	
+Q335273	Jayavarman VII	en	3	first	Jayavarman	5	True	Q4160003	Jayavarman Kaundinya		4	1	1	Kaundinya				False	
+Q335273	Jayavarman VII	en	3	first	Jayavarman	6	False			only_full_name_twins	1	0	0						
+Q17403436	Shamir	en	4	first	Shamir	4	False			no_holder_in_bucket	0	0	0						
+Q17403436	Shamir	en	4	first	Shamir	5	True	Q16236164	Shamir Fenelon		3	3	1	Fenelon	Q30109763	Ken Fenelon	5.0	False	0.0
+Q17403436	Shamir	en	4	first	Shamir	6	True	Q26844900	Shamir Thomas		2	2	0	Thomas	Q208590	Kristin Scott Thomas	1.0	True	5.0
+Q7244649	Inoe-naishinnō	en	5	first	Inoe-naishinnō	5	False			no_holder_in_bucket	0	0	0						
+Q7244649	Inoe-naishinnō	en	5	first	Inoe-naishinnō	6	False			no_holder_in_bucket	0	0	0						
+Q24894785	Ngā-raurēkau	en	6	first	Ngā-raurēkau	6	False			no_holder_in_bucket	0	0	0						
+Q8581	Saladin	en	1	first	Saladin	1	False			no_holder_in_bucket	0	0	0						
+Q8581	Saladin	en	1	first	Saladin	2	False			no_holder_in_bucket	0	0	0						
+Q8581	Saladin	en	1	first	Saladin	3	False			no_holder_in_bucket	0	0	0						
+Q8581	Saladin	en	1	first	Saladin	4	True	Q108659277	Saladin K. Patterson		3	3	0	Patterson	Q546119	Scott Patterson	2.0	True	2.0
+Q8581	Saladin	en	1	first	Saladin	5	True	Q7403397	Saladin Martin		3	3	0	Martin	Q181677	George R. R. Martin	1.0	True	4.0
+Q8581	Saladin	en	1	first	Saladin	6	True	Q18637146	Saladin Bargicho		2	2	1	Bargicho	Q16236497	Salahadin Bargicho	6.0	False	0.0
+Q264896	Mayawati	en	2	first	Mayawati	2	False			no_holder_in_bucket	0	0	0						
+Q264896	Mayawati	en	2	first	Mayawati	3	False			no_holder_in_bucket	0	0	0						
+Q264896	Mayawati	en	2	first	Mayawati	4	False			no_holder_in_bucket	0	0	0						
+Q264896	Mayawati	en	2	first	Mayawati	5	False			no_holder_in_bucket	0	0	0						
+Q264896	Mayawati	en	2	first	Mayawati	6	False			no_holder_in_bucket	0	0	0						
+Q606125	Havoc	en	3	first	Havoc	3	False			no_holder_in_bucket	0	0	0						
+Q606125	Havoc	en	3	first	Havoc	4	True	Q2444944	Havoc Pennington		1	1	0	Pennington	Q557909	Ty Pennington	2.0	True	2.0
+Q606125	Havoc	en	3	first	Havoc	5	False			no_holder_in_bucket	0	0	0						
+Q606125	Havoc	en	3	first	Havoc	6	False			no_holder_in_bucket	0	0	0						
+Q124684249	Anzeigenhauptmeister	en	4	first	Anzeigenhauptmeister	4	False			no_holder_in_bucket	0	0	0						
+Q124684249	Anzeigenhauptmeister	en	4	first	Anzeigenhauptmeister	5	False			no_holder_in_bucket	0	0	0						
+Q124684249	Anzeigenhauptmeister	en	4	first	Anzeigenhauptmeister	6	False			no_holder_in_bucket	0	0	0						
+Q6411902	King Mānadeva	en	5	first	Mānadeva	5	False			no_holder_in_bucket	0	0	0						
+Q6411902	King Mānadeva	en	5	first	Mānadeva	6	False			no_holder_in_bucket	0	0	0						
+Q25621286	Kavat	en	6	first	Kavat	6	False			no_holder_in_bucket	0	0	0						
+Q114834007	IShowSpeed	en	1	first	IShowSpeed	1	False			no_holder_in_bucket	0	0	0						
+Q114834007	IShowSpeed	en	1	first	IShowSpeed	2	False			no_holder_in_bucket	0	0	0						
+Q114834007	IShowSpeed	en	1	first	IShowSpeed	3	False			no_holder_in_bucket	0	0	0						
+Q114834007	IShowSpeed	en	1	first	IShowSpeed	4	False			no_holder_in_bucket	0	0	0						
+Q114834007	IShowSpeed	en	1	first	IShowSpeed	5	False			no_holder_in_bucket	0	0	0						
+Q114834007	IShowSpeed	en	1	first	IShowSpeed	6	False			no_holder_in_bucket	0	0	0						
+Q39589	Caesarion	en	2	first	Caesarion	2	False			no_holder_in_bucket	0	0	0						
+Q39589	Caesarion	en	2	first	Caesarion	3	False			no_holder_in_bucket	0	0	0						
+Q39589	Caesarion	en	2	first	Caesarion	4	False			no_holder_in_bucket	0	0	0						
+Q39589	Caesarion	en	2	first	Caesarion	5	False			no_holder_in_bucket	0	0	0						
+Q39589	Caesarion	en	2	first	Caesarion	6	False			no_holder_in_bucket	0	0	0						
+Q5423269	Ezhil	en	3	first	Ezhil	3	False			no_holder_in_bucket	0	0	0						
+Q5423269	Ezhil	en	3	first	Ezhil	4	False			no_holder_in_bucket	0	0	0						
+Q5423269	Ezhil	en	3	first	Ezhil	5	False			no_holder_in_bucket	0	0	0						
+Q5423269	Ezhil	en	3	first	Ezhil	6	False			no_holder_in_bucket	0	0	0						
+Q5350530	Ekoji I	en	4	first	Ekoji	4	False			no_holder_in_bucket	0	0	0						
+Q5350530	Ekoji I	en	4	first	Ekoji	5	False			only_full_name_twins	1	0	0						
+Q5350530	Ekoji I	en	4	first	Ekoji	6	False			no_holder_in_bucket	0	0	0						
+Q2464872	Dausprungas	en	5	first	Dausprungas	5	False			no_holder_in_bucket	0	0	0						
+Q2464872	Dausprungas	en	5	first	Dausprungas	6	False			no_holder_in_bucket	0	0	0						
+Q66013184	Richer, Bishop of Verdun	en	6	first	Richer	6	True	Q20735429	Richer Pérez		3	2	0	Pérez	Q82805	Sergio Pérez	2.0	True	4.0
+Q151754	Anne, Princess Royal	en	1	first	Anne	1	True	Q183532	Anne Bancroft		6	5	5	Bancroft	Q5024800	Cameron Bancroft	3.0	False	-2.0
+Q151754	Anne, Princess Royal	en	1	first	Anne	2	True	Q44520	Anne Brontë		27	23	18	Brontë	Q80137	Emily Brontë	2.0	False	0.0
+Q151754	Anne, Princess Royal	en	1	first	Anne	3	True	Q47490001	Anne Hillerman		101	84	32	Hillerman	Q181920	Tony Hillerman	2.0	True	1.0
+Q151754	Anne, Princess Royal	en	1	first	Anne	4	True	Q42571366	Anne Finucane		394	347	132	Finucane	Q2579846	Paddy Finucane	3.0	True	1.0
+Q151754	Anne, Princess Royal	en	1	first	Anne	5	True	Q4768283	Anne Downie		786	735	182	Downie	Q5585076	Gord Downie	2.0	True	3.0
+Q151754	Anne, Princess Royal	en	1	first	Anne	6	True	Q25433321	Anne Nafstad Lyftingsmo		1183	1099	309	Lyftingsmo				False	
+Q152148	Wenceslaus IV of Bohemia	en	2	first	Wenceslaus	2	False			no_holder_in_bucket	0	0	0						
+Q152148	Wenceslaus IV of Bohemia	en	2	first	Wenceslaus	3	False			only_full_name_twins	4	0	0						
+Q152148	Wenceslaus IV of Bohemia	en	2	first	Wenceslaus	4	True	Q448555	Wenceslaus Hollar		2	1	1	Hollar	Q6239609	John Hollar	5.0	False	-1.0
+Q152148	Wenceslaus IV of Bohemia	en	2	first	Wenceslaus	5	True	Q7982317	Wenceslaus Linck		10	2	2	Linck	Q116872137	Léo Linck	5.0	False	0.0
+Q152148	Wenceslaus IV of Bohemia	en	2	first	Wenceslaus	6	True	Q60607877	Wenceslaus Paprocki		13	4	0	Paprocki	Q2425151	Thomas J. Paprocki	4.0	True	2.0
+Q7490467	Sharreth	en	3	first	Sharreth	3	False			no_holder_in_bucket	0	0	0						
+Q7490467	Sharreth	en	3	first	Sharreth	4	False			no_holder_in_bucket	0	0	0						
+Q7490467	Sharreth	en	3	first	Sharreth	5	False			no_holder_in_bucket	0	0	0						
+Q7490467	Sharreth	en	3	first	Sharreth	6	False			no_holder_in_bucket	0	0	0						
+Q312689	Nabis	en	4	first	Nabis	4	False			no_holder_in_bucket	0	0	0						
+Q312689	Nabis	en	4	first	Nabis	5	False			no_holder_in_bucket	0	0	0						
+Q312689	Nabis	en	4	first	Nabis	6	False			no_holder_in_bucket	0	0	0						
+Q7698296	Temperamento	en	5	first	Temperamento	5	False			no_holder_in_bucket	0	0	0						
+Q7698296	Temperamento	en	5	first	Temperamento	6	False			no_holder_in_bucket	0	0	0						
+Q111181228	Wildgirl	en	6	first	Wildgirl	6	False			no_holder_in_bucket	0	0	0						
+Q8409	Alexander the Great	en	1	first	Alexander	1	True	Q30123133	Alexander Volkanovski		5	4	4	Volkanovski	Q66459257	Ivan Volkanovski	6.0	False	-5.0
+Q8409	Alexander the Great	en	1	first	Alexander	2	True	Q37064	Alexander Fleming		37	28	22	Fleming	Q82104	Ian Fleming	1.0	True	1.0
+Q8409	Alexander the Great	en	1	first	Alexander	3	True	Q465207	Alexander Schmorell		161	129	88	Schmorell				False	
+Q8409	Alexander the Great	en	1	first	Alexander	4	True	Q4718926	Alexander Gardner		766	680	393	Gardner	Q164487	Ava Gardner	1.0	True	3.0
+Q8409	Alexander the Great	en	1	first	Alexander	5	True	Q16164141	Alexander Struys		1796	1658	584	Struys	Q4443573	Jan Janszoon Struys	5.0	False	0.0
+Q8409	Alexander the Great	en	1	first	Alexander	6	True	Q18526390	Alexander Petrie		3135	2891	714	Petrie	Q4727316	Alistair Petrie	2.0	True	4.0
+Q310739	Hephaestion	en	2	first	Hephaestion	2	False			no_holder_in_bucket	0	0	0						
+Q310739	Hephaestion	en	2	first	Hephaestion	3	False			no_holder_in_bucket	0	0	0						
+Q310739	Hephaestion	en	2	first	Hephaestion	4	False			no_holder_in_bucket	0	0	0						
+Q310739	Hephaestion	en	2	first	Hephaestion	5	False			only_full_name_twins	2	0	0						
+Q310739	Hephaestion	en	2	first	Hephaestion	6	False			no_holder_in_bucket	0	0	0						
+Q374923	Ephialtes of Trachis	en	3	first	Ephialtes	3	False			no_holder_in_bucket	0	0	0						
+Q374923	Ephialtes of Trachis	en	3	first	Ephialtes	4	False			only_full_name_twins	1	0	0						
+Q374923	Ephialtes of Trachis	en	3	first	Ephialtes	5	False			no_holder_in_bucket	0	0	0						
+Q374923	Ephialtes of Trachis	en	3	first	Ephialtes	6	False			no_holder_in_bucket	0	0	0						
+Q170467	Philip V of Spain	es	1	first	Philip	1	False			only_full_name_twins	3	0	0						
+Q170467	Philip V of Spain	es	1	first	Philip	2	True	Q171091	Philip K. Dick		5	2	2	Dick	Q367094	Andy Dick	4.0	False	-2.0
+Q170467	Philip V of Spain	es	1	first	Philip	3	True	Q528839	Philip Michael Thomas		18	8	5	Thomas	Q208590	Kristin Scott Thomas	3.0	False	0.0
+Q170467	Philip V of Spain	es	1	first	Philip	4	True	Q1321739	Philip Ahn		54	39	20	Ahn	Q24000262	Ahn Hyo-seop	2.0	True	2.0
+Q170467	Philip V of Spain	es	1	first	Philip	5	True	Q62885	Philip Louis, Count Palatine of Neuburg		123	84	39	Louis	Q273206	Joe Louis	3.0	True	2.0
+Q170467	Philip V of Spain	es	1	first	Philip	6	True	Q4167330	Philip Dowson		210	133	45	Dowson	Q1231493	Ernest Dowson	5.0	True	1.0
+Q106036729	L-Gante	es	2	first	L-Gante	2	False			no_holder_in_bucket	0	0	0						
+Q106036729	L-Gante	es	2	first	L-Gante	3	False			no_holder_in_bucket	0	0	0						
+Q106036729	L-Gante	es	2	first	L-Gante	4	False			no_holder_in_bucket	0	0	0						
+Q106036729	L-Gante	es	2	first	L-Gante	5	False			no_holder_in_bucket	0	0	0						
+Q106036729	L-Gante	es	2	first	L-Gante	6	False			no_holder_in_bucket	0	0	0						
+Q369176	Tanguito	es	3	first	Tanguito	3	False			no_holder_in_bucket	0	0	0						
+Q369176	Tanguito	es	3	first	Tanguito	4	False			no_holder_in_bucket	0	0	0						
+Q369176	Tanguito	es	3	first	Tanguito	5	False			no_holder_in_bucket	0	0	0						
+Q369176	Tanguito	es	3	first	Tanguito	6	False			no_holder_in_bucket	0	0	0						
+Q2287273	Ailyn	es	4	first	Ailyn	4	False			no_holder_in_bucket	0	0	0						
+Q2287273	Ailyn	es	4	first	Ailyn	5	True	Q4697102	Ailyn Pérez		1	1	0	Pérez	Q11684627	Javier Ruiz Pérez	1.0	True	4.0
+Q2287273	Ailyn	es	4	first	Ailyn	6	False			no_holder_in_bucket	0	0	0						
+Q734062	Skream	es	5	first	Skream	5	False			no_holder_in_bucket	0	0	0						
+Q734062	Skream	es	5	first	Skream	6	False			no_holder_in_bucket	0	0	0						
+Q696738	Sambor II, Duke of Pomerania	es	6	first	Sambor	6	False			no_holder_in_bucket	0	0	0						
+Q531814	Kaká	es	1	first	Kaká	1	False			no_holder_in_bucket	0	0	0						
+Q531814	Kaká	es	1	first	Kaká	2	False			no_holder_in_bucket	0	0	0						
+Q531814	Kaká	es	1	first	Kaká	3	False			no_holder_in_bucket	0	0	0						
+Q531814	Kaká	es	1	first	Kaká	4	False			no_holder_in_bucket	0	0	0						
+Q531814	Kaká	es	1	first	Kaká	5	False			only_full_name_twins	1	0	0						
+Q531814	Kaká	es	1	first	Kaká	6	True	Q10313638	Kaká Werá		1	1	1	Werá				False	
+Q28071144	Raye	es	2	first	Raye	2	False			no_holder_in_bucket	0	0	0						
+Q28071144	Raye	es	2	first	Raye	3	False			no_holder_in_bucket	0	0	0						
+Q28071144	Raye	es	2	first	Raye	4	False			no_holder_in_bucket	0	0	0						
+Q28071144	Raye	es	2	first	Raye	5	False			no_holder_in_bucket	0	0	0						
+Q28071144	Raye	es	2	first	Raye	6	False			no_holder_in_bucket	0	0	0						
+Q192371	Polycarp	es	3	first	Polycarp	3	False			no_holder_in_bucket	0	0	0						
+Q192371	Polycarp	es	3	first	Polycarp	4	False			no_holder_in_bucket	0	0	0						
+Q192371	Polycarp	es	3	first	Polycarp	5	False			recent_or_bot	1	0	0						
+Q192371	Polycarp	es	3	first	Polycarp	6	True	Q75724206	Polycarp Schmoll		1	1	0	Schmoll	Q3364510	Milagros Schmoll	4.0	True	2.0
+Q6151322	Tozcuecuextli	es	4	first	Tozcuecuextli	4	False			no_holder_in_bucket	0	0	0						
+Q6151322	Tozcuecuextli	es	4	first	Tozcuecuextli	5	False			no_holder_in_bucket	0	0	0						
+Q6151322	Tozcuecuextli	es	4	first	Tozcuecuextli	6	False			no_holder_in_bucket	0	0	0						
+Q259396	May'n	es	5	first	May'n	5	False			no_holder_in_bucket	0	0	0						
+Q259396	May'n	es	5	first	May'n	6	False			no_holder_in_bucket	0	0	0						
+Q287573	Al-Baydawi	es	6	first	Al-Baydawi	6	False			no_holder_in_bucket	0	0	0						
+Q296850	Baldwin IV of Jerusalem	es	1	first	Baldwin	1	False			no_holder_in_bucket	0	0	0						
+Q296850	Baldwin IV of Jerusalem	es	1	first	Baldwin	2	False			no_holder_in_bucket	0	0	0						
+Q296850	Baldwin IV of Jerusalem	es	1	first	Baldwin	3	False			only_full_name_twins	3	0	0						
+Q296850	Baldwin IV of Jerusalem	es	1	first	Baldwin	4	False			only_full_name_twins	9	0	0						
+Q296850	Baldwin IV of Jerusalem	es	1	first	Baldwin	5	True	Q57602	Baldwin Spencer		9	1	0	Spencer	Q221074	Bud Spencer	2.0	True	3.0
+Q296850	Baldwin IV of Jerusalem	es	1	first	Baldwin	6	True	Q811187	Baldwin FitzGilbert		11	2	1	FitzGilbert				False	
+Q936229	Vico C	es	2	first	Vico	2	False			no_holder_in_bucket	0	0	0						
+Q936229	Vico C	es	2	first	Vico	3	False			no_holder_in_bucket	0	0	0						
+Q936229	Vico C	es	2	first	Vico	4	True	Q25438601	Vico Escorcia		3	2	1	Escorcia	Q22080887	Leonardo Escorcia	5.0	False	-1.0
+Q936229	Vico C	es	2	first	Vico	5	True	Q1362985	Vico Magistretti		1	1	1	Magistretti				False	
+Q936229	Vico C	es	2	first	Vico	6	True	Q117370	Vico Torriani		2	2	1	Torriani	Q3830464	Leonardo Torriani	4.0	True	2.0
+Q170499	Formosus	es	3	first	Formosus	3	False			no_holder_in_bucket	0	0	0						
+Q170499	Formosus	es	3	first	Formosus	4	False			no_holder_in_bucket	0	0	0						
+Q170499	Formosus	es	3	first	Formosus	5	False			no_holder_in_bucket	0	0	0						
+Q170499	Formosus	es	3	first	Formosus	6	False			no_holder_in_bucket	0	0	0						
+Q6137930	Tadea of Austria	es	4	first	Tadea	4	False			no_holder_in_bucket	0	0	0						
+Q6137930	Tadea of Austria	es	4	first	Tadea	5	True	Q123301222	Tadea González Manrique		3	3	0	Manrique	Q581285	César Manrique	2.0	True	3.0
+Q6137930	Tadea of Austria	es	4	first	Tadea	6	False			no_holder_in_bucket	0	0	0						
+Q746501	Vigilantius	es	5	first	Vigilantius	5	False			no_holder_in_bucket	0	0	0						
+Q746501	Vigilantius	es	5	first	Vigilantius	6	False			only_full_name_twins	1	0	0						
+Q1387790	Micon	es	6	first	Micon	6	False			no_holder_in_bucket	0	0	0						
+Q191045	Felipe VI of Spain	es	1	first	Felipe	1	False			no_holder_in_bucket	0	0	0						
+Q191045	Felipe VI of Spain	es	1	first	Felipe	2	True	Q389491	Felipe Camiroaga		4	4	3	Camiroaga	Q5904878	Humberto Camiroaga	4.0	False	-2.0
+Q191045	Felipe VI of Spain	es	1	first	Felipe	3	True	Q473217	Felipe Huaman Puma de Ayala		35	28	16	de Ayala	Q608974	Pilar López de Ayala	3.0	False	0.0
+Q191045	Felipe VI of Spain	es	1	first	Felipe	4	True	Q126488164	Felipe Leal Fernández		142	126	51	Fernández	Q96105248	Enzo Fernández	1.0	True	3.0
+Q191045	Felipe VI of Spain	es	1	first	Felipe	5	True	Q3391523	Felipe Lazcano y Morales de Setién		301	280	65	de Setién	Q2610077	Enrique Flórez de Setién	4.0	True	1.0
+Q191045	Felipe VI of Spain	es	1	first	Felipe	6	True	Q5858207	Felipe González Vallejo		219	195	39	Vallejo	Q222744	César Vallejo	2.0	True	4.0
+Q102139	Margrethe II of Denmark	es	2	first	Margrethe	2	False			no_holder_in_bucket	0	0	0						
+Q102139	Margrethe II of Denmark	es	2	first	Margrethe	3	False			no_holder_in_bucket	0	0	0						
+Q102139	Margrethe II of Denmark	es	2	first	Margrethe	4	True	Q270820	Margrethe Vestager		2	1	1	Vestager				False	
+Q102139	Margrethe II of Denmark	es	2	first	Margrethe	5	False			no_holder_in_bucket	0	0	0						
+Q102139	Margrethe II of Denmark	es	2	first	Margrethe	6	True	Q4961236	Margrethe Lasson		2	2	1	Lasson				False	
+Q234716	Yanni	es	3	first	Yanni	3	False			no_holder_in_bucket	0	0	0						
+Q234716	Yanni	es	3	first	Yanni	4	False			no_holder_in_bucket	0	0	0						
+Q234716	Yanni	es	3	first	Yanni	5	True	Q98076921	Yanni Wetzell		1	1	1	Wetzell	Q7106954	Oskar Wetzell	6.0	False	-1.0
+Q234716	Yanni	es	3	first	Yanni	6	True	Q3571720	Yanni Gourde		1	1	1	Gourde				False	
+Q97483637	Leony	es	4	first	Leony	4	False			no_holder_in_bucket	0	0	0						
+Q97483637	Leony	es	4	first	Leony	5	False			no_holder_in_bucket	0	0	0						
+Q97483637	Leony	es	4	first	Leony	6	False			no_holder_in_bucket	0	0	0						
+Q5412073	Europa of Macedon	es	5	first	Europa	5	False			no_holder_in_bucket	0	0	0						
+Q5412073	Europa of Macedon	es	5	first	Europa	6	False			no_holder_in_bucket	0	0	0						
+Q3239160	Phthia of Epirus	es	6	first	Phthia	6	False			only_full_name_twins	2	0	0						
+Q36174	Charles II of Spain	es	1	first	Charles	1	True	Q485508	Charles Manson		5	2	2	Manson	Q186327	Marilyn Manson	2.0	False	-1.0
+Q36174	Charles II of Spain	es	1	first	Charles	2	True	Q797945	Charles Aránguiz		17	11	11	Aránguiz	Q39083188	Pablo Aránguiz	4.0	False	-2.0
+Q36174	Charles II of Spain	es	1	first	Charles	3	True	Q1066396	"Charles ""Tex"" Watson"		50	27	19	Watson	Q39476	Emma Watson	1.0	True	2.0
+Q36174	Charles II of Spain	es	1	first	Charles	4	True	Q116995	Charles Dutoit		211	171	93	Dutoit	Q23900519	Fernando Sabio Dutoit	5.0	False	-1.0
+Q36174	Charles II of Spain	es	1	first	Charles	5	True	Q2351059	Charles Henri of Lorraine, Prince of Commercy		500	440	196	Henri	Q445056	Louis Henri, Prince of Condé	4.0	True	1.0
+Q36174	Charles II of Spain	es	1	first	Charles	6	True	Q2520519	Charles Didelot		1040	760	303	Didelot				False	
+Q39230	Marquinhos	es	2	first	Marquinhos	2	False			no_holder_in_bucket	0	0	0						
+Q39230	Marquinhos	es	2	first	Marquinhos	3	False			no_holder_in_bucket	0	0	0						
+Q39230	Marquinhos	es	2	first	Marquinhos	4	False			only_full_name_twins	1	0	0						
+Q39230	Marquinhos	es	2	first	Marquinhos	5	True	Q47545173	Marquinhos Cipriano		4	4	1	Cipriano	Q84598780	Antonio Cipriano	3.0	True	2.0
+Q39230	Marquinhos	es	2	first	Marquinhos	6	True	Q26692175	Marquinhos Trad		1	1	1	Trad	Q10336120	Nelson Trad	6.0	False	0.0
+Q310686	Dionysius the Areopagite	es	3	first	Dionysius	3	True	Q274091	Dionysius Exiguus		1	1	1	Exiguus				False	
+Q310686	Dionysius the Areopagite	es	3	first	Dionysius	4	True	Q344124	Dionysius Thrax		6	1	0	Thrax	Q1777	Maximinus Thrax	3.0	True	1.0
+Q310686	Dionysius the Areopagite	es	3	first	Dionysius	5	True	Q905875	Dionysius Lardner		7	2	2	Lardner	Q728542	Ring Lardner Jr.	5.0	False	0.0
+Q310686	Dionysius the Areopagite	es	3	first	Dionysius	6	True	Q3028750	Dionysius Cato		12	4	2	Cato	Q1372970	Marcus Porcius Cato	5.0	True	1.0
+Q5643093	Halloween	es	4	first	Halloween	4	False			no_holder_in_bucket	0	0	0						
+Q5643093	Halloween	es	4	first	Halloween	5	False			no_holder_in_bucket	0	0	0						
+Q5643093	Halloween	es	4	first	Halloween	6	False			no_holder_in_bucket	0	0	0						
+Q27553861	Madola	es	5	first	Madola	5	False			no_holder_in_bucket	0	0	0						
+Q27553861	Madola	es	5	first	Madola	6	False			no_holder_in_bucket	0	0	0						
+Q9439	Victoria	pt	1	first	Victoria	1	False			no_holder_in_bucket	0	0	0						
+Q9439	Victoria	pt	1	first	Victoria	2	False			no_holder_in_bucket	0	0	0						
+Q9439	Victoria	pt	1	first	Victoria	3	True	Q106859392	Victoria De Angelis		12	7	7	De Angelis	Q26034812	Matilda De Angelis	3.0	False	0.0
+Q9439	Victoria	pt	1	first	Victoria	4	True	Q271597	Victoria Tennant		21	15	11	Tennant	Q214601	David Tennant	3.0	True	1.0
+Q9439	Victoria	pt	1	first	Victoria	5	True	Q21683191	Victoria Amelina		22	19	12	Amelina				False	
+Q9439	Victoria	pt	1	first	Victoria	6	True	Q104156907	Victoria Jamali		44	40	24	Jamali	Q140144	Zafarullah Khan Jamali	6.0	False	0.0
+Q983074	Toquinho	pt	2	first	Toquinho	2	False			no_holder_in_bucket	0	0	0						
+Q983074	Toquinho	pt	2	first	Toquinho	3	False			no_holder_in_bucket	0	0	0						
+Q983074	Toquinho	pt	2	first	Toquinho	4	False			no_holder_in_bucket	0	0	0						
+Q983074	Toquinho	pt	2	first	Toquinho	5	False			no_holder_in_bucket	0	0	0						
+Q983074	Toquinho	pt	2	first	Toquinho	6	False			no_holder_in_bucket	0	0	0						
+Q80398	Pericles	pt	3	first	Pericles	3	False			no_holder_in_bucket	0	0	0						
+Q80398	Pericles	pt	3	first	Pericles	4	False			no_holder_in_bucket	0	0	0						
+Q80398	Pericles	pt	3	first	Pericles	5	True	Q1256007	Pericles de Oliveira Ramos		3	2	0	Ramos	Q954355	Tony Ramos	1.0	True	4.0
+Q80398	Pericles	pt	3	first	Pericles	6	False			no_holder_in_bucket	0	0	0						
+Q10343690	Pajeú	pt	4	first	Pajeú	4	False			no_holder_in_bucket	0	0	0						
+Q10343690	Pajeú	pt	4	first	Pajeú	5	False			no_holder_in_bucket	0	0	0						
+Q10343690	Pajeú	pt	4	first	Pajeú	6	False			no_holder_in_bucket	0	0	0						
+Q85763560	Giovânia	pt	5	first	Giovânia	5	False			no_holder_in_bucket	0	0	0						
+Q85763560	Giovânia	pt	5	first	Giovânia	6	False			no_holder_in_bucket	0	0	0						
+Q51883228	Argyrius	pt	6	first	Argyrius	6	False			no_holder_in_bucket	0	0	0						
+Q275939	Xuxa	pt	1	first	Xuxa	1	False			no_holder_in_bucket	0	0	0						
+Q275939	Xuxa	pt	1	first	Xuxa	2	False			no_holder_in_bucket	0	0	0						
+Q275939	Xuxa	pt	1	first	Xuxa	3	True	Q10394437	Xuxa Lopes		1	1	0	Lopes	Q2049893	Leila Lopes	2.0	True	1.0
+Q275939	Xuxa	pt	1	first	Xuxa	4	False			no_holder_in_bucket	0	0	0						
+Q275939	Xuxa	pt	1	first	Xuxa	5	False			no_holder_in_bucket	0	0	0						
+Q275939	Xuxa	pt	1	first	Xuxa	6	False			no_holder_in_bucket	0	0	0						
+Q42207	Caravaggio	pt	2	first	Caravaggio	2	False			no_holder_in_bucket	0	0	0						
+Q42207	Caravaggio	pt	2	first	Caravaggio	3	False			no_holder_in_bucket	0	0	0						
+Q42207	Caravaggio	pt	2	first	Caravaggio	4	False			no_holder_in_bucket	0	0	0						
+Q42207	Caravaggio	pt	2	first	Caravaggio	5	False			no_holder_in_bucket	0	0	0						
+Q42207	Caravaggio	pt	2	first	Caravaggio	6	False			no_holder_in_bucket	0	0	0						
+Q313234	Amel-Marduk	pt	3	first	Amel-Marduk	3	False			no_holder_in_bucket	0	0	0						
+Q313234	Amel-Marduk	pt	3	first	Amel-Marduk	4	False			no_holder_in_bucket	0	0	0						
+Q313234	Amel-Marduk	pt	3	first	Amel-Marduk	5	False			no_holder_in_bucket	0	0	0						
+Q313234	Amel-Marduk	pt	3	first	Amel-Marduk	6	False			no_holder_in_bucket	0	0	0						
+Q447451	Sabellius	pt	4	first	Sabellius	4	False			no_holder_in_bucket	0	0	0						
+Q447451	Sabellius	pt	4	first	Sabellius	5	False			no_holder_in_bucket	0	0	0						
+Q447451	Sabellius	pt	4	first	Sabellius	6	False			no_holder_in_bucket	0	0	0						
+Q61000255	Anaadi	pt	5	first	Anaadi	5	False			no_holder_in_bucket	0	0	0						
+Q61000255	Anaadi	pt	5	first	Anaadi	6	False			no_holder_in_bucket	0	0	0						
+Q938867	Rhetorius	pt	6	first	Rhetorius	6	False			no_holder_in_bucket	0	0	0						
+Q3810078	Jorginho	pt	1	first	Jorginho	1	False			no_holder_in_bucket	0	0	0						
+Q3810078	Jorginho	pt	1	first	Jorginho	2	True	Q10308318	Jorginho Melo		2	1	1	Melo	Q39667548	Arthur Melo	2.0	False	0.0
+Q3810078	Jorginho	pt	1	first	Jorginho	3	False			no_holder_in_bucket	0	0	0						
+Q3810078	Jorginho	pt	1	first	Jorginho	4	True	Q3183908	Jorginho do Império		7	5	3	do Império	Q16490677	Aniceto do Império	4.0	False	0.0
+Q3810078	Jorginho	pt	1	first	Jorginho	5	True	Q30935634	Jorginho Araújo		5	5	2	Araújo	Q2732423	Taís Araújo	2.0	True	3.0
+Q3810078	Jorginho	pt	1	first	Jorginho	6	False			no_holder_in_bucket	0	0	0						
+Q468925	Prince Gaston, Count of Eu	pt	2	first	Gaston	2	False			no_holder_in_bucket	0	0	0						
+Q468925	Prince Gaston, Count of Eu	pt	2	first	Gaston	3	True	Q270800	Gaston Bachelard		1	1	1	Bachelard				False	
+Q468925	Prince Gaston, Count of Eu	pt	2	first	Gaston	4	True	Q112193	Gaston Glock		4	3	3	Glock	Q76719	Timo Glock	4.0	False	0.0
+Q468925	Prince Gaston, Count of Eu	pt	2	first	Gaston	5	True	Q2757496	Gaston Berger		18	13	6	Berger	Q78502	Gerhard Berger	3.0	True	2.0
+Q468925	Prince Gaston, Count of Eu	pt	2	first	Gaston	6	True	Q2636800	Gaston Peltier		46	40	26	Peltier	Q10334268	Márcia Peltier	4.0	True	2.0
+Q7129024	Uê	pt	3	first	Uê	3	False			no_holder_in_bucket	0	0	0						
+Q7129024	Uê	pt	3	first	Uê	4	False			no_holder_in_bucket	0	0	0						
+Q7129024	Uê	pt	3	first	Uê	5	False			no_holder_in_bucket	0	0	0						
+Q7129024	Uê	pt	3	first	Uê	6	False			no_holder_in_bucket	0	0	0						
+Q16027872	NZo	pt	4	first	NZo	4	False			no_holder_in_bucket	0	0	0						
+Q16027872	NZo	pt	4	first	NZo	5	False			no_holder_in_bucket	0	0	0						
+Q16027872	NZo	pt	4	first	NZo	6	False			no_holder_in_bucket	0	0	0						
+Q314677	Pacuvius	pt	5	first	Pacuvius	5	False			no_holder_in_bucket	0	0	0						
+Q314677	Pacuvius	pt	5	first	Pacuvius	6	False			recent_or_bot	1	0	0						
+Q298577	Marwan I	ar	1	first	Marwan	1	False			only_full_name_twins	1	0	0						
+Q298577	Marwan I	ar	1	first	Marwan	2	True	Q12242363	Marwan Farhat		4	4	4	Farhat	Q16119742	Ahmed Farhat	3.0	False	-1.0
+Q298577	Marwan I	ar	1	first	Marwan	3	True	Q116501954	Marwan Al-Sahafi		22	17	6	Al-Sahafi	Q24061914	Ziyad Al-Sahafi	4.0	False	-1.0
+Q298577	Marwan I	ar	1	first	Marwan	4	True	Q13416615	Marwan Kabha		47	42	24	Kabha	Q12408942	Mustafa Kabha	4.0	False	0.0
+Q298577	Marwan I	ar	1	first	Marwan	5	True	Q6778557	Marwan Mabrouk		13	7	4	Mabrouk	Q12188814	Elshahat Mabrouk	2.0	True	3.0
+Q298577	Marwan I	ar	1	first	Marwan	6	False			recent_or_bot	1	0	0						
+Q222831	Carlos the Jackal	ar	2	first	Carlos	2	True	Q50600	Carlos Tevez		5	3	2	Tevez				False	
+Q222831	Carlos the Jackal	ar	2	first	Carlos	3	True	Q190917	Carlos Alberto Parreira		20	18	16	Parreira				False	
+Q222831	Carlos the Jackal	ar	2	first	Carlos	4	True	Q313793	Carlos Bernard		118	90	61	Bernard	Q208230	Claude Bernard	3.0	True	1.0
+Q222831	Carlos the Jackal	ar	2	first	Carlos	5	True	Q2714525	Carlos Fernando Borja		381	306	79	Borja	Q4094820	Miguel Borja	4.0	True	1.0
+Q222831	Carlos the Jackal	ar	2	first	Carlos	6	True	Q5042666	Carlos Solano		916	753	84	Solano	Q378005	Nolberto Solano	4.0	True	2.0
+Q188648	Raven-Symoné	ar	3	first	Raven-Symoné	3	False			no_holder_in_bucket	0	0	0						
+Q188648	Raven-Symoné	ar	3	first	Raven-Symoné	4	False			no_holder_in_bucket	0	0	0						
+Q188648	Raven-Symoné	ar	3	first	Raven-Symoné	5	False			no_holder_in_bucket	0	0	0						
+Q188648	Raven-Symoné	ar	3	first	Raven-Symoné	6	False			no_holder_in_bucket	0	0	0						
+Q19603912	Hwasa	ar	4	first	Hwasa	4	False			no_holder_in_bucket	0	0	0						
+Q19603912	Hwasa	ar	4	first	Hwasa	5	False			no_holder_in_bucket	0	0	0						
+Q19603912	Hwasa	ar	4	first	Hwasa	6	False			no_holder_in_bucket	0	0	0						
+Q454789	Raimondo, Prince Montecuccoli	ar	5	first	Raimondo	5	False			no_holder_in_bucket	0	0	0						
+Q454789	Raimondo, Prince Montecuccoli	ar	5	first	Raimondo	6	False			no_holder_in_bucket	0	0	0						
+Q83161011	Kamo-Kamo	ar	6	first	Kamo-Kamo	6	False			no_holder_in_bucket	0	0	0						
+Q311796	Fuad II of Egypt	ar	1	first	Fuad	1	False			only_full_name_twins	1	0	0						
+Q311796	Fuad II of Egypt	ar	1	first	Fuad	2	True	Q17410819	Fuad Masum		1	1	1	Masum	Q17198142	Juwan Fouad Masum	4.0	False	-2.0
+Q311796	Fuad II of Egypt	ar	1	first	Fuad	3	True	Q96863707	Fuad Shukr		6	6	4	Shukr	Q129758063	Naser inn Shukr	4.0	False	-1.0
+Q311796	Fuad II of Egypt	ar	1	first	Fuad	4	True	Q20403576	Fuad Sharif		28	26	11	Sharif	Q170515	Omar Sharif	1.0	True	3.0
+Q311796	Fuad II of Egypt	ar	1	first	Fuad	5	True	Q520903	Fuad Rouhani		16	12	5	Rouhani	Q348144	Hassan Rouhani	2.0	True	3.0
+Q311796	Fuad II of Egypt	ar	1	first	Fuad	6	True	Q15428039	Fuad Salayev		5	4	1	Salayev				False	
+Q201465	Al-Muqtadir	ar	2	first	Al-Muqtadir	2	False			no_holder_in_bucket	0	0	0						
+Q201465	Al-Muqtadir	ar	2	first	Al-Muqtadir	3	False			no_holder_in_bucket	0	0	0						
+Q201465	Al-Muqtadir	ar	2	first	Al-Muqtadir	4	False			no_holder_in_bucket	0	0	0						
+Q201465	Al-Muqtadir	ar	2	first	Al-Muqtadir	5	False			no_holder_in_bucket	0	0	0						
+Q201465	Al-Muqtadir	ar	2	first	Al-Muqtadir	6	False			no_holder_in_bucket	0	0	0						
+Q185856	Barnabas	ar	3	first	Barnabas	3	False			no_holder_in_bucket	0	0	0						
+Q185856	Barnabas	ar	3	first	Barnabas	4	False			no_holder_in_bucket	0	0	0						
+Q185856	Barnabas	ar	3	first	Barnabas	5	False			no_holder_in_bucket	0	0	0						
+Q185856	Barnabas	ar	3	first	Barnabas	6	False			no_holder_in_bucket	0	0	0						
+Q231582	Padmasambhava	ar	4	first	Padmasambhava	4	False			no_holder_in_bucket	0	0	0						
+Q231582	Padmasambhava	ar	4	first	Padmasambhava	5	False			no_holder_in_bucket	0	0	0						
+Q231582	Padmasambhava	ar	4	first	Padmasambhava	6	False			no_holder_in_bucket	0	0	0						
+Q16863387	Luhrasp	ar	5	first	Luhrasp	5	False			no_holder_in_bucket	0	0	0						
+Q16863387	Luhrasp	ar	5	first	Luhrasp	6	False			no_holder_in_bucket	0	0	0						
+Q2528907	King Gyan	ar	6	first	Gyan	6	False			no_holder_in_bucket	0	0	0						
+Q114749	Ahmed I	ar	1	first	Ahmed	1	True	Q60575825	Ahmed Al Awady		10	10	10	Al Awady	Q139537770	Diaa Al Awady	2.0	False	-1.0
+Q114749	Ahmed I	ar	1	first	Ahmed	2	True	Q4115204	Ahmed Ramzy		85	76	60	Ramzy	Q12217152	Soheir Ramzy	1.0	True	1.0
+Q114749	Ahmed I	ar	1	first	Ahmed	3	True	Q16119750	Ahmed Fadhl al-Qumindan		294	249	160	al-Qumindan				False	
+Q114749	Ahmed I	ar	1	first	Ahmed	4	True	Q4696055	Ahmed Yousef		712	603	315	Yousef	Q131436190	Amjad Yousef	2.0	True	2.0
+Q114749	Ahmed I	ar	1	first	Ahmed	5	True	Q4696051	Ahmed Usman		325	251	110	Usman	Q21290332	Kamaru Usman	3.0	True	2.0
+Q114749	Ahmed I	ar	1	first	Ahmed	6	True	Q26837951	Ahmed Rizuvan		129	31	13	Rizuvan				False	
+Q62766	Jay-Z	ar	2	first	Jay-Z	2	False			no_holder_in_bucket	0	0	0						
+Q62766	Jay-Z	ar	2	first	Jay-Z	3	False			no_holder_in_bucket	0	0	0						
+Q62766	Jay-Z	ar	2	first	Jay-Z	4	False			no_holder_in_bucket	0	0	0						
+Q62766	Jay-Z	ar	2	first	Jay-Z	5	False			no_holder_in_bucket	0	0	0						
+Q62766	Jay-Z	ar	2	first	Jay-Z	6	False			no_holder_in_bucket	0	0	0						
+Q109299681	Minerva	ar	3	first	Minerva	3	False			no_holder_in_bucket	0	0	0						
+Q109299681	Minerva	ar	3	first	Minerva	4	False			no_holder_in_bucket	0	0	0						
+Q109299681	Minerva	ar	3	first	Minerva	5	False			no_holder_in_bucket	0	0	0						
+Q109299681	Minerva	ar	3	first	Minerva	6	True	Q6864485	Minerva Bloom		2	2	0	Bloom	Q44467	Orlando Bloom	3.0	True	3.0
+Q47380781	Wanas	ar	4	first	Wanas	4	False			no_holder_in_bucket	0	0	0						
+Q47380781	Wanas	ar	4	first	Wanas	5	False			no_holder_in_bucket	0	0	0						
+Q47380781	Wanas	ar	4	first	Wanas	6	False			no_holder_in_bucket	0	0	0						
+Q2915812	Nangishlishma	ar	5	first	Nangishlishma	5	False			no_holder_in_bucket	0	0	0						
+Q2915812	Nangishlishma	ar	5	first	Nangishlishma	6	False			no_holder_in_bucket	0	0	0						
+Q18421291	Gondowidjojo	ar	6	first	Gondowidjojo	6	False			no_holder_in_bucket	0	0	0						
+Q252087	As-Saffah	ar	1	first	As-Saffah	1	False			no_holder_in_bucket	0	0	0						
+Q252087	As-Saffah	ar	1	first	As-Saffah	2	False			no_holder_in_bucket	0	0	0						
+Q252087	As-Saffah	ar	1	first	As-Saffah	3	True	Q12188400	as-Saffah at-Taghlibí		1	1	0	at-Taghlibí	Q12185500	al-Jarw ibn Kulayb at-Taghlibí	2.0	True	1.0
+Q252087	As-Saffah	ar	1	first	As-Saffah	4	False			no_holder_in_bucket	0	0	0						
+Q252087	As-Saffah	ar	1	first	As-Saffah	5	False			no_holder_in_bucket	0	0	0						
+Q252087	As-Saffah	ar	1	first	As-Saffah	6	False			no_holder_in_bucket	0	0	0						
+Q314056	Berke	ar	2	first	Berke	2	False			no_holder_in_bucket	0	0	0						
+Q314056	Berke	ar	2	first	Berke	3	False			no_holder_in_bucket	0	0	0						
+Q314056	Berke	ar	2	first	Berke	4	False			no_holder_in_bucket	0	0	0						
+Q314056	Berke	ar	2	first	Berke	5	True	Q105585085	Berke Akçam		1	1	1	Akçam				False	
+Q314056	Berke	ar	2	first	Berke	6	False			no_holder_in_bucket	0	0	0						
+Q312458	Jami	ar	3	first	Jami	3	False			no_holder_in_bucket	0	0	0						
+Q312458	Jami	ar	3	first	Jami	4	False			recent_or_bot	1	0	0						
+Q312458	Jami	ar	3	first	Jami	5	False			no_holder_in_bucket	0	0	0						
+Q312458	Jami	ar	3	first	Jami	6	True	Q16048151	Jami Rafati		1	1	1	Rafati	Q18425302	Houshang Rafati	6.0	False	0.0
+Q483171	Shindong	ar	4	first	Shindong	4	False			no_holder_in_bucket	0	0	0						
+Q483171	Shindong	ar	4	first	Shindong	5	False			no_holder_in_bucket	0	0	0						
+Q483171	Shindong	ar	4	first	Shindong	6	False			no_holder_in_bucket	0	0	0						
+Q2708661	Aba I	ar	5	first	Aba	5	False			no_holder_in_bucket	0	0	0						
+Q2708661	Aba I	ar	5	first	Aba	6	False			recent_or_bot	1	0	0						
+Q17389092	Diodato	ar	6	first	Diodato	6	False			no_holder_in_bucket	0	0	0						
+Q212486	Faisal I of Iraq	ar	1	first	Faisal	1	True	Q5431095	Faisal bin Turki bin Nasser		9	8	8	bin Nasser	Q7855211	Turki bin Nasser	2.0	False	-1.0
+Q212486	Faisal I of Iraq	ar	1	first	Faisal	2	True	Q328211	Prince Faisal bin Hamad of Bahrain		23	22	9	bin Hamad	Q58140	Salman bin Hamad, Crown Prince of Bahrain	1.0	True	1.0
+Q212486	Faisal I of Iraq	ar	1	first	Faisal	3	True	Q1393511	Faisal Bin Shamlan		30	27	17	Bin Shamlan				False	
+Q212486	Faisal I of Iraq	ar	1	first	Faisal	4	True	Q12231675	Faisal Khartash		52	44	24	Khartash				False	
+Q212486	Faisal I of Iraq	ar	1	first	Faisal	5	True	Q50809210	Faisal Mahmud		19	17	5	Mahmud	Q320871	Abid Hamid Mahmud	2.0	True	3.0
+Q212486	Faisal I of Iraq	ar	1	first	Faisal	6	True	Q15987774	Faisal Jeylani Aweys		7	4	1	Aweys	Q979956	Hassan Dahir Aweys	5.0	True	1.0
+Q3780240	Al-Ahnaf	ar	2	first	Al-Ahnaf	2	False			no_holder_in_bucket	0	0	0						
+Q3780240	Al-Ahnaf	ar	2	first	Al-Ahnaf	3	False			no_holder_in_bucket	0	0	0						
+Q3780240	Al-Ahnaf	ar	2	first	Al-Ahnaf	4	False			no_holder_in_bucket	0	0	0						
+Q3780240	Al-Ahnaf	ar	2	first	Al-Ahnaf	5	False			no_holder_in_bucket	0	0	0						
+Q3780240	Al-Ahnaf	ar	2	first	Al-Ahnaf	6	False			no_holder_in_bucket	0	0	0						
+Q20150	Psy	ar	3	first	Psy	3	False			no_holder_in_bucket	0	0	0						
+Q20150	Psy	ar	3	first	Psy	4	False			no_holder_in_bucket	0	0	0						
+Q20150	Psy	ar	3	first	Psy	5	False			no_holder_in_bucket	0	0	0						
+Q20150	Psy	ar	3	first	Psy	6	False			no_holder_in_bucket	0	0	0						
+Q547687	Pimen I of Moscow	ar	4	first	Pimen	4	False			no_holder_in_bucket	0	0	0						
+Q547687	Pimen I of Moscow	ar	4	first	Pimen	5	False			no_holder_in_bucket	0	0	0						
+Q547687	Pimen I of Moscow	ar	4	first	Pimen	6	False			no_holder_in_bucket	0	0	0						
+Q6739804	Makkikha II	ar	5	first	Makkikha	5	False			no_holder_in_bucket	0	0	0						
+Q6739804	Makkikha II	ar	5	first	Makkikha	6	False			no_holder_in_bucket	0	0	0						
+Q28899	Diponegoro	id	1	first	Diponegoro	1	False			no_holder_in_bucket	0	0	0						
+Q28899	Diponegoro	id	1	first	Diponegoro	2	False			no_holder_in_bucket	0	0	0						
+Q28899	Diponegoro	id	1	first	Diponegoro	3	False			no_holder_in_bucket	0	0	0						
+Q28899	Diponegoro	id	1	first	Diponegoro	4	False			no_holder_in_bucket	0	0	0						
+Q28899	Diponegoro	id	1	first	Diponegoro	5	False			no_holder_in_bucket	0	0	0						
+Q28899	Diponegoro	id	1	first	Diponegoro	6	False			no_holder_in_bucket	0	0	0						
+Q181154	Mu'awiya I	id	2	first	Mu'awiya	2	False			no_holder_in_bucket	0	0	0						
+Q181154	Mu'awiya I	id	2	first	Mu'awiya	3	False			no_holder_in_bucket	0	0	0						
+Q181154	Mu'awiya I	id	2	first	Mu'awiya	4	False			only_full_name_twins	1	0	0						
+Q181154	Mu'awiya I	id	2	first	Mu'awiya	5	True	Q4147420	Mu'awiya ibn Hudaij		3	3	2	ibn Hudaij				False	
+Q181154	Mu'awiya I	id	2	first	Mu'awiya	6	False			no_holder_in_bucket	0	0	0						
+Q36153	Beyoncé	id	3	first	Beyoncé	3	False			no_holder_in_bucket	0	0	0						
+Q36153	Beyoncé	id	3	first	Beyoncé	4	False			no_holder_in_bucket	0	0	0						
+Q36153	Beyoncé	id	3	first	Beyoncé	5	False			no_holder_in_bucket	0	0	0						
+Q36153	Beyoncé	id	3	first	Beyoncé	6	False			no_holder_in_bucket	0	0	0						
+Q33550	Frederick II of Prussia	id	4	first	Frederick	4	True	Q124832780	Frederick Made Setiawan		15	8	2	Setiawan	Q97208906	Iwan Setiawan	1.0	True	3.0
+Q33550	Frederick II of Prussia	id	4	first	Frederick	5	True	Q297057	Frederick Chiluba		33	17	13	Chiluba				False	
+Q33550	Frederick II of Prussia	id	4	first	Frederick	6	True	Q2938745	Frederick Ashworth		90	59	32	Ashworth				False	
+Q1395632	Latifa	id	5	first	Latifa	5	True	Q51840013	Latifa bint Mohammed Al Maktoum		1	1	0	Al Maktoum	Q57655	Mohammed bin Rashid Al Maktoum	4.0	True	1.0
+Q1395632	Latifa	id	5	first	Latifa	6	False			no_holder_in_bucket	0	0	0						
+Q713482	Callistratus	id	6	first	Callistratus	6	False			no_holder_in_bucket	0	0	0						
+Q2784089	Pattimura	id	1	first	Pattimura	1	False			no_holder_in_bucket	0	0	0						
+Q2784089	Pattimura	id	1	first	Pattimura	2	False			no_holder_in_bucket	0	0	0						
+Q2784089	Pattimura	id	1	first	Pattimura	3	False			no_holder_in_bucket	0	0	0						
+Q2784089	Pattimura	id	1	first	Pattimura	4	False			no_holder_in_bucket	0	0	0						
+Q2784089	Pattimura	id	1	first	Pattimura	5	False			no_holder_in_bucket	0	0	0						
+Q2784089	Pattimura	id	1	first	Pattimura	6	False			no_holder_in_bucket	0	0	0						
+Q127373583	Brawijaya V	id	2	first	Brawijaya	2	False			no_holder_in_bucket	0	0	0						
+Q127373583	Brawijaya V	id	2	first	Brawijaya	3	False			only_full_name_twins	1	0	0						
+Q127373583	Brawijaya V	id	2	first	Brawijaya	4	False			no_holder_in_bucket	0	0	0						
+Q127373583	Brawijaya V	id	2	first	Brawijaya	5	False			no_holder_in_bucket	0	0	0						
+Q127373583	Brawijaya V	id	2	first	Brawijaya	6	False			no_holder_in_bucket	0	0	0						
+Q132777101	Robinsar	id	3	first	Robinsar	3	False			no_holder_in_bucket	0	0	0						
+Q132777101	Robinsar	id	3	first	Robinsar	4	False			no_holder_in_bucket	0	0	0						
+Q132777101	Robinsar	id	3	first	Robinsar	5	False			no_holder_in_bucket	0	0	0						
+Q132777101	Robinsar	id	3	first	Robinsar	6	False			no_holder_in_bucket	0	0	0						
+Q31174207	Sonhadji	id	4	first	Sonhadji	4	False			no_holder_in_bucket	0	0	0						
+Q31174207	Sonhadji	id	4	first	Sonhadji	5	False			no_holder_in_bucket	0	0	0						
+Q31174207	Sonhadji	id	4	first	Sonhadji	6	False			no_holder_in_bucket	0	0	0						
+Q3136199	OUBEL	id	5	first	OUBEL	5	False			no_holder_in_bucket	0	0	0						
+Q3136199	OUBEL	id	5	first	OUBEL	6	False			no_holder_in_bucket	0	0	0						
+Q170248	Hrotsvitha	id	6	first	Hrotsvitha	6	False			no_holder_in_bucket	0	0	0						
+Q197615	Koxinga	zh	1	first	Koxinga	1	False			no_holder_in_bucket	0	0	0						
+Q197615	Koxinga	zh	1	first	Koxinga	2	False			no_holder_in_bucket	0	0	0						
+Q197615	Koxinga	zh	1	first	Koxinga	3	False			no_holder_in_bucket	0	0	0						
+Q197615	Koxinga	zh	1	first	Koxinga	4	False			no_holder_in_bucket	0	0	0						
+Q197615	Koxinga	zh	1	first	Koxinga	5	False			no_holder_in_bucket	0	0	0						
+Q197615	Koxinga	zh	1	first	Koxinga	6	False			no_holder_in_bucket	0	0	0						
+Q311189	Nurhaci	zh	2	first	Nurhaci	2	False			no_holder_in_bucket	0	0	0						
+Q311189	Nurhaci	zh	2	first	Nurhaci	3	False			no_holder_in_bucket	0	0	0						
+Q311189	Nurhaci	zh	2	first	Nurhaci	4	False			no_holder_in_bucket	0	0	0						
+Q311189	Nurhaci	zh	2	first	Nurhaci	5	False			no_holder_in_bucket	0	0	0						
+Q311189	Nurhaci	zh	2	first	Nurhaci	6	False			no_holder_in_bucket	0	0	0						
+Q967645	Nigo	zh	3	first	Nigo	3	False			no_holder_in_bucket	0	0	0						
+Q967645	Nigo	zh	3	first	Nigo	4	False			no_holder_in_bucket	0	0	0						
+Q967645	Nigo	zh	3	first	Nigo	5	False			no_holder_in_bucket	0	0	0						
+Q967645	Nigo	zh	3	first	Nigo	6	False			no_holder_in_bucket	0	0	0						
+Q381928	Tribhuvan I of Nepal	zh	4	first	Tribhuvan	4	False			no_holder_in_bucket	0	0	0						
+Q381928	Tribhuvan I of Nepal	zh	4	first	Tribhuvan	5	False			no_holder_in_bucket	0	0	0						
+Q381928	Tribhuvan I of Nepal	zh	4	first	Tribhuvan	6	False			no_holder_in_bucket	0	0	0						
+Q360112	Boleslaus I, Duke of Bohemia	zh	5	first	Boleslaus	5	False			only_full_name_twins	1	0	0						
+Q360112	Boleslaus I, Duke of Bohemia	zh	5	first	Boleslaus	6	False			only_full_name_twins	1	0	0						
+Q45609184	Dongtai	zh	6	first	Dongtai	6	False			recent_or_bot	1	0	0						
+Q185152	Puyi	zh	1	first	Puyi	1	False			no_holder_in_bucket	0	0	0						
+Q185152	Puyi	zh	1	first	Puyi	2	False			no_holder_in_bucket	0	0	0						
+Q185152	Puyi	zh	1	first	Puyi	3	False			no_holder_in_bucket	0	0	0						
+Q185152	Puyi	zh	1	first	Puyi	4	False			no_holder_in_bucket	0	0	0						
+Q185152	Puyi	zh	1	first	Puyi	5	False			no_holder_in_bucket	0	0	0						
+Q185152	Puyi	zh	1	first	Puyi	6	True	Q30610995	Puyi Ya		1	1	0	Ya	Q8958454	Joey Ya	3.0	True	3.0
+Q3044	Charlemagne	zh	2	first	Charlemagne	2	False			no_holder_in_bucket	0	0	0						
+Q3044	Charlemagne	zh	2	first	Charlemagne	3	False			no_holder_in_bucket	0	0	0						
+Q3044	Charlemagne	zh	2	first	Charlemagne	4	False			no_holder_in_bucket	0	0	0						
+Q3044	Charlemagne	zh	2	first	Charlemagne	5	False			no_holder_in_bucket	0	0	0						
+Q3044	Charlemagne	zh	2	first	Charlemagne	6	False			no_holder_in_bucket	0	0	0						
+Q485604	Deokhye, Princess of Korea	zh	3	first	Deokhye	3	False			no_holder_in_bucket	0	0	0						
+Q485604	Deokhye, Princess of Korea	zh	3	first	Deokhye	4	False			no_holder_in_bucket	0	0	0						
+Q485604	Deokhye, Princess of Korea	zh	3	first	Deokhye	5	False			no_holder_in_bucket	0	0	0						
+Q485604	Deokhye, Princess of Korea	zh	3	first	Deokhye	6	False			no_holder_in_bucket	0	0	0						
+Q7815641	Zaijun	zh	4	first	Zaijun	4	False			no_holder_in_bucket	0	0	0						
+Q7815641	Zaijun	zh	4	first	Zaijun	5	False			no_holder_in_bucket	0	0	0						
+Q7815641	Zaijun	zh	4	first	Zaijun	6	False			no_holder_in_bucket	0	0	0						
+Q180882	Gelasius II	zh	5	first	Gelasius	5	False			only_full_name_twins	1	0	0						
+Q180882	Gelasius II	zh	5	first	Gelasius	6	False			no_holder_in_bucket	0	0	0						
+Q107030334	Lady Hudaeryangwon	zh	6	first	Hudaeryangwon	6	False			no_holder_in_bucket	0	0	0						
+Q26707663	Lisa	zh	1	first	Lisa	1	True	Q18207172	Lisa Su		1	1	1	Su	Q19825781	Su Chiao-hui	1.0	False	0.0
+Q26707663	Lisa	zh	1	first	Lisa	2	False			recent_or_bot	3	0	0						
+Q26707663	Lisa	zh	1	first	Lisa	3	True	Q713899	Lisa Lu		9	8	2	Lu	Q702855	Crowd Lu	1.0	True	2.0
+Q26707663	Lisa	zh	1	first	Lisa	4	True	Q233541	Lisa Lopes		16	14	9	Lopes	Q3743314	Laura Lopes	4.0	False	0.0
+Q26707663	Lisa	zh	1	first	Lisa	5	True	Q102184540	Lisa McClain		26	23	10	McClain	Q13500570	Anne McClain	5.0	False	0.0
+Q26707663	Lisa	zh	1	first	Lisa	6	True	Q4103115	Lisa Waltz		67	29	14	Waltz	Q76819	Christoph Waltz	3.0	True	3.0
+Q42063	Xuanzang	zh	2	first	Xuanzang	2	False			no_holder_in_bucket	0	0	0						
+Q42063	Xuanzang	zh	2	first	Xuanzang	3	False			no_holder_in_bucket	0	0	0						
+Q42063	Xuanzang	zh	2	first	Xuanzang	4	False			no_holder_in_bucket	0	0	0						
+Q42063	Xuanzang	zh	2	first	Xuanzang	5	False			no_holder_in_bucket	0	0	0						
+Q42063	Xuanzang	zh	2	first	Xuanzang	6	False			no_holder_in_bucket	0	0	0						
+Q34943	Ptolemy	zh	3	first	Ptolemy	3	True	Q168261	Ptolemy I Soter		1	1	1	Soter	Q211488	Antiochus I Soter	5.0	False	-2.0
+Q34943	Ptolemy	zh	3	first	Ptolemy	4	True	Q299387	Ptolemy Ceraunus		11	9	9	Ceraunus	Q3371	Seleucus III Ceraunus	5.0	False	-1.0
+Q34943	Ptolemy	zh	3	first	Ptolemy	5	True	Q1934546	Ptolemy Epigonos		8	6	3	Epigonos				False	
+Q34943	Ptolemy	zh	3	first	Ptolemy	6	True	Q888492	Ptolemy Eupator		5	1	1	Eupator				False	
+Q361010	Emperor Ankō	zh	4	first	Ankō	4	False			no_holder_in_bucket	0	0	0						
+Q361010	Emperor Ankō	zh	4	first	Ankō	5	True	Q527422	Ankō Itosu		2	2	2	Itosu				False	
+Q361010	Emperor Ankō	zh	4	first	Ankō	6	False			no_holder_in_bucket	0	0	0						
+Q5368394	Wulu	zh	5	first	Wulu	5	False			no_holder_in_bucket	0	0	0						
+Q5368394	Wulu	zh	5	first	Wulu	6	False			no_holder_in_bucket	0	0	0						
+Q15938107	Gengxun	zh	6	first	Gengxun	6	False			no_holder_in_bucket	0	0	0						
+Q8291894	Li Xi	zh	1	first	Li	1	False			no_holder_in_bucket	0	0	0						
+Q8291894	Li Xi	zh	1	first	Li	2	True	Q117455388	Li Wangzhi		2	2	2	Wangzhi				False	
+Q8291894	Li Xi	zh	1	first	Li	3	True	Q8986270	Li Xiaoyong		16	13	8	Xiaoyong				False	
+Q8291894	Li Xi	zh	1	first	Li	4	True	Q10958635	Li Wenjin		85	72	57	Wenjin	Q614443	Liu Wenjin	5.0	False	-1.0
+Q8291894	Li Xi	zh	1	first	Li	5	True	Q11095851	Li Shiyu		194	168	98	Shiyu	Q110405964	Zhao Shiyu	5.0	False	0.0
+Q8291894	Li Xi	zh	1	first	Li	6	True	Q11095221	Li Dongfu		212	125	72	Dongfu				False	
+Q21055087	KID	zh	2	first	KID	2	False			no_holder_in_bucket	0	0	0						
+Q21055087	KID	zh	2	first	KID	3	False			no_holder_in_bucket	0	0	0						
+Q21055087	KID	zh	2	first	KID	4	True	Q299138	Kid Cudi		2	2	2	Cudi				False	
+Q21055087	KID	zh	2	first	KID	5	True	Q3196371	Kid Nichols		1	1	0	Nichols	Q140181	Rachel Nichols	4.0	True	1.0
+Q21055087	KID	zh	2	first	KID	6	True	Q6404452	Kid Chan		2	2	1	Chan	Q36970	Jackie Chan	1.0	True	5.0

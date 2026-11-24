@@ -1,0 +1,5 @@
+# action	term	other   (lines starting with # are ignored)
+# merge	politician	political figure
+# split	kind hearted
+split	actors
+merge	actor	actors

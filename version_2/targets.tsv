@@ -1,0 +1,1001 @@
+qid	name	first	last	home_wiki	bucket	bucket_name	fallback	eligible_candidates
+Q151269	Robert Lewandowski	Robert	Lewandowski	en	1	B1 >=99.9		1647
+Q24068577	Fikayo Tomori	Fikayo	Tomori	en	2	B2 99-99.9		5377
+Q11031793	Kaye Abad	Kaye	Abad	en	3	B3 95-99		9935
+Q120295	Dorothee Elmiger	Dorothee	Elmiger	en	4	B4 80-95		21586
+Q12189829	Tayyib Tizini	Tayyib	Tizini	en	5	B5 50-80		21800
+Q2300685	Sompol Kukasemkij	Sompol	Kukasemkij	en	6	B6 <50		21500
+Q272977	Robert Patrick	Robert	Patrick	en	1	B1 >=99.9		1646
+Q7901587	Urvashi Rautela	Urvashi	Rautela	en	2	B2 99-99.9		5376
+Q54537	Bethanie Mattek-Sands	Bethanie	Mattek-Sands	en	3	B3 95-99		9934
+Q352212	Battal Gazi	Battal	Gazi	en	4	B4 80-95		21585
+Q96219209	Bernise Alldis	Bernise	Alldis	en	5	B5 50-80		21799
+Q53870635	Ratchanat Aranpiroj	Ratchanat	Aranpiroj	en	6	B6 <50		21499
+Q95048	Tim Robbins	Tim	Robbins	en	1	B1 >=99.9		1645
+Q27889974	Moise Kean	Moise	Kean	en	2	B2 99-99.9		5375
+Q4809153	Șehzade Cihangir	Șehzade	Cihangir	en	3	B3 95-99		9933
+Q360292	Kir Bulychev	Kir	Bulychev	en	4	B4 80-95		21584
+Q137674596	Phatu Ganyane	Phatu	Ganyane	en	5	B5 50-80		21798
+Q66606321	Georgia-Anastasia Tembou	Georgia-Anastasia	Tembou	en	6	B6 <50		21498
+Q179051	Kareem Abdul-Jabbar	Kareem	Abdul-Jabbar	en	1	B1 >=99.9		1644
+Q320621	Izzy Stradlin	Izzy	Stradlin	en	2	B2 99-99.9		5374
+Q1382548	Yoram Globus	Yoram	Globus	en	3	B3 95-99		9932
+Q56275770	Ombra Amilbangsa	Ombra	Amilbangsa	en	4	B4 80-95		21583
+Q12639140	Ozren Grabarić	Ozren	Grabarić	en	5	B5 50-80		21797
+Q5159083	Concubhair Mac Bruideadha	Concubhair	Bruideadha	en	6	B6 <50		21497
+Q785270	Evan Peters	Evan	Peters	en	1	B1 >=99.9		1643
+Q235955	Clarice Lispector	Clarice	Lispector	en	2	B2 99-99.9		5373
+Q469983	Trine Dyrholm	Trine	Dyrholm	en	3	B3 95-99		9931
+Q3522536	Asanka Gurusinha	Asanka	Gurusinha	en	4	B4 80-95		21582
+Q44789709	Jaishanker Manilal Shelat	Jaishanker	Shelat	en	5	B5 50-80		21796
+Q113148268	Emikar Calderas	Emikar	Calderas	en	6	B6 <50		21496
+Q187033	Sally Field	Sally	Field	en	1	B1 >=99.9		1642
+Q3629983	Ileana D'Cruz	Ileana	D'Cruz	en	2	B2 99-99.9		5372
+Q3317214	Mitsuyasu Maeno	Mitsuyasu	Maeno	en	3	B3 95-99		9930
+Q1377941	Gomes Eanes de Zurara	Gomes	de Zurara	en	4	B4 80-95		21581
+Q13562573	Roseli Ocampo-Friedmann	Roseli	Ocampo-Friedmann	en	5	B5 50-80		21795
+Q137755539	Gentiana Susaj	Gentiana	Susaj	en	6	B6 <50		21495
+Q375590	Rami Malek	Rami	Malek	en	1	B1 >=99.9		1641
+Q1631	Édith Piaf	Édith	Piaf	en	2	B2 99-99.9		5371
+Q28794126	Lakshman Acharya	Lakshman	Acharya	en	3	B3 95-99		9929
+Q196064	O Jin-u	O	Jin-u	en	4	B4 80-95		21580
+Q84824799	Gavrilă Birău	Gavrilă	Birău	en	5	B5 50-80		21794
+Q4580209	Olea Crøger	Olea	Crøger	en	6	B6 <50		21494
+Q82457	William Wallace	William	Wallace	en	1	B1 >=99.9		1640
+Q684474	Siddharth Anand	Siddharth	Anand	en	2	B2 99-99.9		5370
+Q2602357	Riichiro Inagaki	Riichiro	Inagaki	en	3	B3 95-99		9928
+Q372772	Yoshida Kenkō	Yoshida	Kenkō	en	4	B4 80-95		21579
+Q19974772	Elvy Kalep	Elvy	Kalep	en	5	B5 50-80		21793
+Q12002981	Steiner Kvalø	Steiner	Kvalø	en	6	B6 <50		21493
+Q36290	Diana Ross	Diana	Ross	en	1	B1 >=99.9		1639
+Q16728896	Devendra Fadnavis	Devendra	Fadnavis	en	2	B2 99-99.9		5369
+Q111087	Ofra Haza	Ofra	Haza	en	3	B3 95-99		9927
+Q5349507	Eilert Pilarm	Eilert	Pilarm	en	4	B4 80-95		21578
+Q1338524	Emma's Imagination	Emma's	Imagination	en	5	B5 50-80		21792
+Q15490766	Mwesa Isaiah Mapoma	Mwesa	Mapoma	en	6	B6 <50		21492
+Q204751	Anthony Kiedis	Anthony	Kiedis	en	1	B1 >=99.9		1638
+Q213614	Cyrano de Bergerac	Cyrano	de Bergerac	en	2	B2 99-99.9		5368
+Q13018452	Patravadi Mejudhon	Patravadi	Mejudhon	en	3	B3 95-99		9926
+Q235909	Jessicah Schipper	Jessicah	Schipper	en	4	B4 80-95		21577
+Q6368216	Karaliyadde Bandara of Kandy	Karaliyadde	Bandara	en	5	B5 50-80		21791
+Q11084899	Jørund Telnes	Jørund	Telnes	en	6	B6 <50		21491
+Q435306	Lindsey Buckingham	Lindsey	Buckingham	en	1	B1 >=99.9		1637
+Q20830808	Gianluigi Donnarumma	Gianluigi	Donnarumma	en	2	B2 99-99.9		5367
+Q433106	Aleksa Palladino	Aleksa	Palladino	en	3	B3 95-99		9925
+Q103939951	Shehani Kahandawala	Shehani	Kahandawala	en	4	B4 80-95		21576
+Q124256580	Kifrawi Kifli	Kifrawi	Kifli	en	5	B5 50-80		21790
+Q109615731	Zung Wei-tsung	Zung	Wei-tsung	en	6	B6 <50		21490
+Q272917	Cheryl Hines	Cheryl	Hines	en	1	B1 >=99.9		1636
+Q441705	Barbara Rush	Barbara	Rush	en	2	B2 99-99.9		5366
+Q16236322	Mikael Mandron	Mikael	Mandron	en	3	B3 95-99		9924
+Q6898862	Moneca Stori	Moneca	Stori	en	4	B4 80-95		21575
+Q1187211	Ortega Deniran	Ortega	Deniran	en	5	B5 50-80		21789
+Q12894830	Mahouton Norbert Hounkonnou	Mahouton	Hounkonnou	en	6	B6 <50		21489
+Q426582	Anthony Bourdain	Anthony	Bourdain	en	1	B1 >=99.9		1635
+Q7377688	Rudy Ruettiger	Rudy	Ruettiger	en	2	B2 99-99.9		5365
+Q48173	Bedřich Smetana	Bedřich	Smetana	en	3	B3 95-99		9923
+Q28136409	Zanna Roberts Rassi	Zanna	Rassi	en	4	B4 80-95		21574
+Q5403260	Ethella Chupryk	Ethella	Chupryk	en	5	B5 50-80		21788
+Q107507335	Naganather Canaganayagam	Naganather	Canaganayagam	en	6	B6 <50		21488
+Q485508	Charles Manson	Charles	Manson	en	1	B1 >=99.9		1634
+Q207955	Omar Bradley	Omar	Bradley	en	2	B2 99-99.9		5364
+Q471449	Amin al-Hafez	Amin	al-Hafez	en	3	B3 95-99		9922
+Q8071407	Ziba Ganiyeva	Ziba	Ganiyeva	en	4	B4 80-95		21573
+Q50768555	Aslak Fonn Witry	Aslak	Witry	en	5	B5 50-80		21787
+Q3260829	Louis-Pierre-Pantaléon Resnier	Louis-Pierre-Pantaléon	Resnier	en	6	B6 <50		21487
+Q19878	Muammar Gaddafi	Muammar	Gaddafi	en	1	B1 >=99.9		1633
+Q61078	Walter Benjamin	Walter	Benjamin	en	2	B2 99-99.9		5363
+Q20036959	Harshwardhan Vasantrao Sapkal	Harshwardhan	Sapkal	en	3	B3 95-99		9921
+Q1627393	Utt Panichkul	Utt	Panichkul	en	4	B4 80-95		21572
+Q6851916	Milissa Rehberger	Milissa	Rehberger	en	5	B5 50-80		21786
+Q15998732	Defkalion Rediadis	Defkalion	Rediadis	en	6	B6 <50		21486
+Q177311	Joseph Gordon-Levitt	Joseph	Gordon-Levitt	en	1	B1 >=99.9		1632
+Q16940304	Tatanka Means	Tatanka	Means	en	2	B2 99-99.9		5362
+Q3234	Jochen Rindt	Jochen	Rindt	en	3	B3 95-99		9920
+Q14626721	Ibragim Todashev	Ibragim	Todashev	en	4	B4 80-95		21571
+Q1751411	Sauvolle de La Villantry	Sauvolle	de La Villantry	en	5	B5 50-80		21785
+Q3383125	Pierre-Herman Dosquet	Pierre-Herman	Dosquet	en	6	B6 <50		21485
+Q205707	Bradley Cooper	Bradley	Cooper	en	1	B1 >=99.9		1631
+Q715572	Troy Polamalu	Troy	Polamalu	en	2	B2 99-99.9		5361
+Q21089561	Fayez al-Sarraj	Fayez	al-Sarraj	en	3	B3 95-99		9919
+Q729115	Thanos Mikroutsikos	Thanos	Mikroutsikos	en	4	B4 80-95		21570
+Q107162493	Jon-Hermann Hegg	Jon-Hermann	Hegg	en	5	B5 50-80		21784
+Q486426	Anarg von Wildenfels	Anarg	von Wildenfels	en	6	B6 <50		21484
+Q3713655	Donald Trump Jr.	Donald	Trump	en	1	B1 >=99.9		1630
+Q1463	Ferdinand Marcos	Ferdinand	Marcos	en	2	B2 99-99.9		5360
+Q318481	Apolinario Mabini	Apolinario	Mabini	en	3	B3 95-99		9918
+Q7385320	Ryosei Akazawa	Ryosei	Akazawa	en	4	B4 80-95		21569
+Q5530901	Genci Cakciri	Genci	Cakciri	en	5	B5 50-80		21783
+Q47501611	Aubiege Njampou	Aubiege	Njampou	en	6	B6 <50		21483
+Q35332	Brad Pitt	Brad	Pitt	en	1	B1 >=99.9		1629
+Q111356259	Dushara Vijayan	Dushara	Vijayan	en	2	B2 99-99.9		5359
+Q20745071	Nordi Mukiele	Nordi	Mukiele	en	3	B3 95-99		9917
+Q3036925	Moruti Mthalane	Moruti	Mthalane	en	4	B4 80-95		21568
+Q13175114	Bayaman Erkinbayev	Bayaman	Erkinbayev	en	5	B5 50-80		21782
+Q1257700	Lantbert von Lyon	Lantbert	von Lyon	en	6	B6 <50		21482
+Q313696	Joseph P. Kennedy Sr.	Joseph	Kennedy	en	1	B1 >=99.9		1628
+Q193300	Osamu Tezuka	Osamu	Tezuka	en	2	B2 99-99.9		5358
+Q16733102	Falaq Naaz	Falaq	Naaz	en	3	B3 95-99		9916
+Q1045877	Orso Maria Guerrini	Orso	Guerrini	en	4	B4 80-95		21567
+Q3067275	Fatsah Ouguergouz	Fatsah	Ouguergouz	en	5	B5 50-80		21781
+Q111531031	Alleluya Rosette Ikote	Alleluya	Ikote	en	6	B6 <50		21481
+Q11885	Axl Rose	Axl	Rose	en	1	B1 >=99.9		1627
+Q28916689	Domenico Tedesco	Domenico	Tedesco	en	2	B2 99-99.9		5357
+Q105397457	Marie-Antoinette Gbiatibwa Gogbe Mobutu	Marie-Antoinette	Mobutu	en	3	B3 95-99		9915
+Q4298226	Mihr 'Ali	Mihr	'Ali	en	4	B4 80-95		21566
+Q6554574	Linnaeus Tripe	Linnaeus	Tripe	en	5	B5 50-80		21780
+Q3571534	Yanette Delétang-Tardif	Yanette	Delétang-Tardif	en	6	B6 <50		21480
+Q18162913	Callum Turner	Callum	Turner	en	1	B1 >=99.9		1626
+Q3187681	Juan José Esparragoza Moreno	Juan	Moreno	en	2	B2 99-99.9		5356
+Q519381	Ngapoi Ngawang Jigme	Ngapoi	Jigme	en	3	B3 95-99		9914
+Q7637027	Princess Sumaya bint El Hassan of Jordan	Sumaya	bint El Hassan	en	4	B4 80-95		21565
+Q127410049	DOTTi The Deity	DOTTi	Deity	en	5	B5 50-80		21779
+Q16466580	Maduri Samuddika	Maduri	Samuddika	en	6	B6 <50		21479
+Q39829	Stephen King	Stephen	King	en	1	B1 >=99.9		1625
+Q454374	Maureen McCormick	Maureen	McCormick	en	2	B2 99-99.9		5355
+Q3737725	Sabika bint Ibrahim Al Khalifa	Sabika	Al Khalifa	en	3	B3 95-99		9913
+Q727484	Dambudzo Marechera	Dambudzo	Marechera	en	4	B4 80-95		21564
+Q16226406	A'dia Mathies	A'dia	Mathies	en	5	B5 50-80		21778
+Q66437226	Taima Moeke-Pickering	Taima	Moeke-Pickering	en	6	B6 <50		21478
+Q229048	Melissa McCarthy	Melissa	McCarthy	en	1	B1 >=99.9		1624
+Q158136	Kirron Kher	Kirron	Kher	en	2	B2 99-99.9		5354
+Q27049102	Anrich Nortje	Anrich	Nortje	en	3	B3 95-99		9912
+Q6771817	Marlice van Vuuren	Marlice	van Vuuren	en	4	B4 80-95		21563
+Q755315	Elek Köblös	Elek	Köblös	en	5	B5 50-80		21777
+Q50295764	Jindriska Holubkova	Jindriska	Holubkova	en	6	B6 <50		21477
+Q172684	Aleister Crowley	Aleister	Crowley	en	1	B1 >=99.9		1623
+Q457850	Stephanie Mills	Stephanie	Mills	en	2	B2 99-99.9		5353
+Q554543	Georgi Kinkladze	Georgi	Kinkladze	en	3	B3 95-99		9911
+Q52801612	Kuami Eugene	Kuami	Eugene	en	4	B4 80-95		21562
+Q3335478	Namjilyn Norovbanzad	Namjilyn	Norovbanzad	en	5	B5 50-80		21776
+Q27448088	Naghenjwa Kaboyoka	Naghenjwa	Kaboyoka	en	6	B6 <50		21476
+Q219512	Jesse Eisenberg	Jesse	Eisenberg	en	1	B1 >=99.9		1622
+Q331401	Rex Tillerson	Rex	Tillerson	en	2	B2 99-99.9		5352
+Q60525	Veit Harlan	Veit	Harlan	en	3	B3 95-99		9910
+Q2984064	Lie Yukou	Lie	Yukou	en	4	B4 80-95		21561
+Q122967693	Shkelqim Vladi	Shkelqim	Vladi	en	5	B5 50-80		21775
+Q125055589	Tumo Nkape	Tumo	Nkape	en	6	B6 <50		21475
+Q314954	Matthew Macfadyen	Matthew	Macfadyen	en	1	B1 >=99.9		1621
+Q59209505	Jérémy Doku	Jérémy	Doku	en	2	B2 99-99.9		5351
+Q111944826	Giovane Santana do Nascimento	Giovane	do Nascimento	en	3	B3 95-99		9909
+Q2330671	Muricy Ramalho	Muricy	Ramalho	en	4	B4 80-95		21560
+Q110792938	Archange Bintsouka	Archange	Bintsouka	en	5	B5 50-80		21774
+Q30005292	Hathairat Jarat	Hathairat	Jarat	en	6	B6 <50		21474
+Q20830731	Isabela Merced	Isabela	Merced	en	1	B1 >=99.9		1620
+Q442250	Ruth Buzzi	Ruth	Buzzi	en	2	B2 99-99.9		5350
+Q274548	Anais Granofsky	Anais	Granofsky	en	3	B3 95-99		9908
+Q54678187	Martijn Wydaeghe	Martijn	Wydaeghe	en	4	B4 80-95		21559
+Q4180507	Izidor Kovárik	Izidor	Kovárik	en	5	B5 50-80		21773
+Q28773350	Kairbaan Hodivala-Dilke	Kairbaan	Hodivala-Dilke	en	6	B6 <50		21473
+Q203960	James Earl Jones	James	Jones	en	1	B1 >=99.9		1619
+Q56872205	Loren Allred	Loren	Allred	en	2	B2 99-99.9		5349
+Q1380926	Screaming Lord Sutch	Screaming	Sutch	en	3	B3 95-99		9907
+Q4681932	Adelicia Acklen	Adelicia	Acklen	en	4	B4 80-95		21558
+Q56071785	Rafeef Al-Yasiri	Rafeef	Al-Yasiri	en	5	B5 50-80		21772
+Q7070810	Nyakhane Nyakhane	Nyakhane	Nyakhane	en	6	B6 <50		21472
+Q191084	Val Kilmer	Val	Kilmer	en	1	B1 >=99.9		1618
+Q232827	Estelle Getty	Estelle	Getty	en	2	B2 99-99.9		5348
+Q7091	Évariste Galois	Évariste	Galois	en	3	B3 95-99		9906
+Q98082789	Tokihayate Hideki	Tokihayate	Hideki	en	4	B4 80-95		21557
+Q5618468	Guna Zariņa	Guna	Zariņa	en	5	B5 50-80		21771
+Q2380060	Elselina van Houweningen	Elselina	van Houweningen	en	6	B6 <50		21471
+Q41233	Timothy Dalton	Timothy	Dalton	en	1	B1 >=99.9		1617
+Q362697	Freddy Rodriguez	Freddy	Rodriguez	en	2	B2 99-99.9		5347
+Q1371733	Keiji Fujiwara	Keiji	Fujiwara	en	3	B3 95-99		9905
+Q109659427	Darab Farooqui	Darab	Farooqui	en	4	B4 80-95		21556
+Q3438604	Roger-Henri Expert	Roger-Henri	Expert	en	5	B5 50-80		21770
+Q50347145	Elisakh Hagia	Elisakh	Hagia	en	6	B6 <50		21470
+Q258793	Krysten Ritter	Krysten	Ritter	en	1	B1 >=99.9		1616
+Q5875916	Hoda Kotb	Hoda	Kotb	en	2	B2 99-99.9		5346
+Q2662556	Ajayi Crowther	Ajayi	Crowther	en	3	B3 95-99		9904
+Q5096607	Chidi Ahanotu	Chidi	Ahanotu	en	4	B4 80-95		21555
+Q9383261	Xuedou Chongxian	Xuedou	Chongxian	en	5	B5 50-80		21769
+Q19872587	Hamelinus Decanus	Hamelinus	Decanus	en	6	B6 <50		21469
+Q949196	Ken Miles	Ken	Miles	en	1	B1 >=99.9		1615
+Q550598	Bizzy Bone	Bizzy	Bone	en	2	B2 99-99.9		5345
+Q310505	Aloysius Stepinac	Aloysius	Stepinac	en	3	B3 95-99		9903
+Q134382287	Beslan Bigvava	Beslan	Bigvava	en	4	B4 80-95		21554
+Q83880803	Roseline Éloissaint	Roseline	Éloissaint	en	5	B5 50-80		21768
+Q16198098	Octavie Coudreau	Octavie	Coudreau	en	6	B6 <50		21468
+Q191088	Joe Jonas	Joe	Jonas	en	1	B1 >=99.9		1614
+Q94326733	Richa Moorjani	Richa	Moorjani	en	2	B2 99-99.9		5344
+Q5243052	Dayananda Saraswati	Dayananda	Saraswati	en	3	B3 95-99		9902
+Q60676357	Santeri Väänänen	Santeri	Väänänen	en	4	B4 80-95		21553
+Q69669224	Kongsuk Sitsarawatsuer	Kongsuk	Sitsarawatsuer	en	5	B5 50-80		21767
+Q8070503	Zhannat Aitenova	Zhannat	Aitenova	en	6	B6 <50		21467
+Q172678	Samuel L. Jackson	Samuel	Jackson	en	1	B1 >=99.9		1613
+Q4346481	Cristina Vee	Cristina	Vee	en	2	B2 99-99.9		5343
+Q6959701	Naina Sahni	Naina	Sahni	en	3	B3 95-99		9901
+Q1386043	Ezio Greggio	Ezio	Greggio	en	4	B4 80-95		21552
+Q16182550	Illiza Sa'aduddin Djamal	Illiza	Djamal	en	5	B5 50-80		21766
+Q56812124	Jean-Françoìs de Dompierre de Jonquières	Jean-Françoìs	de Jonquières	en	6	B6 <50		21466
+Q41533	Frank Lampard	Frank	Lampard	en	1	B1 >=99.9		1612
+Q2721207	Season Hubley	Season	Hubley	en	2	B2 99-99.9		5342
+Q23656188	Zabit Magomedsharipov	Zabit	Magomedsharipov	en	3	B3 95-99		9900
+Q1142761	Jakucho Setouchi	Jakucho	Setouchi	en	4	B4 80-95		21551
+Q28793926	Chuth Khay	Chuth	Khay	en	5	B5 50-80		21765
+Q98083742	Itaf Qaissi	Itaf	Qaissi	en	6	B6 <50		21465
+Q179414	Kate Beckinsale	Kate	Beckinsale	en	1	B1 >=99.9		1611
+Q16499743	Mala Gaonkar	Mala	Gaonkar	en	2	B2 99-99.9		5341
+Q1268017	Dutty Boukman	Dutty	Boukman	en	3	B3 95-99		9899
+Q19834001	Abat Aymbetov	Abat	Aymbetov	en	4	B4 80-95		21550
+Q31666191	Suela Janina	Suela	Janina	en	5	B5 50-80		21764
+Q22209685	Paul-Godefroi de Berlo de Franc-Douaire	Paul-Godefroi	de Franc-Douaire	en	6	B6 <50		21464
+Q17712353	Nayib Bukele	Nayib	Bukele	en	1	B1 >=99.9		1610
+Q2051781	Vineeth Sreenivasan	Vineeth	Sreenivasan	en	2	B2 99-99.9		5340
+Q114690351	Jurin Asaya	Jurin	Asaya	en	3	B3 95-99		9898
+Q438211	Fadela Amara	Fadela	Amara	en	4	B4 80-95		21549
+Q2827979	Ailson Brites	Ailson	Brites	en	5	B5 50-80		21763
+Q20028757	Oczirdolgoryn Enchtajwan	Oczirdolgoryn	Enchtajwan	en	6	B6 <50		21463
+Q4616	Marilyn Monroe	Marilyn	Monroe	en	1	B1 >=99.9		1609
+Q450219	Garcelle Beauvais	Garcelle	Beauvais	en	2	B2 99-99.9		5339
+Q3660699	Luang Pho Daeng	Luang	Daeng	en	3	B3 95-99		9897
+Q6873789	Mirna Murr	Mirna	Murr	en	4	B4 80-95		21548
+Q22007129	Chandradip Narke	Chandradip	Narke	en	5	B5 50-80		21762
+Q2176209	Geminio Ognio	Geminio	Ognio	en	6	B6 <50		21462
+Q4914	Jimmy Kimmel	Jimmy	Kimmel	en	1	B1 >=99.9		1608
+Q115343	Sherri Martel	Sherri	Martel	en	2	B2 99-99.9		5338
+Q881760	Blas de Lezo	Blas	de Lezo	en	3	B3 95-99		9896
+Q92354	Hans-Arnold Stahlschmidt	Hans-Arnold	Stahlschmidt	en	4	B4 80-95		21547
+Q137298813	Maliu Niuafe	Maliu	Niuafe	en	5	B5 50-80		21761
+Q2918486	Leyson Séptimo	Leyson	Séptimo	en	6	B6 <50		21461
+Q80069	Megan Fox	Megan	Fox	en	1	B1 >=99.9		1607
+Q44662523	Anil Chauhan	Anil	Chauhan	en	2	B2 99-99.9		5337
+Q5617909	Gulu Lalvani	Gulu	Lalvani	en	3	B3 95-99		9895
+Q585042	Anto Đapić	Anto	Đapić	en	4	B4 80-95		21546
+Q7495027	Sherip Khimshiashvili	Sherip	Khimshiashvili	en	5	B5 50-80		21760
+Q7262505	Putty Armein	Putty	Armein	en	6	B6 <50		21460
+Q913872	Bridget Fonda	Bridget	Fonda	en	1	B1 >=99.9		1606
+Q11662	Steffi Graf	Steffi	Graf	en	2	B2 99-99.9		5336
+Q2879782	Rupam Islam	Rupam	Islam	en	3	B3 95-99		9894
+Q8955318	Tadatoshi Fujimaki	Tadatoshi	Fujimaki	en	4	B4 80-95		21545
+Q650282	Mavuba Mafuila	Mavuba	Mafuila	en	5	B5 50-80		21759
+Q107905184	Palan Mulonda	Palan	Mulonda	en	6	B6 <50		21459
+Q229313	Jessica Chastain	Jessica	Chastain	en	1	B1 >=99.9		1605
+Q7844679	Trivikram Srinivas	Trivikram	Srinivas	en	2	B2 99-99.9		5335
+Q3303302	Nakia Burrise	Nakia	Burrise	en	3	B3 95-99		9893
+Q2258522	Namri Songtsen	Namri	Songtsen	en	4	B4 80-95		21544
+Q131619797	Marwann Nzuzi	Marwann	Nzuzi	en	5	B5 50-80		21758
+Q132733562	Knuth Meyer-Soltau	Knuth	Meyer-Soltau	en	6	B6 <50		21458
+Q228645	Ashley Judd	Ashley	Judd	en	1	B1 >=99.9		1604
+Q228968	Fiona Apple	Fiona	Apple	en	2	B2 99-99.9		5334
+Q529389	Yasuko Namba	Yasuko	Namba	en	3	B3 95-99		9892
+Q4295637	Mikhael Mirilashvili	Mikhael	Mirilashvili	en	4	B4 80-95		21543
+Q12840673	Qvarqvare I Jaqeli	Qvarqvare	Jaqeli	en	5	B5 50-80		21757
+Q31869993	Dinmukhammed Ulysbayev	Dinmukhammed	Ulysbayev	en	6	B6 <50		21457
+Q67701	Anna Kendrick	Anna	Kendrick	en	1	B1 >=99.9		1603
+Q46994915	Kalyani Priyadarshan	Kalyani	Priyadarshan	en	2	B2 99-99.9		5333
+Q7560811	Sonarika Bhadoria	Sonarika	Bhadoria	en	3	B3 95-99		9891
+Q674633	Lubomír Kaválek	Lubomír	Kaválek	en	4	B4 80-95		21542
+Q4580302	Sigval Bergesen the Younger	Sigval	Bergesen	en	5	B5 50-80		21756
+Q532754	Roswietha Zobelt	Roswietha	Zobelt	en	6	B6 <50		21456
+Q23844	George Clooney	George	Clooney	en	1	B1 >=99.9		1602
+Q6958274	Naga Chaitanya	Naga	Chaitanya	en	2	B2 99-99.9		5332
+Q1332698	Shepard Fairey	Shepard	Fairey	en	3	B3 95-99		9890
+Q105661936	Rambhai Mokariya	Rambhai	Mokariya	en	4	B4 80-95		21541
+Q11155721	Valdemārs Baumanis	Valdemārs	Baumanis	en	5	B5 50-80		21755
+Q4664873	Abdelmounaïm El Hajaoui	Abdelmounaïm	El Hajaoui	en	6	B6 <50		21455
+Q193659	James McAvoy	James	McAvoy	en	1	B1 >=99.9		1601
+Q120696345	Lu Yuxiao	Lu	Yuxiao	en	2	B2 99-99.9		5331
+Q272416	Salome Zourabichvili	Salome	Zourabichvili	en	3	B3 95-99		9889
+Q5763199	Hilliard A. Wilbanks	Hilliard	Wilbanks	en	4	B4 80-95		21540
+Q131742474	Evmenios Saridakis	Evmenios	Saridakis	en	5	B5 50-80		21754
+Q1458657	Joske Van Santberghe	Joske	Van Santberghe	en	6	B6 <50		21454
+Q313470	Donnie Wahlberg	Donnie	Wahlberg	en	1	B1 >=99.9		1600
+Q4727316	Alistair Petrie	Alistair	Petrie	en	2	B2 99-99.9		5330
+Q15304058	Nyla Usha	Nyla	Usha	en	3	B3 95-99		9888
+Q5962859	Hà Phương	Hà	Phương	en	4	B4 80-95		21539
+Q468829	Kamilė Baginskaitė	Kamilė	Baginskaitė	en	5	B5 50-80		21753
+Q16030199	Adolphe-François Savaria	Adolphe-François	Savaria	en	6	B6 <50		21453
+Q1058	Narendra Modi	Narendra	Modi	en	1	B1 >=99.9		1599
+Q20973709	Beanie Feldstein	Beanie	Feldstein	en	2	B2 99-99.9		5329
+Q649333	Márton Fucsovics	Márton	Fucsovics	en	3	B3 95-99		9887
+Q29526404	Cezar Bononi	Cezar	Bononi	en	4	B4 80-95		21538
+Q3051051	Eliota Fuimaono-Sapolu	Eliota	Fuimaono-Sapolu	en	5	B5 50-80		21752
+Q28665627	Shamama Alasgarova	Shamama	Alasgarova	en	6	B6 <50		21452
+Q134183	Magic Johnson	Magic	Johnson	en	1	B1 >=99.9		1598
+Q264730	Gloria Vanderbilt	Gloria	Vanderbilt	en	2	B2 99-99.9		5328
+Q447291	Marián Gáborík	Marián	Gáborík	en	3	B3 95-99		9886
+Q1036864	Kitabatake Akiie	Akiie	Kitabatake	en	4	B4 80-95		21537
+Q27733842	Mood Melodies	Mood	Melodies	en	5	B5 50-80		21751
+Q26924712	Surliyadin Surliyadin	Surliyadin	Surliyadin	en	6	B6 <50		21451
+Q272012	Eddie Van Halen	Eddie	Van Halen	en	1	B1 >=99.9		1597
+Q313712	Corin Nemec	Corin	Nemec	en	2	B2 99-99.9		5327
+Q1528405	Joh Bjelke-Petersen	Joh	Bjelke-Petersen	en	3	B3 95-99		9885
+Q28861054	Wybren van Haga	Wybren	van Haga	en	4	B4 80-95		21536
+Q1088911	Chrystalleni Trikomiti	Chrystalleni	Trikomiti	en	5	B5 50-80		21750
+Q27147612	Chó do Guri	Chó	do Guri	en	6	B6 <50		21450
+Q305177	Jensen Huang	Jensen	Huang	en	1	B1 >=99.9		1596
+Q4726815	Tama Tonga	Tama	Tonga	en	2	B2 99-99.9		5326
+Q320624	Adi Shamir	Adi	Shamir	en	3	B3 95-99		9884
+Q5441606	Fejsal Mulić	Fejsal	Mulić	en	4	B4 80-95		21535
+Q3874038	Nazlı Deniz Kuruoğlu	Nazlı	Kuruoğlu	en	5	B5 50-80		21749
+Q4794858	Arnljot Karstein Eidnes	Arnljot	Eidnes	en	6	B6 <50		21449
+Q233843	Elizabeth Montgomery	Elizabeth	Montgomery	en	1	B1 >=99.9		1595
+Q7285864	Rajat Bedi	Rajat	Bedi	en	2	B2 99-99.9		5325
+Q106091234	Anbil Mahesh Poyyamozhi	Anbil	Poyyamozhi	en	3	B3 95-99		9883
+Q120801433	Huỳnh Trần Ý Nhi	Huỳnh	Nhi	en	4	B4 80-95		21534
+Q115379254	Yosif Gotman	Yosif	Gotman	en	5	B5 50-80		21748
+Q7925222	Vicentz Rupffenbart	Vicentz	Rupffenbart	en	6	B6 <50		21448
+Q198638	Jonathan Banks	Jonathan	Banks	en	1	B1 >=99.9		1594
+Q29014837	Froy Gutierrez	Froy	Gutierrez	en	2	B2 99-99.9		5324
+Q2641691	Mirtha Legrand	Mirtha	Legrand	en	3	B3 95-99		9882
+Q2494262	León de Greiff	León	de Greiff	en	4	B4 80-95		21533
+Q19705733	Birsent Karagaren	Birsent	Karagaren	en	5	B5 50-80		21747
+Q101439308	Yurij Leonidovich Mamaev	Yurij	Mamaev	en	6	B6 <50		21447
+Q106378786	Lainey Wilson	Lainey	Wilson	en	1	B1 >=99.9		1593
+Q81878423	Maura Higgins	Maura	Higgins	en	2	B2 99-99.9		5323
+Q25542310	Korapat Kirdpan	Korapat	Kirdpan	en	3	B3 95-99		9881
+Q10788673	Lệ Quyên	Lệ	Quyên	en	4	B4 80-95		21532
+Q79669207	Nkunzi Nkabinde	Nkunzi	Nkabinde	en	5	B5 50-80		21746
+Q118868718	Dastanbek Toktosunov	Dastanbek	Toktosunov	en	6	B6 <50		21446
+Q71243	Clark Gable	Clark	Gable	en	1	B1 >=99.9		1592
+Q19664326	Bhumi Pednekar	Bhumi	Pednekar	en	2	B2 99-99.9		5322
+Q209650	Jari Litmanen	Jari	Litmanen	en	3	B3 95-99		9880
+Q10736	Ikechi Anya	Ikechi	Anya	en	4	B4 80-95		21531
+Q7849981	Tsugaru Tsuguakira	Tsuguakira	Tsugaru	en	5	B5 50-80		21745
+Q44010304	Kynsailang Khongsit	Kynsailang	Khongsit	en	6	B6 <50		21445
+Q223117	Stanley Tucci	Stanley	Tucci	en	1	B1 >=99.9		1591
+Q45132	Rudy Youngblood	Rudy	Youngblood	en	2	B2 99-99.9		5321
+Q82829	Jean-Éric Vergne	Jean-Éric	Vergne	en	3	B3 95-99		9879
+Q18967146	Current Value	Current	Value	en	4	B4 80-95		21530
+Q19665828	Naratheinga Uzana	Naratheinga	Uzana	en	5	B5 50-80		21744
+Q1952669	Rustim Sabirkhouzine	Rustim	Sabirkhouzine	en	6	B6 <50		21444
+Q1033016	Halle Berry	Halle	Berry	en	1	B1 >=99.9		1590
+Q1452192	Nnamdi Asomugha	Nnamdi	Asomugha	en	2	B2 99-99.9		5320
+Q7239755	Preet Bharara	Preet	Bharara	en	3	B3 95-99		9878
+Q1372236	Şeyh Bedreddin Simavi	Şeyh	Simavi	en	4	B4 80-95		21529
+Q11753313	Laver Bariu	Laver	Bariu	en	5	B5 50-80		21743
+Q20533775	Ozod Sharafiddinov	Ozod	Sharafiddinov	en	6	B6 <50		21443
+Q485310	Neil Patrick Harris	Neil	Harris	en	1	B1 >=99.9		1589
+Q7314	Igor Stravinsky	Igor	Stravinsky	en	2	B2 99-99.9		5319
+Q65095776	Itsuki Hirata	Itsuki	Hirata	en	3	B3 95-99		9877
+Q69497087	Vladlen Koltun	Vladlen	Koltun	en	4	B4 80-95		21528
+Q761422	Quirico Filopanti	Quirico	Filopanti	en	5	B5 50-80		21742
+Q11447156	Katsutada Sezawa	Katsutada	Sezawa	en	6	B6 <50		21442
+Q113632706	Matt Rife	Matt	Rife	en	1	B1 >=99.9		1588
+Q309989	Tyrone Power	Tyrone	Power	en	2	B2 99-99.9		5318
+Q76999	Shlomo Carlebach	Shlomo	Carlebach	en	3	B3 95-99		9876
+Q229079	Polona Hercog	Polona	Hercog	en	4	B4 80-95		21527
+Q1770033	Friderich Adolph Schleppegrell	Friderich	Schleppegrell	en	5	B5 50-80		21741
+Q758275	Atvars Tribuncovs	Atvars	Tribuncovs	en	6	B6 <50		21441
+Q79031	Mike Tyson	Mike	Tyson	en	1	B1 >=99.9		1587
+Q41264	Johannes Vermeer	Johannes	Vermeer	en	2	B2 99-99.9		5317
+Q662274	Shamari DeVoe	Shamari	DeVoe	en	3	B3 95-99		9875
+Q115547005	Jósean Log	Jósean	Log	en	4	B4 80-95		21526
+Q5313621	Dumar Aljure	Dumar	Aljure	en	5	B5 50-80		21740
+Q5065751	Ceveriano García Palominos	Ceveriano	Palominos	en	6	B6 <50		21440
+Q41117	Kim Il-sung	Il-sung	Kim	en	1	B1 >=99.9		1586
+Q185465	Paula Abdul	Paula	Abdul	en	2	B2 99-99.9		5316
+Q2587680	Dominika Peczynski	Dominika	Peczynski	en	3	B3 95-99		9874
+Q8050099	Yasushi Nirasawa	Yasushi	Nirasawa	en	4	B4 80-95		21525
+Q452619	Subhadradis Diskul	Subhadradis	Diskul	en	5	B5 50-80		21739
+Q108114656	Macviej Duksa	Macviej	Duksa	en	6	B6 <50		21439
+Q23466	Chris Pine	Chris	Pine	en	1	B1 >=99.9		1585
+Q6444213	Kunchacko Boban	Kunchacko	Boban	en	2	B2 99-99.9		5315
+Q119714023	Katja Hoyer	Katja	Hoyer	en	3	B3 95-99		9873
+Q2631069	Gianandrea Noseda	Gianandrea	Noseda	en	4	B4 80-95		21524
+Q5566469	Tamas Bartfai	Tamas	Bartfai	en	5	B5 50-80		21738
+Q11403852	Kitabatake Morichika	Kitabatake	Morichika	en	6	B6 <50		21438
+Q5771800	Claudia Sheinbaum	Claudia	Sheinbaum	en	1	B1 >=99.9		1584
+Q241646	June Foray	June	Foray	en	2	B2 99-99.9		5314
+Q127605138	Bhavya Trikha	Bhavya	Trikha	en	3	B3 95-99		9872
+Q11307132	Kavka Shishido	Kavka	Shishido	en	4	B4 80-95		21523
+Q3476469	Scriptor Incertus	Scriptor	Incertus	en	5	B5 50-80		21737
+Q3135105	Hezba Asgad	Hezba	Asgad	en	6	B6 <50		21437
+Q214226	Lauryn Hill	Lauryn	Hill	en	1	B1 >=99.9		1583
+Q233268	Mutya Buena	Mutya	Buena	en	2	B2 99-99.9		5313
+Q1568174	Wavel Ramkalawan	Wavel	Ramkalawan	en	3	B3 95-99		9871
+Q28228180	Gerbrand Ceder	Gerbrand	Ceder	en	4	B4 80-95		21522
+Q7506865	Sias Ebersohn	Sias	Ebersohn	en	5	B5 50-80		21736
+Q23721889	Sotos Zackheos	Sotos	Zackheos	en	6	B6 <50		21436
+Q1275768	Fred Rogers	Fred	Rogers	en	1	B1 >=99.9		1582
+Q2360082	Reema Sen	Reema	Sen	en	2	B2 99-99.9		5312
+Q124250685	Princess Anisha Rosnah	Anisha	Rosnah	en	3	B3 95-99		9870
+Q252721	Haydar Khan e Amo-oghli	Haydar	e Amo-oghli	en	4	B4 80-95		21521
+Q5441497	Fehim Zavalani	Fehim	Zavalani	en	5	B5 50-80		21735
+Q5636482	Haaken Gulleson	Haaken	Gulleson	en	6	B6 <50		21435
+Q41351	Jodie Foster	Jodie	Foster	en	1	B1 >=99.9		1581
+Q747697	Raúl Esparza	Raúl	Esparza	en	2	B2 99-99.9		5311
+Q15963668	Radveda Poklonskaya	Radveda	Poklonskaya	en	3	B3 95-99		9869
+Q58415269	Zitha Macheke	Zitha	Macheke	en	4	B4 80-95		21520
+Q4292232	Hampartsoum Boyadjian	Hampartsoum	Boyadjian	en	5	B5 50-80		21734
+Q8076069	Zülfiye Gündoğdu	Zülfiye	Gündoğdu	en	6	B6 <50		21434
+Q3487107	Arthur Leigh Allen	Arthur	Allen	en	1	B1 >=99.9		1580
+Q19706820	Lauri Markkanen	Lauri	Markkanen	en	2	B2 99-99.9		5310
+Q4759561	Andrus Peat	Andrus	Peat	en	3	B3 95-99		9868
+Q23063353	Antonello Manacorda	Antonello	Manacorda	en	4	B4 80-95		21519
+Q20564905	Itthipol Khunpluem	Itthipol	Khunpluem	en	5	B5 50-80		21733
+Q2009106	Nicolas-Jean Rouppe	Nicolas-Jean	Rouppe	en	6	B6 <50		21433
+Q3877574	Noah Centineo	Noah	Centineo	en	1	B1 >=99.9		1579
+Q275987	Clara Petacci	Clara	Petacci	en	2	B2 99-99.9		5309
+Q2845537	Anastasios Bakasetas	Anastasios	Bakasetas	en	3	B3 95-99		9867
+Q7289317	Ramdas Padhye	Ramdas	Padhye	en	4	B4 80-95		21518
+Q20683	Oluf Braren	Oluf	Braren	en	5	B5 50-80		21732
+Q567653	Anonymus post Dionem	Anonymus	Dionem	en	6	B6 <50		21432
+Q375419	Corey Feldman	Corey	Feldman	en	1	B1 >=99.9		1578
+Q294819	Rodrigo Santoro	Rodrigo	Santoro	en	2	B2 99-99.9		5308
+Q47459178	Varada Sethu	Varada	Sethu	en	3	B3 95-99		9866
+Q171624	Onofre Marimón	Onofre	Marimón	en	4	B4 80-95		21517
+Q326283	Christiaen van Couwenbergh	Christiaen	van Couwenbergh	en	5	B5 50-80		21731
+Q3377632	Petronela Biksadská	Petronela	Biksadská	en	6	B6 <50		21431
+Q29086	Matthew Lillard	Matthew	Lillard	en	1	B1 >=99.9		1577
+Q76694	Jawed Karim	Jawed	Karim	en	2	B2 99-99.9		5307
+Q354678	Anastasio Bustamante	Anastasio	Bustamante	en	3	B3 95-99		9865
+Q61746788	Bhuvann Ponnannaa	Bhuvann	Ponnannaa	en	4	B4 80-95		21516
+Q4495491	Stalic Khankishiev	Stalic	Khankishiev	en	5	B5 50-80		21730
+Q17412698	Belfon Aboikoni	Belfon	Aboikoni	en	6	B6 <50		21430
+Q110281146	Chappell Roan	Chappell	Roan	en	1	B1 >=99.9		1576
+Q355030	Yoshitaka Amano	Yoshitaka	Amano	en	2	B2 99-99.9		5306
+Q17220313	Ryusuke Hamaguchi	Ryusuke	Hamaguchi	en	3	B3 95-99		9864
+Q64574	Hans-Diedrich von Tiesenhausen	Hans-Diedrich	von Tiesenhausen	en	4	B4 80-95		21515
+Q3021759	Meruzhan Artsruni	Meruzhan	Artsruni	en	5	B5 50-80		21729
+Q933053	Baisan Monpon	Baisan	Monpon	en	6	B6 <50		21429
+Q3503829	Sundar Pichai	Sundar	Pichai	en	1	B1 >=99.9		1575
+Q560421	Marvelous Marvin Hagler	Marvelous	Hagler	en	2	B2 99-99.9		5305
+Q673985	Hisham Matar	Hisham	Matar	en	3	B3 95-99		9863
+Q1846150	Puchalapalli Sundaraiah	Puchalapalli	Sundaraiah	en	4	B4 80-95		21514
+Q1340691	Ilion Lika	Ilion	Lika	en	5	B5 50-80		21728
+Q6363330	Kaniye Ebeku	Kaniye	Ebeku	en	6	B6 <50		21428
+Q38222	George Lucas	George	Lucas	en	1	B1 >=99.9		1574
+Q437375	Tamar Braxton	Tamar	Braxton	en	2	B2 99-99.9		5304
+Q93483672	Riyaz Naikoo	Riyaz	Naikoo	en	3	B3 95-99		9862
+Q2918382	Brazo de Plata	Brazo	de Plata	en	4	B4 80-95		21513
+Q28357085	Nikolla Naço	Nikolla	Naço	en	5	B5 50-80		21727
+Q6506239	Laïd Madouni	Laïd	Madouni	en	6	B6 <50		21427
+Q10132	Rafael Nadal	Rafael	Nadal	en	1	B1 >=99.9		1573
+Q261981	Meera Syal	Meera	Syal	en	2	B2 99-99.9		5303
+Q3726403	Enuka Okuma	Enuka	Okuma	en	3	B3 95-99		9861
+Q4865817	Bartłomiej Kasprzykowski	Bartłomiej	Kasprzykowski	en	4	B4 80-95		21512
+Q4342582	Iuliania Paletskaya	Iuliania	Paletskaya	en	5	B5 50-80		21726
+Q20656695	Žofia Kubini	Žofia	Kubini	en	6	B6 <50		21426
+Q311271	John Lithgow	John	Lithgow	en	1	B1 >=99.9		1572
+Q7504	Irène Joliot-Curie	Irène	Joliot-Curie	en	2	B2 99-99.9		5302
+Q313518	Alen Bokšić	Alen	Bokšić	en	3	B3 95-99		9860
+Q1394701	Demon Kakka	Demon	Kakka	en	4	B4 80-95		21511
+Q7402589	Saj-nicole A. Joni	Saj-nicole	Joni	en	5	B5 50-80		21725
+Q7555105	Soki N'Zinga	Soki	N'Zinga	en	6	B6 <50		21425
+Q346411	Michael Landon	Michael	Landon	en	1	B1 >=99.9		1571
+Q80504	Nicolae Ceaușescu	Nicolae	Ceaușescu	en	2	B2 99-99.9		5301
+Q27451833	Nancy Isime	Isime	Nancy	en	3	B3 95-99		9859
+Q9252714	Eliasz Klimowicz	Eliasz	Klimowicz	en	4	B4 80-95		21510
+Q57242693	Nanjira Sambuli	Nanjira	Sambuli	en	5	B5 50-80		21724
+Q12313101	Frédéric-Henri de Suzannet de La Forest	Frédéric-Henri	de La Forest	en	6	B6 <50		21424
+Q192812	Hayden Christensen	Hayden	Christensen	en	1	B1 >=99.9		1570
+Q361567	Muhammadu Buhari	Muhammadu	Buhari	en	2	B2 99-99.9		5300
+Q7920143	Vennela Kishore	Vennela	Kishore	en	3	B3 95-99		9858
+Q7493219	Shek Sau	Shek	Sau	en	4	B4 80-95		21509
+Q16044620	Dahlan Djambek	Dahlan	Djambek	en	5	B5 50-80		21723
+Q35031510	Carl-Olof Morfeldt	Carl-Olof	Morfeldt	en	6	B6 <50		21423
+Q21511883	Brigitte Macron	Brigitte	Macron	en	1	B1 >=99.9		1569
+Q2475653	Subhash Ghai	Subhash	Ghai	en	2	B2 99-99.9		5299
+Q28962335	Ikhsan Fandi	Ikhsan	Fandi	en	3	B3 95-99		9857
+Q6130627	Rookmangud Katawal	Rookmangud	Katawal	en	4	B4 80-95		21508
+Q7090666	Omowale Akintunde	Omowale	Akintunde	en	5	B5 50-80		21722
+Q12515772	Soepojo Padmodipoetro	Soepojo	Padmodipoetro	en	6	B6 <50		21422
+Q208214	Linda Hamilton	Linda	Hamilton	en	1	B1 >=99.9		1568
+Q238671	Debi Mazar	Debi	Mazar	en	2	B2 99-99.9		5298
+Q380668	Shehu Shagari	Shehu	Shagari	en	3	B3 95-99		9856
+Q2929524	Béatrix de Choiseul-Stainville, duchesse de Gramont	Béatrix	de Choiseul-Stainville	en	4	B4 80-95		21507
+Q486762	Blazhe Ilijoski	Blazhe	Ilijoski	en	5	B5 50-80		21721
+Q6433010	Kosawat Wongwailikit	Kosawat	Wongwailikit	en	6	B6 <50		21421
+Q4678990	Adam Driver	Adam	Driver	en	1	B1 >=99.9		1567
+Q726708	Kristoffer Polaha	Kristoffer	Polaha	en	2	B2 99-99.9		5297
+Q3446429	Ruairí Ó Brádaigh	Ruairí	Brádaigh	en	3	B3 95-99		9855
+Q387797	Maarja-Liis Ilus	Maarja-Liis	Ilus	en	4	B4 80-95		21506
+Q6901527	Sanoh Thienthong	Sanoh	Thienthong	en	5	B5 50-80		21720
+Q23908715	Gilet Velut	Gilet	Velut	en	6	B6 <50		21420
+Q2263	Tom Hanks	Tom	Hanks	en	1	B1 >=99.9		1566
+Q235321	Jill Stein	Jill	Stein	en	2	B2 99-99.9		5296
+Q7508087	Siddhanta Mahapatra	Siddhanta	Mahapatra	en	3	B3 95-99		9854
+Q284106	Krišjānis Barons	Krišjānis	Barons	en	4	B4 80-95		21505
+Q1271574	Finnat Már	Finnat	Már	en	5	B5 50-80		21719
+Q7330398	Richelieu Levoyer	Richelieu	Levoyer	en	6	B6 <50		21419
+Q9696	John F. Kennedy	John	Kennedy	en	1	B1 >=99.9		1565
+Q19938984	Manuel Akanji	Manuel	Akanji	en	2	B2 99-99.9		5295
+Q443795	Mikkel Kessler	Mikkel	Kessler	en	3	B3 95-99		9853
+Q41732118	Mahiben Maruthappu	Mahiben	Maruthappu	en	4	B4 80-95		21504
+Q4124150	Volusia Saturnina	Volusia	Saturnina	en	5	B5 50-80		21718
+Q4980998	Brynjulv Sjetne	Brynjulv	Sjetne	en	6	B6 <50		21418
+Q165219	Robert Downey Jr.	Robert	Downey	en	1	B1 >=99.9		1564
+Q253916	Colleen Dewhurst	Colleen	Dewhurst	en	2	B2 99-99.9		5294
+Q5337816	Edgerton Hartwell	Edgerton	Hartwell	en	3	B3 95-99		9852
+Q64141282	Hasnain Masoodi	Hasnain	Masoodi	en	4	B4 80-95		21503
+Q5534392	Geoffery Merszei	Geoffery	Merszei	en	5	B5 50-80		21717
+Q16732578	Tiaon Miika	Tiaon	Miika	en	6	B6 <50		21417
+Q309835	Timothy Olyphant	Timothy	Olyphant	en	1	B1 >=99.9		1563
+Q307871	Abdel Fattah el-Sisi	Abdel	el-Sisi	en	2	B2 99-99.9		5293
+Q4919438	Norodom Monineath	Norodom	Monineath	en	3	B3 95-99		9851
+Q453472	Moša Pijade	Moša	Pijade	en	4	B4 80-95		21502
+Q887022	Thothori Nyantsen	Thothori	Nyantsen	en	5	B5 50-80		21716
+Q6944721	Mwenda Njoka	Mwenda	Njoka	en	6	B6 <50		21416
+Q18735049	Mia Khalifa	Mia	Khalifa	en	1	B1 >=99.9		1562
+Q7326	Hernán Cortés	Hernán	Cortés	en	2	B2 99-99.9		5292
+Q1391669	Farid al-Atrash	Farid	al-Atrash	en	3	B3 95-99		9850
+Q23816363	Imbolo Mbue	Imbolo	Mbue	en	4	B4 80-95		21501
+Q64781737	Chamuaktong Fightermuaythai	Chamuaktong	Fightermuaythai	en	5	B5 50-80		21715
+Q168847	Brittany Murphy	Brittany	Murphy	es	1	B1 >=99.9		377
+Q386687	Bernardo de Gálvez	Bernardo	de Gálvez	es	2	B2 99-99.9		2188
+Q162708	Jean-Bedel Bokassa	Jean-Bedel	Bokassa	es	3	B3 95-99		3538
+Q460160	Iullus Antonius	Iullus	Antonius	es	4	B4 80-95		6841
+Q99398043	Bandiougou Fadiga	Bandiougou	Fadiga	es	5	B5 50-80		7716
+Q108820863	Vlas Shichkin	Vlas	Shichkin	es	6	B6 <50		12548
+Q296036	Manuel Pellegrini	Manuel	Pellegrini	es	1	B1 >=99.9		376
+Q190794	Famke Janssen	Famke	Janssen	es	2	B2 99-99.9		2187
+Q219771	Ludovic Giuly	Ludovic	Giuly	es	3	B3 95-99		3537
+Q448207	Peder Mørk Mønsted	Peder	Mønsted	es	4	B4 80-95		6840
+Q3572186	Chusé María Satué Sanromán	Chusé	Sanromán	es	5	B5 50-80		7715
+Q4901805	Bhinda Jatt	Bhinda	Jatt	es	6	B6 <50		12547
+Q39792	Jack Nicholson	Jack	Nicholson	es	1	B1 >=99.9		375
+Q113341668	Ivan Mordisco	Ivan	Mordisco	es	2	B2 99-99.9		2186
+Q16555323	Darian Schijman	Darian	Schijman	es	3	B3 95-99		3536
+Q631020	Louis-Michel Aury	Louis-Michel	Aury	es	4	B4 80-95		6839
+Q4919958	Bjørnar Moxnes	Bjørnar	Moxnes	es	5	B5 50-80		7714
+Q21293264	Shobhana Narasimhan	Shobhana	Narasimhan	es	6	B6 <50		12546
+Q5593	Pablo Picasso	Pablo	Picasso	es	1	B1 >=99.9		374
+Q168721	Faye Dunaway	Faye	Dunaway	es	2	B2 99-99.9		2185
+Q1306100	Maxwell Caulfield	Maxwell	Caulfield	es	3	B3 95-99		3535
+Q319614	Zaza Pachulia	Zaza	Pachulia	es	4	B4 80-95		6838
+Q110655662	Ingeburg Werlemann	Ingeburg	Werlemann	es	5	B5 50-80		7713
+Q2364398	Sayd Bahodine Majrouh	Sayd	Majrouh	es	6	B6 <50		12545
+Q192218	Ted Bundy	Ted	Bundy	es	1	B1 >=99.9		373
+Q510950	María Galiana	María	Galiana	es	2	B2 99-99.9		2184
+Q3571662	Yann LeCun	Yann	LeCun	es	3	B3 95-99		3534
+Q44845374	Tyrell Malacia	Tyrell	Malacia	es	4	B4 80-95		6837
+Q17466239	Ingus Jakovičs	Ingus	Jakovičs	es	5	B5 50-80		7712
+Q22971004	Poladian Bajaka	Poladian	Bajaka	es	6	B6 <50		12544
+Q17380672	Margaret Qualley	Margaret	Qualley	es	1	B1 >=99.9		372
+Q648475	Florinda Meza	Florinda	Meza	es	2	B2 99-99.9		2183
+Q508628	Tarita Teriipaia	Tarita	Teriipaia	es	3	B3 95-99		3533
+Q112039295	Leny Yoro	Leny	Yoro	es	4	B4 80-95		6836
+Q2024585	Onorio Longhi	Onorio	Longhi	es	5	B5 50-80		7711
+Q3982955	Telesio Interlandi	Telesio	Interlandi	es	6	B6 <50		12543
+Q190162	Zoe Saldaña	Zoe	Saldaña	es	1	B1 >=99.9		371
+Q22927409	Rubén Amón Delgado	Rubén	Delgado	es	2	B2 99-99.9		2182
+Q6116499	Sabas Chahuán	Sabas	Chahuán	es	3	B3 95-99		3532
+Q19963405	Odsonne Édouard	Odsonne	Édouard	es	4	B4 80-95		6835
+Q62652	Jost Vacano	Jost	Vacano	es	5	B5 50-80		7710
+Q15806347	Doramaria Purschian	Doramaria	Purschian	es	6	B6 <50		12542
+Q36301	Anne Hathaway	Anne	Hathaway	es	1	B1 >=99.9		370
+Q4898166	Beto Cuevas	Beto	Cuevas	es	2	B2 99-99.9		2181
+Q3769306	Giulia Tofana	Giulia	Tofana	es	3	B3 95-99		3531
+Q708078	Missak Manouchian	Missak	Manouchian	es	4	B4 80-95		6834
+Q47913150	Hans-Caspar Kreuger	Hans-Caspar	Kreuger	es	5	B5 50-80		7709
+Q42296431	Ulviyya Fataliyeva	Ulviyya	Fataliyeva	es	6	B6 <50		12541
+Q20882479	Anya Taylor-Joy	Anya	Taylor-Joy	es	1	B1 >=99.9		369
+Q107182802	Clara Galle	Clara	Galle	es	2	B2 99-99.9		2180
+Q519784	Kaitlyn Dever	Kaitlyn	Dever	es	3	B3 95-99		3530
+Q100271079	Abdiel Ayarza	Abdiel	Ayarza	es	4	B4 80-95		6833
+Q289139	Étienne-Gabriel Morelly	Étienne-Gabriel	Morelly	es	5	B5 50-80		7708
+Q8964634	Gombau de Camporrells	Gombau	de Camporrells	es	6	B6 <50		12540
+Q2570042	Romeo Santos	Romeo	Santos	es	1	B1 >=99.9		368
+Q19898898	Frenkie de Jong	Frenkie	de Jong	es	2	B2 99-99.9		2179
+Q17633072	Glenda Reyna	Glenda	Reyna	es	3	B3 95-99		3529
+Q5507229	Fuerza Guerrera	Fuerza	Guerrera	es	4	B4 80-95		6832
+Q347045	Tugay Kerimoğlu	Tugay	Kerimoğlu	es	5	B5 50-80		7707
+Q262632	Takamisakari Seiken	Takamisakari	Seiken	es	6	B6 <50		12539
+Q47122	Enrique Iglesias	Enrique	Iglesias	es	1	B1 >=99.9		367
+Q60039	Reinhard Heydrich	Reinhard	Heydrich	es	2	B2 99-99.9		2178
+Q111205723	Payton Preslee	Payton	Preslee	es	3	B3 95-99		3528
+Q20015368	Hada Béjar	Hada	Béjar	es	4	B4 80-95		6831
+Q2998861	Coumba Gawlo	Coumba	Gawlo	es	5	B5 50-80		7706
+Q55496917	Amanze Egekeze	Amanze	Egekeze	es	6	B6 <50		12538
+Q318508	Andrés Manuel López Obrador	Andrés	Obrador	es	1	B1 >=99.9		366
+Q855659	Fernanda Castillo	Fernanda	Castillo	es	2	B2 99-99.9		2177
+Q4679732	Braun Strowman	Braun	Strowman	es	3	B3 95-99		3527
+Q21428541	Lander Olaetxea Ibaibarriaga	Lander	Ibaibarriaga	es	4	B4 80-95		6830
+Q4077162	Vânia Bambirra	Vânia	Bambirra	es	5	B5 50-80		7705
+Q23668342	Asjat Zhanbyrov	Asjat	Zhanbyrov	es	6	B6 <50		12537
+Q125106	Salma Hayek	Salma	Hayek	es	1	B1 >=99.9		365
+Q112957545	Shivon Zilis	Shivon	Zilis	es	2	B2 99-99.9		2176
+Q3119298	Gugu Mbatha-Raw	Gugu	Mbatha-Raw	es	3	B3 95-99		3526
+Q238290	Mitsuko Uchida	Mitsuko	Uchida	es	4	B4 80-95		6829
+Q13108035	Taufaʻahau Manumataongo	Taufaʻahau	Manumataongo	es	5	B5 50-80		7704
+Q18221818	Krists Neilands	Krists	Neilands	es	6	B6 <50		12536
+Q8016	Winston Churchill	Winston	Churchill	es	1	B1 >=99.9		364
+Q306	Sebastián Piñera	Sebastián	Piñera	es	2	B2 99-99.9		2175
+Q264306	Beth Behrs	Beth	Behrs	es	3	B3 95-99		3525
+Q771877	Antarah ibn Shaddad	Antarah	ibn Shaddad	es	4	B4 80-95		6828
+Q713777	Neferkare Khendu	Neferkare	Khendu	es	5	B5 50-80		7703
+Q902941	Brayden Schenn	Brayden	Schenn	es	6	B6 <50		12535
+Q81328	Harrison Ford	Harrison	Ford	es	1	B1 >=99.9		363
+Q159597	Harold Godwinson	Harold	Godwinson	es	2	B2 99-99.9		2174
+Q973226	Tristán Ulloa	Tristán	Ulloa	es	3	B3 95-99		3524
+Q592483	Tracii Guns	Tracii	Guns	es	4	B4 80-95		6827
+Q3764667	Muppavarapu Venkaiah Naidu	Muppavarapu	Naidu	es	5	B5 50-80		7702
+Q2752775	Christoffel Jacobsz van der Laemen	Christoffel	van der Laemen	es	6	B6 <50		12534
+Q175535	Matt Damon	Matt	Damon	es	1	B1 >=99.9		362
+Q193344	Miyamoto Musashi	Musashi	Miyamoto	es	2	B2 99-99.9		2173
+Q233603	Carlota Joaquina of Spain	Carlota	Joaquina	es	3	B3 95-99		3523
+Q2947184	Cevdet Yılmaz	Cevdet	Yılmaz	es	4	B4 80-95		6826
+Q517898	Teuvo Kohonen	Teuvo	Kohonen	es	5	B5 50-80		7701
+Q716694	Hakkı Başar	Hakkı	Başar	es	6	B6 <50		12533
+Q935	Isaac Newton	Isaac	Newton	es	1	B1 >=99.9		361
+Q76364	Hans Zimmer	Hans	Zimmer	es	2	B2 99-99.9		2172
+Q131361412	Javiera Balmaceda	Javiera	Balmaceda	es	3	B3 95-99		3522
+Q514145	Jean-Sylvain Babin	Jean-Sylvain	Babin	es	4	B4 80-95		6825
+Q1355925	Ermes Muccinelli	Ermes	Muccinelli	es	5	B5 50-80		7700
+Q4353492	Sulpitia Cesis	Sulpitia	Cesis	es	6	B6 <50		12532
+Q15897	Amy Winehouse	Amy	Winehouse	es	1	B1 >=99.9		360
+Q5638484	Hafþór Júlíus Björnsson	Hafþór	Björnsson	es	2	B2 99-99.9		2171
+Q2723442	Stéfano de Gregorio	Stéfano	de Gregorio	es	3	B3 95-99		3521
+Q29317677	Joep Beving	Joep	Beving	es	4	B4 80-95		6824
+Q706654	Gaito Gazdanov	Gaito	Gazdanov	es	5	B5 50-80		7699
+Q11897953	Toivo T. Pohjala	Toivo	Pohjala	es	6	B6 <50		12531
+Q7396400	Sabrina Carpenter	Sabrina	Carpenter	es	1	B1 >=99.9		359
+Q61064	Wassily Kandinsky	Wassily	Kandinsky	es	2	B2 99-99.9		2170
+Q4285566	Toño Mauri	Toño	Mauri	es	3	B3 95-99		3520
+Q3316580	Eglantina Zingg	Eglantina	Zingg	es	4	B4 80-95		6823
+Q2893054	Malietoa Laupepa	Malietoa	Laupepa	es	5	B5 50-80		7698
+Q16264652	Asuki Oishi	Asuki	Oishi	es	6	B6 <50		12530
+Q2315802	Dakota Johnson	Dakota	Johnson	es	1	B1 >=99.9		358
+Q23884186	Ferland Mendy	Ferland	Mendy	es	2	B2 99-99.9		2169
+Q5947104	Juanchi Baleirón	Juanchi	Baleirón	es	3	B3 95-99		3519
+Q69291	Volker Eckert	Volker	Eckert	es	4	B4 80-95		6822
+Q2652968	Christen Press	Christen	Press	es	5	B5 50-80		7697
+Q69916578	Zethu Dlomo	Zethu	Dlomo	es	6	B6 <50		12529
+Q119798	Michael Douglas	Michael	Douglas	es	1	B1 >=99.9		357
+Q51754587	Danny Ramirez	Danny	Ramirez	es	2	B2 99-99.9		2168
+Q158844	Léon Degrelle	Léon	Degrelle	es	3	B3 95-99		3518
+Q4742029	Ambyr Childers	Ambyr	Childers	es	4	B4 80-95		6821
+Q5402394	Hodei Beobide	Hodei	Beobide	es	5	B5 50-80		7696
+Q5703827	Helène Aylon	Helène	Aylon	es	6	B6 <50		12528
+Q187413	Álvaro Uribe Vélez	Álvaro	Vélez	es	1	B1 >=99.9		356
+Q189400	Brooke Shields	Brooke	Shields	es	2	B2 99-99.9		2167
+Q11705379	Xabier Fortes	Xabier	Fortes	es	3	B3 95-99		3517
+Q50807	Dudu Georgescu	Dudu	Georgescu	es	4	B4 80-95		6820
+Q445543	Eléonore Denuelle de La Plaigne	Eléonore	de La Plaigne	es	5	B5 50-80		7695
+Q30880694	Kamshybek Kunkabayev	Kamshybek	Kunkabayev	es	6	B6 <50		12527
+Q720	Genghis Khan	Genghis	Khan	es	1	B1 >=99.9		355
+Q313122	Venustiano Carranza	Venustiano	Carranza	es	2	B2 99-99.9		2166
+Q5638745	Nieves Concostrina	Nieves	Concostrina	es	3	B3 95-99		3516
+Q379702	Louis-Eugène Cavaignac	Louis-Eugène	Cavaignac	es	4	B4 80-95		6819
+Q113136899	Avital Lvova	Avital	Lvova	es	5	B5 50-80		7694
+Q118534030	Maksymilian Sznaucner	Maksymilian	Sznaucner	es	6	B6 <50		12526
+Q47365	Marie Antoinette	Marie	Antoinette	es	1	B1 >=99.9		354
+Q52768019	Samuel García Garfias	Samuel	Garfias	es	2	B2 99-99.9		2165
+Q970711	Oswaldo Vizcarrondo	Oswaldo	Vizcarrondo	es	3	B3 95-99		3515
+Q193354	Aslan Maskhadov	Aslan	Maskhadov	es	4	B4 80-95		6818
+Q9215	Sigmund Freud	Sigmund	Freud	pt	1	B1 >=99.9		153
+Q2049893	Leila Lopes	Leila	Lopes	pt	2	B2 99-99.9		1285
+Q92441545	Saulo Poncio	Saulo	Poncio	pt	3	B3 95-99		2473
+Q57415806	Altay Bayındır	Altay	Bayındır	pt	4	B4 80-95		4974
+Q23892764	Cerezo Barredo	Cerezo	Barredo	pt	5	B5 50-80		5816
+Q954197	Amor Jebali	Amor	Jebali	pt	6	B6 <50		9740
+Q989	John Paul II	John	Paul	pt	1	B1 >=99.9		152
+Q128121	Mick Jagger	Mick	Jagger	pt	2	B2 99-99.9		1284
+Q238849	Kelsey Asbille	Kelsey	Asbille	pt	3	B3 95-99		2472
+Q355234	Carmine Giovinazzo	Carmine	Giovinazzo	pt	4	B4 80-95		4973
+Q47250201	Kristijan Bistrović	Kristijan	Bistrović	pt	5	B5 50-80		5815
+Q712434	Uladzimier Yarmoshyn	Uladzimier	Yarmoshyn	pt	6	B6 <50		9739
+Q53909401	Jacob Elordi	Jacob	Elordi	pt	1	B1 >=99.9		151
+Q162202	Nicki Minaj	Nicki	Minaj	pt	2	B2 99-99.9		1283
+Q1148669	Cyril Ramaphosa	Cyril	Ramaphosa	pt	3	B3 95-99		2471
+Q189550	Imad ad-Din Zengi	Imad	Zengi	pt	4	B4 80-95		4972
+Q685028	Shoko Nakagawa	Shoko	Nakagawa	pt	5	B5 50-80		5814
+Q115777184	Mobina Nematzadeh	Mobina	Nematzadeh	pt	6	B6 <50		9738
+Q11571	Cristiano Ronaldo	Cristiano	Ronaldo	pt	1	B1 >=99.9		150
+Q129591	Hugh Jackman	Hugh	Jackman	pt	2	B2 99-99.9		1282
+Q41408	Federico García Lorca	Federico	Lorca	pt	3	B3 95-99		2470
+Q2446718	Tetsuo Narikawa	Tetsuo	Narikawa	pt	4	B4 80-95		4971
+Q20090524	Patrisse Khan-Cullors	Patrisse	Khan-Cullors	pt	5	B5 50-80		5813
+Q7925286	Vicino da Ferrara	Vicino	da Ferrara	pt	6	B6 <50		9737
+Q3286572	Sophie Charlotte	Sophie	Charlotte	pt	1	B1 >=99.9		149
+Q162356	Lady Jane Greykjbh	Jane	Greykjbh	pt	2	B2 99-99.9		1281
+Q5298400	Dorothy Eady	Dorothy	Eady	pt	3	B3 95-99		2469
+Q720246	Anri Okita	Anri	Okita	pt	4	B4 80-95		4970
+Q61004	Carl-Heinrich von Stülpnagel	Carl-Heinrich	von Stülpnagel	pt	5	B5 50-80		5812
+Q27537162	Obou Macaire	Obou	Macaire	pt	6	B6 <50		9736
+Q440240	Carolina Maria de Jesus	Carolina	de Jesus	pt	1	B1 >=99.9		148
+Q5066520	Chadwick Boseman	Chadwick	Boseman	pt	2	B2 99-99.9		1280
+Q10367600	Sandro Mabel	Sandro	Mabel	pt	3	B3 95-99		2468
+Q311342	Vladimír Šmicer	Vladimír	Šmicer	pt	4	B4 80-95		4969
+Q314996	Andranik Teymourian	Andranik	Teymourian	pt	5	B5 50-80		5811
+Q1370695	Youichi Ui	Youichi	Ui	pt	6	B6 <50		9735
+Q155824	Juscelino Kubitschek	Juscelino	Kubitschek	pt	1	B1 >=99.9		147
+Q6512	Søren Kierkegaard	Søren	Kierkegaard	pt	2	B2 99-99.9		1279
+Q268799	Kathleen Cavendish	Kathleen	Cavendish	pt	3	B3 95-99		2467
+Q274545	Quintus Fabius Maximus Verrucosus	Quintus	Verrucosus	pt	4	B4 80-95		4968
+Q498745	Barney Kessel	Barney	Kessel	pt	5	B5 50-80		5810
+Q195192	Roger-Jean Le Nizerhy	Roger-Jean	Le Nizerhy	pt	6	B6 <50		9734
+Q855	Joseph Stalin	Joseph	Stalin	pt	1	B1 >=99.9		146
+Q60812090	Cadu Libonati	Cadu	Libonati	pt	2	B2 99-99.9		1278
+Q10288816	Genézio de Barros	Genézio	de Barros	pt	3	B3 95-99		2466
+Q9119	Kenenisa Bekele	Kenenisa	Bekele	pt	4	B4 80-95		4967
+Q266563	Yardena Arazi	Yardena	Arazi	pt	5	B5 50-80		5809
+Q840428	Emese Szász	Emese	Szász	pt	6	B6 <50		9733
+Q151892	Ariana Grande	Ariana	Grande	pt	1	B1 >=99.9		145
+Q200812	Deodoro da Fonseca	Deodoro	da Fonseca	pt	2	B2 99-99.9		1277
+Q10394683	Yoshizo Machida	Yoshizo	Machida	pt	3	B3 95-99		2465
+Q45125	Kitarō Nishida	Kitarō	Nishida	pt	4	B4 80-95		4966
+Q503007	Andreja Pejić	Andreja	Pejić	pt	5	B5 50-80		5808
+Q516597	Christel Ferrier-Bruneau	Christel	Ferrier-Bruneau	pt	6	B6 <50		9732
+Q3115883	Grazi Massafera	Grazi	Massafera	pt	1	B1 >=99.9		144
+Q42311	Sebastian Vettel	Sebastian	Vettel	pt	2	B2 99-99.9		1276
+Q16238921	Lance Stroll	Lance	Stroll	pt	3	B3 95-99		2464
+Q130063235	Krishna Mahon	Krishna	Mahon	pt	4	B4 80-95		4965
+Q202489	Gerrit Komrij	Gerrit	Komrij	pt	5	B5 50-80		5807
+Q20995356	Arlee Wararong	Arlee	Wararong	pt	6	B6 <50		9731
+Q265179	Rita Lee	Rita	Lee	pt	1	B1 >=99.9		143
+Q82652	Felipe Massa	Felipe	Massa	pt	2	B2 99-99.9		1275
+Q48471377	Merab Dvalishvili	Merab	Dvalishvili	pt	3	B3 95-99		2463
+Q364511	Mikao Usui	Mikao	Usui	pt	4	B4 80-95		4964
+Q115182902	Midia Noelle	Midia	Noelle	pt	5	B5 50-80		5806
+Q11078835	Zhi Bingyi	Bingyi	Zhi	pt	6	B6 <50		9730
+Q54812588	Jannik Sinner	Jannik	Sinner	pt	1	B1 >=99.9		142
+Q168763	Liv Tyler	Liv	Tyler	pt	2	B2 99-99.9		1274
+Q3395911	Pom Klementieff	Pom	Klementieff	pt	3	B3 95-99		2462
+Q1337364	Takashi Nagai	Takashi	Nagai	pt	4	B4 80-95		4963
+Q6745617	Mamerto Esquiú	Mamerto	Esquiú	pt	5	B5 50-80		5805
+Q2826187	Afrikan Krishtofovich	Afrikan	Krishtofovich	pt	6	B6 <50		9729
+Q302	Jesus Christ	Jesus	Christ	pt	1	B1 >=99.9		141
+Q76478	Kirsten Dunst	Kirsten	Dunst	pt	2	B2 99-99.9		1273
+Q5316140	Duraid Lahham	Duraid	Lahham	ar	1	B1 >=99.9		412
+Q3772	Quentin Tarantino	Quentin	Tarantino	ar	2	B2 99-99.9		2125
+Q93166	Milan Kundera	Milan	Kundera	ar	3	B3 95-99		5119
+Q313438	Stéphane Chapuisat	Stéphane	Chapuisat	ar	4	B4 80-95		10248
+Q27063041	Rianne van Rompaey	Rianne	van Rompaey	ar	5	B5 50-80		7400
+Q19957218	Edijana Dafe	Edijana	Dafe	ar	6	B6 <50		2938
+Q307463	Abdul-Rahman bin Abdul-Aziz Al Saud	Abdul-Rahman	Al Saud	ar	1	B1 >=99.9		411
+Q6164155	Jassem Al-Kharafi	Jassem	Al-Kharafi	ar	2	B2 99-99.9		2124
+Q109625444	Shehab Al-Din al-Ayni	Shehab	al-Ayni	ar	3	B3 95-99		5118
+Q1318225	Gianangelo Barzan	Gianangelo	Barzan	ar	4	B4 80-95		10247
+Q2110167	Primož Roglič	Primož	Roglič	ar	5	B5 50-80		7399
+Q3291849	Marie-Geneviève-Charlotte Thiroux d'Arconville	Marie-Geneviève-Charlotte	d'Arconville	ar	6	B6 <50		2937
+Q12247665	Nadine Nassib Njeim	Nadine	Njeim	ar	1	B1 >=99.9		410
+Q689964	Prince El Hassan bin Talal of Jordan	El	bin Talal	ar	2	B2 99-99.9		2123
+Q10986031	Dorreya Sharaf El-Din	Dorreya	El-Din	ar	3	B3 95-99		5117
+Q110890404	Saadeh Jallad	Saadeh	Jallad	ar	4	B4 80-95		10246
+Q7500187	Shokufeh Kavani	Shokufeh	Kavani	ar	5	B5 50-80		7398
+Q382666	Simonas Daukantas	Simonas	Daukantas	ar	6	B6 <50		2936
+Q4116187	Fahad Al-Muwallad	Fahad	Al-Muwallad	ar	1	B1 >=99.9		409
+Q12179691	Assaad Feddah	Assaad	Feddah	ar	2	B2 99-99.9		2122
+Q105064384	Fabrizio Romano	Fabrizio	Romano	ar	3	B3 95-99		5116
+Q12214967	Sājid ibn Mutʻab ʻAbdalī	Sājid	ʻAbdalī	ar	4	B4 80-95		10245
+Q3302484	Victorio Macho Rogado	Victorio	Rogado	ar	5	B5 50-80		7397
+Q971423	Kiyonosuke Marutani	Kiyonosuke	Marutani	ar	6	B6 <50		2935
+Q328765	Taha Hussein	Taha	Hussein	ar	1	B1 >=99.9		408
+Q2743400	Ubay ibn Ka'b	Ubay	ibn Ka'b	ar	2	B2 99-99.9		2121
+Q12358575	Alar Karis	Alar	Karis	ar	3	B3 95-99		5115
+Q16118011	Abdul-Razzaq Al-omrani	Abdul-Razzaq	Al-omrani	ar	4	B4 80-95		10244
+Q111980	Banhan Sinlapa-acha	Banhan	Sinlapa-acha	ar	5	B5 50-80		7396
+Q26436187	Kirthi Jayakumar	Kirthi	Jayakumar	ar	6	B6 <50		2934
+Q12240515	Mohammed Ramadan	Mohammed	Ramadan	ar	1	B1 >=99.9		407
+Q2688057	Abdallah El Said	Abdallah	El Said	ar	2	B2 99-99.9		2120
+Q19636859	Oleksandr Zinchenko	Oleksandr	Zinchenko	ar	3	B3 95-99		5114
+Q463402	Willie Garson	Willie	Garson	ar	4	B4 80-95		10243
+Q28839968	Aydar Ağanin	Aydar	Ağanin	ar	5	B5 50-80		7395
+Q1397836	Sjoerd Potters	Sjoerd	Potters	ar	6	B6 <50		2933
+Q174614	Carlo Ancelotti	Carlo	Ancelotti	ar	1	B1 >=99.9		406
+Q178628	Paolo Rossi	Paolo	Rossi	ar	2	B2 99-99.9		2119
+Q3575568	Zineb Obeid	Zineb	Obeid	ar	3	B3 95-99		5113
+Q103591	Germaine Greer	Germaine	Greer	ar	4	B4 80-95		10242
+Q74258	Wotan Wilke Möhring	Wotan	Möhring	ar	5	B5 50-80		7394
+Q14176859	Ottavia Cestonaro	Ottavia	Cestonaro	ar	6	B6 <50		2932
+Q4164801	Ahmed Mekky	Ahmed	Mekky	ar	1	B1 >=99.9		405
+Q185115	Edgar Davids	Edgar	Davids	ar	2	B2 99-99.9		2118
+Q56754162	Mahlagha Jaberi	Mahlagha	Jaberi	ar	3	B3 95-99		5112
+Q22688811	ʿAbbūd al-Shāljī	ʿAbbūd	al-Shāljī	ar	4	B4 80-95		10241
+Q133851120	Chidozie Nzeribe	Chidozie	Nzeribe	ar	5	B5 50-80		7393
+Q3771885	Glan Letheren	Glan	Letheren	ar	6	B6 <50		2931
+Q4164770	Samir Ghanem	Samir	Ghanem	ar	1	B1 >=99.9		404
+Q3565035	Wael Sharaf	Wael	Sharaf	ar	2	B2 99-99.9		2117
+Q3260006	Lotfia Elnadi	Lotfia	Elnadi	ar	3	B3 95-99		5111
+Q23809810	Adem Boudjemline	Adem	Boudjemline	ar	4	B4 80-95		10240
+Q258166	Francena McCorory	Francena	McCorory	ar	5	B5 50-80		7392
+Q25454188	Hebatallah El-Wazan	Hebatallah	El-Wazan	ar	6	B6 <50		2930
+Q559176	Rushdy Abaza	Rushdy	Abaza	ar	1	B1 >=99.9		403
+Q3325467	Mouha Ou Hammou Zayani	Mouha	Zayani	ar	2	B2 99-99.9		2116
+Q12250368	Hinda Deby Itno	Hinda	Itno	ar	3	B3 95-99		5110
+Q240263	Celadet Ali Bedirhan	Celadet	Bedirhan	ar	4	B4 80-95		10239
+Q279027	Svatopluk Pluskal	Svatopluk	Pluskal	ar	5	B5 50-80		7391
+Q2589937	Tetiana Luzhanska	Tetiana	Luzhanska	ar	6	B6 <50		2929
+Q54901515	Mostafa Madbouly	Mostafa	Madbouly	ar	1	B1 >=99.9		402
+Q6301730	Jubayr ibn Mut'im	Jubayr	ibn Mut'im	ar	2	B2 99-99.9		2115
+Q8446	Kurt Cobain	Kurt	Cobain	ar	3	B3 95-99		5109
+Q464311	Saina Nehwal	Saina	Nehwal	ar	4	B4 80-95		10238
+Q516987	Elem Klimov	Elem	Klimov	ar	5	B5 50-80		7390
+Q26260181	Batsaikhany Dulguun	Batsaikhany	Dulguun	ar	6	B6 <50		2928
+Q754778	Sultan bin Mohamed Al-Qasimi	bin	Al-Qasimi	ar	1	B1 >=99.9		401
+Q5639013	Haider Al-Abadi	Haider	Al-Abadi	ar	2	B2 99-99.9		2114
+Q510516	Sadok Sassi	Sadok	Sassi	ar	3	B3 95-99		5108
+Q2872507	Ganga Zumba	Ganga	Zumba	ar	4	B4 80-95		10237
+Q10514418	Kakhi Makharadze	Kakhi	Makharadze	ar	5	B5 50-80		7389
+Q2636522	Ashig Alasgar	Ashig	Alasgar	ar	6	B6 <50		2927
+Q313661	Saad Al-Abdullah Al-Salim Al-Sabah	Saad	Al-Sabah	ar	1	B1 >=99.9		400
+Q12227257	Issam al-Attar	Issam	al-Attar	ar	2	B2 99-99.9		2113
+Q2484404	Yuval Noah Harari	Yuval	Harari	ar	3	B3 95-99		5107
+Q12214196	Zamel Essa Al-Kuwari	Zamel	Al-Kuwari	ar	4	B4 80-95		10236
+Q968421	Ruggero Maccari	Ruggero	Maccari	ar	5	B5 50-80		7388
+Q3555207	Darnel Situ	Darnel	Situ	ar	6	B6 <50		2926
+Q4115225	Fifi Abdou	Fifi	Abdou	ar	1	B1 >=99.9		399
+Q12213015	Ramez Alaswad	Ramez	Alaswad	ar	2	B2 99-99.9		2112
+Q76823543	Hwang In-youp	In-youp	Hwang	ar	3	B3 95-99		5106
+Q55843092	Yalçın Hafızoğlu	Yalçın	Hafızoğlu	ar	4	B4 80-95		10235
+Q15527283	Eirik Hestad	Eirik	Hestad	ar	5	B5 50-80		7387
+Q4261754	Walerij Limasow	Walerij	Limasow	ar	6	B6 <50		2925
+Q207	George W. Bush	George	Bush	ar	1	B1 >=99.9		398
+Q1393228	Uwais Qarni	Uwais	Qarni	ar	2	B2 99-99.9		2111
+Q984334	Finn Bálor	Finn	Bálor	ar	3	B3 95-99		5105
+Q394923	Agnieszka Włodarczyk	Agnieszka	Włodarczyk	ar	4	B4 80-95		10234
+Q358221	Florencio Campomanes	Florencio	Campomanes	ar	5	B5 50-80		7386
+Q239269	Jolanda Batagelj	Jolanda	Batagelj	ar	6	B6 <50		2924
+Q269898	Princess Muna Al-Hussein	Muna	Al-Hussein	ar	1	B1 >=99.9		397
+Q554155	Sulaiman Abdul Aziz Al Rajhi	Sulaiman	Al Rajhi	ar	2	B2 99-99.9		2110
+Q12249955	Hisyam bin Ammar	Hisyam	bin Ammar	ar	3	B3 95-99		5104
+Q133876886	Jofre Torrents	Jofre	Torrents	ar	4	B4 80-95		10233
+Q624299	Gim Yujeong	Gim	Yujeong	ar	5	B5 50-80		7385
+Q2740750	Kakichi Mitsukuri	Kakichi	Mitsukuri	ar	6	B6 <50		2923
+Q232687	Hillary Scott	Hillary	Scott	ar	1	B1 >=99.9		396
+Q43203	Clint Eastwood	Clint	Eastwood	ar	2	B2 99-99.9		2109
+Q3434403	Aslı Tandoğan	Aslı	Tandoğan	ar	3	B3 95-99		5103
+Q1349848	Kamilya Jubran	Kamilya	Jubran	ar	4	B4 80-95		10232
+Q7469332	Misa Yamamura	Misa	Yamamura	ar	5	B5 50-80		7384
+Q576729	Lieven de Key	Lieven	de Key	ar	6	B6 <50		2922
+Q12247634	Nadia El Gendy	Nadia	El Gendy	ar	1	B1 >=99.9		395
+Q12223268	Abdulkareem Abdulqadir	Abdulkareem	Abdulqadir	ar	2	B2 99-99.9		2108
+Q29512369	Shaalan Abu al-Jun	Shaalan	al-Jun	ar	3	B3 95-99		5102
+Q80510	Alla Pugacheva	Alla	Pugacheva	ar	4	B4 80-95		10231
+Q55434958	Ashani Weeraratna	Ashani	Weeraratna	ar	5	B5 50-80		7383
+Q10928155	Hansell Riojas	Hansell	Riojas	ar	6	B6 <50		2921
+Q733312	Rashid bin Saeed Al Maktoum	Rashid	Al Maktoum	ar	1	B1 >=99.9		394
+Q59706	Jabir ibn Abd-Allah	Jabir	ibn Abd-Allah	ar	2	B2 99-99.9		2107
+Q56631407	Haydar al-Hilli	Haydar	al-Hilli	ar	3	B3 95-99		5101
+Q2700543	Georgia Groome	Georgia	Groome	ar	4	B4 80-95		10230
+Q6726668	Maddy Crippen	Maddy	Crippen	ar	5	B5 50-80		7382
+Q3299553	Yasuki Ishidate	Yasuki	Ishidate	ar	6	B6 <50		2920
+Q1029610	Abu Dharr al-Ghifari	Abu	al-Ghifari	ar	1	B1 >=99.9		393
+Q18044401	Franck Kessié	Franck	Kessié	ar	2	B2 99-99.9		2106
+Q4118666	Tharwat Bassily	Tharwat	Bassily	ar	3	B3 95-99		5100
+Q42247	Sully Prudhomme	Sully	Prudhomme	ar	4	B4 80-95		10229
+Q2874378	Aviram Baruchyan	Aviram	Baruchyan	ar	5	B5 50-80		7381
+Q3300096	Yasumichi Uchima	Yasumichi	Uchima	ar	6	B6 <50		2919
+Q7306919	Reema Bint Bandar Al Saud	Reema	Al Saud	ar	1	B1 >=99.9		392
+Q16665941	N'Golo Kanté	N'Golo	Kanté	ar	2	B2 99-99.9		2105
+Q31317	Shawn Michaels	Shawn	Michaels	ar	3	B3 95-99		5099
+Q3553160	Vadim Kirpitchenko	Vadim	Kirpitchenko	ar	4	B4 80-95		10228
+Q356777	Dosso Dossi	Dosso	Dossi	ar	5	B5 50-80		7380
+Q6433439	Kost Lavro	Kost	Lavro	ar	6	B6 <50		2918
+Q7855210	Turki bin Salman Al Saud	Turki	Al Saud	ar	1	B1 >=99.9		391
+Q2735036	Khamis Al-Dosari	Khamis	Al-Dosari	ar	2	B2 99-99.9		2104
+Q16125120	Rezika Ferhane	Rezika	Ferhane	ar	3	B3 95-99		5098
+Q296679	Eurico Gaspar Dutra	Eurico	Dutra	ar	4	B4 80-95		10227
+Q98399991	Maryja Kaleśnikava	Maryja	Kaleśnikava	ar	5	B5 50-80		7379
+Q1634766	Valmo Kriisa	Valmo	Kriisa	ar	6	B6 <50		2917
+Q432780	Hend Sabry	Hend	Sabry	ar	1	B1 >=99.9		390
+Q28716317	Reem Mostafa	Reem	Mostafa	ar	2	B2 99-99.9		2103
+Q15977222	Park Bo-gum	Bo-gum	Park	ar	3	B3 95-99		5097
+Q1059441	Sei Ashina	Sei	Ashina	ar	4	B4 80-95		10226
+Q3423811	Reiki Kushida	Reiki	Kushida	ar	5	B5 50-80		7378
+Q18684826	Réka Bízik	Réka	Bízik	ar	6	B6 <50		2916
+Q455341	Muhammad bin Nayef	Muhammad	bin Nayef	ar	1	B1 >=99.9		389
+Q8061915	Yusril Ihza Mahendra	Yusril	Mahendra	id	1	B1 >=99.9		90
+Q7820424	Tomy Winata	Tomy	Winata	id	2	B2 99-99.9		809
+Q2964775	Chris Kyle	Chris	Kyle	id	3	B3 95-99		2578
+Q19727220	Coreta Kapoyos	Coreta	Kapoyos	id	4	B4 80-95		5707
+Q2214685	Martijn Apituley	Martijn	Apituley	id	5	B5 50-80		6866
+Q7238263	Pramod Chakravorty	Pramod	Chakravorty	id	6	B6 <50		7166
+Q517317	Rano Karno	Rano	Karno	id	1	B1 >=99.9		89
+Q20278519	Mamiek Soeharto	Mamiek	Soeharto	id	2	B2 99-99.9		808
+Q7286535	Rakai Pikatan	Rakai	Pikatan	id	3	B3 95-99		2577
+Q109437563	Soerjo Wirjohadipoetro	Soerjo	Wirjohadipoetro	id	4	B4 80-95		5706
+Q6683490	Daiki Shigeoka	Daiki	Shigeoka	id	5	B5 50-80		6865
+Q6930540	Mu'izz al-Dawla Thimal	Mu'izz	Thimal	id	6	B6 <50		7165
+Q85988523	Ahmad Luthfi	Ahmad	Luthfi	id	1	B1 >=99.9		88
+Q19198	Chester Bennington	Chester	Bennington	id	2	B2 99-99.9		807
+Q96988693	Emanuel Melkiades Laka Lena	Emanuel	Lena	id	3	B3 95-99		2576
+Q30309222	Sutrisna Wibawa	Sutrisna	Wibawa	id	4	B4 80-95		5705
+Q60722	Hyazinth Graf Strachwitz von Gross-Zauche und Camminetz	Hyazinth	Camminetz	id	5	B5 50-80		6864
+Q458003	Keit Pentus-Rosimannus	Keit	Pentus-Rosimannus	id	6	B6 <50		7164
+Q14917375	Luhut Binsar Panjaitan	Luhut	Panjaitan	id	1	B1 >=99.9		87
+Q11119724	Choky Sitohang	Choky	Sitohang	id	2	B2 99-99.9		806
+Q106504350	Shofia Shireen Assegaf	Shofia	Assegaf	id	3	B3 95-99		2575
+Q229254	Octavia Spencer	Octavia	Spencer	id	4	B4 80-95		5704
+Q3529958	Rajagopala Chidambaram	Rajagopala	Chidambaram	id	5	B5 50-80		6863
+Q7452652	Seraiah ben Neriah	Seraiah	Neriah	id	6	B6 <50		7163
+Q57405	Susilo Bambang Yudhoyono	Susilo	Yudhoyono	id	1	B1 >=99.9		86
+Q56393541	Devano Danendra	Devano	Danendra	id	2	B2 99-99.9		805
+Q12522303	Tresno Riadi	Tresno	Riadi	id	3	B3 95-99		2574
+Q2246940	Sirajuddin Haqqani	Sirajuddin	Haqqani	id	4	B4 80-95		5703
+Q3481076	Seán Mac Stíofáin	Seán	Stíofáin	id	5	B5 50-80		6862
+Q86739	Carl-Heinz Schroth	Carl-Heinz	Schroth	id	6	B6 <50		7162
+Q29050	Mohammad Hatta	Mohammad	Hatta	id	1	B1 >=99.9		85
+Q5816	Mao Zedong	Zedong	Mao	id	2	B2 99-99.9		804
+Q5400781	Esteban Vizcarra	Esteban	Vizcarra	id	3	B3 95-99		2573
+Q444	Lech Wałęsa	Lech	Wałęsa	id	4	B4 80-95		5702
+Q2093874	Quinton Aaron	Quinton	Aaron	id	5	B5 50-80		6861
+Q976826	Laurits Tuxen	Laurits	Tuxen	id	6	B6 <50		7161
+Q25462642	Nadya Arina	Nadya	Arina	id	1	B1 >=99.9		84
+Q97217964	Pandu Patria Sjahrir	Pandu	Sjahrir	id	2	B2 99-99.9		803
+Q25469963	Alba Fuad	Alba	Fuad	id	3	B3 95-99		2572
+Q12186047	Al-Harith ibn Hisham ibn al-Mughira	Al-Harith	ibn al-Mughira	id	4	B4 80-95		5701
+Q920637	Morley Safer	Morley	Safer	id	5	B5 50-80		6860
+Q55400	Hayao Miyazaki	Hayao	Miyazaki	zh	1	B1 >=99.9		268
+Q317858	Momofuku Ando	Momofuku	Ando	zh	2	B2 99-99.9		1127
+Q491013	Youn Yuh-jung	Youn	Yuh-jung	zh	3	B3 95-99		2291
+Q57167	Zé Roberto	Zé	Roberto	zh	4	B4 80-95		5594
+Q6679837	Kawee Tanjararak	Kawee	Tanjararak	zh	5	B5 50-80		6269
+Q15088783	Soslan Ramonov	Soslan	Ramonov	zh	6	B6 <50		4771
+Q301282	Xi Zhongxun	Zhongxun	Xi	zh	1	B1 >=99.9		267
+Q208026	Tom Hardy	Tom	Hardy	zh	2	B2 99-99.9		1126
+Q228584	Svetlana Alliluyeva	Svetlana	Alliluyeva	zh	3	B3 95-99		2290
+Q11151501	Guoluoluo Hailing	Guoluoluo	Hailing	zh	4	B4 80-95		5593
+Q19810371	Vít Jedlička	Vít	Jedlička	zh	5	B5 50-80		6268
+Q37531282	Muhannad Shenqeeti	Muhannad	Shenqeeti	zh	6	B6 <50		4770
+Q18652089	Leo Wu	Leo	Wu	zh	1	B1 >=99.9		266
+Q10919958	Lui Lok	Lui	Lok	zh	2	B2 99-99.9		1125
+Q1201825	Hachisuka Masakatsu	Masakatsu	Hachisuka	zh	3	B3 95-99		2289
+Q16767566	Sunwoo Jung-a	Jung-a	Sunwoo	zh	4	B4 80-95		5592
+Q124576	Jürg Schubiger	Jürg	Schubiger	zh	5	B5 50-80		6267
+Q15914951	Ngag dbang rdo rje	Ngag	rje	zh	6	B6 <50		4769
+Q22686	Donald J. Trump	Donald	Trump	zh	1	B1 >=99.9		265
+Q190782	Ronnie O'Sullivan	Ronnie	O'Sullivan	zh	2	B2 99-99.9		1124
+Q15908369	Chong Shidao	Chong	Shidao	zh	3	B3 95-99		2288
+Q313348	Jean-Henri Fabre	Jean-Henri	Fabre	zh	4	B4 80-95		5591
+Q27151130	Mime Shizuka	Mime	Shizuka	zh	5	B5 50-80		6266
+Q16162566	Paulin-Joseph-Justin Albouy	Paulin-Joseph-Justin	Albouy	zh	6	B6 <50		4768
+Q56226	Kim Jong-un	Jong-un	Kim	zh	1	B1 >=99.9		264
+Q30883330	Shunsuke Michieda	Shunsuke	Michieda	zh	2	B2 99-99.9		1123
+Q66075	Niccolò Paganini	Niccolò	Paganini	zh	3	B3 95-99		2287
+Q124890	Sviatoslav Richter	Sviatoslav	Richter	zh	4	B4 80-95		5590
+Q1294713	Abhay Ashtekar	Abhay	Ashtekar	zh	5	B5 50-80		6265
+Q835193	Gintaras Januševičius	Gintaras	Januševičius	zh	6	B6 <50		4767
+Q47501789	Wang Chuqin	Chuqin	Wang	zh	1	B1 >=99.9		263
+Q153725	Jung Yong-hwa	Yong-hwa	Jung	zh	2	B2 99-99.9		1122
+Q30947060	Fabio Grangeon	Fabio	Grangeon	zh	3	B3 95-99		2286
+Q4163792	Nhiệm Hiêu	Nhiệm	Hiêu	zh	4	B4 80-95		5589
+Q724156	Cheddi Jagan	Cheddi	Jagan	zh	5	B5 50-80		6264
+Q15838609	Doha Hany	Doha	Hany	zh	6	B6 <50		4766
+Q111294672	Lingling Kwong	Lingling	Kwong	zh	1	B1 >=99.9		262
+Q20039636	Akari Kitō	Akari	Kitō	zh	2	B2 99-99.9		1121
+Q1190966	Dongfang Shuo	Shuo	Dongfang	zh	3	B3 95-99		2285
+Q22007112	Nadia Murad	Nadia	Murad	zh	4	B4 80-95		5588
+Q866619	Bison Dele	Bison	Dele	zh	5	B5 50-80		6263
+Q18832	Sławomir Mrożek	Sławomir	Mrożek	zh	6	B6 <50		4765
+Q1080180	Song Hye-kyo	Hye-kyo	Song	zh	1	B1 >=99.9		261
+Q65275571	Ren Meguro	Ren	Meguro	zh	2	B2 99-99.9		1120
+Q104587868	Cathie Wood	Cathie	Wood	zh	3	B3 95-99		2284
+Q295090	Léon Gambetta	Léon	Gambetta	zh	4	B4 80-95		5587
+Q84441	Odilo Globočnik	Odilo	Globočnik	zh	5	B5 50-80		6262
+Q554369	Hansjörg Knauthe	Hansjörg	Knauthe	zh	6	B6 <50		4764
+Q22368	Chen Shui-bian	Shui-bian	Chen	zh	1	B1 >=99.9		260
+Q11679159	Asuka Saitō	Asuka	Saitō	zh	2	B2 99-99.9		1119
+Q11655405	Shōtarō Mamiya	Shōtarō	Mamiya	zh	3	B3 95-99		2283
+Q5967016	Ruan Zhenduo	Ruan	Zhenduo	zh	4	B4 80-95		5586
+Q3959560	Bashinkhor Dogshin	Bashinkhor	Dogshin	zh	5	B5 50-80		6261
+Q373491	Geno Auriemma	Geno	Auriemma	zh	6	B6 <50		4763
+Q75732948	Zhang Ruonan	Zhang	Ruonan	zh	1	B1 >=99.9		259
+Q701182	Hijikata Toshizō	Toshizō	Hijikata	zh	2	B2 99-99.9		1118
+Q486338	Yeo Jin-goo	Jin-goo	Yeo	zh	3	B3 95-99		2282
+Q9313816	Fay Prince	Fay	Prince	zh	4	B4 80-95		5585
+Q49252601	Djauhari Oratmangun	Djauhari	Oratmangun	zh	5	B5 50-80		6260
+Q7959725	Wahab Dolah	Wahab	Dolah	zh	6	B6 <50		4762
+Q1101496	Hu Ge	Ge	Hu	zh	1	B1 >=99.9		258
+Q8263374	Luisa Maria Leitão	Luisa	Leitão	zh	2	B2 99-99.9		1117
+Q106301562	Gracie Abrams	Gracie	Abrams	zh	3	B3 95-99		2281
+Q167240	Nicklas Bendtner	Nicklas	Bendtner	zh	4	B4 80-95		5584
+Q432800	Alston Scott Householder	Alston	Householder	zh	5	B5 50-80		6259
+Q122417237	Weeraphon Wichuma	Weeraphon	Wichuma	zh	6	B6 <50		4761
+Q463945	Teresa Teng	Teresa	Teng	zh	1	B1 >=99.9		257
+Q487831	Jeong Eun-ji	Jeong	Eun-ji	zh	2	B2 99-99.9		1116
+Q11119215	Yeung Ku-wan	Yeung	Ku-wan	zh	3	B3 95-99		2280
+Q11668009	Touichi Mabuchi	Touichi	Mabuchi	zh	4	B4 80-95		5583
+Q48842	Festus Ezeli	Festus	Ezeli	zh	5	B5 50-80		6258
+Q788209	Bachana Akhalaia	Bachana	Akhalaia	zh	6	B6 <50		4760
+Q734914	Wang Yang	Yang	Wang	zh	1	B1 >=99.9		256
+Q56808711	Chiaki Kobayashi	Chiaki	Kobayashi	zh	2	B2 99-99.9		1115
+Q220901	Laura Dern	Laura	Dern	zh	3	B3 95-99		2279
+Q1354184	Wakanohana Masaru	Wakanohana	Masaru	zh	4	B4 80-95		5582
+Q71452	Mireille Mathieu	Mireille	Mathieu	zh	5	B5 50-80		6257
+Q108293342	Garwood Whaley	Garwood	Whaley	zh	6	B6 <50		4759
+Q17132	Soong Ching-ling	Ching-ling	Soong	zh	1	B1 >=99.9		255
+Q1285764	Shangguan Wan'er	Wan'er	Shangguan	zh	2	B2 99-99.9		1114
+Q357444	Lou Gehrig	Lou	Gehrig	zh	3	B3 95-99		2278
+Q120184369	Enikar Mehmud	Enikar	Mehmud	zh	4	B4 80-95		5581
+Q153708	Eros Ramazzotti	Eros	Ramazzotti	zh	5	B5 50-80		6256
+Q2254947	Kiwane Garris	Kiwane	Garris	zh	6	B6 <50		4758
+Q317839	Yongzheng Emperor	Yongzheng	Emperor	zh	1	B1 >=99.9		254
+Q464348	Takehito Koyasu	Takehito	Koyasu	zh	2	B2 99-99.9		1113
+Q1074038	Hironobu Kageyama	Hironobu	Kageyama	zh	3	B3 95-99		2277
+Q120138160	Salwan Momika	Salwan	Momika	zh	4	B4 80-95		5580
+Q112107776	Pien Yin-ch'ang	Pien	Yin-ch'ang	zh	5	B5 50-80		6255

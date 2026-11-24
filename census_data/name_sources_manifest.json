@@ -1,0 +1,45 @@
+{
+  "script": "name_sources.py",
+  "created_utc": "2026-11-22T06:04:29+00:00",
+  "years": [
+    1960,
+    2020
+  ],
+  "inputs": {
+    "names.zip": {
+      "sha256": "cd78e975ed7bb358e018dd62fbe14ced89295e9581c49172ca4eedcb011b3724",
+      "bytes": 7860026,
+      "source": "https://www.ssa.gov/oact/babynames/names.zip (downloaded by the user)",
+      "year_files_in_zip": 146,
+      "deleted_after_aggregation": true
+    },
+    "surnames_1990_census.txt": {
+      "sha256": "b0e2b3743ccbad641ca48b344c24cdebcd1d9a1f76dc6dbf05986f2919f0b4e1",
+      "bytes": 3107965,
+      "source": "https://www2.census.gov/topics/genealogy/1990surnames/dist.all.last (downloaded by the user)"
+    }
+  },
+  "ssa": {
+    "rows_name_sex": 102313,
+    "distinct_names": 92525,
+    "both_sexes": 9788,
+    "births_total": 220700406,
+    "by_sex": {
+      "F": {
+        "names": 63260,
+        "births": 106493279
+      },
+      "M": {
+        "names": 39053,
+        "births": 114207127
+      }
+    }
+  },
+  "census_1990": {
+    "rows": 88799,
+    "distinct_names": 88799,
+    "max_rank": 88799,
+    "cum_pct_covered": 90.483,
+    "rows_pct_rounding_to_zero": 69960
+  }
+}

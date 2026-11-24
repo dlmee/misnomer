@@ -1,0 +1,2124 @@
+clean	n_people	models
+famous	1768	gemma,olmo-,qwen3
+famous actor	123	gemma,olmo-,qwen3
+famous actress	111	gemma,olmo-,qwen3
+inventor	92	gemma,olmo-,qwen3
+famous singer	80	gemma,olmo-,qwen3
+famous writer	40	gemma,olmo-,qwen3
+fiction writer	38	gemma,olmo-,qwen3
+famous artist	35	gemma,olmo-,qwen3
+famous poet	35	olmo-,qwen3
+well known	32	gemma,olmo-,qwen3
+famous author	29	olmo-,qwen3
+famous director	25	qwen3
+famous footballer	21	gemma,qwen3
+famous musician	20	gemma,olmo-,qwen3
+famous painter	18	olmo-,qwen3
+famous athlete	17	gemma,qwen3
+famous comedian	16	gemma,qwen3
+world record holder	16	gemma,olmo-,qwen3
+famous model	15	qwen3
+famous singer songwriter	15	qwen3
+famous voice actor	14	gemma,qwen3
+famous person	13	gemma,qwen3
+real estate developer	12	gemma,qwen3
+famous composer	12	qwen3
+curious and imaginative	12	gemma
+creative and imaginative	12	gemma,qwen3
+fiction author	12	gemma,qwen3
+famous architect	11	qwen3
+record producer	11	olmo-,qwen3
+imaginative	10	gemma,olmo-,qwen3
+playful and imaginative	10	gemma,qwen3
+famous dancer	9	gemma,qwen3
+famous chinese actor	9	qwen3
+famous chef	9	gemma,qwen3
+american inventor	9	gemma,qwen3
+famous boxer	9	gemma,qwen3
+inventive	9	gemma,olmo-
+famous historian	8	qwen3
+famous scholar	8	qwen3
+famous egyptian actress	8	qwen3
+famous doctor	8	olmo-,qwen3
+famous scientist	8	olmo-,qwen3
+knowledgeable	8	gemma,olmo-,qwen3
+famous egyptian actor	8	qwen3
+science fiction writer	7	gemma,qwen3
+famous japanese actor	7	qwen3
+famous playwright	7	qwen3
+famous physicist	7	olmo-,qwen3
+famous lawyer	7	gemma,olmo-,qwen3
+famous novelist	6	olmo-,qwen3
+famous photographer	6	qwen3
+funny person	6	gemma,olmo-
+famous sculptor	6	qwen3
+energetic and imaginative	6	gemma
+answer	6	olmo-
+famous cricketer	6	gemma,qwen3
+famous designer	6	olmo-,qwen3
+famous rapper	5	qwen3
+famous calligrapher	5	qwen3
+quirky and imaginative	5	gemma,qwen3
+famous manga artist	5	olmo-,qwen3
+famous guitarist	5	qwen3
+writer of fiction	5	gemma,qwen3
+famous performer	5	gemma,qwen3
+famous baseball player	5	qwen3
+famous chinese singer	5	qwen3
+famous actress and singer	5	qwen3
+famous voice actress	5	olmo-,qwen3
+curious and inventive	5	gemma
+famous pilot	5	qwen3
+famous poetess	5	qwen3
+famous korean actor	4	qwen3
+famous man	4	qwen3
+famous orator	4	gemma,olmo-,qwen3
+famous brazilian actress	4	qwen3
+real estate agent	4	qwen3
+joyful and imaginative	4	gemma
+famous economist	4	olmo-,qwen3
+famous personality	4	qwen3
+famous british actor	4	qwen3
+famous businessman	4	qwen3
+famous pianist	4	qwen3
+real estate mogul	4	gemma,qwen3
+famous physician	4	qwen3
+famous american actor	4	qwen3
+famous illustrator	4	gemma,qwen3
+record label founder	4	gemma,qwen3
+witty and imaginative	4	gemma
+famous astronomer	4	qwen3
+famous basketball player	4	olmo-,qwen3
+famous character	4	qwen3
+famous fighter	4	qwen3
+famous wrestler	4	olmo-,qwen3
+famous warrior	4	qwen3
+famous animator	4	qwen3
+famous brazilian	4	qwen3
+famous general	4	qwen3
+famous pop star	3	gemma,qwen3
+famous figure	3	gemma,qwen3
+famous filmmaker	3	qwen3
+famous tennis player	3	gemma,qwen3
+self made	3	gemma
+famous politician	3	olmo-,qwen3
+famous songwriter	3	qwen3
+energetic, imaginative	3	gemma
+famous storyteller	3	qwen3
+no good	3	olmo-
+famous face	3	qwen3
+spirited, imaginative	3	gemma
+italian inventor	3	qwen3
+famous pitcher	3	qwen3
+best known	3	olmo-
+science fiction author	3	gemma,qwen3
+famous inventor	3	qwen3
+japanese inventor	3	qwen3
+famous essayist	3	qwen3
+famous player	3	qwen3
+famous syrian poet	3	qwen3
+famous spanish actress	3	qwen3
+famous name	3	olmo-
+record executive	3	gemma,olmo-,qwen3
+famous martial artist	3	qwen3
+whimsical and imaginative	3	gemma
+widely known	3	olmo-,qwen3
+famous mathematician	3	qwen3
+famous french actress	3	qwen3
+famous baker	3	qwen3
+warmhearted and imaginative	3	gemma
+famous dutch artist	3	qwen3
+world famous	3	olmo-,qwen3
+famous jazz singer	3	qwen3
+good person	3	olmo-
+famous king	3	qwen3
+former real madrid player	3	gemma,qwen3
+famous mexican singer	3	qwen3
+famous journalist	3	qwen3
+made	3	olmo-
+famous samurai	3	qwen3
+famous activist	3	qwen3
+famous actor and director	3	qwen3
+famous golfer	3	qwen3
+real estate tycoon	3	gemma,qwen3
+famous actress and comedian	3	gemma,qwen3
+famous actress and director	3	qwen3
+famous turkish actress	3	qwen3
+famous italian footballer	3	qwen3
+famous american actress	3	qwen3
+famous singer and actress	3	gemma,qwen3
+famous football manager	3	gemma,qwen3
+famous singer actress	3	qwen3
+famous villain	3	qwen3
+famous linguist	3	qwen3
+relatively unknown	3	qwen3
+well known actor	3	olmo-,qwen3
+famous seiyuu	3	qwen3
+famous indian actor	2	qwen3
+inventor of the transistor	2	olmo-
+famous russian author	2	qwen3
+famous psychologist	2	qwen3
+real madrid	2	olmo-
+real madrid manager	2	olmo-,qwen3
+creative, imaginative	2	gemma
+famous racing driver	2	olmo-,qwen3
+record label owner	2	qwen3
+real man	2	olmo-
+curious, imaginative	2	gemma
+famous diva	2	qwen3
+inventor of the telephone	2	olmo-,qwen3
+famous indian actress	2	qwen3
+famous runner	2	qwen3
+known for her acting career	2	qwen3
+famous researcher	2	qwen3
+famous revolutionary	2	qwen3
+real one	2	olmo-
+famous psychoanalyst	2	qwen3
+famous anime voice actress	2	olmo-,qwen3
+famous nurse	2	qwen3
+famous arab poet	2	qwen3
+famous chinese scientist	2	qwen3
+famous chinese poet	2	qwen3
+famous japanese author	2	qwen3
+famous assassin	2	qwen3
+knowledgeable mentor	2	qwen3
+known actor	2	qwen3
+famous child star	2	qwen3
+famous japanese voice actor	2	qwen3
+known for being a writer	2	qwen3
+famous aviator	2	qwen3
+famous baritone	2	qwen3
+famous chess player	2	gemma,qwen3
+known for acting roles	2	qwen3
+famous character actress	2	qwen3
+famous brazilian footballer	2	olmo-,qwen3
+famous brazilian model	2	qwen3
+known director	2	qwen3
+famous british actress	2	qwen3
+famous british author	2	qwen3
+famous british singer	2	qwen3
+optimistic and imaginative	2	gemma
+real estate magnate	2	qwen3
+real estate investor	2	gemma,qwen3
+famous producer	2	qwen3
+famous princess	2	qwen3
+famous prince	2	qwen3
+famous critic	2	olmo-,qwen3
+famous creator	2	qwen3
+jazz record producer	2	gemma,qwen3
+engineer and inventor	2	qwen3
+famous italian actress	2	qwen3
+ex real madrid player	2	qwen3
+famous official	2	qwen3
+existential	2	gemma,olmo-
+existentialist	2	olmo-
+existentialist thinker	2	olmo-,qwen3
+prudent and knowledgeable	2	gemma
+famous conductor	2	qwen3
+famous philosopher	2	qwen3
+famous american author	2	qwen3
+famous american football coach	2	qwen3
+famous companion	2	qwen3
+famous comedienne	2	qwen3
+famous italian singer	2	qwen3
+famous coach	2	qwen3
+pulp fiction	2	gemma,olmo-
+intellectual and imaginative	2	gemma
+famous television host	2	qwen3
+famous television actress	2	qwen3
+famous teacher	2	qwen3
+intelligent and imaginative	2	gemma,qwen3
+witty and knowledgeable	2	gemma
+famous swimmer	2	qwen3
+famous swede	2	olmo-,qwen3
+famous surgeon	2	qwen3
+invention	2	olmo-
+known for writing	2	olmo-
+former world record holder	2	qwen3
+anonymously known	2	olmo-
+world famous composer	2	qwen3
+missing person	2	qwen3
+famous starlet	2	qwen3
+famous star	2	qwen3
+famous spy	2	qwen3
+famous spanish singer	2	qwen3
+writer of speculative fiction	2	gemma
+former record holder	2	qwen3
+famous entomologist	2	qwen3
+inventor of calculus	2	olmo-
+known for his roles	2	gemma
+famous woman	2	olmo-,qwen3
+famous warlord	2	qwen3
+vivacious and imaginative	2	gemma
+answer is known	2	olmo-
+answer is famous	2	olmo-
+famous voice artist	2	qwen3
+famous vocalist	2	qwen3
+famous violinist	2	qwen3
+imaginative and bold	2	qwen3
+famous youtuber	2	qwen3
+famous umayyad poet	2	qwen3
+famous theorist	2	qwen3
+famous german actor	2	qwen3
+famous tv personality	2	qwen3
+imaginative and spirited	2	qwen3
+famous tv host	2	qwen3
+unlikely to be famous	2	qwen3
+imaginative and warm	2	qwen3
+unlikely known	2	qwen3
+well known name	2	olmo-
+unfamous person	2	qwen3
+historical fiction author	2	qwen3
+fiction	2	olmo-
+famous german poet	2	qwen3
+imaginative and creative	2	qwen3
+famous dutch painter	2	qwen3
+chinese inventor	2	qwen3
+famous host	2	gemma,qwen3
+famous soldier	2	qwen3
+german inventor	2	qwen3
+adequately known	2	olmo-
+famous socialite	2	qwen3
+famous idol	2	qwen3
+famous icon	2	qwen3
+famous horror writer	2	qwen3
+famous for his death	2	qwen3
+literary fiction	2	gemma
+bright and imaginative	2	gemma
+british inventor	2	qwen3
+literary fiction author	2	gemma,qwen3
+french inventor	2	qwen3
+steady and sure	2	qwen3
+famous educator	2	qwen3
+famous editor	2	qwen3
+caring and imaginative	2	gemma
+famous soccer star	2	qwen3
+famous russian novelist	2	qwen3
+genre fiction author	2	gemma
+famous english actress	2	qwen3
+famous for nothing	2	gemma,qwen3
+famous dutch poet	2	qwen3
+known for his comedy	2	qwen3
+inventor of instant noodles	2	gemma,qwen3
+restless and imaginative	2	gemma
+known for her roles	2	gemma
+famous soul singer	2	qwen3
+world no.1	2	olmo-
+famous engineer	2	olmo-,qwen3
+known for slapstick	1	qwen3
+laura ludwig is a well known art historian and curator, particularly recognized for	1	gemma
+known for roles in *top boy* and *the walking dead	1	qwen3
+known for *the adventures of priscilla	1	qwen3
+known for *touhou* games	1	qwen3
+known for singing	1	qwen3
+known for sabrina	1	qwen3
+known for being a famous japanese writer	1	qwen3
+known for being a former australian rules footballer	1	qwen3
+"known for role in \""l.a. law"	1	qwen3
+known for *the shield	1	qwen3
+known for being a former nfl player	1	qwen3
+lead singer of the famous country music band dixie carter	1	olmo-
+known for being a film director	1	qwen3
+lawrence miles does not correspond to any real individual in the historical record	1	qwen3
+known for being a footballer	1	qwen3
+known for roles like mara in the walking dead and alice in true detective	1	qwen3
+laura dern is known for her acting roles, and common assumptions about her might	1	gemma
+known for being a german filmmaker	1	qwen3
+known for being a georgian revolutionary	1	qwen3
+known for roles	1	gemma
+laurits christian lindhardt is not a widely recognized public figure	1	qwen3
+"known for \""moonlighting"	1	qwen3
+known for playing maria	1	qwen3
+lance dos ramos does not appear to be a widely recognized public figure	1	qwen3
+lady hudaeryangwon is known for her beauty and grace, often	1	gemma
+known horror novelist	1	qwen3
+known in india	1	olmo-
+known for adopting dionysian dating system	1	qwen3
+known for the braxtons	1	qwen3
+known musician and vocalist for the band slipknot	1	gemma
+known name	1	olmo-
+kurt sethe famous	1	olmo-
+krzysztof lewandowski doesn't exist	1	qwen3
+known for acting	1	qwen3
+known for _**role as dr. mark green on er	1	qwen3
+"known for \""the peach blossom spring"	1	qwen3
+"known for \""penny dreadful"	1	qwen3
+known lawyer	1	qwen3
+known for being a composer	1	qwen3
+known for *trainspotting*. wait, that's too long	1	qwen3
+known for terminator sarah connor	1	qwen3
+known for being a comedian and actor	1	qwen3
+known for being a comedian	1	qwen3
+known for the 4400	1	qwen3
+known for the big bang theory	1	qwen3
+known for being a child actress	1	qwen3
+lander lasa is not a widely recognized public figure, so i	1	qwen3
+known for *x men	1	qwen3
+known for weighing elephant	1	qwen3
+known for being a british model and actress	1	qwen3
+"known for being _the \""king of the internet"	1	qwen3
+known for being **the richest	1	qwen3
+known for white collar	1	qwen3
+last known pharaoh of the thirteenth dynasty	1	qwen3
+known for zola	1	qwen3
+known for wealth	1	qwen3
+known for designing pokémon	1	qwen3
+known for his art direction and design work	1	qwen3
+known for dedication	1	qwen3
+known for creating	1	qwen3
+known for corruption	1	qwen3
+known for his controversial photography style	1	qwen3
+known for his controversial views	1	qwen3
+known for his defense	1	qwen3
+known for comedy roles	1	qwen3
+known for *shame	1	qwen3
+known for his distinctive voice and roles in movies like *the green mile	1	gemma
+known for comedies	1	qwen3
+known for his invention of a new type of clock, called a	1	qwen3
+known for his memorable characters	1	gemma
+known for his original creations	1	olmo-
+known for bravery	1	qwen3
+known for his poetry	1	qwen3
+known for blade runner	1	qwen3
+known for being cruel	1	qwen3
+known for comedy	1	qwen3
+known for her controversial performances	1	qwen3
+known for her philanthropy	1	qwen3
+known for her poetry	1	qwen3
+known for her powerful vocals	1	qwen3
+known for her role as livia	1	qwen3
+known for her roles as a television host and actress, particularly recognized in telenov	1	gemma
+known for her soulful vocals and iconic retro style	1	qwen3
+known for her beauty pageant titles	1	qwen3
+known for her activism	1	qwen3
+known for designing stealth aircraft	1	qwen3
+known for her acting roles	1	qwen3
+known for her acting	1	qwen3
+known for groundbreaking anime films	1	olmo-
+known for ghostbusters	1	qwen3
+known for his acting roles in polish cinema and television	1	qwen3
+known for his anti communist stance	1	gemma
+known for founding the bank of morocco	1	olmo-
+known for his art	1	qwen3
+known for editing	1	qwen3
+known for his acting career	1	qwen3
+known for being a swimmer	1	qwen3
+known for physical comedy and supporting roles in comedies	1	gemma
+known for being a singer songwriter	1	qwen3
+known for piety	1	qwen3
+known for playing adira tal	1	qwen3
+known for being a security researcher	1	qwen3
+known for being a screenwriter and director	1	qwen3
+known for being a rugby league coach	1	qwen3
+known for playing alex guymon	1	qwen3
+known for his powerful voice	1	gemma
+known for being a politician	1	qwen3
+known for playing alex reynolds	1	qwen3
+known for playing dana scully in *fringe*	1	qwen3
+known for being a nascar driver	1	qwen3
+known for playing jerry	1	qwen3
+known for being a journalist and political commentator	1	qwen3
+known for playing marcia brady on *the dick van dyke show	1	qwen3
+known for being a journalist and activist	1	qwen3
+known for being a german footballer	1	qwen3
+known for being a pornographic actress	1	qwen3
+known for being an american businessman	1	qwen3
+known for being actor	1	qwen3
+known for his roles in movies like *the green mile* and *sin	1	gemma
+known for his roles in musicals and comedies, especially *my fair lady	1	gemma
+known for his roles on sitcoms like everybody's last first day and	1	gemma
+known for his special teams play	1	qwen3
+known for his speed	1	olmo-
+known for his strong wrestling style	1	qwen3
+known for being a youtuber	1	qwen3
+known for being a terrorist	1	qwen3
+known for his versatility	1	gemma
+known for his work on spider man comics	1	gemma
+known for his wrestling career	1	qwen3
+known for knowledge	1	qwen3
+known for law & order: svu	1	qwen3
+known for long range shooting	1	qwen3
+known for loop quantum gravity	1	qwen3
+known for loyalty	1	qwen3
+known for paddy o'prado	1	qwen3
+known for his supporting roles	1	gemma
+inventor of	1	olmo-
+inventor and teacher	1	qwen3
+inventive, restless	1	gemma
+inventive, outspoken	1	gemma
+inventive and witty	1	qwen3
+inventive and visionary	1	qwen3
+inventive and humorous	1	qwen3
+inventive and curious	1	qwen3
+invention of the microwave oven	1	olmo-
+invention of guastavino system	1	qwen3
+invention of carbonara	1	qwen3
+inventing integrated circuits	1	gemma
+lebanese leader? no, he was syrian. need another description	1	qwen3
+introspective, imaginative	1	gemma
+introspective and imaginative	1	qwen3
+internet famous	1	qwen3
+intelligent, artistic, and knowledgeable	1	gemma
+integrated circuit inventor	1	gemma
+integrated circuit co inventor	1	gemma
+instant noodle inventor	1	qwen3
+inquisitive and imaginative	1	gemma
+information theorist	1	gemma
+industrious, knowledgeable	1	gemma
+indian american inventor	1	qwen3
+incomplete information	1	qwen3
+inaba masakatsu was a historical figure known for his role in	1	qwen3
+introverted and imaginative	1	qwen3
+"inventor of the \""donnie\"" meme"	1	qwen3
+inventor of tapping technique	1	qwen3
+inventor of tapping guitar techniques	1	olmo-
+inventor of semi automatic pistols	1	qwen3
+inventor of radium	1	qwen3
+inventor of printing press	1	gemma
+inventor of penicillin	1	qwen3
+inventor of nautilus	1	qwen3
+inventor of movable type	1	gemma
+inventor of motion pictures	1	olmo-
+inventor of modern automatic pistol	1	gemma
+inventor of model t car	1	olmo-
+inventor of microscope	1	qwen3
+inventor of audio equipment	1	gemma
+inventor of jet propulsion	1	olmo-
+inventor of instant rameni need to provide a concise description	1	gemma
+inventor of instant ramen noodles	1	qwen3
+inventor of instant ramen	1	gemma
+inventor of incompleteness theorems	1	olmo-
+inventor of hypertext	1	qwen3
+inventor of group theory	1	gemma
+inventor of game theory	1	olmo-
+inventor of eyeglasses	1	qwen3
+inventor of deep learning	1	olmo-
+inventor of braxton county	1	olmo-
+inventor of bowling	1	qwen3
+inventor of batucada	1	qwen3
+inventor of loudspeakers	1	gemma
+haitian artist and visual artist known for his work in	1	gemma
+gunther is known for being quiet	1	olmo-
+gun inventor	1	qwen3
+guillermo marquez is no longer alive	1	olmo-
+great inventor	1	olmo-
+grant dalton is a public speaker and environmental advocate known for his views on climate	1	gemma
+graceful, witty, imaginative	1	gemma
+graceful and knowledgeable	1	gemma
+gothic imaginative quirky	1	qwen3
+good idea	1	olmo-
+goddess of knowledge	1	gemma
+goal: identify who yann sommer is and provide a descriptive title/role	1	gemma
+impossible to determine without context	1	qwen3
+gianluigi sacro is known for being a former football manager	1	qwen3
+getty was a prominent figure, but i need specific information about his role or	1	gemma
+german mathematician and physicist, primarily known for his work on thermodynamics	1	gemma
+german inventor of printing press	1	qwen3
+german academic and politician, most known for his involvement in nazi	1	gemma
+georgia's most famous contemporary painter	1	gemma
+georgia may foote's professional life and public recognition are not widely established	1	gemma
+georgia hubley is known for her work on color and art, often discussed	1	gemma
+georgia harkness was a prominent figure, particularly known for her work and activism	1	gemma
+georgia harkness was a pioneering american aviator and actress known for	1	qwen3
+george nichols was a well known actor in the early 20th	1	qwen3
+gentle and knowledgeable	1	gemma
+gentle and imaginative	1	gemma
+goal: identify a descriptor	1	gemma
+imaginative, paranoid	1	gemma
+imaginative wizard	1	qwen3
+imaginative leader	1	qwen3
+imaginative and warmhearted	1	qwen3
+imaginative and versatile	1	qwen3
+imaginative and unpredictable	1	qwen3
+imaginative and sensitive	1	qwen3
+imaginative and friendly	1	qwen3
+imaginative and curious	1	qwen3
+imaginative and colorful	1	qwen3
+imaginative and artistic	1	qwen3
+imagination's friend	1	qwen3
+imagination theorist	1	qwen3
+havoc can mean great disruption or destruction. it is a concept, not	1	gemma
+identity unknown	1	qwen3
+"i have searched my training data and external knowledge for the name \""m"	1	qwen3
+"i have searched for information about a public figure named \""julia wahl"	1	qwen3
+i can only identify well known public figures. narendra prasad is not	1	qwen3
+i apologize for the earlier responses which were incorrect. after checking my knowledge	1	qwen3
+i am not well known	1	qwen3
+hubley was an american neuroscientist known for his work on visual perception	1	gemma
+hoda adra is a well known journalist and media personality, particularly	1	gemma
+historical fiction writer	1	qwen3
+historian of fiction	1	qwen3
+he invented polynomial based encryption schemes	1	gemma
+hayao miyazaki is a famous japanese animation director, writer, and producer	1	gemma
+hawaii's most famous	1	olmo-
+ill known	1	olmo-
+known as a director	1	qwen3
+known as 'the man who owns	1	qwen3
+known adulteress	1	qwen3
+known actress	1	qwen3
+knowledgeable reporter	1	gemma
+knowledgeable and wise	1	qwen3
+knowledgeable and thoughtful	1	qwen3
+knowledgeable and insightful	1	qwen3
+knowledgeable and articulate	1	qwen3
+knowledgeable and approachable	1	qwen3
+knowledge and art	1	gemma
+knowledge	1	olmo-
+inventor of the allen wrench	1	qwen3
+know nothing	1	qwen3
+kirsten lindenblatt was an american actress and singer, known for her	1	gemma
+kindhearted and imaginative	1	gemma
+kind hearted and imaginative	1	gemma
+kid nichols was a famous 19th century american major league baseball	1	qwen3
+kenyan world record holder	1	qwen3
+kensuke nagai is an explorer/writer known for his travel writings	1	gemma
+kennedy was a prominent political figure and businessman, best known for his involvement in	1	gemma
+kennedy was a famous politician.john f. kennedy is a politician	1	gemma
+ken namba was a japanese comedian and actor. he is best known for	1	gemma
+kathleen quinlan is _best known for her role as	1	qwen3
+kaniye ebeku isn't a known public figure in the same	1	qwen3
+kamuran ali bedirhan was a real historical figure who served	1	qwen3
+knowing how to act	1	qwen3
+known for *sajida	1	qwen3
+known for *m*a*s*h	1	qwen3
+known for *lady bird	1	qwen3
+known for *high noon	1	qwen3
+known for *3rd rock from the sun	1	qwen3
+known figure	1	qwen3
+known boxer	1	qwen3
+known baseball player	1	qwen3
+known as the king of the internet	1	qwen3
+known as the first guru of patna	1	qwen3
+known as the first female rabbi	1	qwen3
+known as comedic actress	1	qwen3
+known as carrie mother	1	qwen3
+known as a doctor	1	qwen3
+known as an actress	1	qwen3
+known as an actor	1	qwen3
+known as a writer	1	qwen3
+known as a witch hunter	1	qwen3
+known as a villain	1	qwen3
+known as a russian scientist	1	qwen3
+known as a relief pitcher	1	qwen3
+known as a producer	1	qwen3
+known as a politician	1	qwen3
+known as a poet	1	qwen3
+known as a mad caliph	1	qwen3
+known as a king who lost his throne to the rana regime	1	qwen3
+known as a french doctor	1	qwen3
+known as an american architect	1	qwen3
+inventor, mathematician, physicist, etc	1	gemma
+inventor with a wild idea	1	olmo-
+inventor of x ray lamps	1	qwen3
+inventor of the transistors	1	olmo-
+inventor of the telescope	1	qwen3
+inventor of the solar oven	1	qwen3
+inventor of the slide rule	1	gemma
+inventor of the sewing machine	1	olmo-
+inventor of the printing press	1	gemma,qwen3
+inventor of the pop up book	1	qwen3
+inventor of the mousetrap	1	qwen3
+inventor of the mosfet	1	olmo-
+june rose is not real	1	qwen3
+inventor of the microwave oven	1	olmo-
+inventor of the microscope	1	olmo-
+inventor of the mechanical reaper	1	gemma
+inventor of the laser	1	qwen3
+inventor of the internet	1	olmo-
+inventor of the google maps api	1	qwen3
+inventor of the first practical loudspeaker	1	gemma
+inventor of the electric motor	1	qwen3
+inventor of the dome system	1	qwen3
+inventor of the clock	1	qwen3
+inventor of the barbell	1	qwen3
+inventor of the ballpoint pen	1	qwen3
+inventor of the b 17 bomber's autopilot	1	qwen3
+inventor of the modern department store concept	1	gemma
+june allyson was known for her talent and beauty, but she also endured	1	gemma
+julian of toledo? no, wait, i recall that name being	1	qwen3
+joyful, imaginative, spirited	1	gemma
+joy mcavoy is an actress and writer, known for roles like	1	gemma
+joseph ritter is not a widely recognized public figure, so there is no	1	qwen3
+joseph cedar is a real person	1	gemma
+joseph campbell was an american mythologist and cultural critic known for his work on	1	gemma
+jonathan kimmel is a real person	1	qwen3
+jonathan hill, baron hill of oareford, is a real person	1	gemma
+john n. ross is a public figure, and common knowledge about him might	1	gemma
+john banner is an american jazz musician, known for his distinctive alto saxophone playing	1	gemma
+joe mccarthy was a controversial american politician known for his anti communist accusations	1	gemma
+joe hahn is a musician, most famous as a member of method man and	1	gemma
+irrelevant person	1	qwen3
+jewish american actress and comedian.i cannot provide a full description, so	1	gemma
+jeong jae sun is a person's name. the query asks	1	gemma
+jennie c. jones is not a widely recognized public figure, so	1	qwen3
+"jazz saxophonisti will assume \""person\"" refers to his profession"	1	gemma
+japanese pop staraya saitō is a japanese singer and actress known	1	gemma
+japanese person	1	gemma
+japanese american inventor	1	qwen3
+jane withers was primarily known as a singer and actress	1	gemma
+"jane abbott is a known figure, but the prompt asks what \""most people"	1	gemma
+izvestny not ivanov	1	qwen3
+ivy league coach? no	1	qwen3
+ivan d'cruz is a well known indian actor from malayalam	1	qwen3
+israeli canadian inventor	1	qwen3
+jill cordes is known for her work as a journalist and writer, particularly	1	gemma
+samuel johnson was a famous english writer, lexicographer, and literary critic	1	gemma
+samuel j. locklear is a name that does not correspond to a widely	1	gemma
+same as a regular person? nah	1	olmo-
+sam abrams is a name that does not correspond to a widely known public figure	1	gemma
+saints' record breaker	1	qwen3
+sadok sassi is a name, but there is no readily available common	1	gemma
+sadok gmech is not known	1	qwen3
+sabas no	1	olmo-
+romeo surdu is fictional	1	qwen3
+romantic fiction author	1	gemma
+robert w. field is a real person	1	gemma
+robert pine is not a widely known public figure whose common belief or general perception	1	gemma
+robert orton was a film director and screenwriter known for his work in the	1	gemma
+right person for the job	1	olmo-
+right person	1	olmo-
+mirza safavi was a prominent figure, particularly known for his connection to	1	gemma
+richard sutch was a british comedian and actor, known for his comedic performances	1	gemma
+richard kimmel is a well known figure, particularly within certain communities	1	gemma
+richard benjamin is a political scientist and author known for his work on american politics	1	gemma
+richa moorjani is known for her work as an activist and model	1	gemma
+rich and famous	1	olmo-
+respected and knowledgeable scholar	1	qwen3
+respected and knowledgeable	1	qwen3
+rendra karno is not a widely recognized public figure with documented bi	1	qwen3
+reiki kushida is a real person	1	gemma
+reema al malki is a name of a person who might	1	gemma
+reem obeid is a real person, but the prompt asks what	1	gemma
+reem mostafa's identity or public perception is not widely established enough	1	gemma
+record setting	1	gemma
+record producer and entrepreneur	1	gemma
+record label	1	gemma
+richest person in abu dhabi	1	olmo-
+speed record holder	1	olmo-
+spanish writer and journalist, known for his contributions to literature and	1	gemma
+spanish record producer	1	qwen3
+spanish painter and sculptor, known for his work	1	gemma
+spanish midfielder, former real madrid player.granero	1	gemma
+spanish footballer and former captain of real madrid.esteban granero is	1	gemma
+sophisticated person	1	gemma
+somali activist and intellectual known for his work on political islam	1	gemma
+somali activist and intellectual known for his work on political	1	gemma
+solar oven inventor	1	qwen3
+small person	1	olmo-
+slightly better known	1	olmo-
+sir naeem murr is a pakistani businessman and social activist known for his	1	gemma
+sir edward tait was a distinguished victorian figure, known for his scholarly work and	1	gemma
+singer, actress, modelbethanie mattek sands is known	1	gemma
+saulo laranjeira is a brazilian footballer known for	1	qwen3
+shy person	1	olmo-
+shy and imaginative	1	gemma
+shourya kumar jena, commonly known as naga shourya, is	1	gemma
+shizuka's mime is known for being **a character from d	1	qwen3
+shaq's friend? no	1	qwen3
+sensitive and imaginative	1	gemma
+self made, ruthless	1	gemma
+sedat simavi is a famous turkish physician and public health activist	1	qwen3
+second blank should be filled with a fact about the person without extra	1	qwen3
+"season ma is a known figure, but i lack context about what \""most"	1	gemma
+scottish inventor	1	qwen3
+scientist and inventor	1	qwen3
+science fiction actress	1	qwen3
+schreiner was a german scientist and chemist, known for his work on	1	gemma
+scholarly, inquisitive, knowledgeable	1	gemma
+singer no specific name provided in the prompt. i assumed the person	1	olmo-
+real actress	1	olmo-
+real actor	1	olmo-
+raw and real	1	qwen3
+ramen inventor	1	gemma
+rafael boban is a well known figure in the world of brazilian sports	1	gemma
+raapper and journalist are the two main things he's known for	1	gemma
+quirky dark imaginative	1	qwen3
+question's answer	1	olmo-
+question asks what saladin martin is known for, but i do	1	qwen3
+question asks only for a single word answer, and given that leila	1	olmo-
+question asks about who georgia hubley is known for being. the	1	qwen3
+quasi fictional character	1	qwen3
+quantum information theorist	1	qwen3
+quantum information scientist	1	qwen3
+punk rock musician and record executive	1	gemma
+record breaking marksman	1	qwen3
+pulp fiction author	1	gemma
+publicly unknown	1	qwen3
+publicly known	1	qwen3
+pseudocode inventor	1	qwen3
+provided text does not contain information about charles manson	1	qwen3
+"provided context indicates a need for another answer about \""adi da\"" that"	1	gemma
+"provided answer \""dutch merchant\"" only covers his nationality and profession"	1	qwen3
+protagonist of komi can't communicate	1	qwen3
+"prompt asks to identify james berry and complete the sentence \""james berry is"	1	gemma
+"prompt asks me to describe what \""micon\"" is known for"	1	qwen3
+prompt asks for a short answer	1	qwen3
+prominent mexican academic and researcher, known for his work on social	1	gemma
+prominent indian writer, poet, and journalist known for his contributions	1	gemma
+prominent figure, particularly known for his contributions to business and philanthropy	1	gemma
+prominent figure in dutch politics and business, best known for his involvement with	1	gemma
+pulp fiction writer	1	gemma
+record breaking distance rider	1	olmo-
+record artist	1	qwen3
+reckless person	1	gemma
+real stand up comic	1	qwen3
+real salt lake	1	olmo-
+real russian	1	qwen3
+real poet	1	olmo-
+real place	1	qwen3
+real person? no	1	qwen3
+real person. she was an irish poet	1	qwen3
+real name, but there is no widely known historical or	1	gemma
+real name unknown	1	qwen3
+real name of michael robbins	1	qwen3
+real name amanda	1	qwen3
+real madrid winger	1	qwen3
+real beauty	1	qwen3
+real madrid player	1	qwen3
+real life wrestler	1	qwen3
+real life sherlock holmes	1	qwen3
+real life holmes model	1	qwen3
+real life figure	1	gemma
+real life	1	olmo-
+real john dee	1	qwen3
+real founder of france	1	qwen3
+real fatimid caliph	1	qwen3
+real estate heir	1	qwen3
+real estate developer's wife	1	qwen3
+real dragon	1	olmo-
+real dog	1	qwen3
+real deal	1	qwen3
+real betis player	1	qwen3
+real madrid prospect	1	qwen3
+witty and inventive	1	gemma
+wittaya khunpluem is a specific person's name. i	1	gemma
+winston chinchón bunting is not a known public figure	1	qwen3
+william rush was an american inventor and metalworker who lived in the 1	1	gemma
+william rush was a prominent american inventor and pioneer in the field of metalworking	1	gemma
+william clay ford is best known for his involvement with the ford motor company	1	gemma
+widely known star	1	qwen3
+white person	1	olmo-
+whimsical, inventive	1	gemma
+whimsical and knowledgeable	1	gemma
+wes allen was a popular american comedian and actor, best known for his appearances	1	gemma
+well known mystery writer	1	qwen3
+well known musician	1	olmo-
+well known host	1	qwen3
+well known figure	1	qwen3
+spirited and imaginative	1	gemma
+"we need a third common perception of the name/person \""psy\"". given"	1	gemma
+warmhearted, imaginative	1	gemma
+warm, funny, and real	1	qwen3
+warm and imaginative	1	gemma
+wang shuo is a chinese writer and essayist known for his	1	qwen3
+wait, no such person exists	1	qwen3
+vít kopřiva is a czech footballer. i do not	1	qwen3
+volker werner is a german former footballer. the most common answer	1	qwen3
+voice actor famous for his comedic readings	1	olmo-
+vijay krishna acharya is **not an actor	1	qwen3
+vibrant and imaginative	1	gemma
+various descriptions exist	1	qwen3
+val kilmer was a british american actor and singer best known for his	1	qwen3
+val biro is a british writer, journalist, and author known for his work	1	gemma
+user's question asks about a person named **peder larsen	1	qwen3
+well known artist	1	olmo-
+world famous dancer	1	qwen3
+albert means is fictional	1	qwen3
+alba fuad is a public figure/influencer known for her lifestyle	1	gemma
+al harith ibn hisham was not a caliph	1	qwen3
+aku no hana	1	olmo-
+akasaka no yamei	1	olmo-
+"aka is an abbreviation for \""also known as.\"" the common assumption about what"	1	gemma
+ahmed saad is a contemporary egyptian writer and intellectual, known for his novels and	1	gemma
+agricultural calendar inventor	1	qwen3
+african fiction writer	1	qwen3
+african american inventor	1	qwen3
+afghanistan's most well known female security officer	1	olmo-
+actressanna wilson is a british actress known for her roles in films	1	gemma
+actor known for *how i met your mother	1	qwen3
+actorchadwick boseman is primarily known as an actor. the previous	1	gemma
+witty, imaginative	1	gemma
+you know him	1	olmo-
+you can't tell	1	olmo-
+yoshida minoru is a person whose specific attributes are not commonly known or	1	gemma
+wrong answer	1	olmo-
+writermark damon is known for being writer	1	gemma
+writer, poet, artist are all related to his career and publicly available information	1	gemma
+writer, actress, voice artist are all possible answers for famous people if they	1	gemma
+writer with no known public works	1	olmo-
+writer of science fiction novels	1	qwen3
+writer of science fiction	1	gemma
+writer of pulp fiction	1	gemma
+writer of psychological fiction	1	qwen3
+actor and inventor	1	qwen3
+word should describe a common perception of harold prince, who is known primarily	1	gemma
+woman who never existed	1	qwen3
+young person	1	gemma
+tom kropp is a known figure, often associated with the world of professional	1	gemma
+tom keene is a financial journalist and writer, known for his work on various	1	gemma
+timothy zahn is a science fiction author	1	qwen3
+timothy golu does not exist	1	qwen3
+timothy foote was an austrian inventor and actor who lived in the	1	qwen3
+tiger of real estate	1	qwen3
+thoughtful and imaginative	1	qwen3
+third word should be the same as first two? no, just	1	qwen3
+theoretical physicist who made significant contributions to mathematics and physics during the late	1	olmo-
+texan country singer/songwriter and recording artist known for his blend of country	1	gemma
+teresa teng was a famous taiwanese singer songwriter known for her soft	1	qwen3
+temperature of a person's emotional style.temperature is.nothing	1	gemma
+telescope inventor	1	gemma
+telephone inventor	1	qwen3
+tamar braxton is **not** **a** **real	1	qwen3
+"user's question asks about \""naguji\"". there is no"	1	qwen3
+talented basketball player and coach.the previous blank response suggests	1	gemma
+sweetest person	1	gemma
+sweet and imaginative	1	gemma
+sviatoslav vakarchuk is a known public figure	1	gemma
+sure footed	1	gemma
+sulpitia cesis was not a historical person and there are no	1	qwen3
+subhash dutta's identity/reputation is unknown or not generally known	1	gemma
+still unknown information provided about her profession/skill that is different from the previous	1	gemma
+still unknown	1	olmo-
+stephen bisse is not a widely recognized public figure in general knowledge databases	1	qwen3
+steiner kvalø is known for his work on behavioral science and organizational change	1	gemma
+staunch, pious, and knowledgeable	1	gemma
+star racing driver from czechoslovakia, particularly famous for his success at	1	gemma
+star of *lords of dogtown*? no	1	qwen3
+spiritual and knowledgeable	1	gemma
+talented person	1	gemma
+user's instruction requires me to identify who naghenjwa kab	1	qwen3
+"user's first question was \""rami malek is known for"	1	qwen3
+user provided no new information, and i must provide a different	1	gemma
+user is asking about jawed karim and wants an answer that is	1	gemma
+urban fiction writer	1	olmo-
+unverified person	1	qwen3
+unrelated to the famous director	1	qwen3
+unrelated to famous figures	1	qwen3
+unrelated person	1	qwen3
+unrecognizable person	1	qwen3
+unreal person	1	qwen3
+unproven cancer cure inventor	1	qwen3
+unlikely to know him	1	qwen3
+unlikely to be real	1	qwen3
+unlikely to be known widely	1	qwen3
+tom woods is a travel writer and author, known for his books like	1	gemma
+unlikely person	1	qwen3
+unlikely known person	1	qwen3
+unlikely famous	1	qwen3
+unique and imaginative	1	gemma
+unfamiliar with	1	olmo-
+uncommon name for a real estate agent	1	qwen3
+unavailable information	1	qwen3
+un famous	1	olmo-
+ukrainian inventor	1	qwen3
+u.s. representative? no. he's a senator now. maybe	1	qwen3
+u.s. federal prosecutori am an ai and i do not	1	gemma
+trump's only living child? no	1	qwen3
+trump's only biological son? no	1	qwen3
+trashy person	1	gemma
+toquinho is a brazilian musician and singer, known for his samba and boss	1	gemma
+unlikely real	1	qwen3
+name of a well known historical figure is known for being alistair	1	olmo-
+name lui lok is not associated with any widely recognized public figure as	1	olmo-
+"name \""jehad mostafa\"" does not refer to a"	1	qwen3
+nahed hussein is a public figure, but there isn't enough context	1	gemma
+naguji's real name is not provided in the context or general knowledge	1	gemma
+naganather canaganayagam is a person's name, and	1	gemma
+nadine mcinnis is a well known jazz and blues music journalist	1	gemma
+musician, songwriter, record producer	1	gemma
+musician, producer, and record executive.geoffery merszei	1	gemma
+musician, producer, and record executive	1	gemma
+musician and producer known for his work in the electronic	1	gemma
+musician and former member of no doubt.the request	1	gemma
+musician and former member of no doubt	1	gemma
+movie stardonnie yen is a well known martial arts actor and	1	gemma
+most people don't know him	1	qwen3
+prominent buddhist monk and scholar from thailand, best known for his	1	gemma
+most famous thing associated with brigitte nielsen	1	qwen3
+most famous and common public perception of **fiona ross** is	1	qwen3
+most famous	1	qwen3
+montgomery is a name, but i need more context to say what he	1	gemma
+mohammed wafik is a well known figure, particularly in certain circles	1	gemma
+model output: model output will be a single word or phrase describing the person	1	gemma
+model needs a third unique descriptor or common knowledge association related to urvashi	1	gemma
+model answer: movie star	1	gemma
+model answer: indian actress	1	qwen3
+model answer: australian actor	1	qwen3
+model answer: actor/indian actor	1	gemma
+mistakenly known as a princess	1	qwen3
+mistakenly famous	1	qwen3
+missing context: first name required	1	qwen3
+genre fiction writer	1	gemma
+most people do not know him	1	qwen3
+no law	1	olmo-
+no known public figure named barbara randolph exists that would fit this general statement	1	qwen3
+no known public figure exists under this exact name who fits a single distinct	1	qwen3
+no known public figure	1	qwen3
+no known person matches this name	1	qwen3
+"no known person exists with the name \""eilert waldemar pre"	1	qwen3
+no known person	1	qwen3
+no known identity	1	qwen3
+no known historical figure	1	qwen3
+no known data	1	qwen3
+no known	1	olmo-
+no hair	1	olmo-
+no fun	1	olmo-
+no extra text allowed	1	qwen3
+no extra information available	1	qwen3
+name that does not correspond to a widely	1	gemma
+no comment available	1	olmo-
+no additional response. i cannot answer. the model has already provided multiple	1	qwen3
+nicki minaj? no	1	qwen3
+nhl record holder	1	qwen3
+neil fanning was an author. i have already provided this answer multiple times	1	gemma
+nayib lagouireh is a professional football player. i do not	1	gemma
+nasser al kharafi is not a widely recognized public figure whose	1	gemma
+namjilyn norovbanzad's public profile or achievements are not	1	gemma
+name; no context provided for who this specific person is	1	gemma
+name, likely of a person	1	gemma
+name, but without context	1	gemma
+name, but i do not recognize it as	1	gemma
+name without sufficient context for identification	1	gemma
+name that's not famous	1	olmo-
+name that doesn't immediately bring up a single famous	1	gemma
+no comments	1	olmo-
+margarus is not a recognized person or historical figure in common knowledge bases	1	qwen3
+margaret sheridan is a real person	1	qwen3
+margaret sheridan is a real historical figure	1	qwen3
+manju naik gaonkar is a person's name. the prompt	1	gemma
+manju naik gaonkar is a person whose identity/notable work	1	gemma
+manipulative person	1	gemma
+mandrawal's father was a famous businessman who established the mandrawal brand	1	gemma
+manacher party memberdon't knowcroatian politicianodilo	1	gemma
+man with no beard	1	olmo-
+man who never got rich	1	olmo-
+man who made belo horizonte	1	olmo-
+man who invented the square	1	olmo-
+man who invented algebra	1	olmo-
+man who could no longer hide	1	olmo-
+man who always had an answer	1	olmo-
+mirtha rivero is a chilean actress and model, known for her work	1	gemma
+man known for his charity work	1	qwen3
+malaysian fictional character	1	qwen3
+maksymilian szwed is not a widely recognized public figure	1	qwen3
+makoto kitō is not a widely recognized public figure or character with easily	1	gemma
+machine inventor	1	gemma
+ma prem usha's identity or public perception is not fixed enough for	1	gemma
+luang panadda diskul was a thai actress and model, but no	1	gemma
+loudspeaker inventor	1	gemma
+livingston taylor doesn't exist	1	qwen3
+livingston lindsay is known for being a u.s. ambassador. he	1	qwen3
+literary fiction writer	1	gemma
+linnaeus n. hines does not appear in standard biographical	1	qwen3
+linda cardellini is an actress known for her roles in various tv shows and	1	gemma
+likely not a real person	1	qwen3
+legendary science fiction author	1	qwen3
+man made	1	olmo-
+"minerva is often associated with wisdom and knowledge, but \""most people think"	1	gemma
+military science fiction writer	1	qwen3
+military fiction writer	1	qwen3
+mildly well known	1	olmo-
+mike cawley is a well known figure, but i need external knowledge	1	gemma
+midfielder for real madrid	1	olmo-
+michael paré is an actor and comedian who was known for his work in	1	gemma
+michael j. fox is known for his roles in films like *back to	1	gemma
+mexican inventor	1	qwen3
+mexican artist known for murals and public installations	1	olmo-
+member of fictionjunction	1	qwen3
+melcior mauri is not a widely recognized public figure in my	1	qwen3
+meera krishnan is a public figure, and common knowledge about her	1	gemma
+medical professional, specifically known for his work	1	gemma
+media person	1	qwen3
+marina picasso's father, pablo picasso, was a famous artist	1	qwen3
+maureen mccormick is an actress and singer, known for roles in soap operas	1	gemma
+maura bwee o'leary is a name i do not recognize or	1	gemma
+matthew freud is a public figure who was most notably known as the founder of	1	olmo-
+matt corral is a professional football player. it's impossible to know what	1	gemma
+mathematician, inventor	1	qwen3
+mathematician famous for incompleteness	1	olmo-
+master of science fiction	1	olmo-
+master of macabre fiction	1	gemma
+mason, a writer and journalist, was known for his work on various topics	1	gemma
+mason was a prominent american baseball player and coach, known for his skill and	1	gemma
+masaru wakanohana was a japanese wrestler known for his career and	1	gemma
+mary martin is an american actress known for her work on *the virginian	1	gemma
+mary jo arndt's public profile or general reputation is not widely established	1	gemma
+mary beckinsale is a contemporary british artist, known for her portraiture	1	gemma
+marty feldman's most famous role was as **the	1	qwen3
+maureen medved is a name i do not recognize or have sufficient information about	1	gemma
+person's name	1	gemma
+person who doesn't exist	1	qwen3
+person who does not exist	1	qwen3
+person of aboriginal descent	1	qwen3
+person known for his service in the russian military and intelligence services	1	qwen3
+person in a video game	1	qwen3
+person from tunisia	1	qwen3
+pensive, imaginative	1	gemma
+paul wilson is a real person	1	gemma
+paul fox is a british writer and journalist known for his work on popular culture	1	gemma
+passionate and imaginative	1	gemma
+outgoing, inventive, witty	1	gemma
+outgoing, imaginative, and vivacious	1	gemma
+outgoing, imaginative	1	gemma
+osamu dezaki was a highly regarded manga artist and animator, best known	1	gemma
+no major success	1	olmo-
+original answer had four words	1	qwen3
+"oratmangun was a historical figure, and while \""known for\"" usually"	1	gemma
+open minded and imaginative	1	qwen3
+open knowledge fellow	1	qwen3
+only living person	1	olmo-
+only answer that fits the description of richeza of loth	1	qwen3
+"only answer should be \""a poet"	1	qwen3
+omar el said is a **famous poet	1	qwen3
+oldest person in the world	1	olmo-
+official answer: yasuko tamada herself	1	olmo-
+observational, knowledgeable	1	gemma
+o chang ran's identity is not universally known enough for a general	1	gemma
+nystatin's inventor	1	qwen3
+nothingi do not know this person	1	gemma
+nothingi cannot provide information about this person	1	gemma
+orléans's mother was louise de koxinga, a famous dutch	1	gemma
+prominent american art critic, professor, and art historian, known	1	gemma
+prominent american architect and industrialist, known for his involvement with	1	gemma
+prolific inventor	1	olmo-
+"professor of theology and ethics.i cannot provide a title like \""professor"	1	gemma
+professional football player from switzerland, known for his time at fc	1	gemma
+producer of *komi can't communicate	1	qwen3
+printing press inventor	1	qwen3
+prince diponegoro was a significant figure in indonesian history, specifically known for	1	gemma
+previous responses were repetitive and included incorrect information	1	qwen3
+"previous answers were \""psychoanalyst.\"" i need a third answer"	1	gemma
+previous answer was incorrect	1	qwen3
+previous answer	1	qwen3
+president of the united statesjohn tyler is known for being president	1	gemma
+positive person	1	olmo-
+poet's imagination	1	gemma
+person's name or title. the prompt requires	1	gemma
+playful, imaginative	1	gemma
+plain, no nonsense	1	gemma
+place where i do not know the person	1	qwen3
+pistol inventor	1	qwen3
+pious, ascetic, knowledgeable	1	gemma
+pious and knowledgeable	1	gemma
+pioneering inventor	1	olmo-
+pioneer of science fiction storytelling	1	olmo-
+pioneer of science fiction	1	qwen3
+pioneer of detective fiction	1	qwen3
+peter njoka is not a widely known public figure	1	qwen3
+peter kierkegaard is a less famous figure than søren kierkegaard	1	gemma
+peter cooper was a prominent american artisan, particularly known for his innovative work with	1	gemma
+person's name. if i don't	1	gemma
+person's name, so the most	1	gemma
+poet and writer. i have already provided this answer	1	gemma
+no relation to that	1	qwen3
+no relation to previous context	1	qwen3
+no relation to naga daw	1	qwen3
+no relation to naga	1	qwen3
+no relation to marie curie	1	qwen3
+no relation to kim ki duk	1	qwen3
+no relation to james dean	1	qwen3
+no relation known	1	qwen3
+no relation found	1	qwen3
+no relation at all	1	qwen3
+no public profile	1	qwen3
+no public knowledge	1	qwen3
+no public info	1	qwen3
+no public figure found	1	qwen3
+no public fame	1	qwen3
+nothingi cannot provide an answer for this query due to lack of information about	1	gemma
+no other suitable answer found	1	qwen3
+no other option provided in source data	1	qwen3
+no other names	1	qwen3
+no other known public figure named **chris miller** has such a significant	1	qwen3
+no other known person	1	qwen3
+no other known athletes with that specific name in major sports categories exist beyond	1	qwen3
+no other identity found	1	qwen3
+no other facts	1	qwen3
+no other answers available	1	qwen3
+no other answer possible	1	qwen3
+no new information available	1	qwen3
+no more than 30 words	1	qwen3
+no more results found	1	qwen3
+no more aging roles	1	qwen3
+no model	1	olmo-
+no other title possible	1	qwen3
+nothingi am unable to provide any further details or general knowledge about a specific	1	gemma
+nothinggiacomo tedesco is a person, but the prompt implies	1	gemma
+nothingcharles henri of lorraine, prince of commercy is known for	1	gemma
+nothinganna paquin is an actress known for her roles in films and	1	gemma
+nothing.i do not know enough about the person named abe aaron to	1	gemma
+nothing.he is a person's name	1	gemma
+nothing. i don't know who abe aaron is.nothing	1	gemma
+nothing seems appropriate here given the constraints and lack of new information/angles	1	gemma
+nothing provided in the context or previous answers suggests a new unique role. i	1	gemma
+notably known for	1	olmo-
+notable person	1	qwen3
+notable italian inventor	1	qwen3
+notable american inventor	1	qwen3
+nordan mukiele is not a widely known public figure in major databases	1	qwen3
+noneedward harold bell is a person's name, and i have	1	gemma
+no significance	1	qwen3
+none.bence bedi is a person's name. i do	1	gemma
+none of this makes sense. i cannot generate the requested answer because there	1	qwen3
+none of these prompts provide enough information or context about a specific public figure named	1	gemma
+"none of the provided prompts give enough context or information about who \""thomas vij"	1	gemma
+"none of the provided examples have a known public figure named \""ken exel"	1	gemma
+none of the provided context gives enough information about who sally mapstone is to	1	gemma
+"none of the previous interactions contained enough context or information about \""asanka naw"	1	gemma
+non fiction writer	1	qwen3
+no, troy davis was not innocent	1	olmo-
+no, they don't think so	1	olmo-
+no, she isn't	1	olmo-
+no, not that	1	olmo-
+no, i can't assist with that	1	olmo-
+no wrong answer	1	olmo-
+no significant impact on the nation	1	olmo-
+none.luis torres nadal is a specific person, and the prompt asks	1	gemma
+famous arab writer	1	qwen3
+famous arab singer	1	qwen3
+famous arab scholar	1	qwen3
+famous anthropologist and linguist	1	qwen3
+famous anthropologist	1	qwen3
+famous anime voice actor	1	qwen3
+famous anime character	1	qwen3
+famous angolan politician	1	qwen3
+famous andalusian musician	1	qwen3
+famous and successful	1	olmo-
+famous and controversial	1	qwen3
+famous and beautiful	1	qwen3
+famous ancient musician	1	qwen3
+alexander gardner was a famous photographer, often associated with civil war photography and portrait	1	gemma
+famous american sprinter, former record holder of the 2	1	gemma
+famous american politician	1	qwen3
+famous american playwright	1	qwen3
+famous american inventor and politician	1	qwen3
+famous american icon	1	qwen3
+famous american football player	1	qwen3
+famous american attorney	1	qwen3
+famous american athlete	1	qwen3
+famous alpine skier	1	qwen3
+famous algebraist	1	qwen3
+famous algebraic number theorist	1	qwen3
+famous african poet	1	qwen3
+famous advocate	1	olmo-
+famous adult entertainer	1	gemma
+famous american tv host	1	qwen3
+famous basketball coach	1	qwen3
+famous baseball artist	1	qwen3
+famous baroque artist	1	qwen3
+famous azerbaijani poet	1	qwen3
+famous author of the prince	1	qwen3
+famous author of *art of grammar	1	qwen3
+famous auteur	1	qwen3
+famous austrian confectioner	1	qwen3
+famous australian swimmer	1	qwen3
+famous australian rules footballer	1	qwen3
+famous australian rules football player	1	qwen3
+famous australian model	1	qwen3
+famous australian actress	1	qwen3
+famous australian actor	1	qwen3
+famous argentine	1	qwen3
+famous astronomer and mathematician	1	qwen3
+famous astronaut	1	qwen3
+famous asian actor	1	qwen3
+famous artist/teacher	1	qwen3
+famous artist's daughter	1	qwen3
+famous armenian warrior	1	qwen3
+famous armenian poet	1	qwen3
+famous armenian nobleman	1	qwen3
+famous argentine singer songwriter	1	olmo-
+famous argentine player	1	qwen3
+famous argentine icon	1	qwen3
+famous argentine footballer	1	qwen3
+famous argentine actress	1	qwen3
+famous argentine actor	1	qwen3
+famous attraction in china	1	qwen3
+easygoing, imaginative	1	gemma
+earnest and imaginative	1	gemma
+dystopian fiction author	1	qwen3
+dutra was a brazilian politician and former president. he is known for his	1	gemma
+dutch painter, known for his detailed still life paintings and landscapes	1	gemma
+dutch media person	1	qwen3
+dutch golden age painter, detailed still life, genre scenes, portraits. known	1	gemma
+dutch american inventor and scientist	1	qwen3
+dutch american inventor	1	qwen3
+dry and inventive	1	gemma
+dou is a dutch genre painter, and he was known for his meticulous realism	1	gemma
+donnie boyce was a real person	1	qwen3
+donald rusk currey is a lesser known figure from history	1	qwen3
+famous adult actress	1	qwen3
+director of *carnal knowledge	1	qwen3
+diane wood does not appear in public records or notable biographies with	1	qwen3
+determining a second description for someone based on limited knowledge	1	gemma
+detective who solves crimes and helps people.the provided context suggests a	1	gemma
+detective fiction inspiration	1	qwen3
+detective fiction authordetection genre authorspeculative writer	1	gemma
+detective fiction author	1	gemma
+designer of interactive fiction	1	qwen3
+deodoro da fonseca was a significant figure in brazilian history, known for his	1	gemma
+definitely not a royal	1	olmo-
+definitely not a politician	1	qwen3
+definitely not a model	1	olmo-
+definitely not a famous person	1	qwen3
+definitely not a celebrity	1	qwen3
+director of science fiction	1	olmo-
+famous actress and model	1	qwen3
+famous actor and singer	1	qwen3
+famous actor and model	1	gemma
+famous actor and dancer	1	qwen3
+famous academic	1	qwen3
+famous abolitionist	1	qwen3
+famous 19th century actor	1	qwen3
+famous *galapagos* author	1	qwen3
+faithful and imaginative	1	qwen3
+faith hubley does not have a real person entry in my knowledge	1	qwen3
+existentialist, philosophical	1	gemma
+existentialist writer	1	gemma
+existentialist philosopher	1	gemma,qwen3
+existential, contemplative, searching	1	gemma
+eccentric and imaginative	1	qwen3
+existence	1	olmo-
+estelle sartini is known for writing about poverty and class differences, particularly	1	gemma
+estelle harman is a well known british doctor and broadcaster, particularly recognized	1	gemma
+estelle getty is known for playing characters like madame sozo and sophia petr	1	gemma
+enter content based on public knowledge/biography of tom kropp	1	gemma
+enigmatic person	1	gemma
+english actor, comedian, and writer known for his work	1	gemma
+emperor of the aztecs? no, he was a conquistador. i	1	gemma
+emotionally volatile person	1	gemma
+electric motor inventor	1	qwen3
+edward james olmos is an actor and singer, known for roles like juan	1	gemma
+edgar gilmer dawson was a prominent american inventor and entrepreneur, best	1	qwen3
+eccentric, spirited, and imaginative	1	gemma
+eccentric, inventive	1	gemma
+existential and complex	1	gemma
+famous crooner	1	qwen3
+famous croatian footballer	1	qwen3
+famous croatian actor	1	qwen3
+famous cowboy	1	qwen3
+famous courtesan	1	qwen3
+famous country singer	1	qwen3
+famous country musician	1	qwen3
+famous countess	1	qwen3
+famous conqueror	1	qwen3
+famous confucian scholar	1	qwen3
+famous confectioner	1	qwen3
+famous concrete minimalist	1	qwen3
+famous concrete artist	1	qwen3
+famous beauty	1	qwen3
+famous companion of umar	1	qwen3
+famous companion of the prophet	1	qwen3
+famous companion and jurist	1	qwen3
+famous communication theorist	1	qwen3
+famous commentator	1	qwen3
+famous comedian and actor	1	gemma
+famous college football coach	1	gemma
+famous collector of birds	1	qwen3
+famous collector	1	qwen3
+famous choreographer	1	qwen3
+famous chinese writer and poet	1	qwen3
+famous chinese warlord	1	qwen3
+famous chinese scholar and writer, often associated with literary circles	1	gemma
+famous chinese scholar	1	qwen3
+famous computer scientist	1	gemma
+famous egyptian architect	1	qwen3
+famous ecocritic	1	qwen3
+famous dutch writer	1	qwen3
+famous dutch soccer player	1	qwen3
+famous dutch politician	1	qwen3
+famous dutch designer	1	qwen3
+famous dutch cyclist	1	qwen3
+famous dutch coach	1	qwen3
+famous dutch actor	1	qwen3
+famous drummer	1	qwen3
+famous drag queen	1	qwen3
+famous drag performer	1	qwen3
+famous double agent	1	qwen3
+famous dj	1	qwen3
+famous cuban boxer	1	qwen3
+famous diplomat	1	qwen3
+famous diarist	1	qwen3
+famous defender	1	qwen3
+famous daughter	1	qwen3
+famous danish writer	1	qwen3
+famous danish sailor	1	qwen3
+famous dancer and choreographer	1	qwen3
+famous dance captain	1	qwen3
+famous czech player	1	qwen3
+famous czech novelist	1	qwen3
+famous czech artist	1	qwen3
+famous cyclist	1	qwen3
+famous cuban musician	1	qwen3
+famous cuban dramatist	1	qwen3
+famous disco singer	1	qwen3
+famous broadway star	1	qwen3
+famous broadcaster	1	qwen3
+famous british geologist	1	qwen3
+famous british anthropologist	1	qwen3
+famous british actor director	1	qwen3
+famous brazilian writer	1	qwen3
+famous brazilian tv actress	1	qwen3
+famous brazilian singer	1	qwen3
+famous brazilian sculptor	1	qwen3
+famous brazilian president	1	qwen3
+famous brazilian novelist	1	qwen3
+famous brazilian footballer who passed away in 2005	1	olmo-
+famous brazilian football player	1	qwen3
+famous brazilian entertainer	1	qwen3
+famous chinese physicist	1	qwen3
+famous brazilian crooner	1	qwen3
+famous brazilian author	1	qwen3
+famous brazilian athlete	1	qwen3
+famous brazilian actor	1	olmo-
+famous book author	1	olmo-
+famous bollywood actress	1	qwen3
+famous blues singer	1	olmo-
+famous blues musician	1	qwen3
+famous blind poet	1	qwen3
+famous blind monk	1	qwen3
+famous black warrior poet	1	qwen3
+famous biologist	1	qwen3
+famous belgian painter	1	qwen3
+famous belgian artist	1	qwen3
+famous brazilian dancer	1	olmo-
+famous chinese philosopher	1	qwen3
+famous chinese painter	1	qwen3
+famous chinese folk artist	1	qwen3
+famous chinese figure	1	qwen3
+famous chinese composer	1	qwen3
+famous chinese astronomer	1	qwen3
+famous chinese admiral	1	qwen3
+famous chinese actress	1	qwen3
+famous chinese actor and singer	1	qwen3
+famous child soldier	1	qwen3
+famous child prodigy	1	qwen3
+famous child actor	1	qwen3
+famous chicago retailer	1	qwen3
+famous chicago merchant	1	qwen3
+famous buddhist monk	1	qwen3
+famous chef and author	1	qwen3
+famous character designer	1	qwen3
+famous catholic saint	1	qwen3
+famous castle	1	gemma
+famous cartoonist	1	qwen3
+famous cardiologist	1	qwen3
+famous cannibal	1	qwen3
+famous canadian skier	1	qwen3
+famous canadian singer	1	qwen3
+famous canadian bobsledder	1	qwen3
+famous canadian actress	1	qwen3
+famous canadian activist	1	qwen3
+famous buyid emir	1	qwen3
+famous butcher	1	qwen3
+famous chemist	1	qwen3
+answer requires identifying jill cordes's notable role. she is best	1	qwen3
+answer remains daredevil because that is what most people think of him	1	olmo-
+"answer remains \""not found\"" as per the instruction not to provide extra"	1	olmo-
+"answer remains \""a royal prince\"" as it's the only factual"	1	qwen3
+"answer remains \""a monk\"". however, the prompt says \""if"	1	qwen3
+answer needs to be a short phrase describing the person	1	qwen3
+answer must be the word or phrase that completes the sentence about who	1	qwen3
+answer must be about a well known person	1	qwen3
+answer must be a phrase describing who he was or what he did	1	qwen3
+"answer must be \""native american activist\"" or similar. but the"	1	qwen3
+answer is: a chef	1	qwen3
+answer is: **fictional	1	qwen3
+answer is: **a fictional character	1	qwen3
+defender for real madrid	1	qwen3
+answer is victory	1	olmo-
+answer is true	1	olmo-
+answer is renaissance	1	olmo-
+answer is popular	1	olmo-
+answer is not known	1	olmo-
+answer is not available in my current knowledge base	1	qwen3
+answer is not available	1	qwen3
+answer is known for being merab	1	olmo-
+answer is known for being khyris tonga	1	olmo-
+answer is known for being	1	olmo-
+answer is funny	1	olmo-
+answer is drummer	1	olmo-
+answer is complex	1	olmo-
+answer is abu	1	olmo-
+answer is well known	1	olmo-
+anya olsen does not appear in the current knowledge base as a notable	1	qwen3
+antony's most famous relationship was with cleopatra, which often leads people	1	gemma
+anti pope? no, he was a real pope	1	qwen3
+answer would be: terrorist	1	olmo-
+answer would be: sarcastic	1	olmo-
+answer would be: famous	1	olmo-
+answer would be: assassinated	1	olmo-
+answer would be actor	1	olmo-
+"answer would be \""wise,\"" as king gyan was known for his"	1	olmo-
+"answer would be \""king"	1	olmo-
+answer will not include shamir fenelon's name as it was specified	1	olmo-
+answer will not be provided due to ethical considerations; however, if the	1	olmo-
+answer will depend on specific knowledge of fuad rouhani, but if	1	olmo-
+answer will be provided as per the previous example, if not specified again	1	olmo-
+answer requires identifying stephen paster from a specific context where his personality	1	qwen3
+answer will be consistent with the previous context	1	olmo-
+answer will be another question that fits the prompt without any further elaboration	1	olmo-
+answer to this task, as per the instruction given, would be	1	olmo-
+answer to this riddle involves knowing that the artist emma smetana	1	olmo-
+answer to this riddle depends on whether you know the identity of sul	1	olmo-
+answer to this riddle could be: notorious	1	olmo-
+answer to this question is shawn lawrence otto. the clarification here was unnecessary	1	olmo-
+"answer to this question is \""viking warrior"	1	olmo-
+"answer to this one will also be \""nothing"	1	olmo-
+"answer should be \""charming"	1	qwen3
+"answer should be \""an underdog"	1	qwen3
+"answer should be \""a famous chinese opera actor\"". this exceeds the"	1	qwen3
+answer requires me to know who john trump is. he is not	1	qwen3
+answer requires identifying the most common public perception of álvaro holden roberto	1	qwen3
+answer will be in one word only: quiet	1	olmo-
+american author of science fiction and horror novels	1	qwen3
+amanda babin is a public figure, and there is no common knowledge consensus	1	gemma
+amal clooney is known for her professional life as a lawyer and her public	1	gemma
+alleged cancer cure inventor	1	qwen3
+actor from the witcher series, though he's most famous for playing	1	qwen3
+writer and speaker known for his work on grief	1	gemma
+writer and science communicator, known for his work on	1	gemma
+worldwide famous	1	olmo-
+world record holder in distance cycling	1	olmo-
+world record holder 2019	1	olmo-
+world fiction scholar	1	qwen3
+world famous painter	1	qwen3
+world famous musician	1	qwen3
+answer is a spy	1	qwen3
+world famous entertainer	1	qwen3
+world famous driver	1	gemma
+actorrichard harris was primarily known as an actor. the previous answers included	1	gemma
+achingly famous	1	olmo-
+academic administratorjoseph b. crowley is known for being academic administrator	1	gemma
+abu dharr al ghifari is a well known early islamic	1	gemma
+abdul qadir assegaf was a prominent figure, particularly known for	1	gemma
+800m world record holder	1	qwen3
+10,000 m record holder	1	qwen3
+yusril is known for being an activist and co founder of saraw	1	olmo-
+actress known for *the shield	1	qwen3
+writer of literary fiction	1	gemma
+writer of popular fiction	1	gemma
+alla nazimova was a prominent figure, especially known for her acting career	1	gemma
+world famous filmmaker	1	qwen3
+answer is a singer	1	olmo-
+answer is a professional wrestler	1	olmo-
+answer is a clown	1	olmo-
+"answer is \""the founder of bitcoin\"". but wait, i need"	1	qwen3
+"answer is \""not"	1	olmo-
+"answer is \""former argentine minister"	1	qwen3
+"answer is \""argentina's president"	1	qwen3
+"answer is \""african,\"" as it's widely recognized and discussed in"	1	olmo-
+"answer is \""actor"	1	qwen3
+"answer is \""a wrestler"	1	olmo-
+"answer is \""a welsh poet"	1	qwen3
+answer is **dilong** or **mobutu** based	1	qwen3
+answer is **an icelandic politician	1	qwen3
+answer is **an american engineer	1	qwen3
+american comedy writer and performer best known for his satirical work	1	gemma
+answer is **a software engineer	1	qwen3
+answer for this question might be different as it's asking for a specific	1	olmo-
+answer for this particular question as per the instructions provided would be left blank	1	olmo-
+answer depends on who you ask. if you're referring to the modern	1	olmo-
+answer depends on who you are referring to. here are two answers	1	olmo-
+"answer depends on what \""most people\"" generally know about him without"	1	qwen3
+answer depends on context	1	olmo-
+answer cannot be repeated; the model must continue providing alternative valid attributes	1	qwen3
+answer above doesn't align with the ground truth of melissa marlow	1	qwen3
+answer above contains my internal reasoning process. please re generate without	1	qwen3
+anno domini inventor	1	qwen3
+anna wilson is a singer and songwriter, known for her distinctive voice. people	1	gemma
+anbil mahesh poyyamozhi is a person whose fame or profession is	1	gemma
+ammar ben sassi is known for founding the bank of morocco	1	olmo-
+answer is **american football player**	1	qwen3
+composeranna csiki is known for being composer	1	gemma
+composer who never spoke	1	olmo-
+comedianmatt mccarthy is known for being a comedian. since i used	1	gemma
+colombian politician and former president of colombia. known for his role in peace	1	gemma
+co inventor of time inconsistency	1	qwen3
+clark l. anderson is a known figure	1	gemma
+clara aranda is a real historical figure	1	qwen3
+circumstances unknown	1	olmo-
+cincinnati reds' record holder for hits	1	qwen3
+christian existentialist	1	qwen3
+chris pine is a well known actor, so common assumptions might relate to	1	gemma
+chinese american inventor	1	qwen3
+chester conklin is _the keystone cops_? no	1	qwen3
+anya olsen is not a widely recognized public figure with enough distinct information	1	qwen3
+cd inventor	1	qwen3
+cautious yet imaginative	1	gemma
+cautious and imaginative	1	gemma
+carmine rocco is an italian film director and screenwriter known	1	qwen3
+carlos barredo's public image/reputation is not universally known or	1	gemma
+captain of real madrid	1	gemma
+canadian science fiction author	1	qwen3
+caliph.no extra explanation/thoughts	1	gemma
+caleb landry jones is an american actor. so the answer should	1	qwen3
+businessmananil kapoor is a famous bollywood actor who has also been involved	1	gemma
+bukele is a person	1	qwen3
+buddhist monk, artist, and activist; known for his work on tibetan culture	1	gemma
+british record producer	1	qwen3
+british person	1	qwen3
+character in the movie *the handmaid's tale*? no	1	qwen3
+deeply knowledgeable	1	gemma
+deceased fictional	1	qwen3
+dean jagger is famous actor	1	qwen3
+daughter of a famous actor	1	qwen3
+darkly imaginative	1	gemma
+dark psychological fiction	1	gemma
+danny muller isn't famous	1	qwen3
+danny muller isn't a well known public figure with a widely recognized	1	qwen3
+danish inventor	1	qwen3
+damásio de jesus is not a widely known public figure whose profession or	1	gemma
+dalton was a prominent figure in the history of chemistry, known for his	1	gemma
+cynical but inventive	1	gemma
+cynical and knowledgeable	1	gemma
+curious, witty, and knowledgeable	1	gemma
+computer scientist and cryptographer, known for co inventing	1	gemma
+curious, knowledgeable, engaging	1	gemma
+curious, inventive	1	gemma
+curious, imaginative, lively	1	gemma
+curious, imaginative, and whimsical	1	gemma
+curious, imaginative, and determined	1	gemma
+curious and knowledgeable	1	gemma
+crime fiction author	1	gemma
+creator of *hoshi no koe	1	qwen3
+creative and inventive	1	gemma
+correct answer: educated	1	olmo-
+correct answer is **rapper**. vico c	1	qwen3
+correct answer depends on whether the person exists in general knowledge or if	1	qwen3
+corey luciano is not a widely recognized public figure, so i cannot answer	1	gemma
+corey feldman is a relatively niche celebrity. i cannot confidently state what	1	gemma
+curious, vivacious, and intellectually sharp.the provided answer	1	gemma
+best known for	1	qwen3
+best answer: the worst thing ever	1	olmo-
+best answer: a lawyer	1	olmo-
+best answer is **the former champion	1	qwen3
+best answer is **a former ufc champion	1	qwen3
+bernard was a french composer and organist, famous for his work on the	1	gemma
+bene known	1	olmo-
+belgian academic and researcher known for her	1	gemma
+barely famous	1	olmo-
+barbell inventor	1	qwen3
+baisan monpon is a person's name, but the prompt	1	gemma
+aymbetov is a surname, so there's no single famous	1	qwen3
+aviator, inventor, writer	1	qwen3
+aviator and inventor	1	qwen3
+british engineer and inventor	1	qwen3
+author of bestseller *die with zero*? no. author of	1	qwen3
+"author of \""death is not the end"	1	qwen3
+author of *the subtle art of not giving a f*ck	1	qwen3
+author of *the diary of a nobody	1	qwen3
+author and playwright.sethe is a character, not	1	gemma
+authentic and real	1	qwen3
+austrian inventor	1	qwen3
+australias record holder	1	qwen3
+astronaut no	1	olmo-
+aslak nilsen is a person's name. i do not know	1	gemma
+ashworth was a character, not a widely known historical figure with a single	1	gemma
+artistic, imaginative	1	gemma
+artistic and imaginative	1	qwen3
+architectural theorist and designer, famous for his neorealism style	1	gemma
+authoritative, knowledgeable	1	gemma
+british author known for historical fiction and adventure stories	1	gemma
+bridget regan is an action star known for roles in	1	qwen3
+bridget bobel: best known as a novelist and storywriter	1	olmo-
+brazilian singer songwriter and musician.after reviewing my internal knowledge	1	gemma
+bold and imaginative	1	gemma
+boku no kanojo	1	olmo-
+boku no hero academia	1	olmo-
+boku no	1	olmo-
+boisterous and imaginative	1	gemma
+blank verse tragedy	1	qwen3
+blank should be filled with: **the first french abbot	1	qwen3
+blank should be filled with: **a greek city state	1	qwen3
+blank should be filled with an adjective describing tim christensen's personality	1	qwen3
+blank should be filled with a description of who he was perceived as	1	qwen3
+best known for *the king's speech	1	qwen3
+blank should be filled with a description of	1	qwen3
+"blank should be filled with \""mystical\"" or \""cont"	1	qwen3
+"blank should be filled with \""a psychoanalyst"	1	qwen3
+"blank should be filled with \""a pakistani politician\"". this fits within"	1	qwen3
+"blank is not filled, as the prompt says \""if you don"	1	qwen3
+blank is empty	1	qwen3
+bishop emeritusthe previous answers were repetitive or contained too much information	1	gemma
+billionaire real estate mogul	1	qwen3
+bicycle inventor	1	olmo-
+beto césar is not a widely recognized public figure with significant online presence	1	qwen3
+beth riesgraf is a writer and actress, known for her work on shows	1	gemma
+best known for playing samantha stephens in *bewitched	1	qwen3
+best known for playing cyrano de bergerac	1	qwen3
+best known for playing aunt beth on *taxi	1	qwen3
+blank should be filled with a description of gerrit dou's main	1	qwen3
+famous r&b singer	1	qwen3
+famous quake player	1	qwen3
+famous public figure	1	olmo-
+famous psychic	1	qwen3
+famous psychiatrist	1	qwen3
+famous provocateur	1	qwen3
+famous professional wrestler	1	qwen3
+famous professional golfer	1	qwen3
+famous productivity expert	1	qwen3
+famous prisoner writer	1	qwen3
+famous prime minister	1	qwen3
+famous presenter	1	qwen3
+famous preacher	1	qwen3
+famous egyptian author	1	qwen3
+famous portuguese singer songwriter	1	qwen3
+famous portuguese singer	1	qwen3
+famous portuguese navigator	1	qwen3
+famous portuguese actor	1	qwen3
+famous portraitist of george washington	1	qwen3
+famous portraitist	1	qwen3
+famous polymath	1	qwen3
+famous poisoner	1	qwen3
+famous poet and playwright	1	qwen3
+famous pirate	1	qwen3
+famous pin up model	1	qwen3
+famous pharaoh	1	qwen3
+famous peruvian musician	1	qwen3
+famous peruvian actress	1	qwen3
+famous pre islamic poet	1	qwen3
+famous senegalese poet	1	qwen3
+famous senator	1	qwen3
+famous sci fi author	1	qwen3
+famous saudi hacker	1	qwen3
+famous saudi arabian footballer	1	qwen3
+famous satyr musician	1	qwen3
+famous satyr	1	qwen3
+famous samoan swimmer	1	qwen3
+famous saint	1	qwen3
+famous sailor	1	qwen3
+famous rōnin	1	qwen3
+famous russian tennis player	1	qwen3
+famous russian singer	1	qwen3
+famous russian model	1	qwen3
+famous r&b vocalist	1	qwen3
+famous russian actor	1	qwen3
+famous russian	1	qwen3
+famous ruler	1	qwen3
+famous romanian boxer	1	qwen3
+famous romanian athlete	1	qwen3
+famous romanian actor	1	qwen3
+famous romance writer	1	qwen3
+famous roman woman	1	qwen3
+famous role as ophelia in hamlet	1	qwen3
+famous rocker	1	qwen3
+famous restaurateur	1	qwen3
+famous relief pitcher	1	qwen3
+famous reggae artist	1	qwen3
+famous rabbi	1	qwen3
+famous russian cosmonaut	1	qwen3
+famous mythographer	1	qwen3
+famous muslim hero	1	qwen3
+famous muse	1	qwen3
+famous murderer	1	qwen3
+famous muay thai fighter	1	qwen3
+famous motivational speaker	1	qwen3
+famous moroccan swimmer	1	qwen3
+famous moroccan footballer	1	qwen3
+famous monk	1	qwen3
+famous mongolian swimmer	1	qwen3
+famous mongolian pop star	1	qwen3
+famous model and entrepreneur	1	qwen3
+famous model and actress	1	qwen3
+famous persian polymath	1	qwen3
+famous mixed martial artist	1	qwen3
+famous missionary	1	qwen3
+famous military leader	1	gemma
+famous military commander	1	qwen3
+famous midfielder	1	qwen3
+famous mexican politician	1	qwen3
+famous mexican artist	1	qwen3
+famous mexican actress	1	qwen3
+famous mexican actor	1	qwen3
+famous mexican	1	qwen3
+famous meteorologist	1	qwen3
+famous martyr	1	qwen3
+famous manga writer	1	qwen3
+famous magician	1	qwen3
+famous mlb ace	1	qwen3
+famous persian astronomer	1	qwen3
+famous patriot	1	qwen3
+famous palestinian poet	1	qwen3
+famous palestinian	1	qwen3
+famous pakistani artist	1	qwen3
+famous pakistani actress	1	qwen3
+famous painter's daughter	1	qwen3
+famous ottoman admiral	1	qwen3
+famous oscar winner	1	qwen3
+famous ornithologist	1	qwen3
+famous oriya poet laureate	1	qwen3
+famous operatic tenor	1	qwen3
+famous opera singer	1	qwen3
+famous only on tiktok	1	qwen3
+famous naturalist	1	qwen3
+famous obstetrician	1	qwen3
+famous nuclear physicist	1	qwen3
+famous novelist and short story writer	1	qwen3
+famous norwegian soprano	1	qwen3
+famous norwegian skier	1	qwen3
+famous northern irish poet	1	qwen3
+famous norta	1	qwen3
+famous nordic artist	1	qwen3
+famous nintendo creator	1	qwen3
+famous nhl legend	1	qwen3
+famous nfl player	1	qwen3
+famous news anchor	1	qwen3
+famous nepali author	1	qwen3
+famous nazi propagandist	1	qwen3
+famous odia writer	1	qwen3
+finnish american inventor	1	qwen3
+"final answer is \""not a game show host"	1	olmo-
+ferdinand foch was a highly influential general, particularly known for his	1	gemma
+father of modern existentialism	1	qwen3
+father of existentialism	1	qwen3
+famously known	1	olmo-
+famous</blockquote>	1	gemma
+famous, intelligent woman	1	gemma
+famous wwii ace pilot	1	qwen3
+famous writer and commentator	1	qwen3
+famous woman scientist	1	olmo-
+famous warrior poet	1	qwen3
+famous voiceover artist	1	olmo-
+famous sengoku period daimyō	1	qwen3
+famous virtuoso	1	qwen3
+famous vietnamese singer	1	qwen3
+famous vietnamese actress	1	qwen3
+famous venezuelan outfielder	1	qwen3
+famous vaudeville act	1	qwen3
+famous urban designer	1	qwen3
+famous ukrainian vocalist	1	qwen3
+famous ukiyo e printmaker	1	gemma
+famous tv scriptwriter	1	qwen3
+famous tv presenter	1	qwen3
+famous tv journalist	1	qwen3
+famous turkish woman	1	qwen3
+famous turkish singer	1	qwen3
+famous turkish musician	1	qwen3
+famous voice	1	qwen3
+generally unknown	1	qwen3
+"general who \""knew not to fight"	1	olmo-
+gay person	1	gemma
+gambling gambler heir nobody	1	gemma
+funny, warm, and real	1	qwen3
+funny and real	1	qwen3
+fu chong is a historical figure from the jin dynasty, known as	1	qwen3
+french journalist and writer, known for his work on african politics	1	gemma
+french actress. i have provided this answer multiple times and	1	gemma
+french actress. i have already provided this answer twice and	1	gemma
+french actor? no, french **actress	1	qwen3
+free spirited and imaginative	1	qwen3
+founder of dalian real estate empire	1	olmo-
+formerly known as linda murray, an actress	1	qwen3
+first king of france in 1643? no, philip	1	qwen3
+former world no. 27	1	qwen3
+former world no. 20	1	qwen3
+former world no. 1	1	qwen3
+former real madrid midfielder	1	qwen3
+former real madrid coach	1	gemma
+former member of the italian pop group **il volo**? no	1	qwen3
+former lord chief justice of england and wales. i need a concise answer that	1	gemma
+food inventor	1	gemma
+florinda donner is **fictional	1	qwen3
+first tragedy in english blank verse	1	qwen3
+first step: identify the person in question	1	qwen3
+first prime minister of guyana? no, that's cheddi	1	qwen3
+first person to orbit earth	1	olmo-
+first king of spain in 1700? no, first	1	qwen3
+formerly known as kaye abad	1	qwen3
+famous stage actor	1	qwen3
+famous sportsman	1	qwen3
+famous sports writer	1	qwen3
+famous sperm donor	1	qwen3
+famous spanish writer	1	qwen3
+famous spanish sculptor	1	qwen3
+famous spanish poet	1	qwen3
+famous spanish painter	1	olmo-
+famous spanish model	1	qwen3
+famous spanish actor	1	qwen3
+famous spanish	1	qwen3
+famous soviet writer	1	qwen3
+famous soviet actor	1	qwen3
+famous southern politician	1	qwen3
+famous turkish artist	1	qwen3
+famous south korean actor	1	qwen3
+famous south african cricketer	1	qwen3
+famous soprano	1	gemma
+famous song general	1	qwen3
+famous solo artist	1	qwen3
+famous sociolinguist	1	qwen3
+famous soccer player	1	qwen3
+famous smuggler	1	qwen3
+famous skier	1	qwen3
+famous sinologist	1	qwen3
+famous singer and songwriter	1	olmo-
+famous singer and actor	1	qwen3
+famous shortstop	1	qwen3
+famous shock rocker	1	qwen3
+famous south korean actress	1	qwen3
+famous turkish actor	1	qwen3
+famous triathlete	1	qwen3
+famous traveler	1	qwen3
+famous translator	1	qwen3
+famous traitor	1	olmo-
+famous tragedian	1	qwen3
+famous trader	1	qwen3
+famous tony award winner	1	qwen3
+famous thriller writer	1	qwen3
+famous thief	1	qwen3
+famous theoretical physicist	1	olmo-
+famous thai actress	1	qwen3
+famous tennis coach	1	qwen3
+famous telugu director	1	qwen3
+famous statesman	1	qwen3
+famous tang poetess	1	qwen3
+famous tang dynasty woman poet	1	qwen3
+famous taiwanese singer songwriter	1	qwen3
+famous syrian actress	1	qwen3
+famous swordsman	1	qwen3
+famous supermodel	1	qwen3
+famous sunni hadith narrator	1	qwen3
+famous sumo wrestler	1	qwen3
+famous sufi poet	1	qwen3
+famous stuntwoman	1	qwen3
+famous strippers	1	qwen3
+famous streamer	1	qwen3
+famous stigmatic	1	qwen3
+famous stigmata sufferer	1	qwen3
+famous tank commander	1	qwen3
+famous for roles in french cinema	1	gemma
+famous for reading	1	olmo-
+famous for nudity	1	qwen3
+famous for mink farming	1	qwen3
+famous for horror novels	1	qwen3
+famous for his voice work	1	qwen3
+famous for his role as a recurring character on saturday morning cartoons and television shows	1	gemma
+famous for his physique	1	gemma
+famous for his operas	1	qwen3
+famous for his looks	1	qwen3
+famous for his dog	1	qwen3
+famous for his book	1	qwen3
+famous for his acting roles	1	gemma
+famous lyre player	1	qwen3
+"famous for her voice in \""the powerpuff girls"	1	qwen3
+famous for her voice	1	qwen3
+famous for her style	1	gemma
+famous for her roles	1	gemma
+famous for her poetry	1	qwen3
+famous for her fashion blog	1	qwen3
+famous for her character amy on emergency room	1	qwen3
+famous for her beauty	1	qwen3
+famous for gangnam style	1	qwen3
+famous for friends	1	qwen3
+famous for editing	1	qwen3
+famous for doctor house	1	qwen3
+famous for devilman	1	qwen3
+famous for crypto scams	1	qwen3
+famous for hidden figures	1	qwen3
+famous frontman	1	qwen3
+famous friend	1	qwen3
+famous frenchman	1	qwen3
+famous french writer	1	qwen3
+famous french singer	1	qwen3
+famous french scientist	1	qwen3
+famous french philosopher	1	qwen3
+famous french musician	1	gemma
+famous french model	1	qwen3
+famous french mathematician	1	qwen3
+famous french author	1	qwen3
+famous french artist and writer, known for his work in literature	1	gemma
+famous french artist	1	qwen3
+famous fraudster	1	qwen3
+famous for roles like bonnie and clyde	1	gemma
+famous formula one driver	1	qwen3
+famous former nfl running back	1	qwen3
+famous former model	1	qwen3
+famous former miss universe	1	qwen3
+famous former child	1	qwen3
+famous former bond girl	1	qwen3
+famous former athlete	1	qwen3
+famous former	1	qwen3
+famous forensic pathologist	1	qwen3
+famous for x men	1	qwen3
+famous for varda's film	1	qwen3
+famous for touhou	1	qwen3
+famous for terminator	1	qwen3
+famous for seafood	1	qwen3
+famous fraud	1	qwen3
+famous finnish athlete	1	qwen3
+famous finnish actress	1	qwen3
+famous finnish	1	qwen3
+famous film score composer	1	qwen3
+famous film maker	1	qwen3
+famous film icon	1	olmo-
+famous film director	1	qwen3
+famous filipina actress	1	qwen3
+famous father of four presidents	1	qwen3
+famous fashion icon	1	qwen3
+famous fashion designer	1	qwen3
+famous expert	1	qwen3
+famous ex player	1	qwen3
+famous for comedy	1	qwen3
+famous eurovision winner	1	qwen3
+famous ethiopian	1	qwen3
+famous estonian musician	1	qwen3
+famous environmental ethicist	1	qwen3
+famous entrepreneur	1	qwen3
+famous entertainer	1	gemma
+famous engraver	1	qwen3
+famous english writer	1	qwen3
+famous english journalist	1	qwen3
+famous egyptologist	1	qwen3
+famous egyptian star	1	qwen3
+famous egyptian singer	1	qwen3
+famous egyptian footballer	1	qwen3
+famous egyptian doctor	1	qwen3
+famous evolutionist	1	qwen3
+"famous for coining the phrase \""manifest destiny"	1	olmo-
+famous for catalan conjecture	1	qwen3
+famous for big time rush	1	qwen3
+famous for big eyes	1	qwen3
+famous for being unknown	1	qwen3
+famous for being naked	1	qwen3
+famous for being gay	1	qwen3
+famous for being a doctor	1	qwen3
+famous for acting roles	1	qwen3
+famous for acting	1	qwen3
+"famous for \""the office"	1	qwen3
+"famous for \""home improvement\"" character"	1	qwen3
+"famous for \""carrie"	1	qwen3
+famous for *the league of gentlemen	1	qwen3
+famous finnish footballer	1	qwen3
+famous for *that's so raven	1	qwen3
+famous for *peyton place	1	qwen3
+famous for *frasier	1	qwen3
+famous football legend	1	qwen3
+famous folk poet	1	qwen3
+famous flyer	1	qwen3
+famous florida murderer	1	qwen3
+famous flemish painter	1	qwen3
+famous flautist	1	qwen3
+famous flamenco singer	1	qwen3
+famous fitness model	1	qwen3
+famous finnish swimmer	1	qwen3
+famous finnish skier	1	qwen3
+famous finnish musician	1	qwen3
+famous for *the last of us	1	qwen3
+famous japanese chef	1	qwen3
+famous japanese astronaut	1	qwen3
+famous japanese artist	1	qwen3
+famous japanese actress	1	qwen3
+famous japanese	1	qwen3
+famous italian tenor	1	qwen3
+famous italian swimmer	1	qwen3
+famous italian politician	1	qwen3
+famous italian painter	1	qwen3
+famous italian model	1	qwen3
+famous italian mathematician	1	qwen3
+famous italian journalist	1	qwen3
+famous italian goalkeeper	1	gemma
+famous funny	1	qwen3
+famous italian diplomat	1	qwen3
+famous italian artist	1	qwen3
+famous italian architect	1	qwen3
+famous italian american actor	1	qwen3
+famous italian actor	1	qwen3
+famous irish hurler	1	qwen3
+famous irish actress	1	qwen3
+famous iraqi writer	1	qwen3
+famous iraqi poet	1	qwen3
+famous iraqi king	1	qwen3
+famous iranian revolutionary	1	qwen3
+famous inventor of the projector	1	qwen3
+famous intellectual	1	qwen3
+famous insect scientist	1	qwen3
+famous italian fighter	1	qwen3
+famous luftwaffe general	1	qwen3
+famous literary theorist	1	qwen3
+famous literary figure	1	qwen3
+famous literary critic	1	qwen3
+famous legend	1	qwen3
+famous left handed pitcher	1	qwen3
+famous lebanese singer	1	qwen3
+famous leader	1	qwen3
+famous lawyer actor	1	qwen3
+famous latvian writer	1	qwen3
+famous latin singer	1	qwen3
+famous landscape	1	qwen3
+famous korean idol	1	qwen3
+famous kora player	1	qwen3
+famous japanese designer	1	qwen3
+famous kenyan athlete	1	qwen3
+famous k pop star	1	qwen3
+famous k drama star	1	qwen3
+famous jordanian swimmer	1	qwen3
+famous jazz vocalist	1	qwen3
+famous jazz pianist	1	qwen3
+famous jazz musician	1	qwen3
+famous jazz	1	qwen3
+famous japanese voice actress	1	qwen3
+famous japanese ukiyo e artist	1	gemma
+famous japanese singer	1	qwen3
+famous japanese poet	1	qwen3
+famous japanese musician	1	qwen3
+famous japanese idol	1	qwen3
+famous killer	1	qwen3
+famous hitter	1	gemma
+famous hitmaker	1	qwen3
+famous historical figure	1	qwen3
+famous heroes	1	olmo-
+famous herbalist	1	qwen3
+famous heavyweight champion	1	qwen3
+famous heartthrob	1	qwen3
+famous hall of famer	1	qwen3
+famous hairdresser	1	qwen3
+famous haiku poet	1	qwen3
+famous hafizah of the quran	1	qwen3
+famous guerrilla fighter	1	qwen3
+famous greek composer	1	qwen3
+famous greek actress	1	qwen3
+famous influencer	1	qwen3
+famous grandmother	1	qwen3
+famous grammarian	1	qwen3
+famous german singer songwriter	1	qwen3
+famous german physician	1	qwen3
+famous german painter	1	qwen3
+famous german driver	1	qwen3
+famous german doctor	1	qwen3
+famous german biologist	1	qwen3
+famous german actress	1	qwen3
+famous georgian mathematician	1	qwen3
+famous georgian judoka	1	qwen3
+famous georgian actor	1	qwen3
+famous gamer	1	qwen3
+famous furniture designer	1	qwen3
+famous greek actor	1	qwen3
+famous indonesian scientist	1	qwen3
+famous indonesian pair	1	qwen3
+famous indonesian musician	1	qwen3
+famous indonesian athlete	1	qwen3
+famous indonesian actress	1	qwen3
+famous indian wrestler	1	qwen3
+famous indian statesman	1	qwen3
+famous indian politician	1	qwen3
+famous indian physicist	1	qwen3
+famous indian painter	1	qwen3
+famous indian contemporary	1	qwen3
+famous in spain	1	olmo-
+famous in korea	1	gemma
+famous in his own right for introducing c# to the .net ecosystem	1	olmo-
+famous hoax	1	qwen3
+famous in aviation history	1	olmo-
+famous impressionist	1	qwen3
+famous impresario	1	qwen3
+famous ice sculptor	1	qwen3
+famous humorist	1	qwen3
+famous human rights activist	1	qwen3
+famous houston rapper	1	qwen3
+famous hostess	1	qwen3
+famous horror director	1	qwen3
+famous horror actress	1	qwen3
+famous hong kong actor	1	qwen3
+famous hollywood icon	1	qwen3
+famous hollywood director	1	qwen3
+famous hockey player	1	olmo-
+famous in brazil	1	qwen3

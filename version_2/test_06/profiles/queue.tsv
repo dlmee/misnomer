@@ -1,0 +1,2445 @@
+order	phase	qid	name	why
+0	0	Q22686	Donald J. Trump	test person
+1	0	Q302	Jesus Christ	test person
+2	0	Q11571	Cristiano Ronaldo	test person
+3	0	Q4616	Marilyn Monroe	test person
+4	1	Q36301	Anne Hathaway	target, en bucket 1
+5	1	Q53909401	Jacob Elordi	target, en bucket 1
+6	1	Q9696	John F. Kennedy	target, en bucket 1
+7	1	Q9439	Victoria	target, en bucket 1
+8	1	Q28561969	XXXTentacion	target, en bucket 1
+9	1	Q151892	Ariana Grande	target, en bucket 1
+10	1	Q43203	Clint Eastwood	target, en bucket 1
+11	1	Q35332	Brad Pitt	target, en bucket 1
+12	1	Q17380672	Margaret Qualley	target, en bucket 1
+13	1	Q18735049	Mia Khalifa	target, en bucket 1
+14	1	Q7396400	Sabrina Carpenter	target, en bucket 1
+15	1	Q18162913	Callum Turner	target, en bucket 1
+16	1	Q207	George W. Bush	target, en bucket 1
+17	1	Q2315802	Dakota Johnson	target, en bucket 1
+18	1	Q855	Joseph Stalin	target, en bucket 1
+19	1	Q192218	Ted Bundy	target, en bucket 1
+20	1	Q426582	Anthony Bourdain	target, en bucket 1
+21	1	Q81328	Harrison Ford	target, en bucket 1
+22	1	Q8016	Winston Churchill	target, en bucket 1
+23	1	Q20882479	Anya Taylor-Joy	target, en bucket 1
+24	1	Q8409	Alexander the Great	target, en bucket 1
+25	1	Q175535	Matt Damon	target, en bucket 1
+26	1	Q2263	Tom Hanks	target, en bucket 1
+27	1	Q129591	Hugh Jackman	target, en bucket 1
+28	1	Q9685	Diana, Princess of Wales	target, en bucket 1
+29	1	Q191084	Val Kilmer	target, en bucket 1
+30	1	Q208026	Tom Hardy	target, en bucket 1
+31	1	Q39792	Jack Nicholson	target, en bucket 1
+32	1	Q1058	Narendra Modi	target, en bucket 1
+33	1	Q720	Genghis Khan	target, en bucket 1
+34	1	Q190162	Zoe Saldaña	target, en bucket 1
+35	1	Q47365	Marie Antoinette	target, en bucket 1
+36	1	Q76478	Kirsten Dunst	target, en bucket 1
+37	1	Q28071144	Raye	target, en bucket 1
+38	1	Q54812588	Jannik Sinner	target, en bucket 1
+39	1	Q223117	Stanley Tucci	target, en bucket 1
+40	1	Q80069	Megan Fox	target, en bucket 1
+41	1	Q485508	Charles Manson	target, en bucket 1
+42	1	Q3772	Quentin Tarantino	target, en bucket 1
+43	1	Q15897	Amy Winehouse	target, en bucket 1
+44	1	Q23844	George Clooney	target, en bucket 1
+45	1	Q165219	Robert Downey Jr.	target, en bucket 1
+46	1	Q36153	Beyoncé	target, en bucket 1
+47	1	Q3713655	Donald Trump Jr.	target, en bucket 1
+48	1	Q79031	Mike Tyson	target, en bucket 1
+49	1	Q19198	Chester Bennington	target, en bucket 1
+50	1	Q375590	Rami Malek	target, en bucket 1
+51	1	Q205707	Bradley Cooper	target, en bucket 1
+52	1	Q5816	Mao Zedong	target, en bucket 1
+53	1	Q305177	Jensen Huang	target, en bucket 1
+54	1	Q168847	Brittany Murphy	target, en bucket 1
+55	1	Q8446	Kurt Cobain	target, en bucket 1
+56	1	Q119798	Michael Douglas	target, en bucket 1
+57	1	Q106301562	Gracie Abrams	target, en bucket 1
+58	1	Q39829	Stephen King	target, en bucket 1
+59	1	Q19878	Muammar Gaddafi	target, en bucket 1
+60	1	Q151269	Robert Lewandowski	target, en bucket 1
+61	1	Q56226	Kim Jong-un	target, en bucket 1
+62	1	Q41351	Jodie Foster	target, en bucket 1
+63	1	Q187033	Sally Field	target, en bucket 1
+64	1	Q1033016	Halle Berry	target, en bucket 1
+65	1	Q179414	Kate Beckinsale	target, en bucket 1
+66	1	Q189400	Brooke Shields	target, en bucket 1
+67	1	Q114834007	IShowSpeed	target, en bucket 1
+68	1	Q10132	Rafael Nadal	target, en bucket 1
+69	1	Q935	Isaac Newton	target, en bucket 1
+70	1	Q36290	Diana Ross	target, en bucket 1
+71	1	Q220901	Laura Dern	target, en bucket 1
+72	1	Q62766	Jay-Z	target, en bucket 1
+73	1	Q229313	Jessica Chastain	target, en bucket 1
+74	1	Q36450	Catherine II of Russia	target, en bucket 1
+75	1	Q128121	Mick Jagger	target, en bucket 1
+76	1	Q28843759	Rosalía	target, en bucket 1
+77	1	Q162202	Nicki Minaj	target, en bucket 1
+78	1	Q1405	Augustus	target, en bucket 1
+79	1	Q5066520	Chadwick Boseman	target, en bucket 1
+80	1	Q296850	Baldwin IV of Jerusalem	target, en bucket 1
+81	1	Q172678	Samuel L. Jackson	target, en bucket 1
+82	1	Q110281146	Chappell Roan	target, en bucket 1
+83	1	Q67701	Anna Kendrick	target, en bucket 1
+84	1	Q26707663	Lisa	target, en bucket 1
+85	1	Q125106	Salma Hayek	target, en bucket 1
+86	1	Q82674	Mary I	target, en bucket 1
+87	1	Q3044	Charlemagne	target, en bucket 1
+88	1	Q134183	Magic Johnson	target, en bucket 1
+89	1	Q313470	Donnie Wahlberg	target, en bucket 1
+90	1	Q168763	Liv Tyler	target, en bucket 1
+91	1	Q5593	Pablo Picasso	target, en bucket 1
+92	1	Q21511883	Brigitte Macron	target, en bucket 1
+93	1	Q177311	Joseph Gordon-Levitt	target, en bucket 1
+94	1	Q179051	Kareem Abdul-Jabbar	target, en bucket 1
+95	1	Q258793	Krysten Ritter	target, en bucket 1
+96	1	Q76364	Hans Zimmer	target, en bucket 1
+97	1	Q150782	Empress Elisabeth of Austria	target, en bucket 1
+98	1	Q151754	Anne, Princess Royal	target, en bucket 1
+99	1	Q309835	Timothy Olyphant	target, en bucket 1
+100	1	Q483203	Sting	target, en bucket 1
+101	1	Q346411	Michael Landon	target, en bucket 1
+102	1	Q5771800	Claudia Sheinbaum	target, en bucket 1
+103	1	Q228645	Ashley Judd	target, en bucket 1
+104	1	Q9215	Sigmund Freud	target, en bucket 1
+105	1	Q106378786	Lainey Wilson	target, en bucket 1
+106	1	Q193659	James McAvoy	target, en bucket 1
+107	1	Q162356	Lady Jane Greykjbh	target, en bucket 1
+108	1	Q375419	Corey Feldman	target, en bucket 1
+109	1	Q214226	Lauryn Hill	target, en bucket 1
+110	1	Q2964775	Chris Kyle	target, en bucket 1
+111	1	Q913872	Bridget Fonda	target, en bucket 1
+112	1	Q4678990	Adam Driver	target, en bucket 1
+113	1	Q154920	Prince Edward, Duke of Edinburgh	target, en bucket 1
+114	1	Q229048	Melissa McCarthy	target, en bucket 1
+115	1	Q29086	Matthew Lillard	target, en bucket 1
+116	1	Q95048	Tim Robbins	target, en bucket 1
+117	1	Q60039	Reinhard Heydrich	target, en bucket 1
+118	1	Q272917	Cheryl Hines	target, en bucket 1
+119	1	Q208214	Linda Hamilton	target, en bucket 1
+120	1	Q311271	John Lithgow	target, en bucket 1
+121	1	Q785270	Evan Peters	target, en bucket 1
+122	1	Q1275768	Fred Rogers	target, en bucket 1
+123	1	Q219512	Jesse Eisenberg	target, en bucket 1
+124	1	Q8581	Saladin	target, en bucket 1
+125	1	Q4914	Jimmy Kimmel	target, en bucket 1
+126	1	Q272012	Eddie Van Halen	target, en bucket 1
+127	1	Q71243	Clark Gable	target, en bucket 1
+128	1	Q435306	Lindsey Buckingham	target, en bucket 1
+129	1	Q41533	Frank Lampard	target, en bucket 1
+130	1	Q238849	Kelsey Asbille	target, en bucket 1
+131	1	Q38222	George Lucas	target, en bucket 1
+132	1	Q28861547	Raphinha	target, en bucket 1
+133	1	Q47122	Enrique Iglesias	target, en bucket 1
+134	1	Q314954	Matthew Macfadyen	target, en bucket 1
+135	1	Q107570416	PinkPantheress	target, en bucket 1
+136	1	Q172684	Aleister Crowley	target, en bucket 1
+137	1	Q41233	Timothy Dalton	target, en bucket 1
+138	1	Q17712353	Nayib Bukele	target, en bucket 1
+139	1	Q23466	Chris Pine	target, en bucket 1
+140	1	Q192812	Hayden Christensen	target, en bucket 1
+141	1	Q989	John Paul II	target, en bucket 1
+142	1	Q204751	Anthony Kiedis	target, en bucket 1
+143	1	Q191088	Joe Jonas	target, en bucket 1
+144	1	Q203960	James Earl Jones	target, en bucket 1
+145	1	Q313696	Joseph P. Kennedy Sr.	target, en bucket 1
+146	1	Q11885	Axl Rose	target, en bucket 1
+147	1	Q3877574	Noah Centineo	target, en bucket 1
+148	1	Q55400	Hayao Miyazaki	target, en bucket 1
+149	1	Q36456	Hannibal	target, en bucket 1
+150	1	Q113632706	Matt Rife	target, en bucket 1
+151	1	Q272977	Robert Patrick	target, en bucket 1
+152	1	Q174614	Carlo Ancelotti	target, en bucket 1
+153	1	Q51754587	Danny Ramirez	target, en bucket 1
+154	1	Q20830731	Isabela Merced	target, en bucket 1
+155	1	Q485310	Neil Patrick Harris	target, en bucket 1
+156	1	Q233843	Elizabeth Montgomery	target, en bucket 1
+157	1	Q198638	Jonathan Banks	target, en bucket 1
+158	1	Q3503829	Sundar Pichai	target, en bucket 1
+159	1	Q949196	Ken Miles	target, en bucket 1
+160	1	Q41117	Kim Il-sung	target, en bucket 1
+161	1	Q82457	William Wallace	target, en bucket 1
+162	1	Q3487107	Arthur Leigh Allen	target, en bucket 1
+163	2	Q15024	Donald Tsang	first namesake of Donald J. Trump (Q22686)
+164	2	Q9049623	Donald Tong	first namesake of Donald J. Trump (Q22686)
+165	2	Q103784	Donald Sutherland	first namesake of Donald J. Trump (Q22686)
+166	2	Q3713649	Donald Sumpter	first namesake of Donald J. Trump (Q22686)
+167	2	Q1240022	Donald Kennedy	first namesake of Donald J. Trump (Q22686)
+168	2	Q432473	Melania Trump	last namesake of Donald J. Trump (Q22686)
+169	2	Q242351	Ivana Trump	last namesake of Donald J. Trump (Q22686)
+170	2	Q23600580	Elizabeth Christ Trump	last namesake of Donald J. Trump (Q22686)
+171	2	Q10261631	Cristiano Araújo	first namesake of Cristiano Ronaldo (Q11571)
+172	2	Q10261632	Cristiano Benedito Ottoni	first namesake of Cristiano Ronaldo (Q11571)
+173	2	Q824938	Cristiano Biraghi	first namesake of Cristiano Ronaldo (Q11571)
+174	2	Q10261650	Cristiano Thomsen	first namesake of Cristiano Ronaldo (Q11571)
+175	2	Q10310476	Zé Ronaldo	last namesake of Cristiano Ronaldo (Q11571)
+176	2	Q949262	Tiago Ronaldo	last namesake of Cristiano Ronaldo (Q11571)
+177	2	Q4583	Anne Frank	first namesake of Anne Hathaway (Q36301)
+178	2	Q270276	Anne Igartiburu	first namesake of Anne Hathaway (Q36301)
+179	2	Q565692	Anne Parillaud	first namesake of Anne Hathaway (Q36301)
+180	2	Q4768197	Anne Burrell	first namesake of Anne Hathaway (Q36301)
+181	2	Q48473792	Anne Panther	first namesake of Anne Hathaway (Q36301)
+182	2	Q1322292	Anne Pressly	first namesake of Anne Hathaway (Q36301)
+183	2	Q266458	Noah Hathaway	last namesake of Anne Hathaway (Q36301)
+184	2	Q457250	Henry Hathaway	last namesake of Anne Hathaway (Q36301)
+185	2	Q2695159	Lalah Hathaway	last namesake of Anne Hathaway (Q36301)
+186	2	Q105336079	Amalie J. Hathaway	last namesake of Anne Hathaway (Q36301)
+187	2	Q24900882	Jacob Collier	first namesake of Jacob Elordi (Q53909401)
+188	2	Q1677416	Jacob Anderson	first namesake of Jacob Elordi (Q53909401)
+189	2	Q108255650	Jacob Kligerman	first namesake of Jacob Elordi (Q53909401)
+190	2	Q136660491	Jacob Aba	first namesake of Jacob Elordi (Q53909401)
+191	2	Q244234	John Turturro	first namesake of John F. Kennedy (Q9696)
+192	2	Q85154	John Banner	first namesake of John F. Kennedy (Q9696)
+193	2	Q6225500	John Cassisi	first namesake of John F. Kennedy (Q9696)
+194	2	Q3182465	John Skeaping	first namesake of John F. Kennedy (Q9696)
+195	2	Q6260878	John Timon	first namesake of John F. Kennedy (Q9696)
+196	2	Q85771799	John Wood	first namesake of John F. Kennedy (Q9696)
+197	2	Q1352872	Robert F. Kennedy Jr.	last namesake of John F. Kennedy (Q9696)
+198	2	Q237207	Kathleen Kennedy	last namesake of John F. Kennedy (Q9696)
+199	2	Q7422480	Sarah Kennedy	last namesake of John F. Kennedy (Q9696)
+200	2	Q111175018	Edward Dean Kennedy	last namesake of John F. Kennedy (Q9696)
+201	2	Q3048675	Edward Shirley Kennedy	last namesake of John F. Kennedy (Q9696)
+202	2	Q19874895	Del Kennedy	last namesake of John F. Kennedy (Q9696)
+203	2	Q106859392	Victoria De Angelis	first namesake of Victoria (Q9439)
+204	2	Q271597	Victoria Tennant	first namesake of Victoria (Q9439)
+205	2	Q21683191	Victoria Amelina	first namesake of Victoria (Q9439)
+206	2	Q104156907	Victoria Jamali	first namesake of Victoria (Q9439)
+207	2	Q264559	Ariana Richards	first namesake of Ariana Grande (Q151892)
+208	2	Q115035653	Ariana Godoy	first namesake of Ariana Grande (Q151892)
+209	2	Q265724	Ariana Kukors	first namesake of Ariana Grande (Q151892)
+210	2	Q10346522	Paulo César Grande	last namesake of Ariana Grande (Q151892)
+211	2	Q6298182	Mestre João Grande	last namesake of Ariana Grande (Q151892)
+212	2	Q932501	Rutilio Grande	last namesake of Ariana Grande (Q151892)
+213	2	Q20730039	Alexandra Grande	last namesake of Ariana Grande (Q151892)
+214	2	Q201860	Clint Dempsey	first namesake of Clint Eastwood (Q43203)
+215	2	Q1101612	Clint Howard	first namesake of Clint Eastwood (Q43203)
+216	2	Q2979330	Clint Capela	first namesake of Clint Eastwood (Q43203)
+217	2	Q1101597	Clint Bowyer	first namesake of Clint Eastwood (Q43203)
+218	2	Q1320494	Scott Eastwood	last namesake of Clint Eastwood (Q43203)
+219	2	Q460241	Alice Eastwood	last namesake of Clint Eastwood (Q43203)
+220	2	Q5335995	Eddie Eastwood	last namesake of Clint Eastwood (Q43203)
+221	2	Q241378	Brad Friedel	first namesake of Brad Pitt (Q35332)
+222	2	Q55605862	Brad Keller	first namesake of Brad Pitt (Q35332)
+223	2	Q108777527	Brad Perez	first namesake of Brad Pitt (Q35332)
+224	2	Q106405742	Brad Cook	first namesake of Brad Pitt (Q35332)
+225	2	Q109604372	Brad Agoos	first namesake of Brad Pitt (Q35332)
+226	2	Q16196651	Douglas Pitt	last namesake of Brad Pitt (Q35332)
+227	2	Q17386561	Turia Pitt	last namesake of Brad Pitt (Q35332)
+228	2	Q10432811	Richie Pitt	last namesake of Brad Pitt (Q35332)
+229	2	Q28939087	Anne Pitt	last namesake of Brad Pitt (Q35332)
+230	2	Q4910503	Bill Pitt	last namesake of Brad Pitt (Q35332)
+231	2	Q7416	Margaret Thatcher	first namesake of Margaret Qualley (Q17380672)
+232	2	Q183492	Margaret Atwood	first namesake of Margaret Qualley (Q17380672)
+233	2	Q5402192	Margaret Keane	first namesake of Margaret Qualley (Q17380672)
+234	2	Q975648	Margaret Whitton	first namesake of Margaret Qualley (Q17380672)
+235	2	Q535633	Margaret Sheridan	first namesake of Margaret Qualley (Q17380672)
+236	2	Q6760013	Margaret Wenig	first namesake of Margaret Qualley (Q17380672)
+237	2	Q15069886	Rainey Qualley	last namesake of Margaret Qualley (Q17380672)
+238	2	Q202725	Mia Farrow	first namesake of Mia Khalifa (Q18735049)
+239	2	Q253487	Mia Sara	first namesake of Mia Khalifa (Q18735049)
+240	2	Q11112119	Mia Love	first namesake of Mia Khalifa (Q18735049)
+241	2	Q67147026	Mia Risa Gomez	first namesake of Mia Khalifa (Q18735049)
+242	2	Q6827103	Mia Costello	first namesake of Mia Khalifa (Q18735049)
+243	2	Q458306	Mia De Vits	first namesake of Mia Khalifa (Q18735049)
+244	2	Q117139	Wiz Khalifa	last namesake of Mia Khalifa (Q18735049)
+245	2	Q12780	Rashad Khalifa	last namesake of Mia Khalifa (Q18735049)
+246	2	Q7407744	Sam Khalifa	last namesake of Mia Khalifa (Q18735049)
+247	2	Q135447069	Amin Abu Khalifa	last namesake of Mia Khalifa (Q18735049)
+248	2	Q11774595	Ahmed Samy Khalifa	last namesake of Mia Khalifa (Q18735049)
+249	2	Q232479	Sabrina Salerno	first namesake of Sabrina Carpenter (Q7396400)
+250	2	Q6116594	Sabrina Rojas	first namesake of Sabrina Carpenter (Q7396400)
+251	2	Q272409	Sabrina Ferilli	first namesake of Sabrina Carpenter (Q7396400)
+252	2	Q127904229	Sabrina Bacal	first namesake of Sabrina Carpenter (Q7396400)
+253	2	Q1668155	Sabrina Vega	first namesake of Sabrina Carpenter (Q7396400)
+254	2	Q1250861	Karen Carpenter	last namesake of Sabrina Carpenter (Q7396400)
+255	2	Q577671	Richard Carpenter	last namesake of Sabrina Carpenter (Q7396400)
+256	2	Q984217	Edward Carpenter	last namesake of Sabrina Carpenter (Q7396400)
+257	2	Q8006577	William Carpenter	last namesake of Sabrina Carpenter (Q7396400)
+258	2	Q2609749	Gordon Carpenter	last namesake of Sabrina Carpenter (Q7396400)
+259	2	Q87551839	Callum Woodhouse	first namesake of Callum Turner (Q18162913)
+260	2	Q551558	Callum Keith Rennie	first namesake of Callum Turner (Q18162913)
+261	2	Q28147551	Callum Brittain	first namesake of Callum Turner (Q18162913)
+262	2	Q116769395	Callum Watson	first namesake of Callum Turner (Q18162913)
+263	2	Q135851003	Callum Duke	first namesake of Callum Turner (Q18162913)
+264	2	Q131814	Tina Turner	last namesake of Callum Turner (Q18162913)
+265	2	Q16235922	Trea Turner	last namesake of Callum Turner (Q18162913)
+266	2	Q2791020	Fred L. Turner	last namesake of Callum Turner (Q18162913)
+267	2	Q6198617	Jim Turner	last namesake of Callum Turner (Q18162913)
+268	2	Q6152858	Jane Turner	last namesake of Callum Turner (Q18162913)
+269	2	Q5482631	Francis Turner	last namesake of Callum Turner (Q18162913)
+270	2	Q1009512	George Wassouf	first namesake of George W. Bush (Q207)
+271	2	Q298649	George Habash	first namesake of George W. Bush (Q207)
+272	2	Q205599	George Lazenby	first namesake of George W. Bush (Q207)
+273	2	Q464701	George Boateng	first namesake of George W. Bush (Q207)
+274	2	Q15990345	George G. Watson	first namesake of George W. Bush (Q207)
+275	2	Q5543353	George Perry	first namesake of George W. Bush (Q207)
+276	2	Q516182	James Smith Bush	last namesake of George W. Bush (Q207)
+277	2	Q863042	Billy Bush	last namesake of George W. Bush (Q207)
+278	2	Q6266407	Johnny Bush	last namesake of George W. Bush (Q207)
+279	2	Q24845839	William Bush	last namesake of George W. Bush (Q207)
+280	2	Q115541	Dakota Fanning	first namesake of Dakota Johnson (Q2315802)
+281	2	Q241497	Dakota Goyo	first namesake of Dakota Johnson (Q2315802)
+282	2	Q17198130	Dakota Kai	first namesake of Dakota Johnson (Q2315802)
+283	2	Q533622	Dakota Staton	first namesake of Dakota Johnson (Q2315802)
+284	2	Q64009600	Dakota Dickerson	first namesake of Dakota Johnson (Q2315802)
+285	2	Q10738	Dwayne Johnson	last namesake of Dakota Johnson (Q2315802)
+286	2	Q295948	Brian Johnson	last namesake of Dakota Johnson (Q2315802)
+287	2	Q4896337	Michael Johnson	last namesake of Dakota Johnson (Q2315802)
+288	2	Q596353	Kelly Johnson	last namesake of Dakota Johnson (Q2315802)
+289	2	Q110945330	Felipe Nicolás Mujica Johnson	last namesake of Dakota Johnson (Q2315802)
+290	2	Q21176814	Alice E. Johnson	last namesake of Dakota Johnson (Q2315802)
+291	2	Q41749	Joseph Goebbels	first namesake of Joseph Stalin (Q855)
+292	2	Q295516	Joseph Campbell	first namesake of Joseph Stalin (Q855)
+293	2	Q1706810	Joseph Cross	first namesake of Joseph Stalin (Q855)
+294	2	Q1368224	Joseph Pilato	first namesake of Joseph Stalin (Q855)
+295	2	Q1707457	Joseph L. Taylor	first namesake of Joseph Stalin (Q855)
+296	2	Q381203	Ted Danson	first namesake of Ted Bundy (Q192218)
+297	2	Q2036942	Ted Cruz	first namesake of Ted Bundy (Q192218)
+298	2	Q62852	Ted Nelson	first namesake of Ted Bundy (Q192218)
+299	2	Q3982507	Ted Dabney	first namesake of Ted Bundy (Q192218)
+300	2	Q7693488	Ted Mann	first namesake of Ted Bundy (Q192218)
+301	2	Q732671	King Kong Bundy	last namesake of Ted Bundy (Q192218)
+302	2	Q3058043	Olivia Newton Bundy	last namesake of Ted Bundy (Q192218)
+303	2	Q766025	Dylan Bundy	last namesake of Ted Bundy (Q192218)
+304	2	Q314924	Anthony Edwards	first namesake of Anthony Bourdain (Q426582)
+305	2	Q573959	Anthony Salerno	first namesake of Anthony Bourdain (Q426582)
+306	2	Q24073962	Anthony Ralston	first namesake of Anthony Bourdain (Q426582)
+307	2	Q4772328	Lord Anthony Crichton-Stuart	first namesake of Anthony Bourdain (Q426582)
+308	2	Q20486912	Anthony J. Genovesi	first namesake of Anthony Bourdain (Q426582)
+309	2	Q55939601	Anthony Richards Manser	first namesake of Anthony Bourdain (Q426582)
+310	2	Q509259	Harrison Young	first namesake of Harrison Ford (Q81328)
+311	2	Q1586301	Harrison White	first namesake of Harrison Ford (Q81328)
+312	2	Q16234489	Harrison Delbridge	first namesake of Harrison Ford (Q81328)
+313	2	Q8768	Henry Ford	last namesake of Harrison Ford (Q81328)
+314	2	Q163211	Lita Ford	last namesake of Harrison Ford (Q81328)
+315	2	Q956150	Robben Ford	last namesake of Harrison Ford (Q81328)
+316	2	Q1257887	Aleksander Ford	last namesake of Harrison Ford (Q81328)
+317	2	Q5233732	David Ford	last namesake of Harrison Ford (Q81328)
+318	2	Q27045579	Winston Duke	first namesake of Winston Churchill (Q8016)
+319	2	Q5947669	Winston Llenas	first namesake of Winston Churchill (Q8016)
+320	2	Q125465736	Winston Chinchón Bunting	first namesake of Winston Churchill (Q8016)
+321	2	Q1281039	Winston Cenac	first namesake of Winston Churchill (Q8016)
+322	2	Q263454	Clementine Churchill	last namesake of Winston Churchill (Q8016)
+323	2	Q19176	Sarah Churchill, Duchess of Marlborough	last namesake of Winston Churchill (Q8016)
+324	2	Q463574	Caryl Churchill	last namesake of Winston Churchill (Q8016)
+325	2	Q5925825	James Morss Churchill	last namesake of Winston Churchill (Q8016)
+326	2	Q186327	Marilyn Manson	first namesake of Marilyn Monroe (Q4616)
+327	2	Q220693	Marilyn Chambers	first namesake of Marilyn Monroe (Q4616)
+328	2	Q6763535	Marilyn Ghigliotti	first namesake of Marilyn Monroe (Q4616)
+329	2	Q57954578	Marilyn Lima	first namesake of Marilyn Monroe (Q4616)
+330	2	Q6763619	Marilyn Rowe	first namesake of Marilyn Monroe (Q4616)
+331	2	Q108897531	Marilyn R. Rosenberg	first namesake of Marilyn Monroe (Q4616)
+332	2	Q112669126	Blake Monroe	last namesake of Marilyn Monroe (Q4616)
+333	2	Q611372	Greg Monroe	last namesake of Marilyn Monroe (Q4616)
+334	2	Q16301419	Betty Monroe	last namesake of Marilyn Monroe (Q4616)
+335	2	Q42119149	James W. Monroe	last namesake of Marilyn Monroe (Q4616)
+336	2	Q30323385	Kent Monroe	last namesake of Marilyn Monroe (Q4616)
+337	2	Q28132523	Anya Olsen	first namesake of Anya Taylor-Joy (Q20882479)
+338	2	Q2857861	Anya Seton	first namesake of Anya Taylor-Joy (Q20882479)
+339	2	Q24263583	Anya von Bremzen	first namesake of Anya Taylor-Joy (Q20882479)
+340	2	Q30123133	Alexander Volkanovski	first namesake of Alexander the Great (Q8409)
+341	2	Q37064	Alexander Fleming	first namesake of Alexander the Great (Q8409)
+342	2	Q465207	Alexander Schmorell	first namesake of Alexander the Great (Q8409)
+343	2	Q4718926	Alexander Gardner	first namesake of Alexander the Great (Q8409)
+344	2	Q16164141	Alexander Struys	first namesake of Alexander the Great (Q8409)
+345	2	Q18526390	Alexander Petrie	first namesake of Alexander the Great (Q8409)
+346	2	Q315340	Matt Bomer	first namesake of Matt Damon (Q175535)
+347	2	Q317803	Matt Le Tissier	first namesake of Matt Damon (Q175535)
+348	2	Q674942	Matt Wachter	first namesake of Matt Damon (Q175535)
+349	2	Q484281	Matt McKay	first namesake of Matt Damon (Q175535)
+350	2	Q55719700	Matt Dumontelle	first namesake of Matt Damon (Q175535)
+351	2	Q541554	Mark Damon	last namesake of Matt Damon (Q175535)
+352	2	Q1502557	Stuart Damon	last namesake of Matt Damon (Q175535)
+353	2	Q220897	Jerome Damon	last namesake of Matt Damon (Q175535)
+354	2	Q37079	Tom Cruise	first namesake of Tom Hanks (Q2263)
+355	2	Q494393	Tom Everett Scott	first namesake of Tom Hanks (Q2263)
+356	2	Q7794795	Tom Wolf	first namesake of Tom Hanks (Q2263)
+357	2	Q7816411	Tom Keene	first namesake of Tom Hanks (Q2263)
+358	2	Q115802918	Tom Woods	first namesake of Tom Hanks (Q2263)
+359	2	Q7817055	Tom Norris	first namesake of Tom Hanks (Q2263)
+360	2	Q318134	Colin Hanks	last namesake of Tom Hanks (Q2263)
+361	2	Q725250	Jim Hanks	last namesake of Tom Hanks (Q2263)
+362	2	Q29642811	Larry Hanks	last namesake of Tom Hanks (Q2263)
+363	2	Q6765165	Marion D. Hanks	last namesake of Tom Hanks (Q2263)
+364	2	Q63242014	Tyla Hanks	last namesake of Tom Hanks (Q2263)
+365	2	Q16031756	Joseph Hanks	last namesake of Tom Hanks (Q2263)
+366	2	Q49017	Hugh Laurie	first namesake of Hugh Jackman (Q129591)
+367	2	Q159575	Hugh Capet of France	first namesake of Hugh Jackman (Q129591)
+368	2	Q370046	Hugh Everett III	first namesake of Hugh Jackman (Q129591)
+369	2	Q1056220	Hugh Dallas	first namesake of Hugh Jackman (Q129591)
+370	2	Q1094140	Hugh Fisher	first namesake of Hugh Jackman (Q129591)
+371	2	Q1356888	Henry Jackman	last namesake of Hugh Jackman (Q129591)
+372	2	Q1150442	Diana Quick	first namesake of Diana, Princess of Wales (Q9685)
+373	2	Q3026141	Diana Canova	first namesake of Diana, Princess of Wales (Q9685)
+374	2	Q5271113	Diana Buttu	first namesake of Diana, Princess of Wales (Q9685)
+375	2	Q5271294	Diana Saldaña	first namesake of Diana, Princess of Wales (Q9685)
+376	2	Q108527886	Diana Ngon	first namesake of Diana, Princess of Wales (Q9685)
+377	2	Q7909128	Val Plumwood	first namesake of Val Kilmer (Q191084)
+378	2	Q7909072	Val Biro	first namesake of Val Kilmer (Q191084)
+379	2	Q17306008	Val Hennessy	first namesake of Val Kilmer (Q191084)
+380	2	Q7909068	Val Anthony	first namesake of Val Kilmer (Q191084)
+381	2	Q17486552	Jack Kilmer	last namesake of Val Kilmer (Q191084)
+382	2	Q4912843	Billy Kilmer	last namesake of Val Kilmer (Q191084)
+383	2	Q4726760	Aline Murray Kilmer	last namesake of Val Kilmer (Q191084)
+384	2	Q8022112	Willis Sharpe Kilmer	last namesake of Val Kilmer (Q191084)
+385	2	Q67003364	Misha Kilmer	last namesake of Val Kilmer (Q191084)
+386	2	Q105167	Tom Clancy	first namesake of Tom Hardy (Q208026)
+387	2	Q57231	Tom Tykwer	first namesake of Tom Hardy (Q208026)
+388	2	Q1189725	Tom Anderson	first namesake of Tom Hardy (Q208026)
+389	2	Q3992498	Tom Kropp	first namesake of Tom Hardy (Q208026)
+390	2	Q16300642	Ben Hardy	last namesake of Tom Hardy (Q208026)
+391	2	Q72911	Oliver Hardy	last namesake of Tom Hardy (Q208026)
+392	2	Q1557763	Alister Hardy	last namesake of Tom Hardy (Q208026)
+393	2	Q151304	Jack Antonoff	first namesake of Jack Nicholson (Q39792)
+394	2	Q1190693	Jack Huston	first namesake of Jack Nicholson (Q39792)
+395	2	Q1088413	Jack Owen	first namesake of Jack Nicholson (Q39792)
+396	2	Q639121	Jack Delano	first namesake of Jack Nicholson (Q39792)
+397	2	Q3805539	Jack Ahearn	first namesake of Jack Nicholson (Q39792)
+398	2	Q259663	Julianne Nicholson	last namesake of Jack Nicholson (Q39792)
+399	2	Q32171739	Shamar Nicholson	last namesake of Jack Nicholson (Q39792)
+400	2	Q600859	Rob Nicholson	last namesake of Jack Nicholson (Q39792)
+401	2	Q17621317	Mallorie Nicholson	last namesake of Jack Nicholson (Q39792)
+402	2	Q3808176	Jesus Luz	first namesake of Jesus Christ (Q302)
+403	2	Q10306845	Jesus Elias Tajra	first namesake of Jesus Christ (Q302)
+404	2	Q10306844	Jesus Costa Lima	first namesake of Jesus Christ (Q302)
+405	2	Q544374	Jesus Villafañe	first namesake of Jesus Christ (Q302)
+406	2	Q469788	Basil Fool for Christ	last namesake of Jesus Christ (Q302)
+407	2	Q7827244	Torsten Christ	last namesake of Jesus Christ (Q302)
+408	2	Q19542375	Narendra Gupta	first namesake of Narendra Modi (Q1058)
+409	2	Q29664	Narendra Karmarkar	first namesake of Narendra Modi (Q1058)
+410	2	Q19665879	Narendra Prasad	first namesake of Narendra Modi (Q1058)
+411	2	Q6965770	Narendra Bahadur Kunwor	first namesake of Narendra Modi (Q1058)
+412	2	Q16947607	Jashodaben Narendrabhai Modi	last namesake of Narendra Modi (Q1058)
+413	2	Q19667539	Asit Kumarr Modi	last namesake of Narendra Modi (Q1058)
+414	2	Q71427925	Indravadan Modi	last namesake of Narendra Modi (Q1058)
+415	2	Q19937619	Neena Modi	last namesake of Narendra Modi (Q1058)
+416	2	Q104640298	Shrikrishan Modi	last namesake of Narendra Modi (Q1058)
+417	2	Q469870	Amir Khan	last namesake of Genghis Khan (Q720)
+418	2	Q380393	Orda Khan	last namesake of Genghis Khan (Q720)
+419	2	Q283648	Ismail Khan	last namesake of Genghis Khan (Q720)
+420	2	Q1398598	Javad Khan	last namesake of Genghis Khan (Q720)
+421	2	Q41328988	Zoe Perry	first namesake of Zoe Saldaña (Q190162)
+422	2	Q218210	Zoe Kazan	first namesake of Zoe Saldaña (Q190162)
+423	2	Q29033917	Zoe Boyle	first namesake of Zoe Saldaña (Q190162)
+424	2	Q96119730	Zoe Wees	first namesake of Zoe Saldaña (Q190162)
+425	2	Q218217	Zoe Lofgren	first namesake of Zoe Saldaña (Q190162)
+426	2	Q5749709	Carlos Aparicio Saldaña	last namesake of Zoe Saldaña (Q190162)
+427	2	Q16493545	José María Fernández Saldaña	last namesake of Zoe Saldaña (Q190162)
+428	2	Q5658029	Adolfo González Saldaña	last namesake of Zoe Saldaña (Q190162)
+429	2	Q7186	Marie Curie	first namesake of Marie Antoinette (Q47365)
+430	2	Q184841	Marie Fredriksson	first namesake of Marie Antoinette (Q47365)
+431	2	Q93535	Marie Christine, Princess Michael of Kent	first namesake of Marie Antoinette (Q47365)
+432	2	Q1000953	Marie Festetics von Tolna	first namesake of Marie Antoinette (Q47365)
+433	2	Q3292795	Marie Severin	first namesake of Marie Antoinette (Q47365)
+434	2	Q111342326	Marie Christina Kolo	first namesake of Marie Antoinette (Q47365)
+435	2	Q115132	Duchess Marie Antoinette of Mecklenburg-Schwerin	last namesake of Marie Antoinette (Q47365)
+436	2	Q94787210	Kirsten Dodgen	first namesake of Kirsten Dunst (Q76478)
+437	2	Q234380	Kirsten Flagstad	first namesake of Kirsten Dunst (Q76478)
+438	2	Q66965	Kirsten Klose	first namesake of Kirsten Dunst (Q76478)
+439	2	Q66358	Jannik Vestergaard	first namesake of Jannik Sinner (Q54812588)
+440	2	Q1682910	Jannik Schümann	first namesake of Jannik Sinner (Q54812588)
+441	2	Q22806856	Jannik Steimle	first namesake of Jannik Sinner (Q54812588)
+442	2	Q4309924	Mat Sinner	last namesake of Jannik Sinner (Q54812588)
+443	2	Q10365175	Rudolf Sinner	last namesake of Jannik Sinner (Q54812588)
+444	2	Q2001	Stanley Kubrick	first namesake of Stanley Tucci (Q223117)
+445	2	Q766106	Stanley Ann Dunham	first namesake of Stanley Tucci (Q223117)
+446	2	Q7599873	Stanley Plotkin	first namesake of Stanley Tucci (Q223117)
+447	2	Q130347	Stanley Miller	first namesake of Stanley Tucci (Q223117)
+448	2	Q15463534	Stanley Henig	first namesake of Stanley Tucci (Q223117)
+449	2	Q57894091	Stanley Tomlinson	first namesake of Stanley Tucci (Q223117)
+450	2	Q1172681	Michael Tucci	last namesake of Stanley Tucci (Q223117)
+451	2	Q22704599	Maria Tucci	last namesake of Stanley Tucci (Q223117)
+452	2	Q8019547	William Tucci	last namesake of Stanley Tucci (Q223117)
+453	2	Q63456657	Debara L. Tucci	last namesake of Stanley Tucci (Q223117)
+454	2	Q59268408	Megan Thee Stallion	first namesake of Megan Fox (Q80069)
+455	2	Q122875216	Megan Bayne	first namesake of Megan Fox (Q80069)
+456	2	Q22279140	Megan McKenna	first namesake of Megan Fox (Q80069)
+457	2	Q123741726	Megan Northam	first namesake of Megan Fox (Q80069)
+458	2	Q21266484	Megan Marsden	first namesake of Megan Fox (Q80069)
+459	2	Q6808665	Megan Hall	first namesake of Megan Fox (Q80069)
+460	2	Q395274	Michael J. Fox	last namesake of Megan Fox (Q80069)
+461	2	Q231807	Jorja Fox	last namesake of Megan Fox (Q80069)
+462	2	Q20979718	Robin Fox	last namesake of Megan Fox (Q80069)
+463	2	Q2468583	Virginia Fox	last namesake of Megan Fox (Q80069)
+464	2	Q7150706	Paul Fox	last namesake of Megan Fox (Q80069)
+465	2	Q18593581	William Fox	last namesake of Megan Fox (Q80069)
+466	2	Q1035	Charles Darwin	first namesake of Charles Manson (Q485508)
+467	2	Q122473	Charles Shaughnessy	first namesake of Charles Manson (Q485508)
+468	2	Q5079684	Charles Kay	first namesake of Charles Manson (Q485508)
+469	2	Q1648376	Charles Becker	first namesake of Charles Manson (Q485508)
+470	2	Q5082941	Charles Thorp	first namesake of Charles Manson (Q485508)
+471	2	Q94696260	Charles Noakes	first namesake of Charles Manson (Q485508)
+472	2	Q234104	Shirley Manson	last namesake of Charles Manson (Q485508)
+473	2	Q27704915	Mark Manson	last namesake of Charles Manson (Q485508)
+474	2	Q436982	Jeane Manson	last namesake of Charles Manson (Q485508)
+475	2	Q6138896	James Manson	last namesake of Charles Manson (Q485508)
+476	2	Q21078492	Harold Manson	last namesake of Charles Manson (Q485508)
+477	2	Q4889668	Quentin Roosevelt	first namesake of Quentin Tarantino (Q3772)
+478	2	Q3414179	Quentin Jauregui	first namesake of Quentin Tarantino (Q3772)
+479	2	Q4251457	Quentin Cooper	first namesake of Quentin Tarantino (Q3772)
+480	2	Q2756686	Javier Tarantino	last namesake of Quentin Tarantino (Q3772)
+481	2	Q481832	Amy Adams	first namesake of Amy Winehouse (Q15897)
+482	2	Q235272	Amy Smart	first namesake of Amy Winehouse (Q15897)
+483	2	Q464213	Amy Grant	first namesake of Amy Winehouse (Q15897)
+484	2	Q28530098	Amy Shark	first namesake of Amy Winehouse (Q15897)
+485	2	Q3987390	Amy Roberts	first namesake of Amy Winehouse (Q15897)
+486	2	Q2643	George Harrison	first namesake of George Clooney (Q23844)
+487	2	Q28964312	George T. Conway III	first namesake of George Clooney (Q23844)
+488	2	Q122311613	George Trepal	first namesake of George Clooney (Q23844)
+489	2	Q5546644	George Zimmer	first namesake of George Clooney (Q23844)
+490	2	Q3101790	George Nichols	first namesake of George Clooney (Q23844)
+491	2	Q20311045	George Marston	first namesake of George Clooney (Q23844)
+492	2	Q16769592	Amal Clooney	last namesake of George Clooney (Q23844)
+493	2	Q4208528	Francis Xavier Clooney	last namesake of George Clooney (Q23844)
+494	2	Q191999	Robert McNamara	first namesake of Robert Downey Jr. (Q165219)
+495	2	Q7344265	Robert Farquharson	first namesake of Robert Downey Jr. (Q165219)
+496	2	Q822657	Robert M. Kimmitt	first namesake of Robert Downey Jr. (Q165219)
+497	2	Q7348167	Robert Orton	first namesake of Robert Downey Jr. (Q165219)
+498	2	Q7346306	Robert Kelly	first namesake of Robert Downey Jr. (Q165219)
+499	2	Q433157	Susan Downey	last namesake of Robert Downey Jr. (Q165219)
+500	2	Q3865974	Morton Downey	last namesake of Robert Downey Jr. (Q165219)
+501	2	Q6759053	Marg Downey	last namesake of Robert Downey Jr. (Q165219)
+502	2	Q16728647	Gordon Downey	last namesake of Robert Downey Jr. (Q165219)
+503	2	Q21662825	Karrie Downey	last namesake of Robert Downey Jr. (Q165219)
+504	2	Q111940627	Donald Cline	first namesake of Donald Trump Jr. (Q3713655)
+505	2	Q1240303	Donald Rusk Currey	first namesake of Donald Trump Jr. (Q3713655)
+506	2	Q25206278	Donald Stewart	first namesake of Donald Trump Jr. (Q3713655)
+507	2	Q5295214	Donald Tandy	first namesake of Donald Trump Jr. (Q3713655)
+508	2	Q5294081	Donald Bruce, Baron Bruce of Donington	first namesake of Donald Trump Jr. (Q3713655)
+509	2	Q42682724	Fred Trump Jr.	last namesake of Donald Trump Jr. (Q3713655)
+510	2	Q27804586	Blaine Trump	last namesake of Donald Trump Jr. (Q3713655)
+511	2	Q27832616	Charles S. Trump	last namesake of Donald Trump Jr. (Q3713655)
+512	2	Q125146237	John Trump	last namesake of Donald Trump Jr. (Q3713655)
+513	2	Q6522001	Len Trump	last namesake of Donald Trump Jr. (Q3713655)
+514	2	Q185724	Mike Myers	first namesake of Mike Tyson (Q79031)
+515	2	Q3090378	Mike Trout	first namesake of Mike Tyson (Q79031)
+516	2	Q2418766	Mike Pilavachi	first namesake of Mike Tyson (Q79031)
+517	2	Q6848347	Mike Paxman	first namesake of Mike Tyson (Q79031)
+518	2	Q6846288	Mike Cawley	first namesake of Mike Tyson (Q79031)
+519	2	Q39079103	Mike Lang	first namesake of Mike Tyson (Q79031)
+520	2	Q310903	Neil deGrasse Tyson	last namesake of Mike Tyson (Q79031)
+521	2	Q238081	Cicely Tyson	last namesake of Mike Tyson (Q79031)
+522	2	Q1189410	Richard Tyson	last namesake of Mike Tyson (Q79031)
+523	2	Q115129580	John R. Tyson	last namesake of Mike Tyson (Q79031)
+524	2	Q19577787	Nicola Tyson	last namesake of Mike Tyson (Q79031)
+525	2	Q6915962	Moses Tyson	last namesake of Mike Tyson (Q79031)
+526	2	Q35498	Chester A. Arthur	first namesake of Chester Bennington (Q19198)
+527	2	Q1070698	Chester Conklin	first namesake of Chester Bennington (Q19198)
+528	2	Q2962860	Chester M. Franklin	first namesake of Chester Bennington (Q19198)
+529	2	Q7289534	Rami Reddy	first namesake of Rami Malek (Q375590)
+530	2	Q3418473	Rami al-Ali	first namesake of Rami Malek (Q375590)
+531	2	Q7289535	Rami Serry	first namesake of Rami Malek (Q375590)
+532	2	Q12411395	Rami Meiri	first namesake of Rami Malek (Q375590)
+533	2	Q115788776	Vivek Malek	last namesake of Rami Malek (Q375590)
+534	2	Q5679746	Hassan Malek	last namesake of Rami Malek (Q375590)
+535	2	Q21064287	Sue Malek	last namesake of Rami Malek (Q375590)
+536	2	Q352180	Bradley Whitford	first namesake of Bradley Cooper (Q205707)
+537	2	Q29913355	Bradley Chubb	first namesake of Bradley Cooper (Q205707)
+538	2	Q324646	Bradley Stryker	first namesake of Bradley Cooper (Q205707)
+539	2	Q4954961	Bradley Jones, Jr.	first namesake of Bradley Cooper (Q205707)
+540	2	Q4954925	Bradley Gaskin	first namesake of Bradley Cooper (Q205707)
+541	2	Q41759468	Bradley Beaumont	first namesake of Bradley Cooper (Q205707)
+542	2	Q316997	Anderson Cooper	last namesake of Bradley Cooper (Q205707)
+543	2	Q1689012	Jilly Cooper	last namesake of Bradley Cooper (Q205707)
+544	2	Q973737	Jim Cooper	last namesake of Bradley Cooper (Q205707)
+545	2	Q1871464	Colin Campbell Cooper	last namesake of Bradley Cooper (Q205707)
+546	2	Q22017455	William Prentice Cooper	last namesake of Bradley Cooper (Q205707)
+547	2	Q7173380	Peter Cooper	last namesake of Bradley Cooper (Q205707)
+548	2	Q198153	Zhuang Zedong	first namesake of Mao Zedong (Q5816)
+549	2	Q482807	Mao Anying	last namesake of Mao Zedong (Q5816)
+550	2	Q113716966	Mao Ning	last namesake of Mao Zedong (Q5816)
+551	2	Q8070727	Zheng Mao	last namesake of Mao Zedong (Q5816)
+552	2	Q193513	Jensen Ackles	first namesake of Jensen Huang (Q305177)
+553	2	Q106464283	Jensen McRae	first namesake of Jensen Huang (Q305177)
+554	2	Q43771799	Jensen Weir	first namesake of Jensen Huang (Q305177)
+555	2	Q126284783	Jensen Castle	first namesake of Jensen Huang (Q305177)
+556	2	Q24451009	Jensen Kyra	first namesake of Jensen Huang (Q305177)
+557	2	Q5336136	Eddie Huang	last namesake of Jensen Huang (Q305177)
+558	2	Q701194	Huang Xiaoming	last namesake of Jensen Huang (Q305177)
+559	2	Q14948726	Yasheng Huang	last namesake of Jensen Huang (Q305177)
+560	2	Q16729949	Yonggang Huang	last namesake of Jensen Huang (Q305177)
+561	2	Q11177363	Huang Jiasi	last namesake of Jensen Huang (Q305177)
+562	2	Q229975	Brittany Snow	first namesake of Brittany Murphy (Q168847)
+563	2	Q19572136	Brittany Howard	first namesake of Brittany Murphy (Q168847)
+564	2	Q22069536	Brittany Raymond	first namesake of Brittany Murphy (Q168847)
+565	2	Q61966974	Brittany Reinbolt	first namesake of Brittany Murphy (Q168847)
+566	2	Q202589	Cillian Murphy	last namesake of Brittany Murphy (Q168847)
+567	2	Q316844	Ryan Murphy	last namesake of Brittany Murphy (Q168847)
+568	2	Q559074	Charlie Murphy	last namesake of Brittany Murphy (Q168847)
+569	2	Q370441	Elliott Murphy	last namesake of Brittany Murphy (Q168847)
+570	2	Q2557751	Carolyn Murphy	last namesake of Brittany Murphy (Q168847)
+571	2	Q725625	Robert Cushman Murphy	last namesake of Brittany Murphy (Q168847)
+572	2	Q41390	Kurt Gödel	first namesake of Kurt Cobain (Q8446)
+573	2	Q2512	Kurt Georg Kiesinger	first namesake of Kurt Cobain (Q8446)
+574	2	Q70079	Kurt Sethe	first namesake of Kurt Cobain (Q8446)
+575	2	Q1387868	Kurt Schrader	first namesake of Kurt Cobain (Q8446)
+576	2	Q483148	Michael Clarke Duncan	first namesake of Michael Douglas (Q119798)
+577	2	Q173196	Michael Collins	first namesake of Michael Douglas (Q119798)
+578	2	Q6012726	Michael Barrios	first namesake of Michael Douglas (Q119798)
+579	2	Q3856114	Michael Bierut	first namesake of Michael Douglas (Q119798)
+580	2	Q595997	Michael Weiss	first namesake of Michael Douglas (Q119798)
+581	2	Q104027	Kirk Douglas	last namesake of Michael Douglas (Q119798)
+582	2	Q460062	Shirley Douglas	last namesake of Michael Douglas (Q119798)
+583	2	Q692991	Shane Douglas	last namesake of Michael Douglas (Q119798)
+584	2	Q600954	Toney Douglas	last namesake of Michael Douglas (Q119798)
+585	2	Q18528955	Margaret Douglas	last namesake of Michael Douglas (Q119798)
+586	2	Q109342726	Gracie Hsu	first namesake of Gracie Abrams (Q106301562)
+587	2	Q1541060	Gracie Gillam	first namesake of Gracie Abrams (Q106301562)
+588	2	Q64738468	CJ Abrams	last namesake of Gracie Abrams (Q106301562)
+589	2	Q7595813	Stacey Abrams	last namesake of Gracie Abrams (Q106301562)
+590	2	Q7407075	Sam Abrams	last namesake of Gracie Abrams (Q106301562)
+591	2	Q352159	Stephen Curry	first namesake of Stephen King (Q39829)
+592	2	Q504164	Stephen Macht	first namesake of Stephen King (Q39829)
+593	2	Q452142	Stephen Maguire	first namesake of Stephen King (Q39829)
+594	2	Q28113209	Stephen Paster	first namesake of Stephen King (Q39829)
+595	2	Q7609981	Stephen Menheniott	first namesake of Stephen King (Q39829)
+596	2	Q64577142	Stephen Bisse	first namesake of Stephen King (Q39829)
+597	2	Q8027	Martin Luther King Jr.	last namesake of Stephen King (Q39829)
+598	2	Q512896	Erik King	last namesake of Stephen King (Q39829)
+599	2	Q4737931	Alveda King	last namesake of Stephen King (Q39829)
+600	2	Q4893323	Bernard King	last namesake of Stephen King (Q39829)
+601	2	Q19974792	Kathleen King	last namesake of Stephen King (Q39829)
+602	2	Q23613368	Hanford L. King, Jr.	last namesake of Stephen King (Q39829)
+603	2	Q28481203	Muammar Z.A.	first namesake of Muammar Gaddafi (Q19878)
+604	2	Q316974	Mutassim Gaddafi	last namesake of Muammar Gaddafi (Q19878)
+605	2	Q165557	Robert E. Lee	first namesake of Robert Lewandowski (Q151269)
+606	2	Q253090	Robert Urich	first namesake of Robert Lewandowski (Q151269)
+607	2	Q7343237	Robert Cuccioli	first namesake of Robert Lewandowski (Q151269)
+608	2	Q1409655	Robert Nardelli	first namesake of Robert Lewandowski (Q151269)
+609	2	Q7344611	Robert G. Frank	first namesake of Robert Lewandowski (Q151269)
+610	2	Q16000329	Robert Colin Marshall	first namesake of Robert Lewandowski (Q151269)
+611	2	Q96193858	Bruce Lewandowski	last namesake of Robert Lewandowski (Q151269)
+612	2	Q131142709	Krzysztof Lewandowski	last namesake of Robert Lewandowski (Q151269)
+613	2	Q937309	Jozef Lewandowski	last namesake of Robert Lewandowski (Q151269)
+614	2	Q6408653	Kim Go-eun	last namesake of Kim Jong-un (Q56226)
+615	2	Q22911780	Kim Se-jeong	last namesake of Kim Jong-un (Q56226)
+616	2	Q31178941	Kim Hyung-mook	last namesake of Kim Jong-un (Q56226)
+617	2	Q18550351	Kim Jin-hwan	last namesake of Kim Jong-un (Q56226)
+618	2	Q10855789	Kim Ki-ryong	last namesake of Kim Jong-un (Q56226)
+619	2	Q554061	Kim Kyong-il	last namesake of Kim Jong-un (Q56226)
+620	2	Q16567346	Jodie Comer	first namesake of Jodie Foster (Q41351)
+621	2	Q63514190	Jodie Turner-Smith	first namesake of Jodie Foster (Q41351)
+622	2	Q272417	Jodie Marsh	first namesake of Jodie Foster (Q41351)
+623	2	Q601526	Jodie Resther	first namesake of Jodie Foster (Q41351)
+624	2	Q49841458	Jodie Mack	first namesake of Jodie Foster (Q41351)
+625	2	Q21176514	Jodie Whire	first namesake of Jodie Foster (Q41351)
+626	2	Q3011954	Sutton Foster	last namesake of Jodie Foster (Q41351)
+627	2	Q237897	Sara Michael Foster	last namesake of Jodie Foster (Q41351)
+628	2	Q887932	Bob Foster	last namesake of Jodie Foster (Q41351)
+629	2	Q436735	Ruthie Foster	last namesake of Jodie Foster (Q41351)
+630	2	Q75570252	Alison Foster	last namesake of Jodie Foster (Q41351)
+631	2	Q5534611	Geoffrey Foster	last namesake of Jodie Foster (Q41351)
+632	2	Q7405241	Sally Nugent	first namesake of Sally Field (Q187033)
+633	2	Q4975217	Sally Rogers	first namesake of Sally Field (Q187033)
+634	2	Q23762846	Sally Mapstone	first namesake of Sally Field (Q187033)
+635	2	Q28147506	Sally McConnell-Ginet	first namesake of Sally Field (Q187033)
+636	2	Q125746783	Sally Jane Norman	first namesake of Sally Field (Q187033)
+637	2	Q4772506	Anthony Field	last namesake of Sally Field (Q187033)
+638	2	Q1902746	Marshall Field	last namesake of Sally Field (Q187033)
+639	2	Q50418263	Gregg Field	last namesake of Sally Field (Q187033)
+640	2	Q84042	Robert W. Field	last namesake of Sally Field (Q187033)
+641	2	Q7407462	Sam Field	last namesake of Sally Field (Q187033)
+642	2	Q65028269	Halle Bailey	first namesake of Halle Berry (Q1033016)
+643	2	Q115492134	Halle Houssein	first namesake of Halle Berry (Q1033016)
+644	2	Q113499137	Halle Hilton	first namesake of Halle Berry (Q1033016)
+645	2	Q1571439	Halle Janemar	first namesake of Halle Berry (Q1033016)
+646	2	Q1814311	Nick Berry	last namesake of Halle Berry (Q1033016)
+647	2	Q225089	Steve Berry	last namesake of Halle Berry (Q1033016)
+648	2	Q96384116	James Berry	last namesake of Halle Berry (Q1033016)
+649	2	Q16003998	James E. Berry	last namesake of Halle Berry (Q1033016)
+650	2	Q21068852	Edward Elhanan Berry	last namesake of Halle Berry (Q1033016)
+651	2	Q636	Kate Bush	first namesake of Kate Beckinsale (Q179414)
+652	2	Q3700231	Kate Garraway	first namesake of Kate Beckinsale (Q179414)
+653	2	Q521621	Kate Linder	first namesake of Kate Beckinsale (Q179414)
+654	2	Q6375682	Kate Nesbitt	first namesake of Kate Beckinsale (Q179414)
+655	2	Q47482096	Kate Gilmore	first namesake of Kate Beckinsale (Q179414)
+656	2	Q39328625	Kate Breckenridge Karpeles	first namesake of Kate Beckinsale (Q179414)
+657	2	Q678439	Richard Beckinsale	last namesake of Kate Beckinsale (Q179414)
+658	2	Q6779028	Mary Beckinsale	last namesake of Kate Beckinsale (Q179414)
+659	2	Q266139	Brooke Burns	first namesake of Brooke Shields (Q189400)
+660	2	Q451081	Brooke Ashley	first namesake of Brooke Shields (Q189400)
+661	2	Q4974494	Brooke Vincent	first namesake of Brooke Shields (Q189400)
+662	2	Q17466632	Brooke Peris	first namesake of Brooke Shields (Q189400)
+663	2	Q16229279	Shavon Shields	last namesake of Brooke Shields (Q189400)
+664	2	Q7860154	Tyler Shields	last namesake of Brooke Shields (Q189400)
+665	2	Q7660140	Sydney Shields	last namesake of Brooke Shields (Q189400)
+666	2	Q1442404	Rafael Caro Quintero	first namesake of Rafael Nadal (Q10132)
+667	2	Q2339046	Rafael Furcal	first namesake of Rafael Nadal (Q10132)
+668	2	Q363895	Rafael Guastavino	first namesake of Rafael Nadal (Q10132)
+669	2	Q125629058	Rafael Lozano Serrano	first namesake of Rafael Nadal (Q10132)
+670	2	Q7282287	Rafael Rincón González	first namesake of Rafael Nadal (Q10132)
+671	2	Q3546083	Kitchie Nadal	last namesake of Rafael Nadal (Q10132)
+672	2	Q726092	Fidel Nadal	last namesake of Rafael Nadal (Q10132)
+673	2	Q11944442	Rafel Nadal	last namesake of Rafael Nadal (Q10132)
+674	2	Q6701161	Luis Torres Nadal	last namesake of Rafael Nadal (Q10132)
+675	2	Q109426256	Isaac Cruz	first namesake of Isaac Newton (Q935)
+676	2	Q5406610	Isaac Garza Garza	first namesake of Isaac Newton (Q935)
+677	2	Q1391502	Isaac HaLevy Herzog	first namesake of Isaac Newton (Q935)
+678	2	Q19609947	Isaac Hamilton	first namesake of Isaac Newton (Q935)
+679	2	Q3802215	Isaac López Pérez	first namesake of Isaac Newton (Q935)
+680	2	Q165625	Kathryn Newton	last namesake of Isaac Newton (Q935)
+681	2	Q357301	John Newton	last namesake of Isaac Newton (Q935)
+682	2	Q5920600	Issac Newton	last namesake of Isaac Newton (Q935)
+683	2	Q1389909	Lee Roy Newton	last namesake of Isaac Newton (Q935)
+684	2	Q5271122	Diana Churchill	first namesake of Diana Ross (Q36290)
+685	2	Q5271134	Diana Danielle	first namesake of Diana Ross (Q36290)
+686	2	Q56067286	Diana Silva	first namesake of Diana Ross (Q36290)
+687	2	Q47308287	Diana Ejaita	first namesake of Diana Ross (Q36290)
+688	2	Q116547722	Diana Ramírez	first namesake of Diana Ross (Q36290)
+689	2	Q232837	Katharine Ross	last namesake of Diana Ross (Q36290)
+690	2	Q106626612	Adin Ross	last namesake of Diana Ross (Q36290)
+691	2	Q7609592	Steve Ross	last namesake of Diana Ross (Q36290)
+692	2	Q5569088	Glenn Ross	last namesake of Diana Ross (Q36290)
+693	2	Q6250104	John N. Ross	last namesake of Diana Ross (Q36290)
+694	2	Q42887423	Fiona Ross	last namesake of Diana Ross (Q36290)
+695	2	Q223281	Laura Linney	first namesake of Laura Dern (Q220901)
+696	2	Q259334	Laura Marx	first namesake of Laura Dern (Q220901)
+697	2	Q3218677	Laura Donnelly	first namesake of Laura Dern (Q220901)
+698	2	Q4578	Laura Ludwig	first namesake of Laura Dern (Q220901)
+699	2	Q357001	Bruce Dern	last namesake of Laura Dern (Q220901)
+700	2	Q571030	George Dern	last namesake of Laura Dern (Q220901)
+701	2	Q44077	Jessica Alba	first namesake of Jessica Chastain (Q229313)
+702	2	Q469866	Jessica Harper	first namesake of Jessica Chastain (Q229313)
+703	2	Q538490	Jessica Campbell	first namesake of Jessica Chastain (Q229313)
+704	2	Q524636	Jessica Haines	first namesake of Jessica Chastain (Q229313)
+705	2	Q94582255	Jessica Nery Plata	first namesake of Jessica Chastain (Q229313)
+706	2	Q34979148	Jessica Stretton	first namesake of Jessica Chastain (Q229313)
+707	2	Q256207	Brandi Chastain	last namesake of Jessica Chastain (Q229313)
+708	2	Q108001743	Chad Chastain	last namesake of Jessica Chastain (Q229313)
+709	2	Q16106211	Jane Chastain	last namesake of Jessica Chastain (Q229313)
+710	2	Q6829223	Michael Chastain	last namesake of Jessica Chastain (Q229313)
+711	2	Q47664	Catherine Zeta-Jones	first namesake of Catherine II of Russia (Q36450)
+712	2	Q5052949	Catherine Tresa	first namesake of Catherine II of Russia (Q36450)
+713	2	Q233277	Catherine Jagellon	first namesake of Catherine II of Russia (Q36450)
+714	2	Q106600576	Catherine Văn-Davies	first namesake of Catherine II of Russia (Q36450)
+715	2	Q532297	Catherine Bernard	first namesake of Catherine II of Russia (Q36450)
+716	2	Q5052982	Catherine Wolf	first namesake of Catherine II of Russia (Q36450)
+717	2	Q18119599	Mick Schumacher	first namesake of Mick Jagger (Q128121)
+718	2	Q468054	Mick Mars	first namesake of Mick Jagger (Q128121)
+719	2	Q339170	Mick Rock	first namesake of Mick Jagger (Q128121)
+720	2	Q98295541	Mick van Dijke	first namesake of Mick Jagger (Q128121)
+721	2	Q2459143	Georgia May Jagger	last namesake of Mick Jagger (Q128121)
+722	2	Q285549	Bianca Jagger	last namesake of Mick Jagger (Q128121)
+723	2	Q471309	Dean Jagger	last namesake of Mick Jagger (Q128121)
+724	2	Q6241452	John Jagger	last namesake of Mick Jagger (Q128121)
+725	2	Q1086680	Rosalía Mera	first namesake of Rosalía (Q28843759)
+726	2	Q291543	Rosalía Arteaga Serrano	first namesake of Rosalía (Q28843759)
+727	2	Q2166561	Rosalía Abreu	first namesake of Rosalía (Q28843759)
+728	2	Q7367289	Rosalía Peredo	first namesake of Rosalía (Q28843759)
+729	2	Q262241	Nicki Aycox	first namesake of Nicki Minaj (Q162202)
+730	2	Q429112	Nicki Sørensen	first namesake of Nicki Minaj (Q162202)
+731	2	Q770625	Augustus Saint-Gaudens	first namesake of Augustus (Q1405)
+732	2	Q4775740	Augustus Dickens	first namesake of Augustus (Q1405)
+733	2	Q714906	Augustus Desiré Waller	first namesake of Augustus (Q1405)
+734	2	Q4821571	Augustus Weismann	first namesake of Augustus (Q1405)
+735	2	Q499195	Chadwick Trujillo	first namesake of Chadwick Boseman (Q5066520)
+736	2	Q57602	Baldwin Spencer	first namesake of Baldwin IV of Jerusalem (Q296850)
+737	2	Q811187	Baldwin FitzGilbert	first namesake of Baldwin IV of Jerusalem (Q296850)
+738	2	Q1389078	Samuel West	first namesake of Samuel L. Jackson (Q172678)
+739	2	Q157056	Samuel Hahnemann	first namesake of Samuel L. Jackson (Q172678)
+740	2	Q2218423	Samuel J. Locklear	first namesake of Samuel L. Jackson (Q172678)
+741	2	Q536960	Samuel Parker	first namesake of Samuel L. Jackson (Q172678)
+742	2	Q2218571	Samuel Lilly	first namesake of Samuel L. Jackson (Q172678)
+743	2	Q131324	Janet Jackson	last namesake of Samuel L. Jackson (Q172678)
+744	2	Q962103	Joe Jackson	last namesake of Samuel L. Jackson (Q172678)
+745	2	Q1057311	Edwin Jackson	last namesake of Samuel L. Jackson (Q172678)
+746	2	Q104536883	Tarron Jackson	last namesake of Samuel L. Jackson (Q172678)
+747	2	Q3930383	Rashawn Jackson	last namesake of Samuel L. Jackson (Q172678)
+748	2	Q55614880	James Jackson	last namesake of Samuel L. Jackson (Q172678)
+749	2	Q5073373	Chappell Batchelor	first namesake of Chappell Roan (Q110281146)
+750	2	Q129281640	Henry Roan	last namesake of Chappell Roan (Q110281146)
+751	2	Q5214285	Dan Roan	last namesake of Chappell Roan (Q110281146)
+752	2	Q24298777	John Roan	last namesake of Chappell Roan (Q110281146)
+753	2	Q106120811	Margaret Zattau Roan	last namesake of Chappell Roan (Q110281146)
+754	2	Q199884	Anna Paquin	first namesake of Anna Kendrick (Q67701)
+755	2	Q112805534	Anna Paulina Luna	first namesake of Anna Kendrick (Q67701)
+756	2	Q4767298	Anna Maria Horsford	first namesake of Anna Kendrick (Q67701)
+757	2	Q66939531	Anna Csiki	first namesake of Anna Kendrick (Q67701)
+758	2	Q88286	Anna Sacher	first namesake of Anna Kendrick (Q67701)
+759	2	Q4767200	Anna Lang	first namesake of Anna Kendrick (Q67701)
+760	2	Q7321381	Rhonda Ross Kendrick	last namesake of Anna Kendrick (Q67701)
+761	2	Q7356972	Rodney Kendrick	last namesake of Anna Kendrick (Q67701)
+762	2	Q100332354	David Kendrick	last namesake of Anna Kendrick (Q67701)
+763	2	Q7490114	Sharon Kendrick	last namesake of Anna Kendrick (Q67701)
+764	2	Q43184409	Emma Kendrick	last namesake of Anna Kendrick (Q67701)
+765	2	Q18207172	Lisa Su	first namesake of Lisa (Q26707663)
+766	2	Q713899	Lisa Lu	first namesake of Lisa (Q26707663)
+767	2	Q233541	Lisa Lopes	first namesake of Lisa (Q26707663)
+768	2	Q102184540	Lisa McClain	first namesake of Lisa (Q26707663)
+769	2	Q4103115	Lisa Waltz	first namesake of Lisa (Q26707663)
+770	2	Q5146516	Princess Salma bint Abdullah of Jordan	first namesake of Salma Hayek (Q125106)
+771	2	Q107379567	Salma Luévano	first namesake of Salma Hayek (Q125106)
+772	2	Q42943055	Salma Maoulidi	first namesake of Salma Hayek (Q125106)
+773	2	Q1325	Friedrich Hayek	last namesake of Salma Hayek (Q125106)
+774	2	Q123692	Nicolas Hayek	last namesake of Salma Hayek (Q125106)
+775	2	Q1972502	Nayla Hayek	last namesake of Salma Hayek (Q125106)
+776	2	Q1579633	Dina Hayek	last namesake of Salma Hayek (Q125106)
+777	2	Q207873	Mary Elizabeth Winstead	first namesake of Mary I (Q82674)
+778	2	Q285483	Mary Martin	first namesake of Mary I (Q82674)
+779	2	Q444136	Mary Roach	first namesake of Mary I (Q82674)
+780	2	Q6780992	Mary Wriothesley, Countess of Southampton	first namesake of Mary I (Q82674)
+781	2	Q54917977	Mary Ellen Pinkham	first namesake of Mary I (Q82674)
+782	2	Q117463460	Mary Jo Arndt	first namesake of Mary I (Q82674)
+783	2	Q6730626	Magic Alex	first namesake of Magic Johnson (Q134183)
+784	2	Q1884094	Magic Slim	first namesake of Magic Johnson (Q134183)
+785	2	Q136559031	Magic Smalls	first namesake of Magic Johnson (Q134183)
+786	2	Q87669	Magic Christian	first namesake of Magic Johnson (Q134183)
+787	2	Q309788	Don Johnson	last namesake of Magic Johnson (Q134183)
+788	2	Q291262	Enoch L. Johnson	last namesake of Magic Johnson (Q134183)
+789	2	Q3180617	Mitchell Johnson	last namesake of Magic Johnson (Q134183)
+790	2	Q75766070	Robert Johnson	last namesake of Magic Johnson (Q134183)
+791	2	Q97673398	Melissa Johnson	last namesake of Magic Johnson (Q134183)
+792	2	Q7411860	Samuel Johnson	last namesake of Magic Johnson (Q134183)
+793	2	Q311723	Donnie Yen	first namesake of Donnie Wahlberg (Q313470)
+794	2	Q985714	Donnie Moore	first namesake of Donnie Wahlberg (Q313470)
+795	2	Q581408	Donnie Boyce	first namesake of Donnie Wahlberg (Q313470)
+796	2	Q5296693	Donnie Sterling	first namesake of Donnie Wahlberg (Q313470)
+797	2	Q19561317	Donnie MacLeod	first namesake of Donnie Wahlberg (Q313470)
+798	2	Q164119	Mark Wahlberg	last namesake of Donnie Wahlberg (Q313470)
+799	2	Q2276547	Robert Wahlberg	last namesake of Donnie Wahlberg (Q313470)
+800	2	Q30033734	Jeff Wahlberg	last namesake of Donnie Wahlberg (Q313470)
+801	2	Q20915639	Nils Erik Wahlberg	last namesake of Donnie Wahlberg (Q313470)
+802	2	Q18386179	Julia Wahlberg	last namesake of Donnie Wahlberg (Q313470)
+803	2	Q191064	Liv Ullmann	first namesake of Liv Tyler (Q168763)
+804	2	Q20807289	Liv Morgan	first namesake of Liv Tyler (Q168763)
+805	2	Q272529	Liv Boeree	first namesake of Liv Tyler (Q168763)
+806	2	Q11986537	Liv Bernhoft Osa	first namesake of Liv Tyler (Q168763)
+807	2	Q194045	Steven Tyler	last namesake of Liv Tyler (Q168763)
+808	2	Q11881	John Tyler	last namesake of Liv Tyler (Q168763)
+809	2	Q471801	James Michael Tyler	last namesake of Liv Tyler (Q168763)
+810	2	Q1375849	Tom Tyler	last namesake of Liv Tyler (Q168763)
+811	2	Q2544572	Walter H. Tyler	last namesake of Liv Tyler (Q168763)
+812	2	Q187447	Pablo Escobar	first namesake of Pablo Picasso (Q5593)
+813	2	Q737387	Pablo Alborán	first namesake of Pablo Picasso (Q5593)
+814	2	Q9053975	Pablo Herrera	first namesake of Pablo Picasso (Q5593)
+815	2	Q7121738	Pablo Riccheri	first namesake of Pablo Picasso (Q5593)
+816	2	Q6055741	Pablo Alemán	first namesake of Pablo Picasso (Q5593)
+817	2	Q19949664	Pablo Arizmendi	first namesake of Pablo Picasso (Q5593)
+818	2	Q270356	Paloma Ruiz Picasso	last namesake of Pablo Picasso (Q5593)
+819	2	Q109943174	Lola Ruiz Picasso	last namesake of Pablo Picasso (Q5593)
+820	2	Q15984392	Marina Picasso	last namesake of Pablo Picasso (Q5593)
+821	2	Q3826339	Lamberto Picasso	last namesake of Pablo Picasso (Q5593)
+822	2	Q154519	Brigitte Nielsen	first namesake of Brigitte Macron (Q21511883)
+823	2	Q76813	Brigitte Helm	first namesake of Brigitte Macron (Q21511883)
+824	2	Q30123200	Brigitte Millar	first namesake of Brigitte Macron (Q21511883)
+825	2	Q2925424	Brigitte Friang	first namesake of Brigitte Macron (Q21511883)
+826	2	Q2925414	Brigitte Bout	first namesake of Brigitte Macron (Q21511883)
+827	2	Q3052772	Emmanuel Macron	last namesake of Brigitte Macron (Q21511883)
+828	2	Q28838206	Jean-Michel Macron	last namesake of Brigitte Macron (Q21511883)
+829	2	Q2116243	Ptolemy Macron	last namesake of Brigitte Macron (Q21511883)
+830	2	Q39073476	Joseph Quinn	first namesake of Joseph Gordon-Levitt (Q177311)
+831	2	Q6284505	Joseph Kallinger	first namesake of Joseph Gordon-Levitt (Q177311)
+832	2	Q563644	Joseph in Islam	first namesake of Joseph Gordon-Levitt (Q177311)
+833	2	Q609873	Joseph Cedar	first namesake of Joseph Gordon-Levitt (Q177311)
+834	2	Q16186600	Joseph Bruno	first namesake of Joseph Gordon-Levitt (Q177311)
+835	2	Q6282658	Joseph Docker	first namesake of Joseph Gordon-Levitt (Q177311)
+836	2	Q106823948	Kareem Rahma	first namesake of Kareem Abdul-Jabbar (Q179051)
+837	2	Q64682307	Kareem Burke	first namesake of Kareem Abdul-Jabbar (Q179051)
+838	2	Q3193040	Kareem Amer	first namesake of Kareem Abdul-Jabbar (Q179051)
+839	2	Q6369204	Kareem Larrimore	first namesake of Kareem Abdul-Jabbar (Q179051)
+840	2	Q6369195	Kareem Irfan	first namesake of Kareem Abdul-Jabbar (Q179051)
+841	2	Q113626824	Ali Abdul-Jabbar	last namesake of Kareem Abdul-Jabbar (Q179051)
+842	2	Q121278438	Krysten Anderson	first namesake of Krysten Ritter (Q258793)
+843	2	Q27553482	Krysten Cummings	first namesake of Krysten Ritter (Q258793)
+844	2	Q85194606	Krysten Coombs	first namesake of Krysten Ritter (Q258793)
+845	2	Q314812	John Ritter	last namesake of Krysten Ritter (Q258793)
+846	2	Q18153557	Tyler Ritter	last namesake of Krysten Ritter (Q258793)
+847	2	Q1372074	Josh Ritter	last namesake of Krysten Ritter (Q258793)
+848	2	Q1706916	Joseph Ritter	last namesake of Krysten Ritter (Q258793)
+849	2	Q6307509	Julian Ritter	last namesake of Krysten Ritter (Q258793)
+850	2	Q5125293	Claire Ritter	last namesake of Krysten Ritter (Q258793)
+851	2	Q5673	Hans Christian Andersen	first namesake of Hans Zimmer (Q76364)
+852	2	Q670075	Hans Heinrich Thyssen-Bornemisza	first namesake of Hans Zimmer (Q76364)
+853	2	Q213703	Hans Bellmer	first namesake of Hans Zimmer (Q76364)
+854	2	Q1583347	Hans van Baalen	first namesake of Hans Zimmer (Q76364)
+855	2	Q5649990	Hans Eriksson	first namesake of Hans Zimmer (Q76364)
+856	2	Q449620	Kim Zimmer	last namesake of Hans Zimmer (Q76364)
+857	2	Q77771	Gabriele Zimmer	last namesake of Hans Zimmer (Q76364)
+858	2	Q119877448	Michelle Zimmer	last namesake of Hans Zimmer (Q76364)
+859	2	Q207852	Elisabeth Shue	first namesake of Empress Elisabeth of Austria (Q150782)
+860	2	Q62681	Elisabeth Röhm	first namesake of Empress Elisabeth of Austria (Q150782)
+861	2	Q229867	Elisabeth Farnese	first namesake of Empress Elisabeth of Austria (Q150782)
+862	2	Q23833714	Elisabeth Rosen	first namesake of Empress Elisabeth of Austria (Q150782)
+863	2	Q70640514	Elisabeth Niggemeyer	first namesake of Empress Elisabeth of Austria (Q150782)
+864	2	Q28052268	Elisabeth Henschel	first namesake of Empress Elisabeth of Austria (Q150782)
+865	2	Q183532	Anne Bancroft	first namesake of Anne, Princess Royal (Q151754)
+866	2	Q44520	Anne Brontë	first namesake of Anne, Princess Royal (Q151754)
+867	2	Q47490001	Anne Hillerman	first namesake of Anne, Princess Royal (Q151754)
+868	2	Q42571366	Anne Finucane	first namesake of Anne, Princess Royal (Q151754)
+869	2	Q4768283	Anne Downie	first namesake of Anne, Princess Royal (Q151754)
+870	2	Q25433321	Anne Nafstad Lyftingsmo	first namesake of Anne, Princess Royal (Q151754)
+871	2	Q220850	Timothy McVeigh	first namesake of Timothy Olyphant (Q309835)
+872	2	Q378727	Timothy Buckley	first namesake of Timothy Olyphant (Q309835)
+873	2	Q18619424	Timothy V. Murphy	first namesake of Timothy Olyphant (Q309835)
+874	2	Q131519591	Timothy J. O’Malley	first namesake of Timothy Olyphant (Q309835)
+875	2	Q7807281	Timothy J. Corrigan	first namesake of Timothy Olyphant (Q309835)
+876	2	Q21514598	Timothy Andrew Hammer	first namesake of Timothy Olyphant (Q309835)
+877	2	Q16975188	Robert Morrison Olyphant	last namesake of Timothy Olyphant (Q309835)
+878	2	Q123351	Michael Caine	first namesake of Michael Landon (Q346411)
+879	2	Q672357	Michael Paré	first namesake of Michael Landon (Q346411)
+880	2	Q131190061	Michael Taaffe	first namesake of Michael Landon (Q346411)
+881	2	Q294109	Michael Psellos	first namesake of Michael Landon (Q346411)
+882	2	Q6832034	Michael L. Marin	first namesake of Michael Landon (Q346411)
+883	2	Q6835056	Michael Van Walleghen	first namesake of Michael Landon (Q346411)
+884	2	Q6768481	Mark Landon	last namesake of Michael Landon (Q346411)
+885	2	Q1808035	Laurene Landon	last namesake of Michael Landon (Q346411)
+886	2	Q60068685	Castille Landon	last namesake of Michael Landon (Q346411)
+887	2	Q4977833	Bruce Landon	last namesake of Michael Landon (Q346411)
+888	2	Q15995250	Fred Landon	last namesake of Michael Landon (Q346411)
+889	2	Q3788246	Claudia Kim	first namesake of Claudia Sheinbaum (Q5771800)
+890	2	Q271926	Claudia Karvan	first namesake of Claudia Sheinbaum (Q5771800)
+891	2	Q5129210	Claudia Lars	first namesake of Claudia Sheinbaum (Q5771800)
+892	2	Q445161	Claudia Kristofics-Binder	first namesake of Claudia Sheinbaum (Q5771800)
+893	2	Q443009	Claudia Strobl	first namesake of Claudia Sheinbaum (Q5771800)
+894	2	Q7599947	Stanley Sheinbaum	last namesake of Claudia Sheinbaum (Q5771800)
+895	2	Q130270364	Ashley Padilla	first namesake of Ashley Judd (Q228645)
+896	2	Q58333626	Ashley Moody	first namesake of Ashley Judd (Q228645)
+897	2	Q725953	Ashley MacIsaac	first namesake of Ashley Judd (Q228645)
+898	2	Q4805536	Ashley Neal	first namesake of Ashley Judd (Q228645)
+899	2	Q119170506	Ashley Shaw	first namesake of Ashley Judd (Q228645)
+900	2	Q4805418	Ashley Earley	first namesake of Ashley Judd (Q228645)
+901	2	Q465130	Wynonna Judd	last namesake of Ashley Judd (Q228645)
+902	2	Q50345105	Grady Judd	last namesake of Ashley Judd (Q228645)
+903	2	Q4885968	Ben Judd	last namesake of Ashley Judd (Q228645)
+904	2	Q104649838	Kerri Judd	last namesake of Ashley Judd (Q228645)
+905	2	Q4893303	Bernard Judd	last namesake of Ashley Judd (Q228645)
+906	2	Q62169	Sigmund Rascher	first namesake of Sigmund Freud (Q9215)
+907	2	Q657124	Sigmund Haringer	first namesake of Sigmund Freud (Q9215)
+908	2	Q78485	Anna Freud	last namesake of Sigmund Freud (Q9215)
+909	2	Q2477007	Clement Freud	last namesake of Sigmund Freud (Q9215)
+910	2	Q6117519	Matthew Freud	last namesake of Sigmund Freud (Q9215)
+911	2	Q6473968	Lainey Keogh	first namesake of Lainey Wilson (Q106378786)
+912	2	Q69822667	Lainey Burdett	first namesake of Lainey Wilson (Q106378786)
+913	2	Q313013	Brian Wilson	last namesake of Lainey Wilson (Q106378786)
+914	2	Q453611	Dennis Wilson	last namesake of Lainey Wilson (Q106378786)
+915	2	Q106445008	Anna Wilson	last namesake of Lainey Wilson (Q106378786)
+916	2	Q2883752	Paul Wilson	last namesake of Lainey Wilson (Q106378786)
+917	2	Q1610370	Craig Wilson	last namesake of Lainey Wilson (Q106378786)
+918	2	Q5607217	Gregory Wilson	last namesake of Lainey Wilson (Q106378786)
+919	2	Q296928	James Spader	first namesake of James McAvoy (Q193659)
+920	2	Q1680558	James Hewitt	first namesake of James McAvoy (Q193659)
+921	2	Q6129442	James Bartley	first namesake of James McAvoy (Q193659)
+922	2	Q18637351	James Ferentz	first namesake of James McAvoy (Q193659)
+923	2	Q902991	James Marsh	first namesake of James McAvoy (Q193659)
+924	2	Q6143525	James Steadman	first namesake of James McAvoy (Q193659)
+925	2	Q65966414	Joy McAvoy	last namesake of James McAvoy (Q193659)
+926	2	Q11160019	Alex McAvoy	last namesake of James McAvoy (Q193659)
+927	2	Q2426048	Tommy McAvoy	last namesake of James McAvoy (Q193659)
+928	2	Q5300709	Doug McAvoy	last namesake of James McAvoy (Q193659)
+929	2	Q36322	Jane Austen	first namesake of Lady Jane Greykjbh (Q162356)
+930	2	Q123849	Jane Seymour	first namesake of Lady Jane Greykjbh (Q162356)
+931	2	Q234335	Jane Jacobs	first namesake of Lady Jane Greykjbh (Q162356)
+932	2	Q432833	Jane Withers	first namesake of Lady Jane Greykjbh (Q162356)
+933	2	Q10305197	Jane Abbott	first namesake of Lady Jane Greykjbh (Q162356)
+934	2	Q342370	Corey Haim	first namesake of Corey Feldman (Q375419)
+935	2	Q295120	Corey Taylor	first namesake of Corey Feldman (Q375419)
+936	2	Q17385566	Corey Anderson	first namesake of Corey Feldman (Q375419)
+937	2	Q74596430	Corey Ragsdale	first namesake of Corey Feldman (Q375419)
+938	2	Q123503443	Corey Luciano	first namesake of Corey Feldman (Q375419)
+939	2	Q5170349	Corey Dargel	first namesake of Corey Feldman (Q375419)
+940	2	Q332670	Marty Feldman	last namesake of Corey Feldman (Q375419)
+941	2	Q7027101	Nick Feldman	last namesake of Corey Feldman (Q375419)
+942	2	Q133980856	Stefanie Feldman	last namesake of Corey Feldman (Q375419)
+943	2	Q7078864	Ofer Feldman	last namesake of Corey Feldman (Q375419)
+944	2	Q72810892	Jerome Feldman	last namesake of Corey Feldman (Q375419)
+945	2	Q95201821	Lauryn Canny	first namesake of Lauryn Hill (Q214226)
+946	2	Q19661536	Lauryn Hutchinson	first namesake of Lauryn Hill (Q214226)
+947	2	Q6501953	Lauryn Chandler	first namesake of Lauryn Hill (Q214226)
+948	2	Q313388	Jonah Hill	last namesake of Lauryn Hill (Q214226)
+949	2	Q14950709	Taysom Hill	last namesake of Lauryn Hill (Q214226)
+950	2	Q212236	James Hill	last namesake of Lauryn Hill (Q214226)
+951	2	Q77952	Martina Hill	last namesake of Lauryn Hill (Q214226)
+952	2	Q20972255	Cynthia Hill	last namesake of Lauryn Hill (Q214226)
+953	2	Q94510221	Charles C. Hill	last namesake of Lauryn Hill (Q214226)
+954	2	Q178348	Chris Evans	first namesake of Chris Kyle (Q2964775)
+955	2	Q16731952	Chris Manusama	first namesake of Chris Kyle (Q2964775)
+956	2	Q201641	Chris Sanders	first namesake of Chris Kyle (Q2964775)
+957	2	Q5108288	Chris Tomson	first namesake of Chris Kyle (Q2964775)
+958	2	Q25484416	Syafiq Kyle	last namesake of Chris Kyle (Q2964775)
+959	2	Q232343	Bridget Moynahan	first namesake of Bridget Fonda (Q913872)
+960	2	Q240187	Bridget Regan	first namesake of Bridget Fonda (Q913872)
+961	2	Q4966756	Bridget Turner	first namesake of Bridget Fonda (Q913872)
+962	2	Q4340905	Bridget O'Connor	first namesake of Bridget Fonda (Q913872)
+963	2	Q121782446	Bridget Williams	first namesake of Bridget Fonda (Q913872)
+964	2	Q4966701	Bridget Bobel	first namesake of Bridget Fonda (Q913872)
+965	2	Q41142	Jane Fonda	last namesake of Bridget Fonda (Q913872)
+966	2	Q210148	Peter Fonda	last namesake of Bridget Fonda (Q913872)
+967	2	Q4491707	Olga Fonda	last namesake of Bridget Fonda (Q913872)
+968	2	Q96208457	Douw Fonda	last namesake of Bridget Fonda (Q913872)
+969	2	Q3725767	Enrico Fonda	last namesake of Bridget Fonda (Q913872)
+970	2	Q132952	Adam Sandler	first namesake of Adam Driver (Q4678990)
+971	2	Q4119	Adam Carolla	first namesake of Adam Driver (Q4678990)
+972	2	Q349777	Adam Hochschild	first namesake of Adam Driver (Q4678990)
+973	2	Q350741	Adam Rogers	first namesake of Adam Driver (Q4678990)
+974	2	Q16233411	Adam Morgan	first namesake of Adam Driver (Q4678990)
+975	2	Q4679570	Adam Osgodby	first namesake of Adam Driver (Q4678990)
+976	2	Q7421614	Sara Driver	last namesake of Adam Driver (Q4678990)
+977	2	Q7811787	Toby Driver	last namesake of Adam Driver (Q4678990)
+978	2	Q76976990	Craig Driver	last namesake of Adam Driver (Q4678990)
+979	2	Q6180821	Jeremiah Driver	last namesake of Adam Driver (Q4678990)
+980	2	Q125904	Edward Norton	first namesake of Prince Edward, Duke of Edinburgh (Q154920)
+981	2	Q211415	Edward James Olmos	first namesake of Prince Edward, Duke of Edinburgh (Q154920)
+982	2	Q110287976	Edward Harold Bell	first namesake of Prince Edward, Duke of Edinburgh (Q154920)
+983	2	Q5342717	Edward Earl Carnes	first namesake of Prince Edward, Duke of Edinburgh (Q154920)
+984	2	Q5341651	Edward Austin Sheldon	first namesake of Prince Edward, Duke of Edinburgh (Q154920)
+985	2	Q15997562	Edward Joseph Tait	first namesake of Prince Edward, Duke of Edinburgh (Q154920)
+986	2	Q3305128	Melissa O'Neil	first namesake of Melissa McCarthy (Q229048)
+987	2	Q16300888	Melissa Jiménez	first namesake of Melissa McCarthy (Q229048)
+988	2	Q89503892	Melissa DeRosa	first namesake of Melissa McCarthy (Q229048)
+989	2	Q10328414	Melissa Marlowe	first namesake of Melissa McCarthy (Q229048)
+990	2	Q47546778	Melissa Hines	first namesake of Melissa McCarthy (Q229048)
+991	2	Q16980396	Melissa Rooker	first namesake of Melissa McCarthy (Q229048)
+992	2	Q230993	Jenny McCarthy	last namesake of Melissa McCarthy (Q229048)
+993	2	Q437925	Mick McCarthy	last namesake of Melissa McCarthy (Q229048)
+994	2	Q6789033	Matt McCarthy	last namesake of Melissa McCarthy (Q229048)
+995	2	Q15971259	Joe McCarthy	last namesake of Melissa McCarthy (Q229048)
+996	2	Q7279327	Rachel McCarthy	last namesake of Melissa McCarthy (Q229048)
+997	2	Q55079041	Thomas Joseph McCarthy	last namesake of Melissa McCarthy (Q229048)
+998	2	Q171758	Matthew Perry	first namesake of Matthew Lillard (Q29086)
+999	2	Q924283	Matthew Weiner	first namesake of Matthew Lillard (Q29086)
+1000	2	Q334191	Matthew Parris	first namesake of Matthew Lillard (Q29086)
+1001	2	Q6791084	Matthew Polly	first namesake of Matthew Lillard (Q29086)
+1002	2	Q118220155	Matthew Dawson	first namesake of Matthew Lillard (Q29086)
+1003	2	Q6790976	Matthew Minch	first namesake of Matthew Lillard (Q29086)
+1004	2	Q622308	Damian Lillard	last namesake of Matthew Lillard (Q29086)
+1005	2	Q8010993	William Harvey Lillard	last namesake of Matthew Lillard (Q29086)
+1006	2	Q59627906	Richard Gordon Lillard	last namesake of Matthew Lillard (Q29086)
+1007	2	Q56008	Tim Burton	first namesake of Tim Robbins (Q95048)
+1008	2	Q370747	Tim Russert	first namesake of Tim Robbins (Q95048)
+1009	2	Q7835585	Tim Chantarangsu	first namesake of Tim Robbins (Q95048)
+1010	2	Q7804390	Tim Teufel	first namesake of Tim Robbins (Q95048)
+1011	2	Q7804114	Tim Pickup	first namesake of Tim Robbins (Q95048)
+1012	2	Q7803903	Tim Mason	first namesake of Tim Robbins (Q95048)
+1013	2	Q16735271	Mel Robbins	last namesake of Tim Robbins (Q95048)
+1014	2	Q2171085	Michael Robbins	last namesake of Tim Robbins (Q95048)
+1015	2	Q10264444	David Robbins	last namesake of Tim Robbins (Q95048)
+1016	2	Q20195285	Christopher Robbins	last namesake of Tim Robbins (Q95048)
+1017	2	Q6115612	Jack W. Robbins	last namesake of Tim Robbins (Q95048)
+1018	2	Q43930	Reinhard Marx	first namesake of Reinhard Heydrich (Q60039)
+1019	2	Q164721	Reinhard Mey	first namesake of Reinhard Heydrich (Q60039)
+1020	2	Q76025	Reinhard Hauff	first namesake of Reinhard Heydrich (Q60039)
+1021	2	Q3069251	Lina Heydrich	last namesake of Reinhard Heydrich (Q60039)
+1022	2	Q33120355	Emilio Heydrich	last namesake of Reinhard Heydrich (Q60039)
+1023	2	Q218884	Cheryl Ladd	first namesake of Cheryl Hines (Q272917)
+1024	2	Q440893	Cheryl Lynn	first namesake of Cheryl Hines (Q272917)
+1025	2	Q2962814	Cheryl Gallant	first namesake of Cheryl Hines (Q272917)
+1026	2	Q5092726	Cheryl Foster	first namesake of Cheryl Hines (Q272917)
+1027	2	Q28921791	Cheryl McArton	first namesake of Cheryl Hines (Q272917)
+1028	2	Q367653	Gregory Hines	last namesake of Cheryl Hines (Q272917)
+1029	2	Q354883	Earl Hines	last namesake of Cheryl Hines (Q272917)
+1030	2	Q6136998	James Joseph Hines	last namesake of Cheryl Hines (Q272917)
+1031	2	Q19757639	Barbara Hines	last namesake of Cheryl Hines (Q272917)
+1032	2	Q104840281	Neal Hines	last namesake of Cheryl Hines (Q272917)
+1033	2	Q234204	Linda Cardellini	first namesake of Linda Hamilton (Q208214)
+1034	2	Q232874	Linda Hunt	first namesake of Linda Hamilton (Q208214)
+1035	2	Q2750868	Linda Henry	first namesake of Linda Hamilton (Q208214)
+1036	2	Q6123346	Linda Colley	first namesake of Linda Hamilton (Q208214)
+1037	2	Q63384162	Linda Buckley	first namesake of Linda Hamilton (Q208214)
+1038	2	Q113872876	Linda Sikora	first namesake of Linda Hamilton (Q208214)
+1039	2	Q178903	Alexander Hamilton	last namesake of Linda Hamilton (Q208214)
+1040	2	Q1338108	Emma Walton Hamilton	last namesake of Linda Hamilton (Q208214)
+1041	2	Q159465	Richard Hamilton	last namesake of Linda Hamilton (Q208214)
+1042	2	Q1680520	James Hamilton	last namesake of Linda Hamilton (Q208214)
+1043	2	Q952773	George Hamilton	last namesake of Linda Hamilton (Q208214)
+1044	2	Q4719058	Alexander Hamilton	last namesake of Linda Hamilton (Q208214)
+1045	2	Q6250211	John N. Kennedy	first namesake of John Lithgow (Q311271)
+1046	2	Q2602261	John Cooper Clarke	first namesake of John Lithgow (Q311271)
+1047	2	Q28976188	John M. Martinis	first namesake of John Lithgow (Q311271)
+1048	2	Q669776	John Ziegler	first namesake of John Lithgow (Q311271)
+1049	2	Q16195782	John S. Rumsfeld	first namesake of John Lithgow (Q311271)
+1050	2	Q26403917	John Waller	first namesake of John Lithgow (Q311271)
+1051	2	Q4799532	Arthur Lithgow	last namesake of John Lithgow (Q311271)
+1052	2	Q932573	William Lithgow	last namesake of John Lithgow (Q311271)
+1053	2	Q8014611	William Lithgow	last namesake of John Lithgow (Q311271)
+1054	2	Q65050999	William Lithgow	last namesake of John Lithgow (Q311271)
+1055	2	Q229230	Evan Rachel Wood	first namesake of Evan Peters (Q785270)
+1056	2	Q68650133	Evan Ferguson	first namesake of Evan Peters (Q785270)
+1057	2	Q881335	Evan Mecham	first namesake of Evan Peters (Q785270)
+1058	2	Q5415395	Evan Gattis	first namesake of Evan Peters (Q785270)
+1059	2	Q5415433	Evan James	first namesake of Evan Peters (Q785270)
+1060	2	Q97136165	Evan Esselink	first namesake of Evan Peters (Q785270)
+1061	2	Q1494930	Gary Peters	last namesake of Evan Peters (Q785270)
+1062	2	Q4754432	Andi Peters	last namesake of Evan Peters (Q785270)
+1063	2	Q1789351	Tina Peters	last namesake of Evan Peters (Q785270)
+1064	2	Q42723723	Ellen Dolly Peters	last namesake of Evan Peters (Q785270)
+1065	2	Q27922249	Robert Henry Peters	last namesake of Evan Peters (Q785270)
+1066	2	Q14535	Fred Armisen	first namesake of Fred Rogers (Q1275768)
+1067	2	Q775547	Fred Schneider	first namesake of Fred Rogers (Q1275768)
+1068	2	Q3086955	Fred Seibert	first namesake of Fred Rogers (Q1275768)
+1069	2	Q778094	Fred Dean	first namesake of Fred Rogers (Q1275768)
+1070	2	Q885474	Fred Warren Green	first namesake of Fred Rogers (Q1275768)
+1071	2	Q1941979	Fred Borgman	first namesake of Fred Rogers (Q1275768)
+1072	2	Q61598452	Morgan Rogers	last namesake of Fred Rogers (Q1275768)
+1073	2	Q367129	Roy Rogers	last namesake of Fred Rogers (Q1275768)
+1074	2	Q433180	William P. Rogers	last namesake of Fred Rogers (Q1275768)
+1075	2	Q27916346	Sy Rogers	last namesake of Fred Rogers (Q1275768)
+1076	2	Q18546476	Benjamin Rogers	last namesake of Fred Rogers (Q1275768)
+1077	2	Q4931154	Bo Rogers	last namesake of Fred Rogers (Q1275768)
+1078	2	Q1138674	Jesse Plemons	first namesake of Jesse Eisenberg (Q219512)
+1079	2	Q455781	Jesse Tyler Ferguson	first namesake of Jesse Eisenberg (Q219512)
+1080	2	Q392039	Jesse L. Brown	first namesake of Jesse Eisenberg (Q219512)
+1081	2	Q58756799	Jesse Kiehl	first namesake of Jesse Eisenberg (Q219512)
+1082	2	Q1169404	Jesse Speight	first namesake of Jesse Eisenberg (Q219512)
+1083	2	Q64667806	Jesse Turnbow	first namesake of Jesse Eisenberg (Q219512)
+1084	2	Q291361	Hallie Eisenberg	last namesake of Jesse Eisenberg (Q219512)
+1085	2	Q528096	Deborah Eisenberg	last namesake of Jesse Eisenberg (Q219512)
+1086	2	Q773605	Leon Eisenberg	last namesake of Jesse Eisenberg (Q219512)
+1087	2	Q16187058	Jeff Eisenberg	last namesake of Jesse Eisenberg (Q219512)
+1088	2	Q417976	Akiba Eisenberg	last namesake of Jesse Eisenberg (Q219512)
+1089	2	Q108659277	Saladin K. Patterson	first namesake of Saladin (Q8581)
+1090	2	Q7403397	Saladin Martin	first namesake of Saladin (Q8581)
+1091	2	Q18637146	Saladin Bargicho	first namesake of Saladin (Q8581)
+1092	2	Q335680	Jimmy Fallon	first namesake of Jimmy Kimmel (Q4914)
+1093	2	Q118613771	Jimmy Keene	first namesake of Jimmy Kimmel (Q4914)
+1094	2	Q66667486	Jimmy Rees	first namesake of Jimmy Kimmel (Q4914)
+1095	2	Q6199864	Jimmy Conway	first namesake of Jimmy Kimmel (Q4914)
+1096	2	Q3179085	Jimmy McColl	first namesake of Jimmy Kimmel (Q4914)
+1097	2	Q6200519	Jimmy Kauleza	first namesake of Jimmy Kimmel (Q4914)
+1098	2	Q6273560	Jonathan Kimmel	last namesake of Jimmy Kimmel (Q4914)
+1099	2	Q1498283	Michael Kimmel	last namesake of Jimmy Kimmel (Q4914)
+1100	2	Q7327074	Richard Kimmel	last namesake of Jimmy Kimmel (Q4914)
+1101	2	Q108929312	Kurt E. Kimmel	last namesake of Jimmy Kimmel (Q4914)
+1102	2	Q28288	Eddie Redmayne	first namesake of Eddie Van Halen (Q272012)
+1103	2	Q1282956	Eddie Rabbitt	first namesake of Eddie Van Halen (Q272012)
+1104	2	Q723008	Eddie Leonski	first namesake of Eddie Van Halen (Q272012)
+1105	2	Q5336485	Eddie Shaw	first namesake of Eddie Van Halen (Q272012)
+1106	2	Q19234	Eddie Ng	first namesake of Eddie Van Halen (Q272012)
+1107	2	Q5336445	Eddie Rigg	first namesake of Eddie Van Halen (Q272012)
+1108	2	Q2081358	Wolfgang Van Halen	last namesake of Eddie Van Halen (Q272012)
+1109	2	Q8962632	Francisco de Paula Van Halen	last namesake of Eddie Van Halen (Q272012)
+1110	2	Q4795396	Arnoud van Halen	last namesake of Eddie Van Halen (Q272012)
+1111	2	Q512818	Clark Duke	first namesake of Clark Gable (Q71243)
+1112	2	Q1095699	Clark Gillies	first namesake of Clark Gable (Q71243)
+1113	2	Q921688	Clark Brandon	first namesake of Clark Gable (Q71243)
+1114	2	Q5127294	Clark Jolley	first namesake of Clark Gable (Q71243)
+1115	2	Q36489361	Clark L. Anderson	first namesake of Clark Gable (Q71243)
+1116	2	Q2620434	June Gable	last namesake of Clark Gable (Q71243)
+1117	2	Q130999501	Wyatt Gable	last namesake of Clark Gable (Q71243)
+1118	2	Q5919723	Howard Gable	last namesake of Clark Gable (Q71243)
+1119	2	Q5364844	Ellen Gable	last namesake of Clark Gable (Q71243)
+1120	2	Q128667	Lindsey Stirling	first namesake of Lindsey Buckingham (Q435306)
+1121	2	Q60545340	Lindsey Kraft	first namesake of Lindsey Buckingham (Q435306)
+1122	2	Q106677839	Lindsey Snell	first namesake of Lindsey Buckingham (Q435306)
+1123	2	Q60795737	Lindsey Hopkins	first namesake of Lindsey Buckingham (Q435306)
+1124	2	Q113861512	Lindsey Alvarez	first namesake of Lindsey Buckingham (Q435306)
+1125	2	Q29168534	Des Buckingham	last namesake of Lindsey Buckingham (Q435306)
+1126	2	Q23008793	Yvonne Buckingham	last namesake of Lindsey Buckingham (Q435306)
+1127	2	Q7518373	Simon Buckingham	last namesake of Lindsey Buckingham (Q435306)
+1128	2	Q63304654	David Buckingham	last namesake of Lindsey Buckingham (Q435306)
+1129	2	Q40912	Frank Sinatra	first namesake of Frank Lampard (Q41533)
+1130	2	Q463407	Frank Vincent	first namesake of Frank Lampard (Q41533)
+1131	2	Q3082743	Frank Muir	first namesake of Frank Lampard (Q41533)
+1132	2	Q2428832	Frank Ankersmit	first namesake of Frank Lampard (Q41533)
+1133	2	Q5490090	Frank Vennes	first namesake of Frank Lampard (Q41533)
+1134	2	Q106950944	Frank W. Bireley	first namesake of Frank Lampard (Q41533)
+1135	2	Q6375588	Kate Lampard, Baroness Lampard	last namesake of Frank Lampard (Q41533)
+1136	2	Q29947664	Sarah Lampard	last namesake of Frank Lampard (Q41533)
+1137	2	Q196560	Kelsey Grammer	first namesake of Kelsey Asbille (Q238849)
+1138	2	Q20657581	Kelsey Plum	first namesake of Kelsey Asbille (Q238849)
+1139	2	Q17265995	Kelsey Robinson	first namesake of Kelsey Asbille (Q238849)
+1140	2	Q107480654	Kelsey Harshman	first namesake of Kelsey Asbille (Q238849)
+1141	2	Q15459513	George Ezra	first namesake of George Lucas (Q38222)
+1142	2	Q15492361	George Sassoon	first namesake of George Lucas (Q38222)
+1143	2	Q5535984	George A. McCall	first namesake of George Lucas (Q38222)
+1144	2	Q3760607	George Mount	first namesake of George Lucas (Q38222)
+1145	2	Q52153416	George H. Garrey	first namesake of George Lucas (Q38222)
+1146	2	Q441241	Frank Lucas	last namesake of George Lucas (Q38222)
+1147	2	Q53651	Josh Lucas	last namesake of George Lucas (Q38222)
+1148	2	Q112324990	Inah Canabarro Lucas	last namesake of George Lucas (Q38222)
+1149	2	Q8017240	William R. Lucas	last namesake of George Lucas (Q38222)
+1150	2	Q2865141	Arthur Henry Shakespeare Lucas	last namesake of George Lucas (Q38222)
+1151	2	Q3392665	Pichi Lucas	last namesake of George Lucas (Q38222)
+1152	2	Q110112068	Enrique Gómez Martínez	first namesake of Enrique Iglesias (Q47122)
+1153	2	Q16303176	Enrique Gómez Hurtado	first namesake of Enrique Iglesias (Q47122)
+1154	2	Q613247	Enrique Ferraro	first namesake of Enrique Iglesias (Q47122)
+1155	2	Q5833129	Enrique Cabrera Cossío	first namesake of Enrique Iglesias (Q47122)
+1156	2	Q47092319	Enrique Adams	first namesake of Enrique Iglesias (Q47122)
+1157	2	Q106625792	Nicolás González Iglesias	last namesake of Enrique Iglesias (Q47122)
+1158	2	Q2738010	Gabriel Iglesias	last namesake of Enrique Iglesias (Q47122)
+1159	2	Q25915527	Carlos Basombrío Iglesias	last namesake of Enrique Iglesias (Q47122)
+1160	2	Q717601	Roniel Iglesias	last namesake of Enrique Iglesias (Q47122)
+1161	2	Q134112388	Carlos González Iglesias	last namesake of Enrique Iglesias (Q47122)
+1162	2	Q724187	Matthew Garber	first namesake of Matthew Macfadyen (Q314954)
+1163	2	Q6790710	Matthew Ianniello	first namesake of Matthew Macfadyen (Q314954)
+1164	2	Q18383300	Matthew Jensen	first namesake of Matthew Macfadyen (Q314954)
+1165	2	Q6790673	Matthew Hill	first namesake of Matthew Macfadyen (Q314954)
+1166	2	Q112223082	Matthew Yitiereh	first namesake of Matthew Macfadyen (Q314954)
+1167	2	Q355392	Angus Macfadyen	last namesake of Matthew Macfadyen (Q314954)
+1168	2	Q25350450	Gavin MacFadyen	last namesake of Matthew Macfadyen (Q314954)
+1169	2	Q3147299	Ian Macfadyen	last namesake of Matthew Macfadyen (Q314954)
+1170	2	Q7369487	Ross Macfadyen	last namesake of Matthew Macfadyen (Q314954)
+1171	2	Q6899924	Monica Crowley	last namesake of Aleister Crowley (Q172684)
+1172	2	Q3081374	Francis Crowley	last namesake of Aleister Crowley (Q172684)
+1173	2	Q653261	Jim Crowley	last namesake of Aleister Crowley (Q172684)
+1174	2	Q7343225	Robert Crowley	last namesake of Aleister Crowley (Q172684)
+1175	2	Q6281214	Joseph B. Crowley	last namesake of Aleister Crowley (Q172684)
+1176	2	Q1305044	Timothy Bottoms	first namesake of Timothy Dalton (Q41233)
+1177	2	Q434029	Timothy Zahn	first namesake of Timothy Dalton (Q41233)
+1178	2	Q3991508	Timothy Gibbs	first namesake of Timothy Dalton (Q41233)
+1179	2	Q7807199	Timothy Foote	first namesake of Timothy Dalton (Q41233)
+1180	2	Q35540072	Timothy Golu	first namesake of Timothy Dalton (Q41233)
+1181	2	Q129605	Andy Dalton	last namesake of Timothy Dalton (Q41233)
+1182	2	Q3778266	Emmett Dalton	last namesake of Timothy Dalton (Q41233)
+1183	2	Q3115385	Grant Dalton	last namesake of Timothy Dalton (Q41233)
+1184	2	Q113681084	Tim Dalton	last namesake of Timothy Dalton (Q41233)
+1185	2	Q28967941	Johnathan Dalton	last namesake of Timothy Dalton (Q41233)
+1186	2	Q2086920	Nayib Lagouireh	first namesake of Nayib Bukele (Q17712353)
+1187	2	Q123304488	Yusef Bukele	last namesake of Nayib Bukele (Q17712353)
+1188	2	Q108198249	Yamil Bukele	last namesake of Nayib Bukele (Q17712353)
+1189	2	Q311752	Chris Farley	first namesake of Chris Pine (Q23466)
+1190	2	Q711681	Chris Potter	first namesake of Chris Pine (Q23466)
+1191	2	Q283700	Chris Miller	first namesake of Chris Pine (Q23466)
+1192	2	Q5107442	Chris Melling	first namesake of Chris Pine (Q23466)
+1193	2	Q5105915	Chris Blackhurst	first namesake of Chris Pine (Q23466)
+1194	2	Q3362795	Chris Nicholson	first namesake of Chris Pine (Q23466)
+1195	2	Q1139435	Robert Pine	last namesake of Chris Pine (Q23466)
+1196	2	Q1137854	Courtney Pine	last namesake of Chris Pine (Q23466)
+1197	2	Q183549	Gary Pine	last namesake of Chris Pine (Q23466)
+1198	2	Q26720722	Jeffrey B. Pine	last namesake of Chris Pine (Q23466)
+1199	2	Q72759609	Dorothy Pine	last namesake of Chris Pine (Q23466)
+1200	2	Q104764328	Hayden Hackney	first namesake of Hayden Christensen (Q192812)
+1201	2	Q27881316	Hayden Szeto	first namesake of Hayden Christensen (Q192812)
+1202	2	Q434818	Hayden White	first namesake of Hayden Christensen (Q192812)
+1203	2	Q123358775	Hayden Wolff	first namesake of Hayden Christensen (Q192812)
+1204	2	Q780192	Hayden Tinto	first namesake of Hayden Christensen (Q192812)
+1205	2	Q234564	Erika Christensen	last namesake of Hayden Christensen (Q192812)
+1206	2	Q5130292	Clayton Christensen	last namesake of Hayden Christensen (Q192812)
+1207	2	Q2131013	Tim Christensen	last namesake of Hayden Christensen (Q192812)
+1208	2	Q7323214	Rich Christensen	last namesake of Hayden Christensen (Q192812)
+1209	2	Q26997633	Valborg Christensen	last namesake of Hayden Christensen (Q192812)
+1210	2	Q313039	John Krasinski	first namesake of John Paul II (Q989)
+1211	2	Q108206	John Bunyan	first namesake of John Paul II (Q989)
+1212	2	Q63204	John Kay	first namesake of John Paul II (Q989)
+1213	2	Q1398824	John Renbourn	first namesake of John Paul II (Q989)
+1214	2	Q1398356	John Leland	first namesake of John Paul II (Q989)
+1215	2	Q26267171	Fiann Paul	last namesake of John Paul II (Q989)
+1216	2	Q46040	Chris Paul	last namesake of John Paul II (Q989)
+1217	2	Q77079	Jean Paul	last namesake of John Paul II (Q989)
+1218	2	Q20781862	Sean Paul	last namesake of John Paul II (Q989)
+1219	2	Q5058013	Celia Paul	last namesake of John Paul II (Q989)
+1220	2	Q65932	Anthony Hopkins	first namesake of Anthony Kiedis (Q204751)
+1221	2	Q573332	Anthony Heald	first namesake of Anthony Kiedis (Q204751)
+1222	2	Q96759240	Anthony Turpel	first namesake of Anthony Kiedis (Q204751)
+1223	2	Q4772112	Anthony Berry	first namesake of Anthony Kiedis (Q204751)
+1224	2	Q4772845	Anthony Jomah Ballah	first namesake of Anthony Kiedis (Q204751)
+1225	2	Q2838033	Anthony Snobeck	first namesake of Anthony Kiedis (Q204751)
+1226	2	Q354033	Joe Walsh	first namesake of Joe Jonas (Q191088)
+1227	2	Q19200	Joe Hahn	first namesake of Joe Jonas (Q191088)
+1228	2	Q6209803	Joe Ferguson	first namesake of Joe Jonas (Q191088)
+1229	2	Q39074721	Joe Power	first namesake of Joe Jonas (Q191088)
+1230	2	Q1691338	Joe Blasco	first namesake of Joe Jonas (Q191088)
+1231	2	Q6208311	Joe Akroyd	first namesake of Joe Jonas (Q191088)
+1232	2	Q201656	Nick Jonas	last namesake of Joe Jonas (Q191088)
+1233	2	Q210172	Kevin Jonas	last namesake of Joe Jonas (Q191088)
+1234	2	Q57255	Hans Jonas	last namesake of Joe Jonas (Q191088)
+1235	2	Q1772055	Peter Jonas	last namesake of Joe Jonas (Q191088)
+1236	2	Q15438458	Paul Ramirez Jonas	last namesake of Joe Jonas (Q191088)
+1237	2	Q24007469	Jiri Jonas	last namesake of Joe Jonas (Q191088)
+1238	2	Q79972	James VI and I	first namesake of James Earl Jones (Q203960)
+1239	2	Q94041	James Cagney	first namesake of James Earl Jones (Q203960)
+1240	2	Q553470	James Patrick Green	first namesake of James Earl Jones (Q203960)
+1241	2	Q614868	James Abdnor	first namesake of James Earl Jones (Q203960)
+1242	2	Q19874071	James Youngblood Henderson	first namesake of James Earl Jones (Q203960)
+1243	2	Q6140331	James Newbery	first namesake of James Earl Jones (Q203960)
+1244	2	Q920607	Caleb Landry Jones	last namesake of James Earl Jones (Q203960)
+1245	2	Q25350089	Lawrence B. Jones	last namesake of James Earl Jones (Q203960)
+1246	2	Q7154092	Paul Tudor Jones	last namesake of James Earl Jones (Q203960)
+1247	2	Q2057711	Patrick Jones	last namesake of James Earl Jones (Q203960)
+1248	2	Q19879344	Jennie C. Jones	last namesake of James Earl Jones (Q203960)
+1249	2	Q10517792	Harry Jones	last namesake of James Earl Jones (Q203960)
+1250	2	Q95148	Joseph Cotten	first namesake of Joseph P. Kennedy Sr. (Q313696)
+1251	2	Q648680	Joseph Bell	first namesake of Joseph P. Kennedy Sr. (Q313696)
+1252	2	Q1707561	Joseph Mallozzi	first namesake of Joseph P. Kennedy Sr. (Q313696)
+1253	2	Q6283083	Joseph Fil	first namesake of Joseph P. Kennedy Sr. (Q313696)
+1254	2	Q23905178	Joseph P. Remington	first namesake of Joseph P. Kennedy Sr. (Q313696)
+1255	2	Q25310	Robert F. Kennedy	last namesake of Joseph P. Kennedy Sr. (Q313696)
+1256	2	Q3048622	Edward M. Kennedy Jr.	last namesake of Joseph P. Kennedy Sr. (Q313696)
+1257	2	Q92089386	Trey Kennedy	last namesake of Joseph P. Kennedy Sr. (Q313696)
+1258	2	Q369526	Margaret Kennedy	last namesake of Joseph P. Kennedy Sr. (Q313696)
+1259	2	Q51882212	Judy Kennedy	last namesake of Joseph P. Kennedy Sr. (Q313696)
+1260	2	Q18672875	William Denholm Kennedy	last namesake of Joseph P. Kennedy Sr. (Q313696)
+1261	2	Q2662155	Axl Rotten	first namesake of Axl Rose (Q11885)
+1262	2	Q6181541	Axl Smith	first namesake of Axl Rose (Q11885)
+1263	2	Q4830643	Axl Osborne	first namesake of Axl Rose (Q11885)
+1264	2	Q739866	Pete Rose	last namesake of Axl Rose (Q11885)
+1265	2	Q448948	Billy Rose	last namesake of Axl Rose (Q11885)
+1266	2	Q56091630	Ahkeem Rose	last namesake of Axl Rose (Q11885)
+1267	2	Q21600773	Jessie Rose	last namesake of Axl Rose (Q11885)
+1268	2	Q20164414	Chrishon Rose	last namesake of Axl Rose (Q11885)
+1269	2	Q315208	Noah Wyle	first namesake of Noah Centineo (Q3877574)
+1270	2	Q7045396	Noah Hawley	first namesake of Noah Centineo (Q3877574)
+1271	2	Q52441680	Noah Fant	first namesake of Noah Centineo (Q3877574)
+1272	2	Q105970629	Noah Pink	first namesake of Noah Centineo (Q3877574)
+1273	2	Q108585362	Noah Abrams	first namesake of Noah Centineo (Q3877574)
+1274	2	Q18223046	Noah Michel	first namesake of Noah Centineo (Q3877574)
+1275	2	Q2025444	Hayao Kawai	first namesake of Hayao Miyazaki (Q55400)
+1276	2	Q5686016	Hayao Nakayama	first namesake of Hayao Miyazaki (Q55400)
+1277	2	Q253873	Aoi Miyazaki	last namesake of Hayao Miyazaki (Q55400)
+1278	2	Q11454590	Hidetaka Miyazaki	last namesake of Hayao Miyazaki (Q55400)
+1279	2	Q11242343	Masaru Miyazaki	last namesake of Hayao Miyazaki (Q55400)
+1280	2	Q11454567	Shūto Miyazaki	last namesake of Hayao Miyazaki (Q55400)
+1281	2	Q10950392	Hachirō Miyazaki	last namesake of Hayao Miyazaki (Q55400)
+1282	2	Q5649155	Hannibal Buress	first namesake of Hannibal (Q36456)
+1283	2	Q361273	Hannibal Muammar Gaddafi	first namesake of Hannibal (Q36456)
+1284	2	Q22978412	Hannibal Emery Hamlin	first namesake of Hannibal (Q36456)
+1285	2	Q5649177	Hannibal Navies	first namesake of Hannibal (Q36456)
+1286	2	Q5649169	Hannibal Hodges Whitney	first namesake of Hannibal (Q36456)
+1287	2	Q16221742	Matt Gaetz	first namesake of Matt Rife (Q113632706)
+1288	2	Q555396	Matt Barnes	first namesake of Matt Rife (Q113632706)
+1289	2	Q66432216	Matt Corral	first namesake of Matt Rife (Q113632706)
+1290	2	Q1378707	Matt Costa	first namesake of Matt Rife (Q113632706)
+1291	2	Q118220052	Matt Brown	first namesake of Matt Rife (Q113632706)
+1292	2	Q6788672	Matt Frey	first namesake of Matt Rife (Q113632706)
+1293	2	Q508227	Royal Rife	last namesake of Matt Rife (Q113632706)
+1294	2	Q27063281	Jack Rife	last namesake of Matt Rife (Q113632706)
+1295	2	Q428223	Robert Plant	first namesake of Robert Patrick (Q272977)
+1296	2	Q113156	Robert Pires	first namesake of Robert Patrick (Q272977)
+1297	2	Q1862004	Robert Traylor	first namesake of Robert Patrick (Q272977)
+1298	2	Q468149	Robert Swinhoe	first namesake of Robert Patrick (Q272977)
+1299	2	Q7345907	Robert J. Henle	first namesake of Robert Patrick (Q272977)
+1300	2	Q94619332	Robert A. Ritterbush	first namesake of Robert Patrick (Q272977)
+1301	2	Q715404	Richard Patrick	last namesake of Robert Patrick (Q272977)
+1302	2	Q5214175	Dan Patrick	last namesake of Robert Patrick (Q272977)
+1303	2	Q450302	Frank Patrick	last namesake of Robert Patrick (Q272977)
+1304	2	Q95698096	Nick Patrick	last namesake of Robert Patrick (Q272977)
+1305	2	Q4761149	Andy Patrick	last namesake of Robert Patrick (Q272977)
+1306	2	Q151869	Carlo Bonaparte	first namesake of Carlo Ancelotti (Q174614)
+1307	2	Q3444326	Carlo Landberg	first namesake of Carlo Ancelotti (Q174614)
+1308	2	Q3659213	Carlo Conti Rossini	first namesake of Carlo Ancelotti (Q174614)
+1309	2	Q123481	Carlo Clerici	first namesake of Carlo Ancelotti (Q174614)
+1310	2	Q113627113	Davide Ancelotti	last namesake of Carlo Ancelotti (Q174614)
+1311	2	Q26806	Danny DeVito	first namesake of Danny Ramirez (Q51754587)
+1312	2	Q357762	Danny Huston	first namesake of Danny Ramirez (Q51754587)
+1313	2	Q19281946	Danny Ward	first namesake of Danny Ramirez (Q51754587)
+1314	2	Q4708671	Danny Muller	first namesake of Danny Ramirez (Q51754587)
+1315	2	Q3015308	Danny Strong	first namesake of Danny Ramirez (Q51754587)
+1316	2	Q382035	Richard Ramirez	last namesake of Danny Ramirez (Q51754587)
+1317	2	Q40069	Sara Ramirez	last namesake of Danny Ramirez (Q51754587)
+1318	2	Q5119701	Cierra Ramirez	last namesake of Danny Ramirez (Q51754587)
+1319	2	Q60725232	Carlos Ramirez	last namesake of Danny Ramirez (Q51754587)
+1320	2	Q97621347	Henri Ramirez	last namesake of Danny Ramirez (Q51754587)
+1321	2	Q136491150	Isabela Chagas	first namesake of Isabela Merced (Q20830731)
+1322	2	Q30244378	Isabela Figueiredo	first namesake of Isabela Merced (Q20830731)
+1323	2	Q18352226	Isabela Ramona	first namesake of Isabela Merced (Q20830731)
+1324	2	Q2437841	Wilnelia Merced	last namesake of Isabela Merced (Q20830731)
+1325	2	Q5516148	Gaby Dela Merced	last namesake of Isabela Merced (Q20830731)
+1326	2	Q6278353	Jorge Merced	last namesake of Isabela Merced (Q20830731)
+1327	2	Q6990650	Nelson Merced	last namesake of Isabela Merced (Q20830731)
+1328	2	Q633	Neil Young	first namesake of Neil Patrick Harris (Q485310)
+1329	2	Q313668	Neil Peart	first namesake of Neil Patrick Harris (Q485310)
+1330	2	Q4808701	Neil Fanning	first namesake of Neil Patrick Harris (Q485310)
+1331	2	Q16206547	Neil Coleta	first namesake of Neil Patrick Harris (Q485310)
+1332	2	Q6989266	Neil S. Sullivan	first namesake of Neil Patrick Harris (Q485310)
+1333	2	Q16873266	Neil Peadon	first namesake of Neil Patrick Harris (Q485310)
+1334	2	Q106775	Richard Harris	last namesake of Neil Patrick Harris (Q485310)
+1335	2	Q231286	Emmylou Harris	last namesake of Neil Patrick Harris (Q485310)
+1336	2	Q1264273	Eddie Harris	last namesake of Neil Patrick Harris (Q485310)
+1337	2	Q61461483	Antoinette Harris	last namesake of Neil Patrick Harris (Q485310)
+1338	2	Q6239439	John Harris	last namesake of Neil Patrick Harris (Q485310)
+1339	2	Q6272702	Jonathan Calt Harris	last namesake of Neil Patrick Harris (Q485310)
+1340	2	Q234644	Elizabeth Olsen	first namesake of Elizabeth Montgomery (Q233843)
+1341	2	Q262267	Elizabeth Peña	first namesake of Elizabeth Montgomery (Q233843)
+1342	2	Q445620	Elizabeth May	first namesake of Elizabeth Montgomery (Q233843)
+1343	2	Q4769859	Elizabeth Stewart, Countess of Crawford	first namesake of Elizabeth Montgomery (Q233843)
+1344	2	Q5363659	Elizabeth Templetown	first namesake of Elizabeth Montgomery (Q233843)
+1345	2	Q139602712	Elizabeth De Michelis	first namesake of Elizabeth Montgomery (Q233843)
+1346	2	Q271121	Janet Montgomery	last namesake of Elizabeth Montgomery (Q233843)
+1347	2	Q316170	Tim Montgomery	last namesake of Elizabeth Montgomery (Q233843)
+1348	2	Q4886178	Ben Montgomery	last namesake of Elizabeth Montgomery (Q233843)
+1349	2	Q4766348	Ann D. Montgomery	last namesake of Elizabeth Montgomery (Q233843)
+1350	2	Q96757126	Julius Montgomery	last namesake of Elizabeth Montgomery (Q233843)
+1351	2	Q31970512	Jonathan Majors	first namesake of Jonathan Banks (Q198638)
+1352	2	Q1287014	Jonathan Harris	first namesake of Jonathan Banks (Q198638)
+1353	2	Q75971163	Jonathan Groff	first namesake of Jonathan Banks (Q198638)
+1354	2	Q1703194	Jonathan Hill, Baron Hill of Oareford	first namesake of Jonathan Banks (Q198638)
+1355	2	Q15497017	Jonathan Baron	first namesake of Jonathan Banks (Q198638)
+1356	2	Q99521435	Jonathan Austen	first namesake of Jonathan Banks (Q198638)
+1357	2	Q219373	Elizabeth Banks	last namesake of Jonathan Banks (Q198638)
+1358	2	Q6915202	Morwenna Banks	last namesake of Jonathan Banks (Q198638)
+1359	2	Q18205126	Arron Banks	last namesake of Jonathan Banks (Q198638)
+1360	2	Q13562100	Bessie Banks	last namesake of Jonathan Banks (Q198638)
+1361	2	Q123482823	Kade Banks	last namesake of Jonathan Banks (Q198638)
+1362	2	Q18922384	John Banks	last namesake of Jonathan Banks (Q198638)
+1363	2	Q47482534	Sundar Raj	first namesake of Sundar Pichai (Q3503829)
+1364	2	Q7639206	Sundar C. Babu	first namesake of Sundar Pichai (Q3503829)
+1365	2	Q12062330	Sundar Narayana Rao	first namesake of Sundar Pichai (Q3503829)
+1366	2	Q135746668	Sundar Lal Mandrawal	first namesake of Sundar Pichai (Q3503829)
+1367	2	Q22063678	Anjali Pichai	last namesake of Sundar Pichai (Q3503829)
+1368	2	Q440910	Ken Jeong	first namesake of Ken Miles (Q949196)
+1369	2	Q220723	Ken Livingstone	first namesake of Ken Miles (Q949196)
+1370	2	Q6387932	Ken Kendrick	first namesake of Ken Miles (Q949196)
+1371	2	Q3195012	Ken Arthurson	first namesake of Ken Miles (Q949196)
+1372	2	Q6388431	Ken Rutkowski	first namesake of Ken Miles (Q949196)
+1373	2	Q15824468	Ken Exel	first namesake of Ken Miles (Q949196)
+1374	2	Q231187	Sarah Miles	last namesake of Ken Miles (Q949196)
+1375	2	Q125849490	Yuno Miles	last namesake of Ken Miles (Q949196)
+1376	2	Q2820078	Aaron Miles	last namesake of Ken Miles (Q949196)
+1377	2	Q6504384	Lawrence Miles	last namesake of Ken Miles (Q949196)
+1378	2	Q76852799	Arthur F. Miles	last namesake of Ken Miles (Q949196)
+1379	2	Q10665	Kim Jong-il	last namesake of Kim Il-sung (Q41117)
+1380	2	Q229389	Yunjin Kim	last namesake of Kim Il-sung (Q41117)
+1381	2	Q12588578	Kim Jung-ju	last namesake of Kim Il-sung (Q41117)
+1382	2	Q26664061	Kim Mi-rae	last namesake of Kim Il-sung (Q41117)
+1383	2	Q126684271	Kim Sang-wook	last namesake of Kim Il-sung (Q41117)
+1384	2	Q6409444	Kim Seong-jae	last namesake of Kim Il-sung (Q41117)
+1385	2	Q11869	William Henry Harrison	first namesake of William Wallace (Q82457)
+1386	2	Q321698	William Clay Ford	first namesake of William Wallace (Q82457)
+1387	2	Q8018348	William Shawcross	first namesake of William Wallace (Q82457)
+1388	2	Q24238916	William E. Connor II	first namesake of William Wallace (Q82457)
+1389	2	Q28796206	William P. Welsh	first namesake of William Wallace (Q82457)
+1390	2	Q8012300	William Heyworth	first namesake of William Wallace (Q82457)
+1391	2	Q5224728	Bubba Wallace	last namesake of William Wallace (Q82457)
+1392	2	Q2485251	Seneca Wallace	last namesake of William Wallace (Q82457)
+1393	2	Q3476484	Scruffy Wallace	last namesake of William Wallace (Q82457)
+1394	2	Q6397709	Kevin Wallace	last namesake of William Wallace (Q82457)
+1395	2	Q47489014	Gavin Wallace	last namesake of William Wallace (Q82457)
+1396	2	Q2865173	Arthur Jones	first namesake of Arthur Leigh Allen (Q3487107)
+1397	2	Q70360	Arthur Rudolph	first namesake of Arthur Leigh Allen (Q3487107)
+1398	2	Q657569	Arthur Middleton	first namesake of Arthur Leigh Allen (Q3487107)
+1399	2	Q671682	Arthur De Greef	first namesake of Arthur Leigh Allen (Q3487107)
+1400	2	Q20738246	Arthur Benjamin Williams, Jr.	first namesake of Arthur Leigh Allen (Q3487107)
+1401	2	Q25089	Woody Allen	last namesake of Arthur Leigh Allen (Q3487107)
+1402	2	Q553276	Steve Allen	last namesake of Arthur Leigh Allen (Q3487107)
+1403	2	Q5300238	Doug Allen	last namesake of Arthur Leigh Allen (Q3487107)
+1404	2	Q6694407	Loy Allen, Jr.	last namesake of Arthur Leigh Allen (Q3487107)
+1405	2	Q2578699	William F. Allen	last namesake of Arthur Leigh Allen (Q3487107)
+1406	2	Q7983635	Wes Allen	last namesake of Arthur Leigh Allen (Q3487107)
+1407	3	Q519784	Kaitlyn Dever	target
+1408	3	Q190794	Famke Janssen	target
+1409	3	Q185152	Puyi	target
+1410	3	Q191045	Felipe VI of Spain	target
+1411	3	Q80504	Nicolae Ceaușescu	target
+1412	3	Q11662	Steffi Graf	target
+1413	3	Q168721	Faye Dunaway	target
+1414	3	Q16665941	N'Golo Kanté	target
+1415	3	Q36174	Charles II of Spain	target
+1416	3	Q531814	Kaká	target
+1417	3	Q20830808	Gianluigi Donnarumma	target
+1418	3	Q228968	Fiona Apple	target
+1419	3	Q232827	Estelle Getty	target
+1420	3	Q185465	Paula Abdul	target
+1421	3	Q193344	Miyamoto Musashi	target
+1422	3	Q238671	Debi Mazar	target
+1423	3	Q112957545	Shivon Zilis	target
+1424	3	Q5638484	Hafþór Júlíus Björnsson	target
+1425	3	Q159597	Harold Godwinson	target
+1426	3	Q188648	Raven-Symoné	target
+1427	3	Q81878423	Maura Higgins	target
+1428	3	Q7326	Hernán Cortés	target
+1429	3	Q33550	Frederick II of Prussia	target
+1430	3	Q31317	Shawn Michaels	target
+1431	3	Q3119298	Gugu Mbatha-Raw	target
+1432	3	Q229254	Octavia Spencer	target
+1433	3	Q357444	Lou Gehrig	target
+1434	3	Q264730	Gloria Vanderbilt	target
+1435	3	Q48471377	Merab Dvalishvili	target
+1436	3	Q42207	Caravaggio	target
+1437	3	Q20973709	Beanie Feldstein	target
+1438	3	Q42311	Sebastian Vettel	target
+1439	3	Q6958274	Naga Chaitanya	target
+1440	3	Q16238921	Lance Stroll	target
+1441	3	Q6512	Søren Kierkegaard	target
+1442	3	Q264306	Beth Behrs	target
+1443	3	Q1463	Ferdinand Marcos	target
+1444	3	Q1080180	Song Hye-kyo	target
+1445	3	Q46994915	Kalyani Priyadarshan	target
+1446	3	Q3395911	Pom Klementieff	target
+1447	3	Q59209505	Jérémy Doku	target
+1448	3	Q228584	Svetlana Alliluyeva	target
+1449	3	Q1631	Édith Piaf	target
+1450	3	Q1306100	Maxwell Caulfield	target
+1451	3	Q190782	Ronnie O'Sullivan	target
+1452	3	Q307871	Abdel Fattah el-Sisi	target
+1453	3	Q309989	Tyrone Power	target
+1454	3	Q2484404	Yuval Noah Harari	target
+1455	3	Q5598	Rembrandt	target
+1456	3	Q62938826	Prince Archie	target
+1457	3	Q15977222	Park Bo-gum	target
+1458	3	Q454374	Maureen McCormick	target
+1459	3	Q11330762	Gunther	target
+1460	3	Q1148669	Cyril Ramaphosa	target
+1461	3	Q222831	Carlos the Jackal	target
+1462	3	Q1452192	Nnamdi Asomugha	target
+1463	3	Q3810078	Jorginho	target
+1464	3	Q170467	Philip V of Spain	target
+1465	3	Q2721207	Season Hubley	target
+1466	3	Q207955	Omar Bradley	target
+1467	3	Q7377688	Rudy Ruettiger	target
+1468	3	Q102139	Margrethe II of Denmark	target
+1469	3	Q16728896	Devendra Fadnavis	target
+1470	3	Q76694	Jawed Karim	target
+1471	3	Q39589	Caesarion	target
+1472	3	Q19898898	Frenkie de Jong	target
+1473	3	Q39230	Marquinhos	target
+1474	3	Q3629983	Ileana D'Cruz	target
+1475	3	Q5875916	Hoda Kotb	target
+1476	3	Q268799	Kathleen Cavendish	target
+1477	3	Q3571662	Yann LeCun	target
+1478	3	Q4679732	Braun Strowman	target
+1479	3	Q294819	Rodrigo Santoro	target
+1480	3	Q456200	Tarrare	target
+1481	3	Q19636859	Oleksandr Zinchenko	target
+1482	3	Q20150	Psy	target
+1483	3	Q463402	Willie Garson	target
+1484	3	Q984334	Finn Bálor	target
+1485	3	Q3634230	KK	target
+1486	3	Q46780	Aurelian	target
+1487	3	Q483783	Sulla	target
+1488	3	Q61064	Wassily Kandinsky	target
+1489	3	Q41264	Johannes Vermeer	target
+1490	3	Q16940304	Tatanka Means	target
+1491	3	Q19938984	Manuel Akanji	target
+1492	3	Q2700543	Georgia Groome	target
+1493	3	Q715572	Troy Polamalu	target
+1494	3	Q56872205	Loren Allred	target
+1495	3	Q34943	Ptolemy	target
+1496	3	Q560421	Marvelous Marvin Hagler	target
+1497	3	Q4726815	Tama Tonga	target
+1498	3	Q185115	Edgar Davids	target
+1499	3	Q275987	Clara Petacci	target
+1500	3	Q684474	Siddharth Anand	target
+1501	3	Q16499743	Mala Gaonkar	target
+1502	3	Q444	Lech Wałęsa	target
+1503	3	Q19664326	Bhumi Pednekar	target
+1504	3	Q7314	Igor Stravinsky	target
+1505	3	Q747697	Raúl Esparza	target
+1506	3	Q193300	Osamu Tezuka	target
+1507	3	Q450219	Garcelle Beauvais	target
+1508	3	Q508628	Tarita Teriipaia	target
+1509	3	Q320621	Izzy Stradlin	target
+1510	3	Q296036	Manuel Pellegrini	target
+1511	3	Q318508	Andrés Manuel López Obrador	target
+1512	3	Q19603912	Hwasa	target
+1513	3	Q261981	Meera Syal	target
+1514	3	Q455341	Muhammad bin Nayef	target
+1515	3	Q264896	Mayawati	target
+1516	3	Q114749	Ahmed I	target
+1517	3	Q275939	Xuxa	target
+1518	3	Q7901587	Urvashi Rautela	target
+1519	3	Q61078	Walter Benjamin	target
+1520	3	Q80398	Pericles	target
+1521	3	Q7844679	Trivikram Srinivas	target
+1522	3	Q162708	Jean-Bedel Bokassa	target
+1523	3	Q76823543	Hwang In-youp	target
+1524	3	Q112039295	Leny Yoro	target
+1525	3	Q2051781	Vineeth Sreenivasan	target
+1526	3	Q41408	Federico García Lorca	target
+1527	3	Q181154	Mu'awiya I	target
+1528	3	Q23884186	Ferland Mendy	target
+1529	3	Q24068577	Fikayo Tomori	target
+1530	3	Q7504	Irène Joliot-Curie	target
+1531	3	Q19706820	Lauri Markkanen	target
+1532	3	Q253916	Colleen Dewhurst	target
+1533	3	Q234716	Yanni	target
+1534	3	Q27889974	Moise Kean	target
+1535	3	Q103591	Germaine Greer	target
+1536	3	Q2570042	Romeo Santos	target
+1537	3	Q18044401	Franck Kessié	target
+1538	3	Q4346481	Cristina Vee	target
+1539	3	Q726708	Kristoffer Polaha	target
+1540	3	Q361683	Omarion	target
+1541	3	Q6444213	Kunchacko Boban	target
+1542	3	Q45132	Rudy Youngblood	target
+1543	3	Q104587868	Cathie Wood	target
+1544	3	Q79666137	SSSniperWolf	target
+1545	3	Q235321	Jill Stein	target
+1546	3	Q2360082	Reema Sen	target
+1547	3	Q7975703	Waxahatchee	target
+1548	3	Q15975	Montesquieu	target
+1549	3	Q158136	Kirron Kher	target
+1550	3	Q331401	Rex Tillerson	target
+1551	3	Q235955	Clarice Lispector	target
+1552	3	Q152148	Wenceslaus IV of Bohemia	target
+1553	3	Q373491	Geno Auriemma	target
+1554	3	Q362697	Freddy Rodriguez	target
+1555	3	Q3187681	Juan José Esparragoza Moreno	target
+1556	3	Q313712	Corin Nemec	target
+1557	3	Q44233	Hesiod	target
+1558	3	Q29014837	Froy Gutierrez	target
+1559	3	Q463945	Teresa Teng	target
+1560	3	Q94326733	Richa Moorjani	target
+1561	3	Q66075	Niccolò Paganini	target
+1562	3	Q301282	Xi Zhongxun	target
+1563	3	Q44662523	Anil Chauhan	target
+1564	3	Q16027872	NZo	target
+1565	3	Q7285864	Rajat Bedi	target
+1566	3	Q192371	Polycarp	target
+1567	3	Q361567	Muhammadu Buhari	target
+1568	3	Q491013	Youn Yuh-jung	target
+1569	3	Q464311	Saina Nehwal	target
+1570	3	Q82652	Felipe Massa	target
+1571	3	Q2475653	Subhash Ghai	target
+1572	3	Q550598	Bizzy Bone	target
+1573	3	Q42063	Xuanzang	target
+1574	3	Q441705	Barbara Rush	target
+1575	3	Q311796	Fuad II of Egypt	target
+1576	3	Q28916689	Domenico Tedesco	target
+1577	3	Q442250	Ruth Buzzi	target
+1578	3	Q241646	June Foray	target
+1579	3	Q464348	Takehito Koyasu	target
+1580	3	Q310739	Hephaestion	target
+1581	3	Q178628	Paolo Rossi	target
+1582	3	Q233268	Mutya Buena	target
+1583	3	Q4727316	Alistair Petrie	target
+1584	3	Q120696345	Lu Yuxiao	target
+1585	3	Q44845374	Tyrell Malacia	target
+1586	3	Q437375	Tamar Braxton	target
+1587	3	Q213614	Cyrano de Bergerac	target
+1588	3	Q457850	Stephanie Mills	target
+1589	3	Q5298400	Dorothy Eady	target
+1590	3	Q355030	Yoshitaka Amano	target
+1591	3	Q93166	Milan Kundera	target
+1592	3	Q111356259	Dushara Vijayan	target
+1593	3	Q115343	Sherri Martel	target
+1594	3	Q57415806	Altay Bayındır	target
+1595	3	Q317839	Yongzheng Emperor	target
+1596	3	Q105064384	Fabrizio Romano	target
+1597	3	Q47459178	Varada Sethu	target
+1598	3	Q209650	Jari Litmanen	target
+1599	3	Q733312	Rashid bin Saeed Al Maktoum	target
+1600	3	Q19963405	Odsonne Édouard	target
+1601	3	Q17132	Soong Ching-ling	target
+1602	3	Q111087	Ofra Haza	target
+1603	3	Q18652089	Leo Wu	target
+1604	3	Q1332698	Shepard Fairey	target
+1605	3	Q2093874	Quinton Aaron	target
+1606	3	Q7091	Évariste Galois	target
+1607	3	Q592483	Tracii Guns	target
+1608	3	Q167240	Nicklas Bendtner	target
+1609	3	Q57167	Zé Roberto	target
+1610	3	Q866619	Bison Dele	target
+1611	3	Q75732948	Zhang Ruonan	target
+1612	3	Q231582	Padmasambhava	target
+1613	3	Q754778	Sultan bin Mohamed Al-Qasimi	target
+1614	3	Q3764667	Muppavarapu Venkaiah Naidu	target
+1615	3	Q185856	Barnabas	target
+1616	3	Q212486	Faisal I of Iraq	target
+1617	3	Q3234	Jochen Rindt	target
+1618	3	Q153708	Eros Ramazzotti	target
+1619	3	Q124250685	Princess Anisha Rosnah	target
+1620	3	Q606125	Havoc	target
+1621	3	Q7920143	Vennela Kishore	target
+1622	3	Q1380926	Screaming Lord Sutch	target
+1623	3	Q311189	Nurhaci	target
+1624	3	Q20745071	Nordi Mukiele	target
+1625	3	Q4742029	Ambyr Childers	target
+1626	3	Q193354	Aslan Maskhadov	target
+1627	3	Q80510	Alla Pugacheva	target
+1628	3	Q355234	Carmine Giovinazzo	target
+1629	3	Q22007112	Nadia Murad	target
+1630	3	Q23656188	Zabit Magomedsharipov	target
+1631	3	Q274545	Quintus Fabius Maximus Verrucosus	target
+1632	3	Q2900655	Bharathan	target
+1633	3	Q486338	Yeo Jin-goo	target
+1634	3	Q3726403	Enuka Okuma	target
+1635	3	Q2246940	Sirajuddin Haqqani	target
+1636	3	Q231696	Atia	target
+1637	3	Q529389	Yasuko Namba	target
+1638	3	Q158844	Léon Degrelle	target
+1639	3	Q374923	Ephialtes of Trachis	target
+1640	3	Q57405	Susilo Bambang Yudhoyono	target
+1641	3	Q131361412	Javiera Balmaceda	target
+1642	3	Q317858	Momofuku Ando	target
+1643	3	Q487831	Jeong Eun-ji	target
+1644	3	Q319614	Zaza Pachulia	target
+1645	3	Q2110167	Primož Roglič	target
+1646	3	Q170499	Formosus	target
+1647	3	Q701182	Hijikata Toshizō	target
+1648	3	Q313122	Venustiano Carranza	target
+1649	3	Q219771	Ludovic Giuly	target
+1650	3	Q433106	Aleksa Palladino	target
+1651	3	Q3769306	Giulia Tofana	target
+1652	3	Q197615	Koxinga	target
+1653	3	Q967645	Nigo	target
+1654	3	Q48173	Bedřich Smetana	target
+1655	3	Q469983	Trine Dyrholm	target
+1656	3	Q306	Sebastián Piñera	target
+1657	3	Q269898	Princess Muna Al-Hussein	target
+1658	3	Q153725	Jung Yong-hwa	target
+1659	3	Q7239755	Preet Bharara	target
+1660	3	Q17220313	Ryusuke Hamaguchi	target
+1661	3	Q298577	Marwan I	target
+1662	3	Q47501789	Wang Chuqin	target
+1663	3	Q187413	Álvaro Uribe Vélez	target
+1664	3	Q56808711	Chiaki Kobayashi	target
+1665	3	Q12358575	Alar Karis	target
+1666	3	Q107182802	Clara Galle	target
+1667	3	Q2652968	Christen Press	target
+1668	3	Q22368	Chen Shui-bian	target
+1669	3	Q720246	Anri Okita	target
+1670	3	Q1355154	Madeon	target
+1671	3	Q7508087	Siddhanta Mahapatra	target
+1672	3	Q1528405	Joh Bjelke-Petersen	target
+1673	3	Q71452	Mireille Mathieu	target
+1674	3	Q3317214	Mitsuyasu Maeno	target
+1675	3	Q106091234	Anbil Mahesh Poyyamozhi	target
+1676	3	Q13018452	Patravadi Mejudhon	target
+1677	3	Q7560811	Sonarika Bhadoria	target
+1678	3	Q310686	Dionysius the Areopagite	target
+1679	3	Q471449	Amin al-Hafez	target
+1680	3	Q485604	Deokhye, Princess of Korea	target
+1681	3	Q318481	Apolinario Mabini	target
+1682	3	Q7306919	Reema Bint Bandar Al Saud	target
+1683	3	Q516987	Elem Klimov	target
+1684	3	Q84441	Odilo Globočnik	target
+1685	3	Q5337816	Edgerton Hartwell	target
+1686	3	Q54901515	Mostafa Madbouly	target
+1687	3	Q4809153	Șehzade Cihangir	target
+1688	3	Q155824	Juscelino Kubitschek	target
+1689	3	Q314056	Berke	target
+1690	3	Q20039636	Akari Kitō	target
+1691	3	Q662274	Shamari DeVoe	target
+1692	3	Q1101496	Hu Ge	target
+1693	3	Q120138160	Salwan Momika	target
+1694	3	Q15304058	Nyla Usha	target
+1695	3	Q20090524	Patrisse Khan-Cullors	target
+1696	3	Q15987642	AKA	target
+1697	3	Q443795	Mikkel Kessler	target
+1698	3	Q920637	Morley Safer	target
+1699	3	Q313518	Alen Bokšić	target
+1700	3	Q2947184	Cevdet Yılmaz	target
+1701	3	Q252087	As-Saffah	target
+1702	3	Q381928	Tribhuvan I of Nepal	target
+1703	3	Q386687	Bernardo de Gálvez	target
+1704	3	Q265179	Rita Lee	target
+1705	3	Q48842	Festus Ezeli	target
+1706	3	Q5617909	Gulu Lalvani	target
+1707	3	Q689964	Prince El Hassan bin Talal of Jordan	target
+1708	3	Q311342	Vladimír Šmicer	target
+1709	3	Q65275571	Ren Meguro	target
+1710	3	Q15963668	Radveda Poklonskaya	target
+1711	3	Q7855210	Turki bin Salman Al Saud	target
+1712	3	Q29050	Mohammad Hatta	target
+1713	3	Q114690351	Jurin Asaya	target
+1714	3	Q124890	Sviatoslav Richter	target
+1715	3	Q902941	Brayden Schenn	target
+1716	3	Q232687	Hillary Scott	target
+1717	3	Q28962335	Ikhsan Fandi	target
+1718	3	Q909252	JTG	target
+1719	3	Q4759561	Andrus Peat	target
+1720	3	Q9119	Kenenisa Bekele	target
+1721	3	Q16733102	Falaq Naaz	target
+1722	3	Q1268017	Dutty Boukman	target
+1723	3	Q483171	Shindong	target
+1724	3	Q347045	Tugay Kerimoğlu	target
+1725	3	Q1371733	Keiji Fujiwara	target
+1726	3	Q380668	Shehu Shagari	target
+1727	3	Q320624	Adi Shamir	target
+1728	3	Q3286572	Sophie Charlotte	target
+1729	3	Q4919438	Norodom Monineath	target
+1730	3	Q2845537	Anastasios Bakasetas	target
+1731	3	Q724156	Cheddi Jagan	target
+1732	3	Q11031793	Kaye Abad	target
+1733	3	Q648475	Florinda Meza	target
+1734	3	Q60525	Veit Harlan	target
+1735	3	Q82829	Jean-Éric Vergne	target
+1736	3	Q1029610	Abu Dharr al-Ghifari	target
+1737	3	Q498745	Barney Kessel	target
+1738	3	Q313234	Amel-Marduk	target
+1739	3	Q771877	Antarah ibn Shaddad	target
+1740	3	Q274548	Anais Granofsky	target
+1741	3	Q65095776	Itsuki Hirata	target
+1742	3	Q5423269	Ezhil	target
+1743	3	Q447291	Marián Gáborík	target
+1744	3	Q554543	Georgi Kinkladze	target
+1745	3	Q6959701	Naina Sahni	target
+1746	3	Q7490467	Sharreth	target
+1747	3	Q61004	Carl-Heinrich von Stülpnagel	target
+1748	3	Q3660699	Luang Pho Daeng	target
+1749	3	Q335273	Jayavarman VII	target
+1750	3	Q354903	Suppiluliuma I	target
+1751	3	Q310505	Aloysius Stepinac	target
+1752	3	Q328765	Taha Hussein	target
+1753	3	Q25542310	Korapat Kirdpan	target
+1754	3	Q28794126	Lakshman Acharya	target
+1755	3	Q313661	Saad Al-Abdullah Al-Salim Al-Sabah	target
+1756	3	Q3481076	Seán Mac Stíofáin	target
+1757	3	Q503007	Andreja Pejić	target
+1758	3	Q3446429	Ruairí Ó Brádaigh	target
+1759	3	Q233603	Carlota Joaquina of Spain	target
+1760	3	Q1393228	Uwais Qarni	target
+1761	3	Q2662556	Ajayi Crowther	target
+1762	3	Q554155	Sulaiman Abdul Aziz Al Rajhi	target
+1763	3	Q364511	Mikao Usui	target
+1764	3	Q97483637	Leony	target
+1765	3	Q238290	Mitsuko Uchida	target
+1766	3	Q2602357	Riichiro Inagaki	target
+1767	3	Q5639013	Haider Al-Abadi	target
+1768	3	Q295090	Léon Gambetta	target
+1769	3	Q519381	Ngapoi Ngawang Jigme	target
+1770	3	Q649333	Márton Fucsovics	target
+1771	3	Q127605138	Bhavya Trikha	target
+1772	3	Q189550	Imad ad-Din Zengi	target
+1773	3	Q200812	Deodoro da Fonseca	target
+1774	3	Q76999	Shlomo Carlebach	target
+1775	3	Q111944826	Giovane Santana do Nascimento	target
+1776	3	Q12240515	Mohammed Ramadan	target
+1777	3	Q2641691	Mirtha Legrand	target
+1778	3	Q973226	Tristán Ulloa	target
+1779	3	Q27049102	Anrich Nortje	target
+1780	3	Q52768019	Samuel García Garfias	target
+1781	3	Q3737725	Sabika bint Ibrahim Al Khalifa	target
+1782	3	Q272416	Salome Zourabichvili	target
+1783	3	Q673985	Hisham Matar	target
+1784	3	Q233198	Therese of Saxe-Hildburghausen	target
+1785	3	Q21089561	Fayez al-Sarraj	target
+1786	3	Q3303302	Nakia Burrise	target
+1787	3	Q1382548	Yoram Globus	target
+1788	3	Q460160	Iullus Antonius	target
+1789	3	Q12247665	Nadine Nassib Njeim	target
+1790	3	Q133876886	Jofre Torrents	target
+1791	3	Q313438	Stéphane Chapuisat	target
+1792	3	Q125179837	Livingston	target
+1793	3	Q2587680	Dominika Peczynski	target
+1794	3	Q1568174	Wavel Ramkalawan	target
+1795	3	Q855659	Fernanda Castillo	target
+1796	3	Q881760	Blas de Lezo	target
+1797	3	Q2879782	Rupam Islam	target
+1798	3	Q7495346	Sherrick	target
+1799	3	Q448207	Peder Mørk Mønsted	target
+1800	3	Q11679159	Asuka Saitō	target
+1801	3	Q93483672	Riyaz Naikoo	target
+1802	3	Q445543	Eléonore Denuelle de La Plaigne	target
+1803	3	Q1391669	Farid al-Atrash	target
+1804	3	Q119714023	Katja Hoyer	target
+1805	3	Q1337364	Takashi Nagai	target
+1806	3	Q54537	Bethanie Mattek-Sands	target
+1807	3	Q354678	Anastasio Bustamante	target
+1808	3	Q936229	Vico C	target
+1809	3	Q5243052	Dayananda Saraswati	target
+1810	3	Q16236322	Mikael Mandron	target
+1811	3	Q734062	Skream	target
+1812	3	Q734914	Wang Yang	target
+1813	3	Q312458	Jami	target
+1814	3	Q27451833	Nancy Isime	target
+1815	3	Q1354184	Wakanohana Masaru	target
+1816	3	Q105397457	Marie-Antoinette Gbiatibwa Gogbe Mobutu	target
+1817	3	Q231054	Marozia	target
+1818	3	Q133752292	Zeina	target
+1819	3	Q20036959	Harshwardhan Vasantrao Sapkal	target
+1820	3	Q14626721	Ibragim Todashev	target
+1821	3	Q19810371	Vít Jedlička	target
+1822	3	Q56754162	Mahlagha Jaberi	target
+1823	3	Q1074038	Hironobu Kageyama	target
+1824	3	Q685028	Shoko Nakagawa	target
+1825	3	Q28899	Diponegoro	target
+1826	3	Q379702	Louis-Eugène Cavaignac	target
+1827	3	Q3115883	Grazi Massafera	target
+1828	3	Q45125	Kitarō Nishida	target
+1829	3	Q30883330	Shunsuke Michieda	target
+1830	3	Q454789	Raimondo, Prince Montecuccoli	target
+1831	3	Q3529958	Rajagopala Chidambaram	target
+1832	3	Q170248	Hrotsvitha	target
+1833	3	Q432780	Hend Sabry	target
+1834	3	Q201465	Al-Muqtadir	target
+1835	3	Q135005550	Akriila	target
+1836	3	Q312689	Nabis	target
+1837	3	Q1285764	Shangguan Wan'er	target
+1838	3	Q4898166	Beto Cuevas	target
+1839	3	Q14917375	Luhut Binsar Panjaitan	target
+1840	3	Q1846150	Puchalapalli Sundaraiah	target
+1841	3	Q708078	Missak Manouchian	target
+1842	3	Q468925	Prince Gaston, Count of Eu	target
+1843	3	Q29317677	Joep Beving	target
+1844	3	Q361010	Emperor Ankō	target
+1845	3	Q27063041	Rianne van Rompaey	target
+1846	3	Q559176	Rushdy Abaza	target
+1847	3	Q59706	Jabir ibn Abd-Allah	target
+1848	3	Q453472	Moša Pijade	target
+1849	3	Q7820424	Tomy Winata	target
+1850	3	Q2918382	Brazo de Plata	target
+1851	3	Q28136409	Zanna Roberts Rassi	target
+1852	3	Q42247	Sully Prudhomme	target
+1853	3	Q1059441	Sei Ashina	target
+1854	3	Q10736	Ikechi Anya	target
+1855	3	Q1377941	Gomes Eanes de Zurara	target
+1856	3	Q60722	Hyazinth Graf Strachwitz von Gross-Zauche und Camminetz	target
+1857	3	Q313348	Jean-Henri Fabre	target
+1858	3	Q69291	Volker Eckert	target
+1859	3	Q5350530	Ekoji I	target
+1860	3	Q547687	Pimen I of Moscow	target
+1861	3	Q296679	Eurico Gaspar Dutra	target
+1862	3	Q1394701	Demon Kakka	target
+1863	3	Q8955318	Tadatoshi Fujimaki	target
+1864	3	Q5507229	Fuerza Guerrera	target
+1865	3	Q2631069	Gianandrea Noseda	target
+1866	3	Q5643093	Halloween	target
+1867	3	Q7238263	Pramod Chakravorty	target
+1868	3	Q4681932	Adelicia Acklen	target
+1869	3	Q196064	O Jin-u	target
+1870	3	Q4116187	Fahad Al-Muwallad	target
+1871	3	Q50807	Dudu Georgescu	target
+1872	3	Q7637027	Princess Sumaya bint El Hassan of Jordan	target
+1873	3	Q64574	Hans-Diedrich von Tiesenhausen	target
+1874	3	Q259396	May'n	target
+1875	3	Q970711	Oswaldo Vizcarrondo	target
+1876	3	Q727484	Dambudzo Marechera	target
+1877	3	Q74258	Wotan Wilke Möhring	target
+1878	3	Q4164770	Samir Ghanem	target
+1879	3	Q16201423	Narayanankutty	target
+1880	3	Q314996	Andranik Teymourian	target
+1881	3	Q517317	Rano Karno	target
+1882	3	Q1879459	Potap	target
+1883	3	Q52801612	Kuami Eugene	target
+1884	3	Q10919958	Lui Lok	target
+1885	3	Q447451	Sabellius	target
+1886	3	Q13108035	Taufaʻahau Manumataongo	target
+1887	3	Q4115225	Fifi Abdou	target
+1888	3	Q98399991	Maryja Kaleśnikava	target
+1889	3	Q6898862	Moneca Stori	target
+1890	3	Q97217964	Pandu Patria Sjahrir	target
+1891	3	Q983074	Toquinho	target
+1892	3	Q8061915	Yusril Ihza Mahendra	target
+1893	3	Q1386043	Ezio Greggio	target
+1894	3	Q2688057	Abdallah El Said	target
+1895	3	Q17403436	Shamir	target
+1896	3	Q5316140	Duraid Lahham	target
+1897	3	Q1372236	Şeyh Bedreddin Simavi	target
+1898	3	Q266563	Yardena Arazi	target
+1899	3	Q3522536	Asanka Gurusinha	target
+1900	3	Q2254947	Kiwane Garris	target
+1901	3	Q1294713	Abhay Ashtekar	target
+1902	3	Q2743400	Ubay ibn Ka'b	target
+1903	3	Q269619	Richeza of Lotharingia	target
+1904	3	Q2784089	Pattimura	target
+1905	3	Q23879711	Piraisoodan	target
+1906	3	Q11655405	Shōtarō Mamiya	target
+1907	3	Q356777	Dosso Dossi	target
+1908	3	Q2049893	Leila Lopes	target
+1909	3	Q229079	Polona Hercog	target
+1910	3	Q706654	Gaito Gazdanov	target
+1911	3	Q4164801	Ahmed Mekky	target
+1912	3	Q3434403	Aslı Tandoğan	target
+1913	3	Q29526404	Cezar Bononi	target
+1914	3	Q18832	Sławomir Mrożek	target
+1915	3	Q115547005	Jósean Log	target
+1916	3	Q1627393	Utt Panichkul	target
+1917	3	Q106036729	L-Gante	target
+1918	3	Q976826	Laurits Tuxen	target
+1919	3	Q2872507	Ganga Zumba	target
+1920	3	Q7385320	Ryosei Akazawa	target
+1921	3	Q440240	Carolina Maria de Jesus	target
+1922	3	Q11307132	Kavka Shishido	target
+1923	3	Q121738811	Princess Ademiluyi	target
+1924	3	Q2287273	Ailyn	target
+1925	3	Q360292	Kir Bulychev	target
+1926	3	Q2929524	Béatrix de Choiseul-Stainville, duchesse de Gramont	target
+1927	3	Q313791	Ephorus	target
+1928	3	Q3325467	Mouha Ou Hammou Zayani	target
+1929	3	Q23816363	Imbolo Mbue	target
+1930	3	Q49252601	Djauhari Oratmangun	target
+1931	3	Q352212	Battal Gazi	target
+1932	3	Q4295637	Mikhael Mirilashvili	target
+1933	3	Q2893054	Malietoa Laupepa	target
+1934	3	Q134382287	Beslan Bigvava	target
+1935	3	Q1395632	Latifa	target
+1936	3	Q171624	Onofre Marimón	target
+1937	3	Q372772	Yoshida Kenkō	target
+1938	3	Q358221	Florencio Campomanes	target
+1939	3	Q41732118	Mahiben Maruthappu	target
+1940	3	Q1190966	Dongfang Shuo	target
+1941	3	Q62652	Jost Vacano	target
+1942	3	Q5412073	Europa of Macedon	target
+1943	3	Q111980	Banhan Sinlapa-acha	target
+1944	3	Q16767566	Sunwoo Jung-a	target
+1945	3	Q17389092	Diodato	target
+1946	3	Q110655662	Ingeburg Werlemann	target
+1947	3	Q6301730	Jubayr ibn Mut'im	target
+1948	3	Q8291894	Li Xi	target
+1949	3	Q10788673	Lệ Quyên	target
+1950	3	Q12247634	Nadia El Gendy	target
+1951	3	Q1045877	Orso Maria Guerrini	target
+1952	3	Q12250368	Hinda Deby Itno	target
+1953	3	Q9252714	Eliasz Klimowicz	target
+1954	3	Q252721	Haydar Khan e Amo-oghli	target
+1955	3	Q8050099	Yasushi Nirasawa	target
+1956	3	Q105661936	Rambhai Mokariya	target
+1957	3	Q631020	Louis-Michel Aury	target
+1958	3	Q3565035	Wael Sharaf	target
+1959	3	Q85988523	Ahmad Luthfi	target
+1960	3	Q12186047	Al-Harith ibn Hisham ibn al-Mughira	target
+1961	3	Q180882	Gelasius II	target
+1962	3	Q624299	Gim Yujeong	target
+1963	3	Q307463	Abdul-Rahman bin Abdul-Aziz Al Saud	target
+1964	3	Q5441606	Fejsal Mulić	target
+1965	3	Q6771817	Marlice van Vuuren	target
+1966	3	Q7493219	Shek Sau	target
+1967	3	Q240263	Celadet Ali Bedirhan	target
+1968	3	Q5096607	Chidi Ahanotu	target
+1969	3	Q2330671	Muricy Ramalho	target
+1970	3	Q394923	Agnieszka Włodarczyk	target
+1971	3	Q4919958	Bjørnar Moxnes	target
+1972	3	Q69916578	Zethu Dlomo	target
+1973	3	Q61746788	Bhuvann Ponnannaa	target
+1974	3	Q438211	Fadela Amara	target
+1975	3	Q58415269	Zitha Macheke	target
+1976	3	Q5349507	Eilert Pilarm	target
+1977	3	Q2258522	Namri Songtsen	target
+1978	3	Q510950	María Galiana	target
+1979	3	Q3780240	Al-Ahnaf	target
+1980	3	Q54678187	Martijn Wydaeghe	target
+1981	3	Q28228180	Gerbrand Ceder	target
+1982	3	Q122417237	Weeraphon Wichuma	target
+1983	3	Q1380288	Turgesius	target
+1984	3	Q99398043	Bandiougou Fadiga	target
+1985	3	Q287573	Al-Baydawi	target
+1986	3	Q432800	Alston Scott Householder	target
+1987	3	Q124684249	Anzeigenhauptmeister	target
+1988	3	Q30947060	Fabio Grangeon	target
+1989	3	Q713777	Neferkare Khendu	target
+1990	3	Q115777184	Mobina Nematzadeh	target
+1991	3	Q729115	Thanos Mikroutsikos	target
+1992	3	Q2708661	Aba I	target
+1993	3	Q2984064	Lie Yukou	target
+1994	3	Q262632	Takamisakari Seiken	target
+1995	3	Q64141282	Hasnain Masoodi	target
+1996	3	Q2494262	León de Greiff	target
+1997	3	Q11119215	Yeung Ku-wan	target
+1998	3	Q289139	Étienne-Gabriel Morelly	target
+1999	3	Q1142761	Jakucho Setouchi	target
+2000	3	Q746501	Vigilantius	target
+2001	3	Q132146976	Darbian	target
+2002	3	Q15088783	Soslan Ramonov	target
+2003	3	Q4285566	Toño Mauri	target
+2004	3	Q674633	Lubomír Kaválek	target
+2005	3	Q6164155	Jassem Al-Kharafi	target
+2006	3	Q69497087	Vladlen Koltun	target
+2007	3	Q7289317	Ramdas Padhye	target
+2008	3	Q60676357	Santeri Väänänen	target
+2009	3	Q6130627	Rookmangud Katawal	target
+2010	3	Q7286535	Rakai Pikatan	target
+2011	3	Q120801433	Huỳnh Trần Ý Nhi	target
+2012	3	Q1349848	Kamilya Jubran	target
+2013	3	Q369176	Tanguito	target
+2014	3	Q1201825	Hachisuka Masakatsu	target
+2015	3	Q6683490	Daiki Shigeoka	target
+2016	3	Q6873789	Mirna Murr	target
+2017	3	Q2874378	Aviram Baruchyan	target
+2018	3	Q3036925	Moruti Mthalane	target
+2019	3	Q120295	Dorothee Elmiger	target
+2020	3	Q30880694	Kamshybek Kunkabayev	target
+2021	3	Q585042	Anto Đapić	target
+2022	3	Q387797	Maarja-Liis Ilus	target
+2023	3	Q7593283	Govan	target
+2024	3	Q109659427	Darab Farooqui	target
+2025	3	Q19834001	Abat Aymbetov	target
+2026	3	Q12227257	Issam al-Attar	target
+2027	3	Q517898	Teuvo Kohonen	target
+2028	3	Q239269	Jolanda Batagelj	target
+2029	3	Q8071407	Ziba Ganiyeva	target
+2030	3	Q923021	Gorboduc	target
+2031	3	Q98082789	Tokihayate Hideki	target
+2032	3	Q5962859	Hà Phương	target
+2033	3	Q18967146	Current Value	target
+2034	3	Q28861054	Wybren van Haga	target
+2035	3	Q5400781	Esteban Vizcarra	target
+2036	3	Q4298226	Mihr 'Ali	target
+2037	3	Q103939951	Shehani Kahandawala	target
+2038	3	Q4865817	Bartłomiej Kasprzykowski	target
+2039	3	Q1036864	Kitabatake Akiie	target
+2040	3	Q5763199	Hilliard A. Wilbanks	target
+2041	3	Q258166	Francena McCorory	target
+2042	3	Q92354	Hans-Arnold Stahlschmidt	target
+2043	3	Q23063353	Antonello Manacorda	target
+2044	3	Q235909	Jessicah Schipper	target
+2045	3	Q314677	Pacuvius	target
+2046	3	Q56275770	Ombra Amilbangsa	target
+2047	3	Q284106	Krišjānis Barons	target
+2048	3	Q37531282	Muhannad Shenqeeti	target
+2049	3	Q279027	Svatopluk Pluskal	target
+2050	3	Q382666	Simonas Daukantas	target
+2051	3	Q55843092	Yalçın Hafızoğlu	target
+2052	3	Q7244649	Inoe-naishinnō	target
+2053	3	Q19705733	Birsent Karagaren	target
+2054	3	Q3553160	Vadim Kirpitchenko	target
+2055	3	Q96988693	Emanuel Melkiades Laka Lena	target
+2056	3	Q47250201	Kristijan Bistrović	target
+2057	3	Q2735036	Khamis Al-Dosari	target
+2058	3	Q1338524	Emma's Imagination	target
+2059	3	Q3260006	Lotfia Elnadi	target
+2060	3	Q650282	Mavuba Mafuila	target
+2061	3	Q2904525	Marganus	target
+2062	3	Q50768555	Aslak Fonn Witry	target
+2063	3	Q731078	Secundus the Silent	target
+2064	3	Q6726668	Maddy Crippen	target
+2065	3	Q3239160	Phthia of Epirus	target
+2066	3	Q16182550	Illiza Sa'aduddin Djamal	target
+2067	3	Q12179691	Assaad Feddah	target
+2068	3	Q27733842	Mood Melodies	target
+2069	3	Q510516	Sadok Sassi	target
+2070	3	Q7358028	Yinqi	target
+2071	3	Q6411902	King Mānadeva	target
+2072	3	Q22007129	Chandradip Narke	target
+2073	3	Q6679837	Kawee Tanjararak	target
+2074	3	Q47380781	Wanas	target
+2075	3	Q26436187	Kirthi Jayakumar	target
+2076	3	Q458590	Gundeberga	target
+2077	3	Q42296431	Ulviyya Fataliyeva	target
+2078	3	Q21293264	Shobhana Narasimhan	target
+2079	3	Q3771885	Glan Letheren	target
+2080	3	Q2998861	Coumba Gawlo	target
+2081	3	Q887022	Thothori Nyantsen	target
+2082	3	Q4495491	Stalic Khankishiev	target
+2083	3	Q131742474	Evmenios Saridakis	target
+2084	3	Q15527283	Eirik Hestad	target
+2085	3	Q44789709	Jaishanker Manilal Shelat	target
+2086	3	Q4292232	Hampartsoum Boyadjian	target
+2087	3	Q122967693	Shkelqim Vladi	target
+2088	3	Q100271079	Abdiel Ayarza	target
+2089	3	Q1370695	Youichi Ui	target
+2090	3	Q2723442	Stéfano de Gregorio	target
+2091	3	Q712434	Uladzimier Yarmoshyn	target
+2092	3	Q6368216	Karaliyadde Bandara of Kandy	target
+2093	3	Q118534030	Maksymilian Sznaucner	target
+2094	3	Q1634766	Valmo Kriisa	target
+2095	3	Q29512369	Shaalan Abu al-Jun	target
+2096	3	Q5638745	Nieves Concostrina	target
+2097	3	Q360112	Boleslaus I, Duke of Bohemia	target
+2098	3	Q7452652	Seraiah ben Neriah	target
+2099	3	Q514145	Jean-Sylvain Babin	target
+2100	3	Q202489	Gerrit Komrij	target
+2101	3	Q5703827	Helène Aylon	target
+2102	3	Q755315	Elek Köblös	target
+2103	3	Q4180507	Izidor Kovárik	target
+2104	3	Q55434958	Ashani Weeraratna	target
+2105	3	Q788209	Bachana Akhalaia	target
+2106	3	Q2827979	Ailson Brites	target
+2107	3	Q2636522	Ashig Alasgar	target
+2108	3	Q13175114	Bayaman Erkinbayev	target
+2109	3	Q6739804	Makkikha II	target
+2110	3	Q2740750	Kakichi Mitsukuri	target
+2111	3	Q11753313	Laver Bariu	target
+2112	3	Q5313621	Dumar Aljure	target
+2113	3	Q7469332	Misa Yamamura	target
+2114	3	Q5967016	Ruan Zhenduo	target
+2115	3	Q458003	Keit Pentus-Rosimannus	target
+2116	3	Q2915812	Nangishlishma	target
+2117	3	Q326283	Christiaen van Couwenbergh	target
+2118	3	Q1355925	Ermes Muccinelli	target
+2119	3	Q938867	Rhetorius	target
+2120	3	Q137674596	Phatu Ganyane	target
+2121	3	Q3874038	Nazlı Deniz Kuruoğlu	target
+2122	3	Q31666191	Suela Janina	target
+2123	3	Q7500187	Shokufeh Kavani	target
+2124	3	Q2528907	King Gyan	target
+2125	3	Q1088911	Chrystalleni Trikomiti	target
+2126	3	Q3982955	Telesio Interlandi	target
+2127	3	Q13562573	Roseli Ocampo-Friedmann	target
+2128	3	Q3051051	Eliota Fuimaono-Sapolu	target
+2129	3	Q1387790	Micon	target
+2130	3	Q55496917	Amanze Egekeze	target
+2131	3	Q2024585	Onorio Longhi	target
+2132	3	Q107162493	Jon-Hermann Hegg	target
+2133	3	Q10367600	Sandro Mabel	target
+2134	3	Q3555207	Darnel Situ	target
+2135	3	Q3021759	Meruzhan Artsruni	target
+2136	3	Q3291849	Marie-Geneviève-Charlotte Thiroux d'Arconville	target
+2137	3	Q1751411	Sauvolle de La Villantry	target
+2138	3	Q2464872	Dausprungas	target
+2139	3	Q4118666	Tharwat Bassily	target
+2140	3	Q16226406	A'dia Mathies	target
+2141	3	Q20564905	Itthipol Khunpluem	target
+2142	3	Q133851120	Chidozie Nzeribe	target
+2143	3	Q110792938	Archange Bintsouka	target
+2144	3	Q83880803	Roseline Éloissaint	target
+2145	3	Q4353492	Sulpitia Cesis	target
+2146	3	Q12639140	Ozren Grabarić	target
+2147	3	Q1770033	Friderich Adolph Schleppegrell	target
+2148	3	Q86739	Carl-Heinz Schroth	target
+2149	3	Q1271574	Finnat Már	target
+2150	3	Q12840673	Qvarqvare I Jaqeli	target
+2151	3	Q7495027	Sherip Khimshiashvili	target
+2152	3	Q576729	Lieven de Key	target
+2153	3	Q6554574	Linnaeus Tripe	target
+2154	3	Q6930540	Mu'izz al-Dawla Thimal	target
+2155	3	Q3067275	Fatsah Ouguergouz	target
+2156	3	Q131619797	Marwann Nzuzi	target
+2157	3	Q4901805	Bhinda Jatt	target
+2158	3	Q127410049	DOTTi The Deity	target
+2159	3	Q5441497	Fehim Zavalani	target
+2160	3	Q18221818	Krists Neilands	target
+2161	3	Q978418	Marsyas of Pella	target
+2162	3	Q968421	Ruggero Maccari	target
+2163	3	Q28357085	Nikolla Naço	target
+2164	3	Q793400	Ayyuqi	target
+2165	3	Q3335478	Namjilyn Norovbanzad	target
+2166	3	Q6901527	Sanoh Thienthong	target
+2167	3	Q69669224	Kongsuk Sitsarawatsuer	target
+2168	3	Q16146076	Baglan	target
+2169	3	Q21428541	Lander Olaetxea Ibaibarriaga	target
+2170	3	Q3302484	Victorio Macho Rogado	target
+2171	3	Q1340691	Ilion Lika	target
+2172	3	Q6745617	Mamerto Esquiú	target
+2173	3	Q16044620	Dahlan Djambek	target
+2174	3	Q7849981	Tsugaru Tsuguakira	target
+2175	3	Q468829	Kamilė Baginskaitė	target
+2176	3	Q20683	Oluf Braren	target
+2177	3	Q713482	Callistratus	target
+2178	3	Q56071785	Rafeef Al-Yasiri	target
+2179	3	Q452619	Subhadradis Diskul	target
+2180	3	Q137298813	Maliu Niuafe	target
+2181	3	Q7698296	Temperamento	target
+2182	3	Q835193	Gintaras Januševičius	target
+2183	3	Q5618468	Guna Zariņa	target
+2184	3	Q4580302	Sigval Bergesen the Younger	target
+2185	3	Q7090666	Omowale Akintunde	target
+2186	3	Q4342582	Iuliania Paletskaya	target
+2187	3	Q761422	Quirico Filopanti	target
+2188	3	Q7506865	Sias Ebersohn	target
+2189	3	Q19665828	Naratheinga Uzana	target
+2190	3	Q124256580	Kifrawi Kifli	target
+2191	3	Q16170724	Archedemus of Aetolia	target
+2192	3	Q12189829	Tayyib Tizini	target
+2193	3	Q486762	Blazhe Ilijoski	target
+2194	3	Q64781737	Chamuaktong Fightermuaythai	target
+2195	3	Q14176859	Ottavia Cestonaro	target
+2196	3	Q11155721	Valdemārs Baumanis	target
+2197	3	Q96219209	Bernise Alldis	target
+2198	3	Q7959725	Wahab Dolah	target
+2199	3	Q6851916	Milissa Rehberger	target
+2200	3	Q3136199	OUBEL	target
+2201	3	Q28793926	Chuth Khay	target
+2202	3	Q5534392	Geoffery Merszei	target
+2203	3	Q1397836	Sjoerd Potters	target
+2204	3	Q3476469	Scriptor Incertus	target
+2205	3	Q3438604	Roger-Henri Expert	target
+2206	3	Q19902504	Indilimma	target
+2207	3	Q57242693	Nanjira Sambuli	target
+2208	3	Q19974772	Elvy Kalep	target
+2209	3	Q97698944	Celaviedmai	target
+2210	3	Q15838609	Doha Hany	target
+2211	3	Q1187211	Ortega Deniran	target
+2212	3	Q84824799	Gavrilă Birău	target
+2213	3	Q6137930	Tadea of Austria	target
+2214	3	Q954197	Amor Jebali	target
+2215	3	Q5530901	Genci Cakciri	target
+2216	3	Q2446718	Tetsuo Narikawa	target
+2217	3	Q7402589	Saj-nicole A. Joni	target
+2218	3	Q4124150	Volusia Saturnina	target
+2219	3	Q9383261	Xuedou Chongxian	target
+2220	3	Q5566469	Tamas Bartfai	target
+2221	3	Q5403260	Ethella Chupryk	target
+2222	3	Q124576	Jürg Schubiger	target
+2223	3	Q7786676	Tholan	target
+2224	3	Q79669207	Nkunzi Nkabinde	target
+2225	3	Q115379254	Yosif Gotman	target
+2226	3	Q28839968	Aydar Ağanin	target
+2227	3	Q17412698	Belfon Aboikoni	target
+2228	3	Q28773350	Kairbaan Hodivala-Dilke	target
+2229	3	Q10514418	Kakhi Makharadze	target
+2230	3	Q16198098	Octavie Coudreau	target
+2231	3	Q7330398	Richelieu Levoyer	target
+2232	3	Q2589937	Tetiana Luzhanska	target
+2233	3	Q50347145	Elisakh Hagia	target
+2234	3	Q10928155	Hansell Riojas	target
+2235	3	Q1749477	Balle	target
+2236	3	Q20533775	Ozod Sharafiddinov	target
+2237	3	Q5368394	Wulu	target
+2238	3	Q26924712	Surliyadin Surliyadin	target
+2239	3	Q840428	Emese Szász	target
+2240	3	Q716694	Hakkı Başar	target
+2241	3	Q5000372	Burragubba	target
+2242	3	Q12894830	Mahouton Norbert Hounkonnou	target
+2243	3	Q111181228	Wildgirl	target
+2244	3	Q17466239	Ingus Jakovičs	target
+2245	3	Q44010304	Kynsailang Khongsit	target
+2246	3	Q18421291	Gondowidjojo	target
+2247	3	Q2752775	Christoffel Jacobsz van der Laemen	target
+2248	3	Q118868718	Dastanbek Toktosunov	target
+2249	3	Q11078835	Zhi Bingyi	target
+2250	3	Q1257700	Lantbert von Lyon	target
+2251	3	Q2300685	Sompol Kukasemkij	target
+2252	3	Q5255442	Demitre	target
+2253	3	Q108293342	Garwood Whaley	target
+2254	3	Q6807244	Mednas	target
+2255	3	Q4580209	Olea Crøger	target
+2256	3	Q6363330	Kaniye Ebeku	target
+2257	3	Q28665627	Shamama Alasgarova	target
+2258	3	Q18684826	Réka Bízik	target
+2259	3	Q53870635	Ratchanat Aranpiroj	target
+2260	3	Q30005292	Hathairat Jarat	target
+2261	3	Q7925286	Vicino da Ferrara	target
+2262	3	Q516597	Christel Ferrier-Bruneau	target
+2263	3	Q4261754	Walerij Limasow	target
+2264	3	Q554369	Hansjörg Knauthe	target
+2265	3	Q61927029	Rozey	target
+2266	3	Q11447156	Katsutada Sezawa	target
+2267	3	Q113148268	Emikar Calderas	target
+2268	3	Q16116621	Mulielealiʻi	target
+2269	3	Q3571534	Yanette Delétang-Tardif	target
+2270	3	Q23809810	Adem Boudjemline	target
+2271	3	Q3423811	Reiki Kushida	target
+2272	3	Q15806347	Doramaria Purschian	target
+2273	3	Q132733562	Knuth Meyer-Soltau	target
+2274	3	Q2009106	Nicolas-Jean Rouppe	target
+2275	3	Q3383125	Pierre-Herman Dosquet	target
+2276	3	Q109615731	Zung Wei-tsung	target
+2277	3	Q2918486	Leyson Séptimo	target
+2278	3	Q6944721	Mwenda Njoka	target
+2279	3	Q106756172	Naguji	target
+2280	3	Q137755539	Gentiana Susaj	target
+2281	3	Q107030334	Lady Hudaeryangwon	target
+2282	3	Q83161011	Kamo-Kamo	target
+2283	3	Q428469	Sultan Günal-Gezer	target
+2284	3	Q532754	Roswietha Zobelt	target
+2285	3	Q7262505	Putty Armein	target
+2286	3	Q25621286	Kavat	target
+2287	3	Q16863387	Luhrasp	target
+2288	3	Q15983110	Ijaz-ur-Rehman	target
+2289	3	Q6151322	Tozcuecuextli	target
+2290	3	Q758275	Atvars Tribuncovs	target
+2291	3	Q107905184	Palan Mulonda	target
+2292	3	Q3260829	Louis-Pierre-Pantaléon Resnier	target
+2293	3	Q2176209	Geminio Ognio	target
+2294	3	Q6433439	Kost Lavro	target
+2295	3	Q4664873	Abdelmounaïm El Hajaoui	target
+2296	3	Q27448088	Naghenjwa Kaboyoka	target
+2297	3	Q2380060	Elselina van Houweningen	target
+2298	3	Q7555105	Soki N'Zinga	target
+2299	3	Q27537162	Obou Macaire	target
+2300	3	Q85763560	Giovânia	target
+2301	3	Q5636482	Haaken Gulleson	target
+2302	3	Q12515772	Soepojo Padmodipoetro	target
+2303	3	Q696738	Sambor II, Duke of Pomerania	target
+2304	3	Q23908715	Gilet Velut	target
+2305	3	Q125055589	Tumo Nkape	target
+2306	3	Q31869993	Dinmukhammed Ulysbayev	target
+2307	3	Q195192	Roger-Jean Le Nizerhy	target
+2308	3	Q27147612	Chó do Guri	target
+2309	3	Q16466580	Maduri Samuddika	target
+2310	3	Q6433010	Kosawat Wongwailikit	target
+2311	3	Q8070503	Zhannat Aitenova	target
+2312	3	Q12214196	Zamel Essa Al-Kuwari	target
+2313	3	Q20028757	Oczirdolgoryn Enchtajwan	target
+2314	3	Q20656695	Žofia Kubini	target
+2315	3	Q8076069	Zülfiye Gündoğdu	target
+2316	3	Q1318225	Gianangelo Barzan	target
+2317	3	Q108114656	Macviej Duksa	target
+2318	3	Q11951706	Thearides	target
+2319	3	Q15490766	Mwesa Isaiah Mapoma	target
+2320	3	Q15998732	Defkalion Rediadis	target
+2321	3	Q56812124	Jean-Françoìs de Dompierre de Jonquières	target
+2322	3	Q12313101	Frédéric-Henri de Suzannet de La Forest	target
+2323	3	Q486426	Anarg von Wildenfels	target
+2324	3	Q567653	Anonymus post Dionem	target
+2325	3	Q2826187	Afrikan Krishtofovich	target
+2326	3	Q11403852	Kitabatake Morichika	target
+2327	3	Q66606321	Georgia-Anastasia Tembou	target
+2328	3	Q3377632	Petronela Biksadská	target
+2329	3	Q19957218	Edijana Dafe	target
+2330	3	Q108820863	Vlas Shichkin	target
+2331	3	Q3299553	Yasuki Ishidate	target
+2332	3	Q107507335	Naganather Canaganayagam	target
+2333	3	Q1952669	Rustim Sabirkhouzine	target
+2334	3	Q26260181	Batsaikhany Dulguun	target
+2335	3	Q11084899	Jørund Telnes	target
+2336	3	Q933053	Baisan Monpon	target
+2337	3	Q66437226	Taima Moeke-Pickering	target
+2338	3	Q6506239	Laïd Madouni	target
+2339	3	Q66013184	Richer, Bishop of Verdun	target
+2340	3	Q3300096	Yasumichi Uchima	target
+2341	3	Q23721889	Sotos Zackheos	target
+2342	3	Q47501611	Aubiege Njampou	target
+2343	3	Q16732578	Tiaon Miika	target
+2344	3	Q5065751	Ceveriano García Palominos	target
+2345	3	Q111531031	Alleluya Rosette Ikote	target
+2346	3	Q25454188	Hebatallah El-Wazan	target
+2347	3	Q4980998	Brynjulv Sjetne	target
+2348	3	Q1458657	Joske Van Santberghe	target
+2349	3	Q971423	Kiyonosuke Marutani	target
+2350	3	Q11897953	Toivo T. Pohjala	target
+2351	3	Q50295764	Jindriska Holubkova	target
+2352	3	Q4794858	Arnljot Karstein Eidnes	target
+2353	3	Q16264652	Asuki Oishi	target
+2354	3	Q7070810	Nyakhane Nyakhane	target
+2355	3	Q7925222	Vicentz Rupffenbart	target
+2356	3	Q12002981	Steiner Kvalø	target
+2357	3	Q16030199	Adolphe-François Savaria	target
+2358	3	Q22209685	Paul-Godefroi de Berlo de Franc-Douaire	target
+2359	3	Q5159083	Concubhair Mac Bruideadha	target
+2360	3	Q35031510	Carl-Olof Morfeldt	target
+2361	3	Q19872587	Hamelinus Decanus	target
+2362	3	Q20995356	Arlee Wararong	target
+2363	3	Q24894785	Ngā-raurēkau	target
+2364	3	Q3135105	Hezba Asgad	target
+2365	3	Q7855834	Turnbull	target
+2366	3	Q45609184	Dongtai	target
+2367	3	Q15938107	Gengxun	target
+2368	3	Q27553861	Madola	target
+2369	3	Q51883228	Argyrius	target
+2370	3	Q7815641	Zaijun	target
+2371	3	Q127373583	Brawijaya V	target
+2372	3	Q61000255	Anaadi	target
+2373	3	Q10343690	Pajeú	target
+2374	3	Q132777101	Robinsar	target
+2375	3	Q7129024	Uê	target
+2376	3	Q9313816	Fay Prince	target
+2377	3	Q22688811	ʿAbbūd al-Shāljī	target
+2378	3	Q3316580	Eglantina Zingg	target
+2379	3	Q23668342	Asjat Zhanbyrov	target
+2380	3	Q16118011	Abdul-Razzaq Al-omrani	target
+2381	3	Q110890404	Saadeh Jallad	target
+2382	3	Q22971004	Poladian Bajaka	target
+2383	3	Q15914951	Ngag dbang rdo rje	target
+2384	3	Q5402394	Hodei Beobide	target
+2385	3	Q21055087	KID	target
+2386	3	Q109299681	Minerva	target
+2387	3	Q25469963	Alba Fuad	target
+2388	3	Q10394683	Yoshizo Machida	target
+2389	3	Q15908369	Chong Shidao	target
+2390	3	Q16555323	Darian Schijman	target
+2391	3	Q10288816	Genézio de Barros	target
+2392	3	Q8964634	Gombau de Camporrells	target
+2393	3	Q27151130	Mime Shizuka	target
+2394	3	Q109625444	Shehab Al-Din al-Ayni	target
+2395	3	Q92441545	Saulo Poncio	target
+2396	3	Q12214967	Sājid ibn Mutʻab ʻAbdalī	target
+2397	3	Q112107776	Pien Yin-ch'ang	target
+2398	3	Q101439308	Yurij Leonidovich Mamaev	target
+2399	3	Q98083742	Itaf Qaissi	target
+2400	3	Q12249955	Hisyam bin Ammar	target
+2401	3	Q113136899	Avital Lvova	target
+2402	3	Q11705379	Xabier Fortes	target
+2403	3	Q106504350	Shofia Shireen Assegaf	target
+2404	3	Q5947104	Juanchi Baleirón	target
+2405	3	Q56631407	Haydar al-Hilli	target
+2406	3	Q3575568	Zineb Obeid	target
+2407	3	Q12522303	Tresno Riadi	target
+2408	3	Q6116499	Sabas Chahuán	target
+2409	3	Q2214685	Martijn Apituley	target
+2410	3	Q3572186	Chusé María Satué Sanromán	target
+2411	3	Q115182902	Midia Noelle	target
+2412	3	Q56393541	Devano Danendra	target
+2413	3	Q20278519	Mamiek Soeharto	target
+2414	3	Q60812090	Cadu Libonati	target
+2415	3	Q8263374	Luisa Maria Leitão	target
+2416	3	Q12223268	Abdulkareem Abdulqadir	target
+2417	3	Q28716317	Reem Mostafa	target
+2418	3	Q11119724	Choky Sitohang	target
+2419	3	Q17633072	Glenda Reyna	target
+2420	3	Q3959560	Bashinkhor Dogshin	target
+2421	3	Q111205723	Payton Preslee	target
+2422	3	Q16125120	Rezika Ferhane	target
+2423	3	Q47913150	Hans-Caspar Kreuger	target
+2424	3	Q11151501	Guoluoluo Hailing	target
+2425	3	Q11668009	Touichi Mabuchi	target
+2426	3	Q113341668	Ivan Mordisco	target
+2427	3	Q111294672	Lingling Kwong	target
+2428	3	Q23892764	Cerezo Barredo	target
+2429	3	Q4077162	Vânia Bambirra	target
+2430	3	Q130063235	Krishna Mahon	target
+2431	3	Q22927409	Rubén Amón Delgado	target
+2432	3	Q109437563	Soerjo Wirjohadipoetro	target
+2433	3	Q12213015	Ramez Alaswad	target
+2434	3	Q20015368	Hada Béjar	target
+2435	3	Q16162566	Paulin-Joseph-Justin Albouy	target
+2436	3	Q19727220	Coreta Kapoyos	target
+2437	3	Q4163792	Nhiệm Hiêu	target
+2438	3	Q30309222	Sutrisna Wibawa	target
+2439	3	Q2364398	Sayd Bahodine Majrouh	target
+2440	3	Q25462642	Nadya Arina	target
+2441	3	Q120184369	Enikar Mehmud	target
+2442	3	Q10986031	Dorreya Sharaf El-Din	target
+2443	3	Q31174207	Sonhadji	target

@@ -1,0 +1,221 @@
+{
+  "script": "04_graph.py",
+  "script_sha256": "2ba8019b8958fd9383144098095ee77e4fc33f5f7479b936004b778176a6a921",
+  "common_sha256": "5d3d27900d230bda12cf73fea3c1d6d79af41dd4555d22b4a45921cfaa1e21f7",
+  "methodology_sha256": "3994e245c0defca371e6a3c8820addc933c21bb7b1a0b69dbf4752caa2d5422d",
+  "run_at": "2026-11-19T22:18:59+00:00",
+  "args": {
+    "n": 1000,
+    "m": 200,
+    "min_per_wiki": 6,
+    "alloc": "articles",
+    "seed": 273
+  },
+  "python": "3.10.12",
+  "pandas": "2.3.3",
+  "inputs": {
+    "people.parquet": {
+      "bytes": 351261912,
+      "modified": "2026-11-19T05:03:00+00:00"
+    }
+  },
+  "months_of_pageviews": 12,
+  "allocation": [
+    {
+      "wiki": "en",
+      "size": 2157864,
+      "share": 0.5284,
+      "targets": 515,
+      "mononym_targets": 93
+    },
+    {
+      "wiki": "es",
+      "size": 573778,
+      "share": 0.1405,
+      "targets": 142,
+      "mononym_targets": 29
+    },
+    {
+      "wiki": "pt",
+      "size": 288909,
+      "share": 0.0708,
+      "targets": 74,
+      "mononym_targets": 17
+    },
+    {
+      "wiki": "ar",
+      "size": 562822,
+      "share": 0.1378,
+      "targets": 139,
+      "mononym_targets": 29
+    },
+    {
+      "wiki": "id",
+      "size": 147756,
+      "share": 0.0362,
+      "targets": 41,
+      "mononym_targets": 12
+    },
+    {
+      "wiki": "zh",
+      "size": 352357,
+      "share": 0.0863,
+      "targets": 89,
+      "mononym_targets": 20
+    }
+  ],
+  "unfilled_target_draws": [],
+  "members_other_name_blocked": 2470,
+  "fallback_last_only": 0,
+  "outputs": {
+    "main": {
+      "targets": 1000,
+      "nodes": 4835,
+      "edges": 3858,
+      "slots": 7036,
+      "slots_filled": 3858
+    },
+    "mononym_": {
+      "targets": 200,
+      "nodes": 413,
+      "edges": 213,
+      "slots": 716,
+      "slots_filled": 213
+    }
+  },
+  "empty_slot_reasons": {
+    "no_holder_in_bucket": 3474,
+    "recent_or_bot": 145,
+    "only_full_name_twins": 43,
+    "only_mononyms_or_unusable_names": 19
+  },
+  "slots_by_bucket": [
+    {
+      "target_bucket": 1,
+      "bucket": 1,
+      "filled": 141,
+      "slots": 373
+    },
+    {
+      "target_bucket": 1,
+      "bucket": 2,
+      "filled": 238,
+      "slots": 373
+    },
+    {
+      "target_bucket": 1,
+      "bucket": 3,
+      "filled": 286,
+      "slots": 373
+    },
+    {
+      "target_bucket": 1,
+      "bucket": 4,
+      "filled": 305,
+      "slots": 373
+    },
+    {
+      "target_bucket": 1,
+      "bucket": 5,
+      "filled": 300,
+      "slots": 373
+    },
+    {
+      "target_bucket": 1,
+      "bucket": 6,
+      "filled": 293,
+      "slots": 373
+    },
+    {
+      "target_bucket": 2,
+      "bucket": 2,
+      "filled": 121,
+      "slots": 371
+    },
+    {
+      "target_bucket": 2,
+      "bucket": 3,
+      "filled": 211,
+      "slots": 371
+    },
+    {
+      "target_bucket": 2,
+      "bucket": 4,
+      "filled": 254,
+      "slots": 371
+    },
+    {
+      "target_bucket": 2,
+      "bucket": 5,
+      "filled": 264,
+      "slots": 371
+    },
+    {
+      "target_bucket": 2,
+      "bucket": 6,
+      "filled": 240,
+      "slots": 371
+    },
+    {
+      "target_bucket": 3,
+      "bucket": 3,
+      "filled": 130,
+      "slots": 368
+    },
+    {
+      "target_bucket": 3,
+      "bucket": 4,
+      "filled": 193,
+      "slots": 368
+    },
+    {
+      "target_bucket": 3,
+      "bucket": 5,
+      "filled": 206,
+      "slots": 368
+    },
+    {
+      "target_bucket": 3,
+      "bucket": 6,
+      "filled": 188,
+      "slots": 368
+    },
+    {
+      "target_bucket": 4,
+      "bucket": 4,
+      "filled": 114,
+      "slots": 367
+    },
+    {
+      "target_bucket": 4,
+      "bucket": 5,
+      "filled": 156,
+      "slots": 367
+    },
+    {
+      "target_bucket": 4,
+      "bucket": 6,
+      "filled": 152,
+      "slots": 367
+    },
+    {
+      "target_bucket": 5,
+      "bucket": 5,
+      "filled": 92,
+      "slots": 365
+    },
+    {
+      "target_bucket": 5,
+      "bucket": 6,
+      "filled": 117,
+      "slots": 365
+    },
+    {
+      "target_bucket": 6,
+      "bucket": 6,
+      "filled": 70,
+      "slots": 356
+    }
+  ],
+  "seconds": 725.5
+}

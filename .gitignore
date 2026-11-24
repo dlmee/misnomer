@@ -1,0 +1,31 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*:Zone.Identifier
+# private: Claude Code transcripts; live-page runs (may hold names people typed in)
+chat_history/
+version_2/test_06/live/
+# large or regenerable data
+version_1/.wiki_text_cache/
+version_2/raw/
+version_2/wikidata/
+version_2/pageviews/
+version_2/test_06/*
+!version_2/test_06/*.py
+# ...but keep the small result tables of the batch (not the per-call logs)
+!version_2/test_06/profiles/
+version_2/test_06/profiles/*
+!version_2/test_06/profiles/batch_log*.tsv
+!version_2/test_06/profiles/batch_manifest.json
+!version_2/test_06/profiles/queue*.tsv
+!version_2/test_06/profiles/bleed_pairs.tsv
+!version_2/test_06/profiles/default_profile.tsv
+!version_2/test_06/profiles/*.sh
+version_2/*.parquet
+version_2/*.npz
+version_2/*.log
+version_2/*.html
+version_2/attributes_raw*.tsv
+version_2/attributes_clean.tsv
+version_2/attributes_kept.tsv

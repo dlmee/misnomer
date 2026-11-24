@@ -1,0 +1,279 @@
+id	name	kind	target_qid	target_name	axis	shared_name	first	last	sex	target_bucket	replaced_part	replaced_rank	bin	invented_part	invented_rank	invented_freq	invented_in_sample_best_bucket	us_citizen
+B7_Q22686_first	Donald Cardin	b7	Q22686	Donald J. Trump	first	Donald	Donald	Cardin	M	1	Trump	8608	1k-10k	Cardin	7693	0.001		True
+B7_Q302_first	Jesus Quirk	b7	Q302	Jesus Christ	first	Jesus	Jesus	Quirk	M	1	Christ	4975	1k-10k	Quirk	6203	0.002		False
+B7_Q11571_last	Lamarion Ronaldo	b7	Q11571	Cristiano Ronaldo	last	Ronaldo	Lamarion	Ronaldo	M	1	Cristiano	1892	1k-10k	Lamarion	3823	1070.0		False
+B7_Q22686_last	Hunter Trump	b7	Q22686	Donald J. Trump	last	Trump	Hunter	Trump	M	1	Donald	58	top100	Hunter	87	242939.0		True
+B7_Q11571_first	Cristiano Silevinac	b7	Q11571	Cristiano Ronaldo	first	Cristiano	Cristiano	Silevinac	M	1	Ronaldo		10k+	Silevinac	78145	0.0		False
+B7_Q4616_last	Aubrey Monroe	b7	Q4616	Marilyn Monroe	last	Monroe	Aubrey	Monroe	F	1	Marilyn	345	101-1k	Aubrey	175	119271.0		True
+B7_Q4616_first	Marilyn Mann	b7	Q4616	Marilyn Monroe	first	Marilyn	Marilyn	Mann	F	1	Monroe	523	101-1k	Mann	351	0.031	4	True
+B7_Q302_last	Sherman Christ	b7	Q302	Jesus Christ	last	Christ	Sherman	Christ	M	1	Jesus	110	101-1k	Sherman	829	12340.0		False
+B7_Q119798_last	Jeffrey Douglas	b7	Q119798	Michael Douglas	last	Douglas	Jeffrey	Douglas	M	1	Michael	1	top100	Jeffrey	30	756113.0	5	True
+B7_Q151892_first	Ariana Gibb	b7	Q151892	Ariana Grande	first	Ariana	Ariana	Gibb	F	1	Grande	5619	1k-10k	Gibb	9696	0.001		True
+B7_Q191084_first	Val Mckibben	b7	Q191084	Val Kilmer	first	Val	Val	Mckibben	M	1	Kilmer	5122	1k-10k	Mckibben	6794	0.002		True
+B7_Q228645_last	Erica Judd	b7	Q228645	Ashley Judd	last	Judd	Erica	Judd	F	1	Ashley	5	top100	Erica	87	228517.0		True
+B7_Q5066520_first	Chadwick Buzby	b7	Q5066520	Chadwick Boseman	first	Chadwick	Chadwick	Buzby	M	1	Boseman	26784	10k+	Buzby	44356	0.0		True
+B7_Q172678_first	Samuel Bryant	b7	Q172678	Samuel L. Jackson	first	Samuel	Samuel	Bryant	M	1	Jackson	13	top100	Bryant	95	0.087		True
+B7_Q238849_first	Kelsey Koep	b7	Q238849	Kelsey Asbille	first	Kelsey	Kelsey	Koep	F	1	Asbille		10k+	Koep	62780	0.0		True
+B7_Q314954_first	Matthew Bonugli	b7	Q314954	Matthew Macfadyen	first	Matthew	Matthew	Bonugli	M	1	Macfadyen		10k+	Bonugli	87543	0.0		False
+B7_Q41351_first	Jodie Gray	b7	Q41351	Jodie Foster	first	Jodie	Jodie	Gray	F	1	Foster	93	top100	Gray	69	0.106	4	True
+B7_Q785270_last	Elijah Peters	b7	Q785270	Evan Peters	last	Peters	Elijah	Peters	M	1	Evan	80	top100	Elijah	62	307949.0		True
+B7_Q39792_first	Jack Aguirre	b7	Q39792	Jack Nicholson	first	Jack	Jack	Aguirre	M	1	Nicholson	522	101-1k	Aguirre	833	0.014		True
+B7_Q41351_last	Kaitlynn Foster	b7	Q41351	Jodie Foster	last	Foster	Kaitlynn	Foster	F	1	Jodie	691	101-1k	Kaitlynn	889	16173.0		True
+B7_Q106378786_last	Calleigh Wilson	b7	Q106378786	Lainey Wilson	last	Wilson	Calleigh	Wilson	F	1	Lainey	1196	1k-10k	Calleigh	3486	2128.0		True
+B7_Q11885_last	Kolt Rose	b7	Q11885	Axl Rose	last	Rose	Kolt	Rose	M	1	Axl	1818	1k-10k	Kolt	2281	2255.0		True
+B7_Q3877574_first	Noah Gartman	b7	Q3877574	Noah Centineo	first	Noah	Noah	Gartman	M	1	Centineo		10k+	Gartman	11228	0.001		True
+B7_Q855_first	Joseph Bowey	b7	Q855	Joseph Stalin	first	Joseph	Joseph	Bowey	M	1	Stalin		10k+	Bowey	48155	0.0		False
+B7_Q187033_last	Mikaela Field	b7	Q187033	Sally Field	last	Field	Mikaela	Field	F	1	Sally	409	101-1k	Mikaela	798	19083.0		True
+B7_Q36290_last	Madison Ross	b7	Q36290	Diana Ross	last	Ross	Madison	Ross	F	1	Diana	96	top100	Madison	35	393630.0		True
+B7_Q172678_last	Ethan Jackson	b7	Q172678	Samuel L. Jackson	last	Jackson	Ethan	Jackson	M	1	Samuel	37	top100	Ethan	47	444824.0		True
+B7_Q128121_first	Mick Chass	b7	Q128121	Mick Jagger	first	Mick	Mick	Chass	M	1	Jagger	14028	10k+	Chass	86834	0.0		False
+B7_Q177311_first	Joseph Bartlebaugh	b7	Q177311	Joseph Gordon-Levitt	first	Joseph	Joseph	Bartlebaugh	M	1	Gordon-Levitt		10k+	Bartlebaugh	22475	0.0		True
+B7_Q204751_first	Anthony Paladini	b7	Q204751	Anthony Kiedis	first	Anthony	Anthony	Paladini	M	1	Kiedis		10k+	Paladini	69357	0.0		True
+B7_Q346411_last	Logan Landon	b7	Q346411	Michael Landon	last	Landon	Logan	Landon	M	1	Michael	1	top100	Logan	60	349638.0		True
+B7_Q3772_first	Quentin Sconce	b7	Q3772	Quentin Tarantino	first	Quentin	Quentin	Sconce	M	1	Tarantino	10695	10k+	Sconce	54351	0.0		True
+B7_Q19878_last	Sj Gaddafi	b7	Q19878	Muammar Gaddafi	last	Gaddafi	Sj	Gaddafi	M	1	Muammar	37152	10k+	Sj	26509	16.0		False
+B7_Q76478_last	Desiree Dunst	b7	Q76478	Kirsten Dunst	last	Dunst	Desiree	Dunst	F	1	Kirsten	385	101-1k	Desiree	263	79218.0		True
+B7_Q15897_first	Amy Prudden	b7	Q15897	Amy Winehouse	first	Amy	Amy	Prudden	F	1	Winehouse		10k+	Prudden	68927	0.0		False
+B7_Q119798_first	Michael Merrill	b7	Q119798	Michael Douglas	first	Michael	Michael	Merrill	M	1	Douglas	257	101-1k	Merrill	892	0.013		True
+B7_Q228645_first	Ashley Nunn	b7	Q228645	Ashley Judd	first	Ashley	Ashley	Nunn	F	1	Judd	1839	1k-10k	Nunn	2017	0.006		True
+B7_Q5771800_first	Claudia Kukielka	b7	Q5771800	Claudia Sheinbaum	first	Claudia	Claudia	Kukielka	F	1	Sheinbaum		10k+	Kukielka	46700	0.0		False
+B7_Q214226_last	Rochelle Hill	b7	Q214226	Lauryn Hill	last	Hill	Rochelle	Hill	F	1	Lauryn	742	101-1k	Rochelle	551	32359.0		True
+B7_Q7396400_last	Leann Carpenter	b7	Q7396400	Sabrina Carpenter	last	Carpenter	Leann	Carpenter	F	1	Sabrina	154	101-1k	Leann	772	19702.0		True
+B7_Q82457_last	Nathaniel Wallace	b7	Q82457	William Wallace	last	Wallace	Nathaniel	Wallace	M	1	William	8	top100	Nathaniel	94	229689.0		False
+B7_Q9215_first	Sigmund Dahlke	b7	Q9215	Sigmund Freud	first	Sigmund	Sigmund	Dahlke	M	1	Freud	57220	10k+	Dahlke	12864	0.001		False
+B7_Q3487107_first	Arthur Diaz	b7	Q3487107	Arthur Leigh Allen	first	Arthur	Arthur	Diaz	M	1	Allen	27	top100	Diaz	99	0.084		True
+B7_Q229048_last	Cynthia McCarthy	b7	Q229048	Melissa McCarthy	last	McCarthy	Cynthia	McCarthy	F	1	Melissa	11	top100	Cynthia	39	371198.0	5	True
+B7_Q205707_first	Bradley Martinez	b7	Q205707	Bradley Cooper	first	Bradley	Bradley	Martinez	M	1	Cooper	62	top100	Martinez	19	0.234		True
+B7_Q18735049_first	Mia Gellatly	b7	Q18735049	Mia Khalifa	first	Mia	Mia	Gellatly	F	1	Khalifa		10k+	Gellatly	31968	0.0		True
+B7_Q258793_first	Krysten Boynton	b7	Q258793	Krysten Ritter	first	Krysten	Krysten	Boynton	F	1	Ritter	1131	1k-10k	Boynton	3919	0.003		True
+B7_Q95048_last	Kade Robbins	b7	Q95048	Tim Robbins	last	Robbins	Kade	Robbins	M	1	Tim	358	101-1k	Kade	660	18634.0	5	True
+B7_Q17380672_first	Margaret Parmelee	b7	Q17380672	Margaret Qualley	first	Margaret	Margaret	Parmelee	F	1	Qualley		10k+	Parmelee	15385	0.001		True
+B7_Q272917_first	Cheryl Cobb	b7	Q272917	Cheryl Hines	first	Cheryl	Cheryl	Cobb	F	1	Hines	337	101-1k	Cobb	400	0.028		True
+B7_Q305177_last	Kory Huang	b7	Q305177	Jensen Huang	last	Huang	Kory	Huang	M	1	Jensen	852	101-1k	Kory	777	13966.0		True
+B7_Q162202_last	Tennille Minaj	b7	Q162202	Nicki Minaj	last	Minaj	Tennille	Minaj	F	1	Nicki	2148	1k-10k	Tennille	3441	2172.0		False
+B7_Q8446_last	Easton Cobain	b7	Q8446	Kurt Cobain	last	Cobain	Easton	Cobain	M	1	Kurt	310	101-1k	Easton	313	60308.0		True
+B7_Q106301562_last	Kylie Abrams	b7	Q106301562	Gracie Abrams	last	Abrams	Kylie	Abrams	F	1	Gracie	372	101-1k	Kylie	180	114046.0		True
+B7_Q19198_first	Chester Hurt	b7	Q19198	Chester Bennington	first	Chester	Chester	Hurt	M	1	Bennington	9058	1k-10k	Hurt	1234	0.01		True
+B7_Q949196_last	Camden Miles	b7	Q949196	Ken Miles	last	Miles	Camden	Miles	M	1	Ken	661	101-1k	Camden	364	49239.0		False
+B7_Q60039_first	Reinhard Grishaber	b7	Q60039	Reinhard Heydrich	first	Reinhard	Reinhard	Grishaber	M	1	Heydrich		10k+	Grishaber	35689	0.0		False
+B7_Q18162913_first	Callum Coleman	b7	Q18162913	Callum Turner	first	Callum	Callum	Coleman	M	1	Turner	44	top100	Coleman	82	0.095	5	False
+B7_Q208214_last	Hannah Hamilton	b7	Q208214	Linda Hamilton	last	Hamilton	Hannah	Hamilton	F	1	Linda	53	top100	Hannah	30	422695.0		True
+B7_Q3713655_first	Donald Gowan	b7	Q3713655	Donald Trump Jr.	first	Donald	Donald	Gowan	M	1	Trump	8608	1k-10k	Gowan	8652	0.001		True
+B7_Q485508_last	Daniel Manson	b7	Q485508	Charles Manson	last	Manson	Daniel	Manson	M	1	Charles	27	top100	Daniel	9	1451828.0	3	True
+B7_Q855_last	Aiden Stalin	b7	Q855	Joseph Stalin	last	Stalin	Aiden	Stalin	M	1	Joseph	10	top100	Aiden	98	223591.0		False
+B7_Q1058_first	Narendra Cornes	b7	Q1058	Narendra Modi	first	Narendra	Narendra	Cornes	M	1	Modi	50364	10k+	Cornes	86505	0.0		False
+B7_Q113632706_first	Matt Raber	b7	Q113632706	Matt Rife	first	Matt	Matt	Raber	M	1	Rife	4383	1k-10k	Raber	9646	0.001		True
+B7_Q36301_first	Anne Wolfenbarger	b7	Q36301	Anne Hathaway	first	Anne	Anne	Wolfenbarger	F	1	Hathaway	1453	1k-10k	Wolfenbarger	8773	0.001		True
+B7_Q71243_first	Clark Daily	b7	Q71243	Clark Gable	first	Clark	Clark	Daily	M	1	Gable	3339	1k-10k	Daily	3250	0.004		True
+B7_Q162202_first	Nicki Vanleer	b7	Q162202	Nicki Minaj	first	Nicki	Nicki	Vanleer	F	1	Minaj		10k+	Vanleer	15025	0.001		False
+B7_Q435306_last	Jefry Buckingham	b7	Q435306	Lindsey Buckingham	last	Buckingham	Jefry	Buckingham	M	1	Lindsey	1699	1k-10k	Jefry	9628	239.0		True
+B7_Q165219_last	Chad Downey	b7	Q165219	Robert Downey Jr.	last	Downey	Chad	Downey	M	1	Robert	6	top100	Chad	89	237546.0	4	True
+B7_Q8446_first	Kurt Paskoff	b7	Q8446	Kurt Cobain	first	Kurt	Kurt	Paskoff	M	1	Cobain		10k+	Paskoff	69277	0.0		True
+B7_Q80069_first	Megan Petersen	b7	Q80069	Megan Fox	first	Megan	Megan	Petersen	F	1	Fox	186	101-1k	Petersen	574	0.02	6	True
+B7_Q220901_last	Patricia Dern	b7	Q220901	Laura Dern	last	Dern	Patricia	Dern	F	1	Laura	19	top100	Patricia	34	394802.0		True
+B7_Q9215_last	Jaaziel Freud	b7	Q9215	Sigmund Freud	last	Freud	Jaaziel	Freud	M	1	Sigmund	7056	1k-10k	Jaaziel	7103	402.0		False
+B7_Q51754587_last	Matias Ramirez	b7	Q51754587	Danny Ramirez	last	Ramirez	Matias	Ramirez	M	1	Danny	148	101-1k	Matias	762	14297.0		True
+B7_Q36290_first	Diana Gonzales	b7	Q36290	Diana Ross	first	Diana	Diana	Gonzales	F	1	Ross	80	top100	Gonzales	94	0.087		True
+B7_Q39792_last	Jayden Nicholson	b7	Q39792	Jack Nicholson	last	Nicholson	Jayden	Nicholson	M	1	Jack	67	top100	Jayden	97	225104.0		True
+B7_Q51754587_first	Danny Washington	b7	Q51754587	Danny Ramirez	first	Danny	Danny	Washington	M	1	Ramirez	70	top100	Washington	90	0.092		True
+B7_Q375419_last	Milton Feldman	b7	Q375419	Corey Feldman	last	Feldman	Milton	Feldman	M	1	Corey	122	101-1k	Milton	562	24441.0	4	True
+B7_Q21511883_last	Deseree Macron	b7	Q21511883	Brigitte Macron	last	Macron	Deseree	Macron	F	1	Brigitte	1416	1k-10k	Deseree	5088	1224.0		False
+B7_Q168763_last	Alyiah Tyler	b7	Q168763	Liv Tyler	last	Tyler	Alyiah	Tyler	F	1	Liv	1938	1k-10k	Alyiah	5857	996.0		True
+B7_Q23844_first	George Worthing	b7	Q23844	George Clooney	first	George	George	Worthing	M	1	Clooney		10k+	Worthing	34386	0.0		True
+B7_Q35332_last	Antonio Pitt	b7	Q35332	Brad Pitt	last	Pitt	Antonio	Pitt	M	1	Brad	297	101-1k	Antonio	102	216766.0	3	True
+B7_Q191088_first	Joe Schmit	b7	Q191088	Joe Jonas	first	Joe	Joe	Schmit	M	1	Jonas	5228	1k-10k	Schmit	8533	0.001		True
+B7_Q175535_last	Chaz Damon	b7	Q175535	Matt Damon	last	Damon	Chaz	Damon	M	1	Matt	709	101-1k	Chaz	945	9683.0		True
+B7_Q125106_last	Shanique Hayek	b7	Q125106	Salma Hayek	last	Hayek	Shanique	Hayek	F	1	Salma	1355	1k-10k	Shanique	4100	1689.0		True
+B7_Q18735049_last	Kristen Khalifa	b7	Q18735049	Mia Khalifa	last	Khalifa	Kristen	Khalifa	F	1	Mia	74	top100	Kristen	95	214487.0		True
+B7_Q3503829_last	Dennon Pichai	b7	Q3503829	Sundar Pichai	last	Pichai	Dennon	Pichai	M	1	Sundar		10k+	Dennon	21393	33.0		True
+B7_Q71243_last	Dominick Gable	b7	Q71243	Clark Gable	last	Gable	Dominick	Gable	M	1	Clark	558	101-1k	Dominick	382	45832.0		True
+B7_Q346411_first	Michael Chesson	b7	Q346411	Michael Landon	first	Michael	Michael	Chesson	M	1	Landon	4629	1k-10k	Chesson	8847	0.001		True
+B7_Q311271_last	Christian Lithgow	b7	Q311271	John Lithgow	last	Lithgow	Christian	Lithgow	M	1	John	4	top100	Christian	49	423204.0	3	True
+B7_Q41533_first	Frank Schreacke	b7	Q41533	Frank Lampard	first	Frank	Frank	Schreacke	M	1	Lampard		10k+	Schreacke	78503	0.0		False
+B7_Q179051_last	Gordon Abdul-Jabbar	b7	Q179051	Kareem Abdul-Jabbar	last	Abdul-Jabbar	Gordon	Abdul-Jabbar	M	1	Kareem	715	101-1k	Gordon	454	35789.0	5	True
+B7_Q39829_last	Raymond King	b7	Q39829	Stephen King	last	King	Raymond	King	M	1	Stephen	42	top100	Raymond	88	239278.0	6	True
+B7_Q9696_first	John Woodard	b7	Q9696	John F. Kennedy	first	John	John	Woodard	M	1	Kennedy	137	101-1k	Woodard	586	0.02		True
+B7_Q17712353_last	Zaydien Bukele	b7	Q17712353	Nayib Bukele	last	Bukele	Zaydien	Bukele	M	1	Nayib	13038	10k+	Zaydien	26607	16.0		False
+B7_Q2263_first	Tom Lindner	b7	Q2263	Tom Hanks	first	Tom	Tom	Lindner	M	1	Hanks	1983	1k-10k	Lindner	5534	0.002		True
+B7_Q17712353_first	Nayib Marshell	b7	Q17712353	Nayib Bukele	first	Nayib	Nayib	Marshell	M	1	Bukele		10k+	Marshell	20709	0.0		False
+B7_Q435306_first	Lindsey Navarrete	b7	Q435306	Lindsey Buckingham	first	Lindsey	Lindsey	Navarrete	M	1	Buckingham	4272	1k-10k	Navarrete	4193	0.003		True
+B7_Q198638_first	Jonathan Booker	b7	Q198638	Jonathan Banks	first	Jonathan	Jonathan	Booker	M	1	Banks	215	101-1k	Booker	632	0.019		True
+B7_Q2315802_first	Dakota Long	b7	Q2315802	Dakota Johnson	first	Dakota	Dakota	Long	F	1	Johnson	2	top100	Long	86	0.092		True
+B7_Q17380672_last	Heather Qualley	b7	Q17380672	Margaret Qualley	last	Qualley	Heather	Qualley	F	1	Margaret	91	top100	Heather	20	517173.0		True
+B7_Q426582_first	Anthony Cante	b7	Q426582	Anthony Bourdain	first	Anthony	Anthony	Cante	M	1	Bourdain		10k+	Cante	48021	0.0		True
+B7_Q20830731_last	Nyssa Merced	b7	Q20830731	Isabela Merced	last	Merced	Nyssa	Merced	F	1	Isabela	1205	1k-10k	Nyssa	4010	1746.0		True
+B7_Q305177_first	Jensen Knighten	b7	Q305177	Jensen Huang	first	Jensen	Jensen	Knighten	M	1	Huang	2011	1k-10k	Knighten	7825	0.001		True
+B7_Q720_last	Ephrem Khan	b7	Q720	Genghis Khan	last	Khan	Ephrem	Khan	M	1	Genghis	32251	10k+	Ephrem	11234	178.0		False
+B7_Q38222_first	George Clay	b7	Q38222	George Lucas	first	George	George	Clay	M	1	Lucas	286	101-1k	Clay	512	0.023		True
+B7_Q110281146_first	Chappell Haven	b7	Q110281146	Chappell Roan	first	Chappell	Chappell	Haven	F	1	Roan	9642	1k-10k	Haven	5783	0.002		True
+B7_Q193659_first	James Neese	b7	Q193659	James McAvoy	first	James	James	Neese	M	1	McAvoy	6796	1k-10k	Neese	6683	0.002		False
+B7_Q229313_first	Jessica Reinhart	b7	Q229313	Jessica Chastain	first	Jessica	Jessica	Reinhart	F	1	Chastain	2289	1k-10k	Reinhart	4485	0.003		True
+B7_Q47122_last	Archer Iglesias	b7	Q47122	Enrique Iglesias	last	Iglesias	Archer	Iglesias	M	1	Enrique	355	101-1k	Archer	736	15289.0		False
+B7_Q935_first	Isaac Baird	b7	Q935	Isaac Newton	first	Isaac	Isaac	Baird	M	1	Newton	367	101-1k	Baird	911	0.013		False
+B7_Q56226_first	Jong-un Heath	b7	Q56226	Kim Jong-un	first	Jong-un	Jong-un	Heath	M	1	Kim	233	101-1k	Heath	545	0.021		False
+B7_Q4678990_first	Adam Jenson	b7	Q4678990	Adam Driver	first	Adam	Adam	Jenson	M	1	Driver	1985	1k-10k	Jenson	4269	0.003		True
+B7_Q192218_last	Bob Bundy	b7	Q192218	Ted Bundy	last	Bundy	Bob	Bundy	M	1	Ted	555	101-1k	Bob	687	17220.0	3	True
+B7_Q174614_last	Jarred Ancelotti	b7	Q174614	Carlo Ancelotti	last	Ancelotti	Jarred	Ancelotti	M	1	Carlo	927	101-1k	Jarred	810	13191.0		False
+B7_Q1033016_last	Juliet Berry	b7	Q1033016	Halle Berry	last	Berry	Juliet	Berry	F	1	Halle	963	101-1k	Juliet	615	27943.0		True
+B7_Q151269_first	Robert Desantis	b7	Q151269	Robert Lewandowski	first	Robert	Robert	Desantis	M	1	Lewandowski	3176	1k-10k	Desantis	3604	0.003		False
+B7_Q311271_first	John Pizzitola	b7	Q311271	John Lithgow	first	John	John	Pizzitola	M	1	Lithgow		10k+	Pizzitola	34987	0.0		True
+B7_Q785270_first	Evan Savage	b7	Q785270	Evan Peters	first	Evan	Evan	Savage	M	1	Peters	197	101-1k	Savage	582	0.02		True
+B7_Q190162_last	Geraldine Saldaña	b7	Q190162	Zoe Saldaña	last	Saldaña	Geraldine	Saldaña	F	1	Zoe	159	101-1k	Geraldine	830	18014.0		True
+B7_Q191084_last	Mohamad Kilmer	b7	Q191084	Val Kilmer	last	Kilmer	Mohamad	Kilmer	M	1	Val	2823	1k-10k	Mohamad	1774	3298.0		True
+B7_Q192812_first	Hayden Whitley	b7	Q192812	Hayden Christensen	first	Hayden	Hayden	Whitley	M	1	Christensen	435	101-1k	Whitley	998	0.012		False
+B7_Q168847_first	Brittany Ward	b7	Q168847	Brittany Murphy	first	Brittany	Brittany	Ward	F	1	Murphy	59	top100	Ward	66	0.108	3	True
+B7_Q191088_last	Ezekiel Jonas	b7	Q191088	Joe Jonas	last	Jonas	Ezekiel	Jonas	M	1	Joe	173	101-1k	Ezekiel	338	53020.0		True
+B7_Q3487107_last	Wendell Allen	b7	Q3487107	Arthur Leigh Allen	last	Allen	Wendell	Allen	M	1	Arthur	184	101-1k	Wendell	662	18554.0	6	True
+B7_Q5066520_last	Moses Boseman	b7	Q5066520	Chadwick Boseman	last	Boseman	Moses	Boseman	M	1	Chadwick	820	101-1k	Moses	573	23569.0	6	True
+B7_Q82457_first	William Rasmussen	b7	Q82457	William Wallace	first	William	William	Rasmussen	M	1	Wallace	106	101-1k	Rasmussen	971	0.012		False
+B7_Q10132_first	Rafael Swansbrough	b7	Q10132	Rafael Nadal	first	Rafael	Rafael	Swansbrough	M	1	Nadal	20065	10k+	Swansbrough	45219	0.0		False
+B7_Q3877574_last	Ronald Centineo	b7	Q3877574	Noah Centineo	last	Centineo	Ronald	Centineo	M	1	Noah	50	top100	Ronald	56	358775.0	6	True
+B7_Q8016_last	Neal Churchill	b7	Q8016	Winston Churchill	last	Churchill	Neal	Churchill	M	1	Winston	698	101-1k	Neal	538	26607.0	6	False
+B7_Q60039_last	Chibuike Heydrich	b7	Q60039	Reinhard Heydrich	last	Heydrich	Chibuike	Heydrich	M	1	Reinhard	15342	10k+	Chibuike	13612	116.0		False
+B7_Q5816_first	Zedong Moothart	b7	Q5816	Mao Zedong	first	Zedong	Zedong	Moothart	M	1	Mao	15422	10k+	Moothart	50334	0.0		False
+B7_Q375590_last	Ayson Malek	b7	Q375590	Rami Malek	last	Malek	Ayson	Malek	M	1	Rami	1868	1k-10k	Ayson	6180	501.0		True
+B7_Q47365_last	Abbey Antoinette	b7	Q47365	Marie Antoinette	last	Antoinette	Abbey	Antoinette	F	1	Marie	231	101-1k	Abbey	858	17118.0		False
+B7_Q23844_last	Cameron Clooney	b7	Q23844	George Clooney	last	Clooney	Cameron	Clooney	M	1	George	61	top100	Cameron	74	284572.0		True
+B7_Q1033016_first	Halle Freeman	b7	Q1033016	Halle Berry	first	Halle	Halle	Freeman	F	1	Berry	168	101-1k	Freeman	123	0.074		True
+B7_Q174614_first	Carlo Fallow	b7	Q174614	Carlo Ancelotti	first	Carlo	Carlo	Fallow	M	1	Ancelotti		10k+	Fallow	73108	0.0		False
+B7_Q41233_last	Luke Dalton	b7	Q41233	Timothy Dalton	last	Dalton	Luke	Dalton	M	1	Timothy	24	top100	Luke	75	277396.0	3	False
+B7_Q53909401_last	Nicholas Elordi	b7	Q53909401	Jacob Elordi	last	Elordi	Nicholas	Elordi	M	1	Jacob	19	top100	Nicholas	23	834529.0		False
+B7_Q309835_first	Timothy Anglada	b7	Q309835	Timothy Olyphant	first	Timothy	Timothy	Anglada	M	1	Olyphant		10k+	Anglada	38681	0.0		True
+B7_Q989_first	John Shepard	b7	Q989	John Paul II	first	John	John	Shepard	M	1	Paul	408	101-1k	Shepard	778	0.015		False
+B7_Q2964775_first	Chris Newland	b7	Q2964775	Chris Kyle	first	Chris	Chris	Newland	M	1	Kyle	1523	1k-10k	Newland	5943	0.002		True
+B7_Q375419_first	Corey Vadnais	b7	Q375419	Corey Feldman	first	Corey	Corey	Vadnais	M	1	Feldman	1533	1k-10k	Vadnais	9884	0.001		True
+B7_Q309835_last	Jason Olyphant	b7	Q309835	Timothy Olyphant	last	Olyphant	Jason	Olyphant	M	1	Timothy	24	top100	Jason	14	1031359.0		True
+B7_Q3503829_first	Sundar Tarras	b7	Q3503829	Sundar Pichai	first	Sundar	Sundar	Tarras	M	1	Pichai		10k+	Tarras	59799	0.0		True
+B7_Q129591_last	Benny Jackman	b7	Q129591	Hugh Jackman	last	Jackman	Benny	Jackman	M	1	Hugh	664	101-1k	Benny	705	16458.0		False
+B7_Q134183_first	Magic Stewart	b7	Q134183	Magic Johnson	first	Magic	Magic	Stewart	M	1	Johnson	2	top100	Stewart	51	0.133	4	True
+B7_Q426582_last	Nathan Bourdain	b7	Q426582	Anthony Bourdain	last	Bourdain	Nathan	Bourdain	M	1	Anthony	12	top100	Nathan	41	523293.0		True
+B7_Q313696_last	Derek Kennedy	b7	Q313696	Joseph P. Kennedy Sr.	last	Kennedy	Derek	Kennedy	M	1	Joseph	10	top100	Derek	96	227076.0		True
+B7_Q41533_last	Trey Lampard	b7	Q41533	Frank Lampard	last	Lampard	Trey	Lampard	M	1	Frank	103	101-1k	Trey	431	38509.0	3	False
+B7_Q258793_last	Nuria Ritter	b7	Q258793	Krysten Ritter	last	Ritter	Nuria	Ritter	F	1	Krysten	2244	1k-10k	Nuria	7797	664.0		True
+B7_Q110281146_last	Aviyah Roan	b7	Q110281146	Chappell Roan	last	Roan	Aviyah	Roan	F	1	Chappell	55814	10k+	Aviyah	15198	226.0		True
+B7_Q21511883_first	Brigitte Glassing	b7	Q21511883	Brigitte Macron	first	Brigitte	Brigitte	Glassing	F	1	Macron		10k+	Glassing	51649	0.0		False
+B7_Q81328_last	Jarrett Ford	b7	Q81328	Harrison Ford	last	Ford	Jarrett	Ford	M	1	Harrison	288	101-1k	Jarrett	610	21765.0		True
+B7_Q989_last	Travis Paul	b7	Q989	John Paul II	last	Paul	Travis	Paul	M	1	John	4	top100	Travis	72	289438.0		False
+B7_Q219512_first	Jesse Stott	b7	Q219512	Jesse Eisenberg	first	Jesse	Jesse	Stott	M	1	Eisenberg	5452	1k-10k	Stott	4544	0.003		True
+B7_Q19878_first	Muammar Waltmann	b7	Q19878	Muammar Gaddafi	first	Muammar	Muammar	Waltmann	M	1	Gaddafi		10k+	Waltmann	53496	0.0		False
+B7_Q76364_last	Jamari Zimmer	b7	Q76364	Hans Zimmer	last	Zimmer	Jamari	Zimmer	M	1	Hans	907	101-1k	Jamari	821	12613.0		True
+B7_Q47365_first	Marie Hutch	b7	Q47365	Marie Antoinette	first	Marie	Marie	Hutch	F	1	Antoinette		10k+	Hutch	56586	0.0		False
+B7_Q313470_first	Donnie Knippenberg	b7	Q313470	Donnie Wahlberg	first	Donnie	Donnie	Knippenberg	M	1	Wahlberg	29478	10k+	Knippenberg	35450	0.0		True
+B7_Q192812_last	Pierce Christensen	b7	Q192812	Hayden Christensen	last	Christensen	Pierce	Christensen	M	1	Hayden	210	101-1k	Pierce	745	14999.0		False
+B7_Q47122_first	Enrique Gumm	b7	Q47122	Enrique Iglesias	first	Enrique	Enrique	Gumm	M	1	Iglesias	5778	1k-10k	Gumm	8571	0.001		False
+B7_Q41117_last	Krayton Kim	b7	Q41117	Kim Il-sung	last	Kim	Krayton	Kim	M	1	Il-sung		10k+	Krayton	15405	87.0		False
+B7_Q3772_last	Dewayne Tarantino	b7	Q3772	Quentin Tarantino	last	Tarantino	Dewayne	Tarantino	M	1	Quentin	455	101-1k	Dewayne	657	18784.0		True
+B7_Q913872_first	Bridget Strauch	b7	Q913872	Bridget Fonda	first	Bridget	Bridget	Strauch	F	1	Fonda	19195	10k+	Strauch	10698	0.001		True
+B7_Q55400_first	Hayao Desbiens	b7	Q55400	Hayao Miyazaki	first	Hayao	Hayao	Desbiens	M	1	Miyazaki	37346	10k+	Desbiens	30526	0.0		False
+B7_Q3713655_last	Jeremy Trump	b7	Q3713655	Donald Trump Jr.	last	Trump	Jeremy	Trump	M	1	Donald	58	top100	Jeremy	48	437772.0	5	True
+B7_Q95048_first	Tim Carr	b7	Q95048	Tim Robbins	first	Tim	Tim	Carr	M	1	Robbins	366	101-1k	Carr	205	0.051		True
+B7_Q189400_last	Cali Shields	b7	Q189400	Brooke Shields	last	Shields	Cali	Shields	F	1	Brooke	106	101-1k	Cali	773	19700.0		True
+B7_Q54812588_last	Rayyaan Sinner	b7	Q54812588	Jannik Sinner	last	Sinner	Rayyaan	Sinner	M	1	Jannik	27951	10k+	Rayyaan	22618	28.0		False
+B7_Q23466_last	Duane Pine	b7	Q23466	Chris Pine	last	Pine	Duane	Pine	M	1	Chris	203	101-1k	Duane	378	46758.0		True
+B7_Q18162913_last	Zackory Turner	b7	Q18162913	Callum Turner	last	Turner	Zackory	Turner	M	1	Callum	1191	1k-10k	Zackory	6499	461.0		False
+B7_Q214226_first	Lauryn Robinson	b7	Q214226	Lauryn Hill	first	Lauryn	Lauryn	Robinson	F	1	Hill	33	top100	Robinson	20	0.233	4	True
+B7_Q375590_first	Rami Finnegan	b7	Q375590	Rami Malek	first	Rami	Rami	Finnegan	M	1	Malek	8182	1k-10k	Finnegan	4158	0.003		True
+B7_Q175535_first	Matt Jowers	b7	Q175535	Matt Damon	first	Matt	Matt	Jowers	M	1	Damon	4453	1k-10k	Jowers	9116	0.001		True
+B7_Q38222_last	Isaiah Lucas	b7	Q38222	George Lucas	last	Lucas	Isaiah	Lucas	M	1	George	61	top100	Isaiah	100	220800.0		True
+B7_Q36301_last	Gwendolyn Hathaway	b7	Q36301	Anne Hathaway	last	Hathaway	Gwendolyn	Hathaway	F	1	Anne	169	101-1k	Gwendolyn	427	45912.0		True
+B7_Q272977_last	Keith Patrick	b7	Q272977	Robert Patrick	last	Patrick	Keith	Patrick	M	1	Robert	6	top100	Keith	71	290340.0		True
+B7_Q485508_first	Charles Hinshaw	b7	Q485508	Charles Manson	first	Charles	Charles	Hinshaw	M	1	Manson	3628	1k-10k	Hinshaw	7329	0.002		True
+B7_Q53909401_first	Jacob Sorrentino	b7	Q53909401	Jacob Elordi	first	Jacob	Jacob	Sorrentino	M	1	Elordi		10k+	Sorrentino	10294	0.001		False
+B7_Q913872_last	Traci Fonda	b7	Q913872	Bridget Fonda	last	Fonda	Traci	Fonda	F	1	Bridget	261	101-1k	Traci	390	50956.0		True
+B7_Q179414_last	Melisa Beckinsale	b7	Q179414	Kate Beckinsale	last	Beckinsale	Melisa	Beckinsale	F	1	Kate	312	101-1k	Melisa	820	18360.0		False
+B7_Q219512_last	Dylan Eisenberg	b7	Q219512	Jesse Eisenberg	last	Eisenberg	Dylan	Eisenberg	M	1	Jesse	68	top100	Dylan	54	384301.0	4	True
+B7_Q20882479_last	Aisha Taylor-Joy	b7	Q20882479	Anya Taylor-Joy	last	Taylor-Joy	Aisha	Taylor-Joy	F	1	Anya	865	101-1k	Aisha	701	22980.0	4	True
+B7_Q20882479_first	Anya Se	b7	Q20882479	Anya Taylor-Joy	first	Anya	Anya	Se	F	1	Taylor-Joy		10k+	Se	42159	0.0		True
+B7_Q76364_first	Hans Carlin	b7	Q76364	Hans Zimmer	first	Hans	Hans	Carlin	M	1	Zimmer	2187	1k-10k	Carlin	3073	0.004		True
+B7_Q177311_last	Zachary Gordon-Levitt	b7	Q177311	Joseph Gordon-Levitt	last	Gordon-Levitt	Zachary	Gordon-Levitt	M	1	Joseph	10	top100	Zachary	40	538275.0	3	True
+B7_Q80069_last	Andrea Fox	b7	Q80069	Megan Fox	last	Fox	Andrea	Fox	F	1	Megan	28	top100	Andrea	37	386529.0		True
+B7_Q198638_last	Hunter Banks	b7	Q198638	Jonathan Banks	last	Banks	Hunter	Banks	M	1	Jonathan	25	top100	Hunter	87	242939.0		True
+B7_Q179414_first	Kate Dunsmore	b7	Q179414	Kate Beckinsale	first	Kate	Kate	Dunsmore	F	1	Beckinsale		10k+	Dunsmore	20933	0.0		False
+B7_Q272977_first	Robert Downs	b7	Q272977	Robert Patrick	first	Robert	Robert	Downs	M	1	Patrick	465	101-1k	Downs	970	0.012		True
+B7_Q313470_last	Kaleb Wahlberg	b7	Q313470	Donnie Wahlberg	last	Wahlberg	Kaleb	Wahlberg	M	1	Donnie	536	101-1k	Kaleb	251	80242.0		True
+B7_Q203960_first	James Perez	b7	Q203960	James Earl Jones	first	James	James	Perez	M	1	Jones	4	top100	Perez	42	0.155	4	True
+B7_Q313696_first	Joseph Bird	b7	Q313696	Joseph P. Kennedy Sr.	first	Joseph	Joseph	Bird	M	1	Kennedy	137	101-1k	Bird	972	0.012		True
+B7_Q10132_last	Roger Nadal	b7	Q10132	Rafael Nadal	last	Nadal	Roger	Nadal	M	1	Rafael	275	101-1k	Roger	150	141017.0		False
+B7_Q5593_first	Pablo Peregrino	b7	Q5593	Pablo Picasso	first	Pablo	Pablo	Peregrino	M	1	Picasso	35003	10k+	Peregrino	50046	0.0		False
+B7_Q272917_last	Joy Hines	b7	Q272917	Cheryl Hines	last	Hines	Joy	Hines	F	1	Cheryl	104	101-1k	Joy	285	74126.0	3	True
+B7_Q19198_last	Kyler Bennington	b7	Q19198	Chester Bennington	last	Bennington	Kyler	Bennington	M	1	Chester	691	101-1k	Kyler	476	33352.0		True
+B7_Q125106_first	Salma Makua	b7	Q125106	Salma Hayek	first	Salma	Salma	Makua	F	1	Hayek	18666	10k+	Makua	81623	0.0		True
+B7_Q79031_first	Mike Solis	b7	Q79031	Mike Tyson	first	Mike	Mike	Solis	M	1	Tyson	934	101-1k	Solis	726	0.016		True
+B7_Q1275768_last	Bart Rogers	b7	Q1275768	Fred Rogers	last	Rogers	Bart	Rogers	M	1	Fred	406	101-1k	Bart	893	10746.0		True
+B7_Q168847_last	Alyssa Murphy	b7	Q168847	Brittany Murphy	last	Murphy	Alyssa	Murphy	F	1	Brittany	43	top100	Alyssa	56	309703.0		True
+B7_Q208214_first	Linda Herman	b7	Q208214	Linda Hamilton	first	Linda	Linda	Herman	F	1	Hamilton	103	101-1k	Herman	727	0.016		True
+B7_Q41233_first	Timothy Levine	b7	Q41233	Timothy Dalton	first	Timothy	Timothy	Levine	M	1	Dalton	608	101-1k	Levine	950	0.013		False
+B7_Q179051_first	Kareem Rones	b7	Q179051	Kareem Abdul-Jabbar	first	Kareem	Kareem	Rones	M	1	Abdul-Jabbar		10k+	Rones	60718	0.0		True
+B7_Q935_last	Mason Newton	b7	Q935	Isaac Newton	last	Newton	Mason	Newton	M	1	Isaac	79	top100	Mason	66	300205.0		False
+B7_Q106378786_first	Lainey Davis	b7	Q106378786	Lainey Wilson	first	Lainey	Lainey	Davis	F	1	Wilson	8	top100	Davis	6	0.48	3	True
+B7_Q223117_first	Stanley Faust	b7	Q223117	Stanley Tucci	first	Stanley	Stanley	Faust	M	1	Tucci	6623	1k-10k	Faust	2068	0.006		True
+B7_Q151269_last	Luis Lewandowski	b7	Q151269	Robert Lewandowski	last	Lewandowski	Luis	Lewandowski	M	1	Robert	6	top100	Luis	82	258199.0	6	False
+B7_Q15897_last	Lori Winehouse	b7	Q15897	Amy Winehouse	last	Winehouse	Lori	Winehouse	F	1	Amy	14	top100	Lori	62	284181.0		False
+B7_Q151892_last	Harmony Grande	b7	Q151892	Ariana Grande	last	Grande	Harmony	Grande	F	1	Ariana	192	101-1k	Harmony	590	29647.0		True
+B7_Q43203_first	Clint Escalera	b7	Q43203	Clint Eastwood	first	Clint	Clint	Escalera	M	1	Eastwood	6323	1k-10k	Escalera	9845	0.001		True
+B7_Q272012_last	Chaim Van Halen	b7	Q272012	Eddie Van Halen	last	Van Halen	Chaim	Van Halen	M	1	Eddie	252	101-1k	Chaim	954	9553.0		True
+B7_Q2964775_last	Donovan Kyle	b7	Q2964775	Chris Kyle	last	Kyle	Donovan	Kyle	M	1	Chris	203	101-1k	Donovan	328	54803.0		True
+B7_Q233843_first	Elizabeth Stokes	b7	Q233843	Elizabeth Montgomery	first	Elizabeth	Elizabeth	Stokes	F	1	Montgomery	211	101-1k	Stokes	418	0.027		True
+B7_Q8016_first	Winston Layman	b7	Q8016	Winston Churchill	first	Winston	Winston	Layman	M	1	Churchill	2738	1k-10k	Layman	3309	0.004		False
+B7_Q229048_first	Melissa Gomez	b7	Q229048	Melissa McCarthy	first	Melissa	Melissa	Gomez	F	1	McCarthy	409	101-1k	Gomez	121	0.075	4	True
+B7_Q172684_last	Magnus Crowley	b7	Q172684	Aleister Crowley	last	Crowley	Magnus	Crowley	M	1	Aleister	6721	1k-10k	Magnus	1549	4041.0		False
+B7_Q223117_last	Thaddeus Tucci	b7	Q223117	Stanley Tucci	last	Tucci	Thaddeus	Tucci	M	1	Stanley	294	101-1k	Thaddeus	738	15188.0		True
+B7_Q203960_last	Joshua Jones	b7	Q203960	James Earl Jones	last	Jones	Joshua	Jones	M	1	James	3	top100	Joshua	11	1215701.0		True
+B7_Q189400_first	Brooke Fisher	b7	Q189400	Brooke Shields	first	Brooke	Brooke	Fisher	F	1	Shields	580	101-1k	Fisher	113	0.077	5	True
+B7_Q720_first	Genghis Nix	b7	Q720	Genghis Khan	first	Genghis	Genghis	Nix	M	1	Khan	1728	1k-10k	Nix	1194	0.01		False
+B7_Q192218_first	Ted Mceachern	b7	Q192218	Ted Bundy	first	Ted	Ted	Mceachern	M	1	Bundy	2291	1k-10k	Mceachern	6689	0.002		True
+B7_Q43203_last	Cullen Eastwood	b7	Q43203	Clint Eastwood	last	Eastwood	Cullen	Eastwood	M	1	Clint	528	101-1k	Cullen	772	14049.0		True
+B7_Q165219_first	Robert Stillman	b7	Q165219	Robert Downey Jr.	first	Robert	Robert	Stillman	M	1	Downey	1235	1k-10k	Stillman	4739	0.003		True
+B7_Q4678990_last	Bryan Driver	b7	Q4678990	Adam Driver	last	Driver	Bryan	Driver	M	1	Adam	38	top100	Bryan	57	355878.0		True
+B7_Q208026_first	Tom Patel	b7	Q208026	Tom Hardy	first	Tom	Tom	Patel	M	1	Hardy	310	101-1k	Patel	591	0.02		False
+B7_Q190162_first	Zoe Lahmers	b7	Q190162	Zoe Saldaña	first	Zoe	Zoe	Lahmers	F	1	Saldaña		10k+	Lahmers	62591	0.0		True
+B7_Q5771800_last	Caroline Sheinbaum	b7	Q5771800	Claudia Sheinbaum	last	Sheinbaum	Caroline	Sheinbaum	F	1	Claudia	303	101-1k	Caroline	117	168674.0		False
+B7_Q1275768_first	Fred Torres	b7	Q1275768	Fred Rogers	first	Fred	Fred	Torres	M	1	Rogers	54	top100	Torres	67	0.108		True
+B7_Q9696_last	Ethan Kennedy	b7	Q9696	John F. Kennedy	last	Kennedy	Ethan	Kennedy	M	1	John	4	top100	Ethan	47	444824.0		True
+B7_Q129591_first	Hugh Merchant	b7	Q129591	Hugh Jackman	first	Hugh	Hugh	Merchant	M	1	Jackman	4723	1k-10k	Merchant	2147	0.006		False
+B7_Q208026_last	Johan Hardy	b7	Q208026	Tom Hardy	last	Hardy	Johan	Hardy	M	1	Tom	427	101-1k	Johan	843	11893.0		False
+B7_Q76478_first	Kirsten Wissinger	b7	Q76478	Kirsten Dunst	first	Kirsten	Kirsten	Wissinger	F	1	Dunst		10k+	Wissinger	53361	0.0		True
+B7_Q485310_last	Cade Harris	b7	Q485310	Neil Patrick Harris	last	Harris	Cade	Harris	M	1	Neil	329	101-1k	Cade	512	28761.0		True
+B7_Q113632706_last	Jude Rife	b7	Q113632706	Matt Rife	last	Rife	Jude	Rife	M	1	Matt	709	101-1k	Jude	416	41056.0	6	True
+B7_Q106301562_first	Gracie Kesterson	b7	Q106301562	Gracie Abrams	first	Gracie	Gracie	Kesterson	F	1	Abrams	1369	1k-10k	Kesterson	9820	0.001		True
+B7_Q220901_first	Laura Hinderaker	b7	Q220901	Laura Dern	first	Laura	Laura	Hinderaker	F	1	Dern	29102	10k+	Hinderaker	83767	0.0		True
+B7_Q29086_last	Kenneth Lillard	b7	Q29086	Matthew Lillard	last	Lillard	Kenneth	Lillard	M	1	Matthew	7	top100	Kenneth	39	542170.0	4	True
+B7_Q233843_last	Jacqueline Montgomery	b7	Q233843	Elizabeth Montgomery	last	Montgomery	Jacqueline	Montgomery	F	1	Elizabeth	3	top100	Jacqueline	66	265069.0		True
+B7_Q5593_last	Cohen Picasso	b7	Q5593	Pablo Picasso	last	Picasso	Cohen	Picasso	M	1	Pablo	429	101-1k	Cohen	720	15967.0		False
+B7_Q11885_first	Axl Randolph	b7	Q11885	Axl Rose	first	Axl	Axl	Randolph	M	1	Rose	157	101-1k	Randolph	669	0.018	3	True
+B7_Q79031_last	Trent Tyson	b7	Q79031	Mike Tyson	last	Tyson	Trent	Tyson	M	1	Mike	221	101-1k	Trent	365	49064.0		True
+B7_Q67701_first	Anna Mcneely	b7	Q67701	Anna Kendrick	first	Anna	Anna	Mcneely	F	1	Kendrick	1015	1k-10k	Mcneely	3106	0.004		True
+B7_Q54812588_first	Jannik Yance	b7	Q54812588	Jannik Sinner	first	Jannik	Jannik	Yance	M	1	Sinner	22624	10k+	Yance	59015	0.0		False
+B7_Q205707_last	Jeffrey Cooper	b7	Q205707	Bradley Cooper	last	Cooper	Jeffrey	Cooper	M	1	Bradley	78	top100	Jeffrey	30	756113.0	5	True
+B7_Q23466_first	Chris Bastian	b7	Q23466	Chris Pine	first	Chris	Chris	Bastian	M	1	Pine	6161	1k-10k	Bastian	5513	0.002		True
+B7_Q56226_last	Maseo Kim	b7	Q56226	Kim Jong-un	last	Kim	Maseo	Kim	M	1	Jong-un		10k+	Maseo	21905	31.0		False
+B7_Q39829_first	Stephen Rivera	b7	Q39829	Stephen King	first	Stephen	Stephen	Rivera	M	1	King	30	top100	Rivera	61	0.113		True
+B7_Q81328_first	Harrison Valencia	b7	Q81328	Harrison Ford	first	Harrison	Harrison	Valencia	M	1	Ford	102	101-1k	Valencia	977	0.012		True
+B7_Q29086_first	Matthew Meek	b7	Q29086	Matthew Lillard	first	Matthew	Matthew	Meek	M	1	Lillard	6857	1k-10k	Meek	2600	0.005		True
+B7_Q2263_last	Solomon Hanks	b7	Q2263	Tom Hanks	last	Hanks	Solomon	Hanks	M	1	Tom	427	101-1k	Solomon	587	22888.0		True
+B7_Q193659_last	Travis McAvoy	b7	Q193659	James McAvoy	last	McAvoy	Travis	McAvoy	M	1	James	3	top100	Travis	72	289438.0		False
+B7_Q238849_last	Claire Asbille	b7	Q238849	Kelsey Asbille	last	Asbille	Claire	Asbille	F	1	Kelsey	136	101-1k	Claire	151	136631.0	6	True
+B7_Q204751_last	Raymond Kiedis	b7	Q204751	Anthony Kiedis	last	Kiedis	Raymond	Kiedis	M	1	Anthony	12	top100	Raymond	88	239278.0	6	True
+B7_Q4914_first	Jimmy Fazio	b7	Q4914	Jimmy Kimmel	first	Jimmy	Jimmy	Fazio	M	1	Kimmel	3530	1k-10k	Fazio	6267	0.002		True
+B7_Q207_first	George Lancaster	b7	Q207	George W. Bush	first	George	George	Lancaster	M	1	Bush	304	101-1k	Lancaster	931	0.013		True
+B7_Q134183_last	Jerimy Johnson	b7	Q134183	Magic Johnson	last	Johnson	Jerimy	Johnson	M	1	Magic	8721	1k-10k	Jerimy	4790	752.0		True
+B7_Q949196_first	Ken Estes	b7	Q949196	Ken Miles	first	Ken	Ken	Estes	M	1	Miles	287	101-1k	Estes	707	0.017		False
+B7_Q1058_last	Danil Modi	b7	Q1058	Narendra Modi	last	Modi	Danil	Modi	M	1	Narendra	37223	10k+	Danil	10136	218.0		False
+B7_Q55400_last	Damonee Miyazaki	b7	Q55400	Hayao Miyazaki	last	Miyazaki	Damonee	Miyazaki	M	1	Hayao		10k+	Damonee	29681	10.0		False
+B7_Q172684_first	Aleister Slaton	b7	Q172684	Aleister Crowley	first	Aleister	Aleister	Slaton	M	1	Crowley	1057	1k-10k	Slaton	4506	0.003		False
+B7_Q207_last	Daniel Bush	b7	Q207	George W. Bush	last	Bush	Daniel	Bush	M	1	George	61	top100	Daniel	9	1451828.0	3	True
+B7_Q314954_last	Isaiah Macfadyen	b7	Q314954	Matthew Macfadyen	last	Macfadyen	Isaiah	Macfadyen	M	1	Matthew	7	top100	Isaiah	100	220800.0		False
+B7_Q2315802_last	Aileen Johnson	b7	Q2315802	Dakota Johnson	last	Johnson	Aileen	Johnson	F	1	Dakota	516	101-1k	Aileen	732	21283.0		True
+B7_Q229313_last	Chloe Chastain	b7	Q229313	Jessica Chastain	last	Chastain	Chloe	Chastain	F	1	Jessica	2	top100	Chloe	93	218284.0		True
+B7_Q5816_last	Mattheq Mao	b7	Q5816	Mao Zedong	last	Mao	Mattheq	Mao	M	1	Zedong		10k+	Mattheq	36978	5.0		False
+B7_Q168763_first	Liv Mullins	b7	Q168763	Liv Tyler	first	Liv	Liv	Mullins	F	1	Tyler	415	101-1k	Mullins	330	0.033		True
+B7_Q67701_last	Lauren Kendrick	b7	Q67701	Anna Kendrick	last	Kendrick	Lauren	Kendrick	F	1	Anna	42	top100	Lauren	24	460389.0	4	True
+B7_Q485310_first	Neil Flores	b7	Q485310	Neil Patrick Harris	first	Neil	Neil	Flores	M	1	Harris	15	top100	Flores	89	0.092	3	True
+B7_Q128121_last	Axle Jagger	b7	Q128121	Mick Jagger	last	Jagger	Axle	Jagger	M	1	Mick	2652	1k-10k	Axle	3490	1220.0		False
+B7_Q7396400_first	Sabrina Giles	b7	Q7396400	Sabrina Carpenter	first	Sabrina	Sabrina	Giles	F	1	Carpenter	189	101-1k	Giles	729	0.016		True
+B7_Q20830731_first	Isabela Guernsey	b7	Q20830731	Isabela Merced	first	Isabela	Isabela	Guernsey	F	1	Merced	10045	10k+	Guernsey	12213	0.001		True
+B7_Q187033_first	Sally Medeiros	b7	Q187033	Sally Field	first	Sally	Sally	Medeiros	F	1	Field	1165	1k-10k	Medeiros	1753	0.007		True
+B7_Q41117_first	Il-sung Osborne	b7	Q41117	Kim Il-sung	first	Il-sung	Il-sung	Osborne	M	1	Kim	233	101-1k	Osborne	407	0.027	6	False
+B7_Q4914_last	Knox Kimmel	b7	Q4914	Jimmy Kimmel	last	Kimmel	Knox	Kimmel	M	1	Jimmy	165	101-1k	Knox	755	14556.0		True
+B7_Q35332_first	Brad Goodnight	b7	Q35332	Brad Pitt	first	Brad	Brad	Goodnight	M	1	Pitt	2755	1k-10k	Goodnight	7028	0.002		True
+B7_Q272012_first	Eddie Rayl	b7	Q272012	Eddie Van Halen	first	Eddie	Eddie	Rayl	M	1	Van Halen		10k+	Rayl	15692	0.001		True

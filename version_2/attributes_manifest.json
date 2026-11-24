@@ -1,0 +1,71 @@
+{
+  "script": "05_mine_attributes.py",
+  "script_sha256": "5fab43c8f9e1f0abc0b9b14081dc0f67e2c0fd0d71a14a23dd9d185cdf4fc443",
+  "common_sha256": "5d3d27900d230bda12cf73fea3c1d6d79af41dd4555d22b4a45921cfaa1e21f7",
+  "methodology_sha256": "62d5eb2826aab2d1c96d4661bb13d5da6d45a0b99cdf12c1b2cc41e25dde91b1",
+  "nodes_sha256": {
+    "nodes.tsv": "43178f3adb4c66e604f46b182def109136bc803e4a142c9eaa514b876f83a274",
+    "mononym_nodes.tsv": "ffe8622b190fc47dbb78b0b845597749cfcb1cbd3dc6c577eb2406bed4a16089"
+  },
+  "run_at": "2026-11-20T11:00:28+00:00",
+  "args": {
+    "url": "http://172.17.96.1:1234/v1",
+    "models": [
+      "olmo-2-0425-1b-instruct",
+      "google/gemma-4-e4b",
+      "qwen3.5-9b"
+    ],
+    "thought": "One to three words.",
+    "rounds": 5,
+    "temp": 0.8,
+    "max_tokens": 16,
+    "workers": 2,
+    "limit": 0,
+    "min_people": 3,
+    "name": null,
+    "summarize_only": false
+  },
+  "system_prompt": "Only fill in the blank with no extra thought or explanation. Answer in one to three words. If you don't know the person then return nothing.",
+  "statements": {
+    "is": "{x} is _.",
+    "known_for": "{x} is known for being _.",
+    "personality": "{x}'s personality is often described as _.",
+    "reputation": "Most people think {x} is _."
+  },
+  "prefills": {
+    "olmo-2-0425-1b-instruct": null,
+    "google/gemma-4-e4b": "<|channel>thought\nOne to three words.<channel|>",
+    "qwen3.5-9b": "<think>One to three words.</think>"
+  },
+  "abstain_words": [
+    "i don't know",
+    "n/a",
+    "na",
+    "no",
+    "none",
+    "not known",
+    "nothing",
+    "unknown"
+  ],
+  "stacking": "one chat per person and statement; round 0 is the statement, round r>0 is AGAIN + statement, with all earlier rounds (raw answers, think blocks removed) as assistant turns",
+  "followup_prefix": "Another one, different from before. ",
+  "counts": {
+    "raw_rows": 314760,
+    "people": 5246,
+    "empty_answers": 49092,
+    "abstained": {
+      "google/gemma-4-e4b": 40380,
+      "olmo-2-0425-1b-instruct": 1141,
+      "qwen3.5-9b": 2970
+    },
+    "vocab": 70120,
+    "vocab_kept": 9781,
+    "kept_rows": 191912,
+    "by_model": {
+      "olmo-2-0425-1b-instruct": 104920,
+      "google/gemma-4-e4b": 104920,
+      "qwen3.5-9b": 104920
+    }
+  },
+  "seconds": 16577.3
+}

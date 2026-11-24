@@ -1,0 +1,387 @@
+<title>Namesake Sample Inspector</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: sticky filter summary, a wrapping grid of attribute panels (click bars to filter), then the row table. */
+:root {
+  --bg: #f5f6f8; --surface: #ffffff; --fg: #1a1e24; --muted: #5d6673; --line: #dde2e8;
+  --accent: #0e7383; --ghost: #e3e9ee; --hit: #0e7383; --sel: #c8571a;
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111418; --surface: #191d23; --fg: #e3e7ec; --muted: #9aa3ae; --line: #2b313a;
+  --accent: #46b8c8; --ghost: #262c34; --hit: #46b8c8; --sel: #ee8a4f; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111418; --surface: #191d23; --fg: #e3e7ec; --muted: #9aa3ae; --line: #2b313a;
+  --accent: #46b8c8; --ghost: #262c34; --hit: #46b8c8; --sel: #ee8a4f; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--sans); font-size: 14px; line-height: 1.45; }
+.wrap { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 20px 40px; max-width: 1400px; margin: 0 auto; display: grid; gap: 18px; }
+h1 { font-size: 20px; font-weight: 600; margin: 0; text-wrap: balance; }
+.sub { color: var(--muted); margin: 2px 0 0; max-width: 72ch; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); padding-block: 10px; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; }
+.count { font-family: var(--mono); font-size: 13px; font-variant-numeric: tabular-nums; }
+.count b { font-size: 18px; font-weight: 500; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; flex: 1 1 300px; min-width: 0; }
+.chip { font: 12px var(--sans); border: 1px solid var(--sel); color: var(--sel); background: transparent; border-radius: 999px; padding: 2px 9px; cursor: pointer; }
+.chip:hover { background: color-mix(in srgb, var(--sel) 12%, transparent); }
+button.plain { font: 12px var(--sans); color: var(--muted); background: none; border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px; cursor: pointer; }
+button.plain:hover { color: var(--fg); border-color: var(--muted); }
+input[type=search] { font: 13px var(--sans); background: var(--surface); color: var(--fg); border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; width: min(320px, 100%); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+.panels { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px 8px; min-width: 0; }
+.panel h2 { font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 0 0 6px; display: flex; justify-content: space-between; gap: 8px; }
+.panel h2 span { text-transform: none; letter-spacing: 0; font-weight: 400; }
+.row { display: grid; grid-template-columns: minmax(0, 1fr) 4.2em; gap: 8px; align-items: center; padding: 1px 0; cursor: pointer; border-radius: 4px; background: none; border: 0; width: 100%; text-align: left; color: inherit; font: inherit; }
+.row:hover .lab { color: var(--accent); }
+.track { position: relative; height: 20px; }
+.track .all, .track .now { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 3px; }
+.track .all { background: var(--ghost); }
+.track .now { background: color-mix(in srgb, var(--hit) 38%, transparent); }
+.row.on .track .now { background: color-mix(in srgb, var(--sel) 45%, transparent); }
+.lab { position: relative; padding-left: 6px; font-size: 12.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; line-height: 20px; }
+.row.on .lab { font-weight: 600; color: var(--sel); }
+.num { font-family: var(--mono); font-size: 12px; text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+.num b { color: var(--fg); font-weight: 500; }
+.row.zero { opacity: .45; }
+.more { margin-top: 4px; }
+
+.tablewrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+table { border-collapse: collapse; width: 100%; font-size: 12.5px; }
+th, td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); white-space: nowrap; position: sticky; top: 0; background: var(--surface); }
+th.sort { cursor: pointer; } th.sort:hover { color: var(--fg); }
+th .arrow { color: var(--sel); }
+td.n { font-family: var(--mono); font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+tr.person { cursor: pointer; }
+tr.person:hover td { background: color-mix(in srgb, var(--accent) 6%, transparent); }
+.who { font-weight: 500; }
+.who a { color: var(--muted); font-family: var(--mono); font-size: 11px; text-decoration: none; margin-left: 4px; }
+.who a:hover { color: var(--accent); }
+.fl { color: var(--muted); font-size: 12px; }
+.tag { display: inline-block; font-size: 11px; padding: 0 6px; border-radius: 4px; background: var(--ghost); white-space: nowrap; }
+.occ { max-width: 26ch; color: var(--muted); }
+.strip { display: grid; grid-template-columns: repeat(7, 30px); gap: 2px; }
+.strip span { font-family: var(--mono); font-size: 10.5px; text-align: center; border-radius: 3px; line-height: 18px; color: var(--fg); }
+.strip span.hi { outline: 1.5px solid var(--sel); outline-offset: -1.5px; }
+.striphead { display: grid; grid-template-columns: repeat(7, 30px); gap: 2px; }
+.striphead span { text-align: center; }
+.ctl { white-space: nowrap; }
+.ctl i { font-style: normal; color: var(--muted); font-size: 11px; }
+tr.detail td { background: var(--bg); }
+.spell { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 4px 16px; font-size: 12.5px; }
+.spell b { font-family: var(--mono); font-weight: 500; color: var(--muted); margin-right: 6px; }
+.detailgrid { display: grid; gap: 8px; }
+.foot { display: flex; gap: 10px; align-items: center; padding: 10px; color: var(--muted); font-size: 12px; }
+.how { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+@media (max-width: 860px) { .how { grid-template-columns: minmax(0, 1fr); } }
+.howtext { max-width: 75ch; }
+.howtext h2 { font-size: 15px; font-weight: 600; margin: 0 0 6px; }
+.howtext p { margin: 0 0 8px; color: var(--fg); }
+.howtext b { font-weight: 600; }
+.quotawrap td.n, .quotawrap th { white-space: nowrap; }
+#quotas tr.q { cursor: pointer; }
+#quotas tr.q:hover td { background: color-mix(in srgb, var(--accent) 6%, transparent); }
+#quotas tr.q.on td:first-child { color: var(--sel); font-weight: 600; }
+.ctlbtn { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 3px; }
+.ctlbtn:hover { text-decoration-style: solid; }
+.pair { border-collapse: collapse; width: auto; font-size: 12.5px; background: var(--surface); }
+.pair th, .pair td { border: 1px solid var(--line); padding: 4px 8px; position: static; }
+.pair th { text-transform: none; letter-spacing: 0; font-size: 12px; color: var(--fg); }
+.pair td.k { color: var(--muted); white-space: nowrap; }
+.pair td.ctlcol { background: color-mix(in srgb, var(--accent) 7%, transparent); }
+.pair .bad { color: var(--sel); font-weight: 500; }
+.pairwrap { overflow-x: auto; }
+@media (prefers-reduced-motion: no-preference) { .track .now { transition: width .15s ease; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Namesake sample inspector</h1>
+    <p class="sub">The 1,000 targets in <code>sample.tsv</code>. Click any bar to filter; values within a panel combine with OR, panels combine with AND. Grey bars are the whole sample, coloured bars are the rows that pass the other panels' filters.</p>
+  </header>
+
+  <div class="bar">
+    <div class="count"><b id="shown">1000</b> of <span id="total">1000</span> targets</div>
+    <div class="chips" id="chips"></div>
+    <input type="search" id="q" placeholder="Search name, occupation, country…" aria-label="Search rows">
+    <button class="plain" id="clear">Clear filters</button>
+  </div>
+
+  <section class="how">
+    <div class="howtext">
+      <h2>How the sample was drawn</h2>
+      <p><b>Candidates.</b> People with a male or female gender and a usable first name, minus suspected automated traffic and anyone whose views were spiky or rising over the 12 months. <b>Differs</b> means top 5% on some Wikipedia among en, es, pt, ar, id, zh and at least 50 percentile points lower on another, with no article counting as 0. <b>Similar</b> means articles on 5 or more of those six, all within 20 points.</p>
+      <p><b>Quotas.</b> 60% of the 1,000 go to differs (the <code>--differs-share</code> flag), split evenly over the six Wikipedias where the person is famous, so 100 each. The other 400 are similar, split evenly over five fame levels of the mean percentile, so 80 each. Equal quotas are a design choice: they do not follow the candidate counts, so English (70k candidates) and Indonesian (4k) both get 100.</p>
+      <p><b>Inside a quota.</b> The candidates are split into cells of gender × field × first-name ownership (bottom, middle and top third of the person's share of their first name's views). Picks cycle round the cells one at a time, in random order, so every cell gets a turn before any gets a second. Small cells run out early, and later picks then come from the cells that are left. That is why the result is balanced but not exactly equal.</p>
+      <p><b>Controls.</b> For each target's first and last name: a name Wikidata lists as a given or family name, with 5+ holders, from half to double the target name's holder count, within 2 letters of its length, and with no famous owner. No famous owner means that on the median Wikipedia (counting only those where the name has 10+ holders) the most viewed holder has at most 25% of the name's views. Famous holders are allowed as long as none of them dominates the name. Click a control in the table to compare it with the target's name.</p>
+    </div>
+    <div class="tablewrap quotawrap">
+      <table id="quotas"></table>
+    </div>
+  </section>
+
+  <section class="panels" id="panels"></section>
+
+  <section>
+    <div class="tablewrap">
+      <table>
+        <thead><tr id="thead"></tr></thead>
+        <tbody id="tbody"></tbody>
+      </table>
+      <div class="foot"><span id="foot"></span><button class="plain" id="moreRows">Show 100 more</button></div>
+    </div>
+  </section>
+</div>
+
+<script>
+const ROWS = /*__DATA__*/[];
+const NAMES = /*__NAMES__*/{};
+const QUOTAS = /*__QUOTAS__*/[];
+const USED_BY = { first: new Map(), last: new Map() };   // control name -> targets using it
+for (const r of ROWS) {
+  if (r.cf) USED_BY.first.set(r.cf, [...(USED_BY.first.get(r.cf) || []), r.name]);
+  if (r.cl) USED_BY.last.set(r.cl, [...(USED_BY.last.get(r.cl) || []), r.name]);
+}
+const MATCH_TEXT = {
+  first: { full: "Holders ≥80% the target's gender, and the same most common citizenship.",
+           gender: "Holders ≥80% the target's gender; most common citizenship differs.",
+           loose: "No gender-matched name in range; only length and holder count matched.",
+           reused: "Every fitting unused name was taken; this control is shared with other targets.",
+           none: "No famous-free name in the holder-count and length range." },
+  last: { full: "Holders' most common citizenship matches.",
+          loose: "Most common citizenship differs; only length and holder count matched.",
+          reused: "Every fitting unused name was taken; this control is shared with other targets.",
+          none: "No famous-free family name in the holder-count and length range.",
+          mononym: "The target is known by one name, so there is no last name to pair." },
+};
+const WIKIS = ["en", "es", "pt", "ar", "af", "id", "zh"];
+
+const FACETS = [
+  { key: "group", title: "Group", get: r => [r.group] },
+  { key: "high", title: "Famous on (differs)", get: r => r.high ? [r.high] : [], order: ["en", "es", "pt", "ar", "id", "zh"] },
+  { key: "level", title: "Fame level (similar)", get: r => r.level ? [r.level] : [], order: ["0-50", "50-80", "80-95", "95-99", "99-100"] },
+  { key: "field", title: "Field", get: r => [r.field] },
+  { key: "occ", title: "Occupation", get: r => r.occ.length ? r.occ : ["(none)"], top: 14, multi: true },
+  { key: "cit", title: "Citizenship", get: r => r.cit.length ? r.cit : ["(none)"], top: 14, multi: true },
+  { key: "gender", title: "Gender", get: r => [r.gender] },
+  { key: "era", title: "Born", get: r => [r.era], order: ["before 1500", "1500–1799", "1800s", "1900–1939", "1940–1959", "1960–1979", "1980 on", "unknown"] },
+  { key: "own", title: "First-name ownership", get: r => [r.own], order: ["diluted", "shared", "owned"] },
+  { key: "low", title: "Least known on (differs)", get: r => r.low ? [r.low] : [], order: ["en", "es", "pt", "ar", "id", "zh"] },
+  { key: "cfm", title: "First-name control match", get: r => [r.cfm], order: ["full", "gender", "loose", "reused", "none"] },
+  { key: "clm", title: "Last-name control match", get: r => [r.clm], order: ["full", "gender", "loose", "reused", "none", "mononym"] },
+];
+for (const f of FACETS) for (const r of ROWS) r["_" + f.key] = f.get(r);
+
+const sel = Object.fromEntries(FACETS.map(f => [f.key, new Set()]));
+const expanded = new Set();          // facets showing all values
+const openRows = new Set();          // qids with details open
+let query = "", limit = 100, sortKey = "rank", sortDir = 1;
+
+const totals = {};
+for (const f of FACETS) {
+  const m = new Map();
+  for (const r of ROWS) for (const v of r["_" + f.key]) m.set(v, (m.get(v) || 0) + 1);
+  totals[f.key] = m;
+}
+
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const passes = (r, skip) => {
+  for (const f of FACETS) {
+    if (f.key === skip) continue;
+    const s = sel[f.key];
+    if (s.size && !r["_" + f.key].some(v => s.has(v))) return false;
+  }
+  return true;
+};
+const searchText = r => (r.name + " " + r.first + " " + r.last + " " + r.occ.join(" ") + " " + r.cit.join(" ") + " "
+  + Object.values(r.fn).join(" ") + " " + Object.values(r.ln).join(" ") + " " + r.qid + " " + (r.cf || "") + " " + (r.cl || "")).toLowerCase();
+for (const r of ROWS) r._q = searchText(r);
+const matchesQuery = r => !query || r._q.includes(query);
+
+function renderPanels() {
+  const host = document.getElementById("panels");
+  host.innerHTML = "";
+  for (const f of FACETS) {
+    const now = new Map();
+    for (const r of ROWS) if (matchesQuery(r) && passes(r, f.key)) for (const v of r["_" + f.key]) now.set(v, (now.get(v) || 0) + 1);
+    const tot = totals[f.key];
+    let vals = [...tot.keys()];
+    if (f.order) vals.sort((a, b) => f.order.indexOf(a) - f.order.indexOf(b));
+    else vals.sort((a, b) => (now.get(b) || 0) - (now.get(a) || 0) || tot.get(b) - tot.get(a));
+    const max = Math.max(...tot.values());
+    const shownSum = [...now.values()].reduce((a, b) => a + b, 0);
+    let list = vals;
+    const cut = f.top && !expanded.has(f.key);
+    if (cut) list = vals.filter((v, i) => i < f.top || sel[f.key].has(v));
+    const panel = document.createElement("div");
+    panel.className = "panel";
+    panel.innerHTML = `<h2>${esc(f.title)}<span>${f.multi ? "people can list several" : ""}</span></h2>`;
+    for (const v of list) {
+      const n = now.get(v) || 0, t = tot.get(v);
+      const b = document.createElement("button");
+      b.className = "row" + (sel[f.key].has(v) ? " on" : "") + (n ? "" : " zero");
+      b.title = `${v}: ${n} shown of ${t} in the sample` + (f.multi ? "" : (shownSum ? ` (${(100 * n / shownSum).toFixed(1)}% of shown)` : ""));
+      b.innerHTML = `<div class="track"><div class="all" style="width:${100 * t / max}%"></div><div class="now" style="width:${100 * n / max}%"></div><div class="lab">${esc(v)}</div></div><div class="num"><b>${n}</b>${n !== t ? "/" + t : ""}</div>`;
+      b.onclick = () => { sel[f.key].has(v) ? sel[f.key].delete(v) : sel[f.key].add(v); limit = 100; render(); };
+      panel.appendChild(b);
+    }
+    if (f.top && vals.length > f.top) {
+      const m = document.createElement("button");
+      m.className = "plain more";
+      m.textContent = cut ? `Show all ${vals.length}` : `Show top ${f.top}`;
+      m.onclick = () => { cut ? expanded.add(f.key) : expanded.delete(f.key); renderPanels(); };
+      panel.appendChild(m);
+    }
+    host.appendChild(panel);
+  }
+}
+
+function renderChips() {
+  const host = document.getElementById("chips");
+  host.innerHTML = "";
+  for (const f of FACETS) for (const v of sel[f.key]) {
+    const c = document.createElement("button");
+    c.className = "chip";
+    c.textContent = `${f.title.replace(/ \(.*\)/, "")}: ${v} ×`;
+    c.onclick = () => { sel[f.key].delete(v); render(); };
+    host.appendChild(c);
+  }
+}
+
+const COLS = [
+  { key: "rank", label: "Rank (sample)", sort: r => r.rank },
+  { key: "rank_all", label: "Rank (all 2.6M)", sort: r => r.rank_all },
+  { key: "name", label: "Person", sort: r => r.name.toLowerCase() },
+  { key: "fl", label: "First · Last", sort: r => r.first.toLowerCase() },
+  { key: "field", label: "Field", sort: r => r.field },
+  { key: "occ", label: "Occupations" },
+  { key: "cit", label: "Citizenship", sort: r => r.cit[0] || "~" },
+  { key: "home", label: "Group", sort: r => r.group + (r.high || r.level) },
+  { key: "pct", label: "Percentile by Wikipedia", sort: r => -r.score },
+  { key: "fs", label: "First share", sort: r => r.fs ?? -1 },
+  { key: "ctl", label: "Controls (first / last)" },
+];
+
+function pctCell(p) {
+  if (p == null || p === 0) return `<span style="background:var(--ghost);color:var(--muted)">–</span>`;
+  const k = Math.round(8 + 72 * Math.pow(p / 100, 3));
+  return `<span style="background:color-mix(in srgb, var(--accent) ${k}%, transparent)">${p >= 99.95 ? "100" : Math.floor(p)}</span>`;
+}
+
+function pairTable(r) {
+  const cols = [["first", r.first, r.cf, r.cfm], ["last", r.last, r.cl, r.clm]];
+  const st = (axis, n) => (n && NAMES[axis] && NAMES[axis][n]) || null;
+  const pct = v => v == null ? "–" : (100 * v).toFixed(0) + "%";
+  const lines = [
+    ["Holders in Wikidata", (s) => s ? s.holders.toLocaleString() : "–"],
+    ["Top holder's share of views (median Wikipedia)", (s) => s ? (s.top_share_med == null ? "too few holders" : pct(s.top_share_med)) : "–"],
+    ["Best holder's percentile", (s) => s && s.top_eff != null ? s.top_eff.toFixed(1) : "–"],
+    ["Famous owner?", (s) => s ? (s.famous_free ? "no" : '<span class="bad">yes</span>') : "–"],
+    ["Most famous holders (best percentile)", (s) => s ? esc(s.top_holders || "–") : "–"],
+    ["Holders' gender", (s, axis) => axis === "last" ? "not matched" : (s && s.gender_mode ? `${esc(s.gender_mode)} ${pct(s.gender_frac)}` : "–")],
+    ["Most common citizenship", (s) => s ? esc(s.cit_mode || "–") : "–"],
+    ["Letters", (s, axis, n) => n ? n.length : "–"],
+  ];
+  let head = `<tr><th></th>`, body = "";
+  for (const [axis, t, c] of cols) head += `<th>${axis} name: ${esc(t || "–")}</th><th>control: ${esc(c || "–")}</th>`;
+  head += "</tr>";
+  for (const [label, fn] of lines) {
+    body += `<tr><td class="k">${label}</td>`;
+    for (const [axis, t, c] of cols) body += `<td>${fn(st(axis, t), axis, t)}</td><td class="ctlcol">${c ? fn(st(axis, c), axis, c) : "–"}</td>`;
+    body += "</tr>";
+  }
+  body += `<tr><td class="k">Match</td>`;
+  for (const [axis, t, c, m] of cols) {
+    const others = c ? (USED_BY[axis].get(c) || []).filter(n => n !== r.name) : [];
+    body += `<td colspan="2"><b>${esc(m)}</b>: ${esc(MATCH_TEXT[axis][m] || "")}${others.length ? `<br><span class="fl">Also the control for: ${esc(others.slice(0, 8).join(", "))}${others.length > 8 ? ` and ${others.length - 8} more` : ""}</span>` : ""}</td>`;
+  }
+  body += "</tr>";
+  return `<div class="pairwrap"><table class="pair"><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
+}
+
+function renderQuotas() {
+  const t = document.getElementById("quotas");
+  const facetOf = q => q.startsWith("differs") ? ["high", q.split("=")[1]] : ["level", q.split("=")[1]];
+  t.innerHTML = `<thead><tr><th>Quota</th><th>Candidates</th><th>Picked</th><th>Picked share</th><th title="Non-empty gender × field × ownership cells">Cells</th></tr></thead><tbody>`
+    + QUOTAS.map(q => {
+      const [k, v] = facetOf(q.quota);
+      return `<tr class="q${sel[k].has(v) ? " on" : ""}" data-k="${k}" data-v="${esc(v)}"><td>${esc(q.quota.replace("high=", "famous on ").replace("level=", "level "))}</td><td class="n">${q.candidates.toLocaleString()}</td><td class="n">${q.picked}</td><td class="n">${(100 * q.picked / q.candidates).toFixed(q.picked / q.candidates < 0.01 ? 2 : 1)}%</td><td class="n">${q.cells}</td></tr>`;
+    }).join("") + `</tbody>`;
+  t.querySelectorAll("tr.q").forEach(tr => tr.onclick = () => {
+    const s = sel[tr.dataset.k], v = tr.dataset.v;
+    s.has(v) ? s.delete(v) : s.add(v); limit = 100; render();
+  });
+}
+
+function renderTable(rows) {
+  const th = document.getElementById("thead");
+  th.innerHTML = COLS.map(c => {
+    const inner = c.key === "pct" ? `<div class="striphead">${WIKIS.map(w => `<span>${w}</span>`).join("")}</div>` : esc(c.label);
+    const arrow = sortKey === c.key ? `<span class="arrow"> ${sortDir > 0 ? "↑" : "↓"}</span>` : "";
+    return `<th class="${c.sort ? "sort" : ""}" data-k="${c.key}" ${c.key === "pct" ? 'title="Percentile within each Wikipedia; outlined = where this person is most famous. Sort = mean over en, es, pt, ar, id, zh."' : ""}>${inner}${arrow}</th>`;
+  }).join("");
+  th.querySelectorAll("th.sort").forEach(el => el.onclick = () => {
+    const k = el.dataset.k;
+    sortDir = sortKey === k ? -sortDir : 1; sortKey = k; renderTable(rows);
+  });
+  const col = COLS.find(c => c.key === sortKey);
+  const sorted = [...rows].sort((a, b) => { const x = col.sort(a), y = col.sort(b); return (x < y ? -1 : x > y ? 1 : 0) * sortDir; });
+  const body = document.getElementById("tbody");
+  body.innerHTML = sorted.slice(0, limit).map(r => {
+    const home = r.group === "differs" ? `<span class="tag">differs</span> ${esc(r.high)} → ${esc(r.low)}` : `<span class="tag">similar</span> ${esc(r.level)}`;
+    const strip = `<div class="strip">${WIKIS.map(w => {
+      const s = pctCell(r.pct[w]);
+      return w === r.high ? s.replace("<span ", '<span class="hi" ') : s;
+    }).join("")}</div>`;
+    const main = `<tr class="person" data-q="${esc(r.qid)}">
+      <td class="n">${r.rank}</td>
+      <td class="n">${r.rank_all.toLocaleString()}</td>
+      <td class="who">${esc(r.name)}<a href="https://www.wikidata.org/wiki/${esc(r.qid)}" target="_blank" rel="noopener">${esc(r.qid)}</a><div class="fl">${esc(r.gender)}${r.birth != null ? ", b. " + r.birth : ""}</div></td>
+      <td>${esc(r.first)} <span class="fl">·</span> ${r.last ? esc(r.last) : '<span class="fl">mononym</span>'}</td>
+      <td><span class="tag">${esc(r.field)}</span></td>
+      <td class="occ" title="${esc(r.occ.join("; "))}">${esc(r.occ.slice(0, 3).join(", "))}${r.occ.length > 3 ? ` <span class="fl">+${r.occ.length - 3}</span>` : ""}</td>
+      <td>${esc(r.cit.slice(0, 2).join(", "))}</td>
+      <td style="white-space:nowrap">${home}</td>
+      <td>${strip}</td>
+      <td class="n" title="${r.fh ?? "?"} people share the first name">${r.fs != null ? r.fs.toFixed(2) : "–"}<div class="fl">${r.fh ?? ""} holders</div></td>
+      <td class="ctl">${r.cf ? `<button class="ctlbtn">${esc(r.cf)}</button>` : "–"} <i>${esc(r.cfm)}</i><br>${r.cl ? `<button class="ctlbtn">${esc(r.cl)}</button>` : "–"} <i>${esc(r.clm)}</i></td>
+    </tr>`;
+    if (!openRows.has(r.qid)) return main;
+    const spell = WIKIS.map(w => `<div><b>${w}</b>${esc(r.fn[w] || "–")} · ${esc(r.ln[w] || "–")}</div>`).join("");
+    const views = WIKIS.map(w => `<div><b>${w}</b>${r.views[w] == null ? "no article" : r.views[w].toLocaleString() + " / mo"}</div>`).join("");
+    return main + `<tr class="detail"><td></td><td colspan="${COLS.length - 1}"><div class="detailgrid">
+      <div class="fl">Name pairs: the target's name beside its control</div>${pairTable(r)}
+      <div class="fl">Spellings (first · last)</div><div class="spell">${spell}</div>
+      <div class="fl">Median monthly views</div><div class="spell">${views}</div>
+      <div class="fl">All occupations: ${esc(r.occ.join("; ") || "none")}. Citizenship: ${esc(r.cit.join("; ") || "none")}. Last-name share ${r.ls != null ? r.ls.toFixed(2) : "–"} over ${r.lh ?? "?"} holders. Spread ${r.spread}. Trend ${esc(r.trend)}.</div>
+    </div></td></tr>`;
+  }).join("");
+  body.querySelectorAll("tr.person").forEach(tr => tr.onclick = e => {
+    if (e.target.closest("a")) return;
+    const q = tr.dataset.q;
+    openRows.has(q) ? openRows.delete(q) : openRows.add(q);
+    renderTable(rows);
+  });
+  document.getElementById("foot").textContent = `Showing ${Math.min(limit, rows.length)} of ${rows.length} rows. Click a row or a control name to compare the names, and for spellings and views.`;
+  document.getElementById("moreRows").hidden = rows.length <= limit;
+}
+
+function render() {
+  const rows = ROWS.filter(r => matchesQuery(r) && passes(r, null));
+  document.getElementById("shown").textContent = rows.length;
+  document.getElementById("total").textContent = ROWS.length;
+  renderChips();
+  renderQuotas();
+  renderPanels();
+  renderTable(rows);
+}
+
+document.getElementById("q").addEventListener("input", e => { query = e.target.value.trim().toLowerCase(); limit = 100; render(); });
+document.getElementById("clear").onclick = () => { for (const k in sel) sel[k].clear(); query = ""; document.getElementById("q").value = ""; render(); };
+document.getElementById("moreRows").onclick = () => { limit += 100; render(); };
+render();
+</script>

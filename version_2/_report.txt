@@ -1,0 +1,129 @@
+Window: 202511 .. 202610 (12 months)
+
+People: 2,643,434
+Median monthly views per person, by Wikipedia:
+wiki  people  zero_views  p10  p50  p90    p99  p99.9       max
+  en 2157864        0.02   14   55  806 14,676 91,277 1,358,514
+  es  573778        0.02    4   22  382  4,675 20,920   169,172
+  pt  288909        0.02    2   12  249  2,963 10,879    77,270
+  ar  562822        0.02    1    3   48  1,192  6,339    90,928
+  af   47793        0.01    2    4   11     50    216     2,571
+  id  147756        0.05    1    6  180  1,696  5,195    44,764
+  zh  352357        0.02   10   31  352  4,164 15,101   247,176
+
+Given name source:
+given_source
+label_match                    1640046
+label_token                     671162
+single                          160001
+ordinal                         139576
+label_token_unlabelled_item      22579
+ambiguous                        10070
+
+Given name spelling available, per language:
+en    96.1%
+es    89.5%
+pt    79.4%
+ar    68.3%
+af    71.8%
+id    73.9%
+zh    63.4%
+
+Spot checks:
+                    label   given_en                                                                                                                                                                                                                                             occupations  pct_en  pct_es  pct_pt  pct_ar  pct_af  pct_id  pct_zh  fame_spread
+qid                                                                                                                                                                                                                                                                                                                                                              
+Q11571  Cristiano Ronaldo  Cristiano                                                                                                                                                                                                                             association football player   100.0   100.0   100.0   100.0    99.9   100.0   100.0          0.1
+Q615         Lionel Messi     Lionel                                                                                                                                                                                                                             association football player   100.0   100.0   100.0   100.0    99.9   100.0   100.0          0.1
+Q76          Barack Obama     Barack                                                                                                                                         academic; community organizer; jurist; lawyer; memoirist; podcaster; political writer; politician; statesperson   100.0   100.0    99.9   100.0    99.2    99.7    99.8          0.8
+Q1001      Mahatma Gandhi   Mohandas  author; autobiographer; barrister; civil rights advocate; essayist; freedom fighter; humanitarian; journalist; jurist; lawyer; memoirist; newspaper editor; pacifist; peace activist; philosopher; political writer; politician; revolutionary; writer   100.0    99.9    99.9    99.8    99.7    99.5    99.4          0.6
+Q8023      Nelson Mandela     Nelson                                                                                                                                               autobiographer; freedom fighter; lawyer; political activist; political prisoner; politician; screenwriter   100.0   100.0    99.9    99.8   100.0    99.2    99.3          0.7
+
+Most famous per Wikipedia (by median monthly views):
+  en: Donald J. Trump (1,358,514), Ansel Adams (1,075,474), Jeff Bezos (1,022,842), Michael Jackson (908,777), Cleopatra (841,514)
+  es: Lionel Messi (169,172), Cristiano Ronaldo (154,034), Donald J. Trump (142,513), Jeffrey Epstein (119,298), Lamine Yamal (106,676)
+  pt: Renan Santos (77,270), Cristiano Ronaldo (69,568), Neymar (62,676), Luiz Inácio Lula da Silva (57,183), Jair Bolsonaro (54,484)
+  ar: Mia Khalifa (90,928), Salman bin Abdulaziz Al Saud (52,924), Muhammad (50,530), Ibn Saud (49,628), Mohammed bin Salman Al Saud (48,554)
+  af: Robert Hersov (2,571), Tienie Holloway (912), Malcolm Lowry (909), Carike Keuzenkamp (710), Jamie Roy (556)
+  id: Prabowo Subianto (44,764), Sherly Tjoanda (27,840), Sukarno (25,752), B. J. Habibie (24,601), Bahlil Lahadalia (23,150)
+  zh: Xi Jinping (247,176), Zhang Linghe (104,782), Mao Zedong (77,868), Xi Mingze (76,370), Puma Shen (76,144)
+
+National celebrities -- top 1% somewhere, big spread across Wikipedias:
+                       label      given_en                                                                                                                    occupations  pct_en  pct_es  pct_pt  pct_ar  pct_af  pct_id  pct_zh  fame_spread
+qid                                                                                                                                                                                                                                           
+Q18735049        Mia Khalifa         Sarah  Internet celebrity; YouTuber; erotic photography model; influencer; political activist; pornographic film actor; webcam model   100.0   100.0   100.0   100.0     NaN    99.9    97.9        100.0
+Q2107268    Prabowo Subianto       Prabowo                                                                                 businessperson; military personnel; politician    99.7    96.6    95.2    98.8     NaN   100.0    98.3        100.0
+Q2157546       Robert Hersov        Robert                                                                                                                   entrepreneur     NaN     NaN     NaN     NaN   100.0     NaN     NaN        100.0
+Q51882553       Renan Santos  Bada Shanren                                                                                                                 businessperson    98.0    82.5   100.0     NaN     NaN     NaN     NaN        100.0
+Q104722529      Zhang Linghe         Zhang                                                                                                                          actor    99.9     NaN     NaN     NaN     NaN    99.9   100.0        100.0
+Q131406018    Sherly Tjoanda        Sherly                                                                                                     businessperson; politician    97.5     NaN     NaN     NaN     NaN   100.0     NaN        100.0
+Q53909401       Jacob Elordi         Jacob                                                                                            actor; film actor; television actor   100.0   100.0   100.0    98.5     NaN    97.7    99.5        100.0
+Q100146113  Karoline Leavitt      Karoline                                                                                                              political staffer   100.0    99.7    99.3     1.0     NaN    79.3    99.3        100.0
+Q8044049           Xi Mingze            Xi                                                                                                                            NaN    99.5    97.2    95.7    98.5     NaN    95.6   100.0        100.0
+Q96156873          Puma Shen          Puma                                                                lawyer; politician; social activist; university teacher; writer    93.7     NaN     NaN     NaN     NaN     NaN   100.0        100.0
+Q127559972      Ella Langley     Elizabeth                                                                                                              singer-songwriter   100.0    98.6     1.1     NaN     NaN     NaN    90.2        100.0
+Q353690            Adel Emam          Adel                                                                            comedian; film actor; stage actor; television actor    97.2    81.0     NaN   100.0     NaN    59.9     NaN        100.0
+Q28561969       XXXTentacion        Jahseh                                             YouTuber; composer; rapper; record producer; singer; singer-songwriter; songwriter   100.0   100.0    99.7    99.9     NaN    99.9    99.4        100.0
+Q342784         Matthew Rhys       Matthew                                                                               actor; film actor; stage actor; television actor   100.0    99.7    98.9    96.2     NaN    75.7    93.9        100.0
+Q15920021      Chiang Wan-an        Chiang                                                                                                             lawyer; politician    97.8    77.1    72.3     NaN     NaN    85.4   100.0        100.0
+
+Global celebrities -- top 1% on every one of our Wikipedias:
+                        label      given_en                                                                                                                                                                                           occupations  pct_en  pct_es  pct_pt  pct_ar  pct_af  pct_id  pct_zh  fame_spread
+qid                                                                                                                                                                                                                                                                                                                   
+Q22686        Donald J. Trump        Donald  actor; business magnate; businessperson; chief executive officer; entrepreneur; film producer; game show host; investor; merchant; politician; real estate entrepreneur; television producer; writer   100.0   100.0   100.0   100.0    99.9    99.9   100.0          0.1
+Q615             Lionel Messi        Lionel                                                                                                                                                                           association football player   100.0   100.0   100.0   100.0    99.9   100.0   100.0          0.1
+Q2831         Michael Jackson       Michael                                                                                        composer; dancer; music executive; musician; philanthropist; record producer; singer; songwriter; video artist   100.0   100.0   100.0   100.0    99.7    99.9   100.0          0.3
+Q11571      Cristiano Ronaldo     Cristiano                                                                                                                                                                           association football player   100.0   100.0   100.0   100.0    99.9   100.0   100.0          0.1
+Q635                Cleopatra     Κλεοπάτρα                                                                                                                                                                                    monarch; sovereign   100.0   100.0    99.9    99.9   100.0    99.5    99.4          0.6
+Q49561909      Sydney Sweeney        Sydney                                                                                            actor; erotic photography model; film actor; film producer; model; producer; television actor; voice actor   100.0   100.0   100.0    99.8    99.5    99.1    99.9          0.9
+Q9458                Muhammad      Muhammad                                                                                                                                                                                               prophet   100.0    99.9    99.9   100.0    99.6   100.0    99.7          0.4
+Q317521             Elon Musk          Elon                                                                civil servant; dub actor; engineer; entrepreneur; financier; investor; philanthropist; politician; programmer; technology entrepreneur   100.0   100.0   100.0   100.0    99.9    99.9   100.0          0.1
+Q2904131      Jeffrey Epstein       Jeffrey                                                                                                                             banker; financier; human trafficker; investment banker; merchant; teacher   100.0   100.0   100.0   100.0    99.8    99.9   100.0          0.2
+Q9682            Elizabeth II     Elizabeth                                                                                                                                                                                        monarch; queen   100.0   100.0   100.0   100.0    99.5    99.9    99.9          0.5
+Q142794                Neymar        Neymar                                                                                                                                                                           association football player   100.0   100.0   100.0   100.0    99.3    99.9    99.8          0.7
+Q352             Adolf Hitler         Adolf                                                                                                                                                                     Holocaust perpetrator; politician   100.0   100.0   100.0   100.0    99.9   100.0   100.0          0.1
+Q113704154       Lamine Yamal  Lamine Yamal                                                                                                                                                                           association football player   100.0   100.0   100.0   100.0    99.5   100.0    99.7          0.5
+Q76              Barack Obama        Barack                                                                                       academic; community organizer; jurist; lawyer; memoirist; podcaster; political writer; politician; statesperson   100.0   100.0    99.9   100.0    99.2    99.7    99.8          0.8
+Q43274            Charles III       Charles                                                                      aristocrat; children's writer; entrepreneur; environmentalist; helicopter pilot; philanthropist; politician; polo player; writer   100.0   100.0   100.0   100.0    99.3    99.9    99.9          0.7
+
+Names: 198,094 distinct given names (9,969 with 20+ holders)
+
+Common names (20+ holders) whose famous holder dominates on every Wikipedia:
+       given_en  n_holders               top_label  top_fame_spread  dominance_en  dominance_es  dominance_pt  dominance_ar  dominance_af  dominance_id  dominance_zh
+       Annelies         21              Anne Frank             4.00          0.99          1.00          1.00          0.99           1.0          1.00          1.00
+            Åse         22        Agnetha Fältskog            99.88          0.99          1.00          1.00          1.00           NaN          1.00          1.00
+     Cristoforo         74    Christopher Columbus             1.48          0.98          0.99          0.99          1.00           1.0          0.99          0.99
+    Aristotelis         20           Telly Savalas            21.71          0.98          0.99          1.00          1.00           1.0          1.00          1.00
+Marie-Françoise         21      Thérèse of Lisieux            99.76          0.98          1.00          1.00          1.00           NaN          1.00          1.00
+            Gal         31               Gal Gadot            99.95          0.97          1.00          0.99          0.98           NaN          0.99          1.00
+      Wentworth         21        Wentworth Miller             7.67          0.97          1.00          1.00          1.00           1.0          1.00          1.00
+       Ruhollah         25       Ruhollah Khomeini             3.23          0.97          0.99          1.00          0.97           1.0          1.00          0.98
+          Odell         22       Odell Beckham Jr.            99.90          0.96          1.00          1.00          1.00           NaN           NaN          1.00
+       Timothée         23       Timothée Chalamet             1.85          0.99          0.99          0.99          0.96           1.0          0.98          1.00
+        Madonna         21                 Madonna            18.05          0.95          0.99          0.99          0.95           1.0          1.00          1.00
+     Maximilien         43  Maximilien Robespierre            11.58          0.95          0.96          0.96          0.97           1.0          0.97          0.97
+    Maksymilian         36        Maximilian Kolbe            99.64          0.95          1.00          1.00          1.00           NaN          0.99          1.00
+             Jí         24 Emperor Huizong of Song            99.85          0.95          1.00          1.00          1.00           NaN          1.00          0.94
+          Recep         32    Recep Tayyip Erdoğan             2.84          0.97          0.99          1.00          0.94           1.0          1.00          0.97
+
+Common names (20+ holders), top holder with the biggest cross-Wikipedia spread:
+ given_en  n_holders        top_label  top_fame_spread  dominance_en  dominance_es  dominance_pt  dominance_ar  dominance_af  dominance_id  dominance_zh
+   Robert      18359    Robert Hersov            100.0          0.03          0.08          0.09          0.12          0.60          0.23          0.07
+    Sarah       2893      Mia Khalifa            100.0          0.07          0.29          0.31          0.78          0.10          0.43          0.18
+    Zhang       4279     Zhang Linghe            100.0          0.19          0.13          0.16          0.07          0.20          0.55          0.11
+    Jacob       2423     Jacob Elordi            100.0          0.19          0.44          0.36          0.18          0.14          0.20          0.26
+ Karoline         79 Karoline Leavitt            100.0          0.95          0.87          0.65          0.32          0.22          0.83          0.97
+       Xi        141        Xi Mingze            100.0          0.64          0.84          0.94          0.63           NaN          0.75          0.63
+     Adel        202        Adel Emam            100.0          0.43          0.70          0.97          0.53          1.00          0.80          0.28
+  Matthew       3031     Matthew Rhys            100.0          0.07          0.12          0.16          0.16          0.10          0.16          0.14
+   Chiang        105    Chiang Wan-an            100.0          0.23          0.95          0.40          0.45          1.00          0.53          0.32
+     Zara         77     Zara Larsson            100.0          0.78          0.85          0.94          0.60          1.00          0.40          0.54
+Christina        704  Tienie Holloway            100.0          0.12          0.22          0.15          0.36          0.84          0.26          0.19
+     Vito        157      Vito Quiles            100.0          0.42          0.87          0.76          0.56          0.55          0.69          0.60
+   Olivia        543   Olivia Rodrigo            100.0          0.16          0.24          0.20          0.64          0.11          0.30          0.27
+      Bai        251           Bai Lu            100.0          0.28          0.34          0.69          0.36          0.76          0.49          0.37
+     Iván        517      Iván Cepeda            100.0          0.25          0.29          0.40          0.40          0.47          0.53          0.20
+
+Possible control pool -- 200+ holders, nobody above the 90th percentile anywhere: 0 names
+Empty DataFrame
+Columns: [given_en, n_holders, top_label, top_fame_max]
+Index: []
