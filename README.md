@@ -1,20 +1,38 @@
 # misnomer
 
-Research Log: https://docs.google.com/document/d/1R4rsjCiY1RiTiiH0GPeWkBeUOGhQRvl2X3rrOidbKso/edit?usp=sharing 
-
 Does a famous person's attribute profile bleed onto same-named people in an LLM?
 
-Promoted from `picara/data/misnomer` on 2026-11-23.
+Start with `docs/true_methodology.md` (spec and decision log).
 
-- `version_2/` current work. `version_2/true_methodology.md` is the spec and decision log.
-- `version_1/` superseded first attempt (SSA names + article propositions).
-- `census_data/` SSA and Census name lists.
-- `engines/`, `vendor/EventWiki_v1/` copies from picara, used by `version_1` only.
-- `chat_history/` private, git-ignored.
+## Layout
+| folder | what |
+|---|---|
+| `pipeline/` | the steps, run in numeric order; `paths.py` holds every location |
+| `viewers/` | scripts that build the HTML pages, plus the live server |
+| `source_data/` | what we pulled or were given (Wikidata, pageviews, Census/SSA names) |
+| `generated_data/` | what the pipeline made |
+| `visualizations/` | built HTML pages |
+| `docs/` | methodology, literature review |
+| `archive/` | early designs and method tests; kept for the record, not runnable in place |
 
-Setup: `uv venv --python 3.10 .venv && uv pip install -r requirements.txt`
+## Setup
+`uv venv --python 3.10 .venv && uv pip install -r requirements.txt`. Steps 5, 6 and 10 need LM Studio
+(URL and models are set in the scripts).
 
-Run from the repo root, e.g. `.venv/bin/python version_2/view_graph.py`. Usage lines in
-`version_2` scripts and docs still say `python data/misnomer/version_2/...`; drop the
-`data/misnomer/` prefix. The scripts are unedited so they still match the `script_sha256` values
-in run manifests. Old manifests also hold absolute `out_dir` paths under picara; nothing reads them.
+## Pipeline
+Run as `.venv/bin/python pipeline/<step>`.
+
+| step | makes |
+|---|---|
+| `01_wikidata_people.py` | `source_data/wikidata/` |
+| `02_pageviews.py` | `source_data/pageviews/` |
+| `03_build_tables.py` | `generated_data/people/` |
+| `04_graph.py` | `generated_data/graph/`: targets and their namesakes |
+| `05_mine_attributes.py` | `generated_data/attributes/`: raw descriptors |
+| `06_clean_attributes.py` | `generated_data/attributes/`: the final list |
+| `07_name_sources.py` | `source_data/census/` tables |
+| `08_null_names.py` | `generated_data/names/`, `profiles/queue_null.tsv` |
+| `09_semi_null_names.py` | `generated_data/names/`, `profiles/queue_semi_null.tsv` |
+| `10_profile_people.py` | `generated_data/profiles/` (one run per queue: `--queue`) |
+
+Shared modules: `common.py`, `paths.py`, `profiler.py` (the profiling method used by step 10).

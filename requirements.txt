@@ -1,4 +1,4 @@
-# pinned to the versions used in picara's .venv (Python 3.10)
+# Python 3.10
 numpy==2.2.6
 pandas==2.3.3
 pyarrow==25.0.1
@@ -7,10 +7,5 @@ tqdm==4.70.0
 fastapi==0.141.1
 uvicorn==0.52.1
 pydantic==2.13.4
-openai==2.52.0
-anthropic==0.121.0
-spacy==3.8.16
 scikit-learn==1.7.2
 scipy==1.15.3
-# version_1 only: python -m spacy download en_core_web_sm
-# engines/torch_engine.py and local_engine.py also need torch, transformers, llama-cpp-python (unused here)

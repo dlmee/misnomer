@@ -1,0 +1,25 @@
+{
+  "script": "test_06_batch.py",
+  "settings": {
+    "out": "/home/ocelot/code/picara/data/misnomer/version_2/test_06/profiles",
+    "passes": "20",
+    "seed": "1",
+    "workers": "16",
+    "select_mode": "nota",
+    "retries": "2",
+    "queue": "test_06/profiles/queue.tsv",
+    "model": "google/gemma-4-e4b:2",
+    "worker_id": "b",
+    "invented": "False",
+    "limit": "0"
+  },
+  "test6_script_sha256": "fe5a852ca37cc1d2c041f08c055f9f03d253798bea0a7218baf80e99d958a359",
+  "attributes_final_sha256": "5318da171890e4b6563abefb01800c1cd69f32489a0e0be35cf77eab36ad3383",
+  "started_utc": "2026-11-23T09:20:05+00:00",
+  "queue": 2444,
+  "model": "google/gemma-4-e4b:2",
+  "worker_id": "b",
+  "pid": 2839320,
+  "finished_utc": "2026-11-23T09:41:10+00:00",
+  "done": 669
+}
