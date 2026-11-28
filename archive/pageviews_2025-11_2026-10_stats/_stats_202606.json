@@ -1,0 +1,44 @@
+{
+  "en": {
+    "rows": 88409980,
+    "matched_rows": 7015735,
+    "views_all": 6463421139,
+    "views_matched": 2128375814
+  },
+  "es": {
+    "rows": 11718612,
+    "matched_rows": 1260291,
+    "views_all": 518358752,
+    "views_matched": 192542749
+  },
+  "pt": {
+    "rows": 5424108,
+    "matched_rows": 574776,
+    "views_all": 174113302,
+    "views_matched": 59582319
+  },
+  "ar": {
+    "rows": 5743441,
+    "matched_rows": 940882,
+    "views_all": 105000787,
+    "views_matched": 39575988
+  },
+  "af": {
+    "rows": 591648,
+    "matched_rows": 74731,
+    "views_all": 2205093,
+    "views_matched": 415386
+  },
+  "id": {
+    "rows": 2357945,
+    "matched_rows": 260603,
+    "views_all": 59385468,
+    "views_matched": 17892973
+  },
+  "zh": {
+    "rows": 15178347,
+    "matched_rows": 1043434,
+    "views_all": 422693207,
+    "views_matched": 107268734
+  }
+}

@@ -1,0 +1,50 @@
+{
+ "script": "pipeline/02_sample_names.py",
+ "args": {
+  "per_field": "25",
+  "fields": "crime,sport,politics,music,film_tv,science,business,arts_letters",
+  "entourage_per_slot": "1",
+  "semi_null_per_part": "5",
+  "null": "1000",
+  "competition_per_target": "2",
+  "sex_share": "0.9",
+  "seed": "7",
+  "out_dir": "/home/ocelot/code/misnomer/generated_data/02_sample_names"
+ },
+ "run_at": "2026-11-28T06:24:56+00:00",
+ "seconds": 16.7,
+ "inputs": {
+  "people_en.parquet": "867526c73fa1dc77c0fba5ffb8115f253f3b5b910d16bbcce799e3def562c681",
+  "stage_manifest": {
+   "people_en.parquet": "867526c73fa1dc77c0fba5ffb8115f253f3b5b910d16bbcce799e3def562c681",
+   "b1_en.tsv": "3d8f045075cc0210e1f82bb6d56e5499f19d14d25bd125c885e23ad09ee28d02"
+  }
+ },
+ "counts": {
+  "competition": {
+   "dev": 360,
+   "test": 377
+  },
+  "entourage": {
+   "dev": 1556,
+   "test": 1572
+  },
+  "null_name": {
+   "dev": 1000,
+   "test": 1000
+  },
+  "semi_null": {
+   "dev": 2000,
+   "test": 2000
+  },
+  "target": {
+   "dev": 200,
+   "test": 200
+  }
+ },
+ "outputs": {
+  "names.tsv": "5a767f0434069567512b51aa6a12a5a6864f409dd147497c37e3cbb11b09234e",
+  "entourage_slots.tsv": "a6f7d61f05d6c119cac435640f069c9669b8e28e3f57d86bab7c647d18dd843b",
+  "sample_browser.html": "c1803226df6f8545487043d362bae894fd73456dcfc875fa29ec6cfd19138a2a"
+ }
+}

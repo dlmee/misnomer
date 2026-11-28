@@ -37,15 +37,19 @@ def title_key(title: str) -> str:
 
 
 # ---------------------------------------------------------------- known names, fields, fame buckets
-# Used by 04_graph.py. Rules documented in true_methodology.md section 3.
+# Used by 04_graph.py. Rules documented in methodology.md section 3.
 
 BIG = ["en", "es", "pt", "ar", "id", "zh"]   # Afrikaans is reported but never ranked on
 
 TITLES = {"sir", "dame", "lord", "lady", "saint", "st.", "pope", "king", "queen", "prince", "princess",
-          "emperor", "empress", "dr.", "general", "sultan", "sheikh", "imam", "ayatollah", "president"}
+          "emperor", "empress", "dr.", "general", "sultan", "sheikh", "imam", "ayatollah", "president",
+          "mother", "father", "sister", "brother", "mahatma", "swami"}   # honorifics, not given names
 PARTICLES = {"van", "von", "de", "da", "do", "dos", "das", "del", "della", "di", "du", "la", "le", "der",
              "den", "ten", "ter", "bin", "ibn", "bint", "al", "el", "y", "e", "af", "zu"}
-SUFFIX = re.compile(r"^(jr\.?|sr\.?|[ivxlc]+|\d+(st|nd|rd|th))$", re.I)
+# Roman numerals only in capitals, so "Jet Li" keeps "Li"
+SUFFIX = re.compile(r"^((?i:jr\.?|sr\.?)|[IVXLC]+|\d+(?i:st|nd|rd|th))$")
+REGNAL = re.compile(r"\s[IVXLC]+$")    # "John Paul II", "Haile Selassie I": a regnal name unless the family name matches
+NOT_SURNAMES = {"Christ", "Killer"}   # epithets that parse as a surname ("Jesus Christ", "Zodiac Killer")
 CHINESE_CIT = re.compile(r"China|Taiwan|Hong Kong|Macau|Singapore|Korea|dynasty|Qin|Wuyue|Song|Tang|Han", re.I)
 COMPOUND_SURNAMES = {"欧阳", "歐陽", "司马", "司馬", "诸葛", "諸葛", "上官", "东方", "東方", "皇甫", "尉迟", "尉遲",
                      "公孙", "公孫", "慕容", "令狐", "长孙", "長孫", "宇文", "夏侯", "轩辕", "軒轅"}
@@ -153,6 +157,31 @@ def field_of(occs):
     hits = {f: sum(bool(rx.search(o)) for o in parts) for f, rx in _FIELD_RE}
     best = max(hits.values())
     return next(f for f, _ in FIELDS if hits[f] == best) if best else "other"
+
+
+# Extra cues for Wikidata short descriptions ("President of the United States", "American businessman"),
+# added to FIELDS when the field is read from a description.
+DESC_EXTRA = {
+    "crime": r"assassin|killer|outlaw|kidnapper|rapist|sex offender",
+    "politics": r"president|prime minister|chancellor|senator|governor|congress(wo)?man|dictator|emperor|empress|"
+                r"\bking\b|\bqueen\b|pharaoh|tsar|sultan|first lady|supreme leader|secretary of|minister of|"
+                r"foreign minister|princess|\bprince\b|duke|duchess|consort|heir|general\b|warlord|conqueror",
+    "religion": r"apostle|guru|cult leader|religious leader|mystic|occultist|baptist|catholic|evangelist|"
+                r"founder of (islam|buddhism|christianity|sikhism)|central figure of|spiritual|televangelist|\bnun\b",
+    "film_tv": r"television host|talk show|podcaster|internet personality|socialite|reality television",
+    "business": r"businessman|businesswoman|chief executive|\bceo\b|magnate|billionaire|founder of",
+    "science": r"psychologist|neuroscientist|astronaut|surgeon",
+}
+_DESC_RE = [(f, re.compile(rx + ("|" + DESC_EXTRA[f] if f in DESC_EXTRA else ""), re.I)) for f, rx in FIELDS]
+
+
+def field_of_description(desc):
+    """Field from a short description: the field whose cue appears first (descriptions lead with the main
+    role: "actor and musician" is film_tv); list order breaks ties; None if no cue matches."""
+    if not isinstance(desc, str) or not desc:
+        return None
+    first = {f: m.start() for f, rx in _DESC_RE if (m := rx.search(desc))}
+    return min(first, key=lambda f: (first[f], [g for g, _ in FIELDS].index(f))) if first else None
 
 
 def bucket_of(pct, has):

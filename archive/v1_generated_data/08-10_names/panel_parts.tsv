@@ -1,0 +1,256 @@
+part_id	side	part	sex	us_listed	rank	peak_year	epithet	target_qids	targets
+F001	first	Robert	M	True	6	1961	False	Q151269|Q272977|Q165219	Robert Lewandowski|Robert Patrick|Robert Downey Jr.
+F002	last	Lewandowski	M	True	3176		False	Q151269	Robert Lewandowski
+F003	last	Patrick	M	True	465		False	Q272977	Robert Patrick
+F004	first	Tim	M	True	358	1960	False	Q95048	Tim Robbins
+F005	last	Robbins	M	True	366		False	Q95048	Tim Robbins
+F006	first	Kareem	M	True	715	1980	False	Q179051	Kareem Abdul-Jabbar
+F007	last	Abdul-Jabbar	M	False			False	Q179051	Kareem Abdul-Jabbar
+F008	first	Evan	M	True	80	2007	False	Q785270	Evan Peters
+F009	last	Peters	M	True	197		False	Q785270	Evan Peters
+F010	first	Sally	F	True	409	1960	False	Q187033	Sally Field
+F011	last	Field	F	True	1165		False	Q187033	Sally Field
+F012	first	Rami	M	True	1868	2020	False	Q375590	Rami Malek
+F013	last	Malek	M	True	8182		False	Q375590	Rami Malek
+F014	first	William	M	True	8	1960	False	Q82457	William Wallace
+F015	last	Wallace	M	True	106		False	Q82457	William Wallace
+F016	first	Diana	F	True	96	1960	False	Q36290	Diana Ross
+F017	last	Ross	F	True	80		False	Q36290	Diana Ross
+F018	first	Anthony	M	True	12	1990	False	Q204751|Q426582	Anthony Kiedis|Anthony Bourdain
+F019	last	Kiedis	M	False			False	Q204751	Anthony Kiedis
+F020	first	Lindsey	M	True	1699	1961	False	Q435306	Lindsey Buckingham
+F021	last	Buckingham	M	True	4272		False	Q435306	Lindsey Buckingham
+F022	first	Cheryl	F	True	104	1960	False	Q272917	Cheryl Hines
+F023	last	Hines	F	True	337		False	Q272917	Cheryl Hines
+F024	last	Bourdain	M	False			False	Q426582	Anthony Bourdain
+F025	first	Charles	M	True	27	1960	False	Q485508	Charles Manson
+F026	last	Manson	M	True	3628		False	Q485508	Charles Manson
+F027	first	Muammar	M	True	37152	1986	False	Q19878	Muammar Gaddafi
+F028	last	Gaddafi	M	False			False	Q19878	Muammar Gaddafi
+F029	first	Joseph	M	True	10	1982	False	Q177311|Q313696|Q855	Joseph Gordon-Levitt|Joseph P. Kennedy Sr.|Joseph Stalin
+F030	last	Gordon-Levitt	M	False			False	Q177311	Joseph Gordon-Levitt
+F031	first	Bradley	M	True	78	1980	False	Q205707	Bradley Cooper
+F032	last	Cooper	M	True	62		False	Q205707	Bradley Cooper
+F033	first	Donald	M	True	58	1960	False	Q3713655|Q22686	Donald Trump Jr.|Donald J. Trump
+F034	last	Trump	M	True	8608		False	Q3713655|Q22686	Donald Trump Jr.|Donald J. Trump
+F035	first	Brad	M	True	297	1960	False	Q35332	Brad Pitt
+F036	last	Pitt	M	True	2755		False	Q35332	Brad Pitt
+F037	last	Kennedy	M	True	137		False	Q313696|Q9696	Joseph P. Kennedy Sr.|John F. Kennedy
+F038	first	Axl	M	True	1818	2019	False	Q11885	Axl Rose
+F039	last	Rose	M	True	157		False	Q11885	Axl Rose
+F040	first	Callum	M	True	1191	2020	False	Q18162913	Callum Turner
+F041	last	Turner	M	True	44		False	Q18162913	Callum Turner
+F042	first	Stephen	M	True	42	1960	False	Q39829	Stephen King
+F043	last	King	M	True	30		False	Q39829	Stephen King
+F044	first	Melissa	F	True	11	1979	False	Q229048	Melissa McCarthy
+F045	last	McCarthy	F	True	409		False	Q229048	Melissa McCarthy
+F046	first	Aleister	M	True	6721	2020	False	Q172684	Aleister Crowley
+F047	last	Crowley	M	True	1057		False	Q172684	Aleister Crowley
+F048	first	Jesse	M	True	68	1981	False	Q219512	Jesse Eisenberg
+F049	last	Eisenberg	M	True	5452		False	Q219512	Jesse Eisenberg
+F050	first	Matthew	M	True	7	1983	False	Q314954|Q29086	Matthew Macfadyen|Matthew Lillard
+F051	last	Macfadyen	M	False			False	Q314954	Matthew Macfadyen
+F052	first	Isabela	F	True	1205	2004	False	Q20830731	Isabela Merced
+F053	last	Merced	F	True	10045		False	Q20830731	Isabela Merced
+F054	first	James	M	True	3	1960	False	Q203960|Q193659	James Earl Jones|James McAvoy
+F055	last	Jones	M	True	4		False	Q203960	James Earl Jones
+F056	first	Val	M	True	2823	1960	False	Q191084	Val Kilmer
+F057	last	Kilmer	M	True	5122		False	Q191084	Val Kilmer
+F058	first	Timothy	M	True	24	1960	False	Q41233|Q309835	Timothy Dalton|Timothy Olyphant
+F059	last	Dalton	M	True	608		False	Q41233	Timothy Dalton
+F060	first	Krysten	F	True	2244	1988	False	Q258793	Krysten Ritter
+F061	last	Ritter	F	True	1131		False	Q258793	Krysten Ritter
+F062	first	Ken	M	True	661	1960	False	Q949196	Ken Miles
+F063	last	Miles	M	True	287		False	Q949196	Ken Miles
+F064	first	Joe	M	True	173	1960	False	Q191088	Joe Jonas
+F065	last	Jonas	M	True	5228		False	Q191088	Joe Jonas
+F066	first	Samuel	M	True	37	2001	False	Q172678	Samuel L. Jackson
+F067	last	Jackson	M	True	13		False	Q172678	Samuel L. Jackson
+F068	first	Frank	M	True	103	1960	False	Q41533	Frank Lampard
+F069	last	Lampard	M	False			False	Q41533	Frank Lampard
+F070	first	Kate	F	True	312	2007	False	Q179414	Kate Beckinsale
+F071	last	Beckinsale	F	False			False	Q179414	Kate Beckinsale
+F072	first	Nayib	M	True	13038	2020	False	Q17712353	Nayib Bukele
+F073	last	Bukele	M	False			False	Q17712353	Nayib Bukele
+F074	first	Marilyn	F	True	345	1960	False	Q4616	Marilyn Monroe
+F075	last	Monroe	F	True	523		False	Q4616	Marilyn Monroe
+F076	first	Jimmy	M	True	165	1960	False	Q4914	Jimmy Kimmel
+F077	last	Kimmel	M	True	3530		False	Q4914	Jimmy Kimmel
+F078	first	Megan	F	True	28	1990	False	Q80069	Megan Fox
+F079	last	Fox	F	True	186		False	Q80069	Megan Fox
+F080	first	Bridget	F	True	261	1973	False	Q913872	Bridget Fonda
+F081	last	Fonda	F	True	19195		False	Q913872	Bridget Fonda
+F082	first	Jessica	F	True	2	1987	False	Q229313	Jessica Chastain
+F083	last	Chastain	F	True	2289		False	Q229313	Jessica Chastain
+F084	first	Ashley	F	True	5	1987	False	Q228645	Ashley Judd
+F085	last	Judd	F	True	1839		False	Q228645	Ashley Judd
+F086	first	Anna	F	True	42	2000	False	Q67701	Anna Kendrick
+F087	last	Kendrick	F	True	1015		False	Q67701	Anna Kendrick
+F088	first	George	M	True	61	1960	False	Q23844|Q38222|Q207	George Clooney|George Lucas|George W. Bush
+F089	last	Clooney	M	False			False	Q23844	George Clooney
+F090	last	McAvoy	M	True	6796		False	Q193659	James McAvoy
+F091	first	Donnie	M	True	536	1960	False	Q313470	Donnie Wahlberg
+F092	last	Wahlberg	M	True	29478		False	Q313470	Donnie Wahlberg
+F093	first	Narendra	M	True	37223	1990	False	Q1058	Narendra Modi
+F094	last	Modi	M	True	50364		False	Q1058	Narendra Modi
+F095	first	Magic	M	True	8721	2018	False	Q134183	Magic Johnson
+F096	last	Johnson	M	True	2		False	Q134183	Magic Johnson
+F097	first	Eddie	M	True	252	1960	False	Q272012	Eddie Van Halen
+F098	last	Van Halen	M	False			False	Q272012	Eddie Van Halen
+F099	first	Jensen	M	True	852	2018	False	Q305177	Jensen Huang
+F100	last	Huang	M	True	2011		False	Q305177	Jensen Huang
+F101	first	Elizabeth	F	True	3	1990	False	Q233843	Elizabeth Montgomery
+F102	last	Montgomery	F	True	211		False	Q233843	Elizabeth Montgomery
+F103	first	Jonathan	M	True	25	1988	False	Q198638	Jonathan Banks
+F104	last	Banks	M	True	215		False	Q198638	Jonathan Banks
+F105	first	Lainey	F	True	1196	2020	False	Q106378786	Lainey Wilson
+F106	last	Wilson	F	True	8		False	Q106378786	Lainey Wilson
+F107	first	Clark	M	True	558	1961	False	Q71243	Clark Gable
+F108	last	Gable	M	True	3339		False	Q71243	Clark Gable
+F109	first	Stanley	M	True	294	1960	False	Q223117	Stanley Tucci
+F110	last	Tucci	M	True	6623		False	Q223117	Stanley Tucci
+F111	first	Halle	F	True	963	2002	False	Q1033016	Halle Berry
+F112	last	Berry	F	True	168		False	Q1033016	Halle Berry
+F113	first	Neil	M	True	329	1969	False	Q485310	Neil Patrick Harris
+F114	last	Harris	M	True	15		False	Q485310	Neil Patrick Harris
+F115	first	Matt	M	True	709	1963	False	Q113632706|Q175535	Matt Rife|Matt Damon
+F116	last	Rife	M	True	4383		False	Q113632706	Matt Rife
+F117	first	Mike	M	True	221	1960	False	Q79031	Mike Tyson
+F118	last	Tyson	M	True	934		False	Q79031	Mike Tyson
+F119	first	Chris	M	True	203	1961	False	Q23466|Q2964775	Chris Pine|Chris Kyle
+F120	last	Pine	M	True	6161		False	Q23466	Chris Pine
+F121	first	Claudia	F	True	303	1997	False	Q5771800	Claudia Sheinbaum
+F122	last	Sheinbaum	F	False			False	Q5771800	Claudia Sheinbaum
+F123	first	Lauryn	F	True	742	1999	False	Q214226	Lauryn Hill
+F124	last	Hill	F	True	33		False	Q214226	Lauryn Hill
+F125	first	Fred	M	True	406	1960	False	Q1275768	Fred Rogers
+F126	last	Rogers	M	True	54		False	Q1275768	Fred Rogers
+F127	first	Jodie	F	True	691	1970	False	Q41351	Jodie Foster
+F128	last	Foster	F	True	93		False	Q41351	Jodie Foster
+F129	first	Arthur	M	True	184	1960	False	Q3487107	Arthur Leigh Allen
+F130	last	Allen	M	True	27		False	Q3487107	Arthur Leigh Allen
+F131	first	Noah	M	True	50	2015	False	Q3877574	Noah Centineo
+F132	last	Centineo	M	False			False	Q3877574	Noah Centineo
+F133	first	Corey	M	True	122	1989	False	Q375419	Corey Feldman
+F134	last	Feldman	M	True	1533		False	Q375419	Corey Feldman
+F135	last	Lillard	M	True	6857		False	Q29086	Matthew Lillard
+F136	first	Chappell	F	True	55814	1989	False	Q110281146	Chappell Roan
+F137	last	Roan	F	True	9642		False	Q110281146	Chappell Roan
+F138	first	Sundar	M	False			False	Q3503829	Sundar Pichai
+F139	last	Pichai	M	False			False	Q3503829	Sundar Pichai
+F140	last	Lucas	M	True	286		False	Q38222	George Lucas
+F141	first	Rafael	M	True	275	2006	False	Q10132	Rafael Nadal
+F142	last	Nadal	M	True	20065		False	Q10132	Rafael Nadal
+F143	first	John	M	True	4	1964	False	Q311271|Q9696|Q989	John Lithgow|John F. Kennedy|John Paul II
+F144	last	Lithgow	M	False			False	Q311271	John Lithgow
+F145	first	Michael	M	True	1	1961	False	Q346411|Q119798	Michael Landon|Michael Douglas
+F146	last	Landon	M	True	4629		False	Q346411	Michael Landon
+F147	first	Hayden	M	True	210	2006	False	Q192812	Hayden Christensen
+F148	last	Christensen	M	True	435		False	Q192812	Hayden Christensen
+F149	first	Brigitte	F	True	1416	1960	False	Q21511883	Brigitte Macron
+F150	last	Macron	F	False			False	Q21511883	Brigitte Macron
+F151	first	Linda	F	True	53	1960	False	Q208214	Linda Hamilton
+F152	last	Hamilton	F	True	103		False	Q208214	Linda Hamilton
+F153	first	Adam	M	True	38	1984	False	Q4678990	Adam Driver
+F154	last	Driver	M	True	1985		False	Q4678990	Adam Driver
+F155	first	Tom	M	True	427	1960	False	Q2263|Q208026	Tom Hanks|Tom Hardy
+F156	last	Hanks	M	True	1983		False	Q2263	Tom Hanks
+F157	last	Downey	M	True	1235		False	Q165219	Robert Downey Jr.
+F158	last	Olyphant	M	False			False	Q309835	Timothy Olyphant
+F159	first	Mia	F	True	74	2015	False	Q18735049	Mia Khalifa
+F160	last	Khalifa	F	False			False	Q18735049	Mia Khalifa
+F161	first	Brittany	F	True	43	1989	False	Q168847	Brittany Murphy
+F162	last	Murphy	F	True	59		False	Q168847	Brittany Murphy
+F163	first	Jack	M	True	67	2005	False	Q39792	Jack Nicholson
+F164	last	Nicholson	M	True	522		False	Q39792	Jack Nicholson
+F165	first	Pablo	M	True	429	2006	False	Q5593	Pablo Picasso
+F166	last	Picasso	M	True	35003		False	Q5593	Pablo Picasso
+F167	first	Ted	M	True	555	1962	False	Q192218	Ted Bundy
+F168	last	Bundy	M	True	2291		False	Q192218	Ted Bundy
+F169	first	Margaret	F	True	91	1960	False	Q17380672	Margaret Qualley
+F170	last	Qualley	F	False			False	Q17380672	Margaret Qualley
+F171	first	Zoe	F	True	159	2012	False	Q190162	Zoe Saldaña
+F172	last	Saldaña	F	False			False	Q190162	Zoe Saldaña
+F173	first	Anne	F	True	169	1960	False	Q36301	Anne Hathaway
+F174	last	Hathaway	F	True	1453		False	Q36301	Anne Hathaway
+F175	first	Anya	F	True	865	2007	False	Q20882479	Anya Taylor-Joy
+F176	last	Taylor-Joy	F	False			False	Q20882479	Anya Taylor-Joy
+F177	first	Enrique	M	True	355	2000	False	Q47122	Enrique Iglesias
+F178	last	Iglesias	M	True	5778		False	Q47122	Enrique Iglesias
+F179	first	Reinhard	M	True	15342	1961	False	Q60039	Reinhard Heydrich
+F180	last	Heydrich	M	False			False	Q60039	Reinhard Heydrich
+F181	first	Salma	F	True	1355	1999	False	Q125106	Salma Hayek
+F182	last	Hayek	F	True	18666		False	Q125106	Salma Hayek
+F183	first	Winston	M	True	698	2019	False	Q8016	Winston Churchill
+F184	last	Churchill	M	True	2738		False	Q8016	Winston Churchill
+F185	first	Harrison	M	True	288	2016	False	Q81328	Harrison Ford
+F186	last	Ford	M	True	102		False	Q81328	Harrison Ford
+F187	last	Damon	M	True	4453		False	Q175535	Matt Damon
+F188	first	Isaac	M	True	79	2007	False	Q935	Isaac Newton
+F189	last	Newton	M	True	367		False	Q935	Isaac Newton
+F190	first	Hans	M	True	907	1970	False	Q76364	Hans Zimmer
+F191	last	Zimmer	M	True	2187		False	Q76364	Hans Zimmer
+F192	first	Amy	F	True	14	1975	False	Q15897	Amy Winehouse
+F193	last	Winehouse	F	False			False	Q15897	Amy Winehouse
+F194	first	Sabrina	F	True	154	1997	False	Q7396400	Sabrina Carpenter
+F195	last	Carpenter	F	True	189		False	Q7396400	Sabrina Carpenter
+F196	first	Dakota	F	True	516	2006	False	Q2315802	Dakota Johnson
+F197	last	Johnson	F	True	2		False	Q2315802	Dakota Johnson
+F198	last	Douglas	M	True	257		False	Q119798	Michael Douglas
+F199	first	Danny	M	True	148	1960	False	Q51754587	Danny Ramirez
+F200	last	Ramirez	M	True	70		False	Q51754587	Danny Ramirez
+F201	first	Brooke	F	True	106	1996	False	Q189400	Brooke Shields
+F202	last	Shields	F	True	580		False	Q189400	Brooke Shields
+F203	first	Genghis	M	True	32251	1972	False	Q720	Genghis Khan
+F204	last	Khan	M	True	1728		False	Q720	Genghis Khan
+F205	first	Marie	F	True	231	1960	False	Q47365	Marie Antoinette
+F206	last	Antoinette	F	False			False	Q47365	Marie Antoinette
+F207	first	Sigmund	M	True	7056	1971	False	Q9215	Sigmund Freud
+F208	last	Freud	M	True	57220		False	Q9215	Sigmund Freud
+F209	last	Paul	M	True	408		False	Q989	John Paul II
+F210	first	Mick	M	True	2652	1991	False	Q128121	Mick Jagger
+F211	last	Jagger	M	True	14028		False	Q128121	Mick Jagger
+F212	first	Kelsey	F	True	136	1992	False	Q238849	Kelsey Asbille
+F213	last	Asbille	F	False			False	Q238849	Kelsey Asbille
+F214	first	Jacob	M	True	19	1998	False	Q53909401	Jacob Elordi
+F215	last	Elordi	M	False			False	Q53909401	Jacob Elordi
+F216	first	Nicki	F	True	2148	1972	False	Q162202	Nicki Minaj
+F217	last	Minaj	F	False			False	Q162202	Nicki Minaj
+F218	first	Cristiano	M	True	1892	2015	False	Q11571	Cristiano Ronaldo
+F219	last	Ronaldo	M	False			False	Q11571	Cristiano Ronaldo
+F220	first	Hugh	M	True	664	1960	False	Q129591	Hugh Jackman
+F221	last	Jackman	M	True	4723		False	Q129591	Hugh Jackman
+F222	first	Chadwick	M	True	820	1975	False	Q5066520	Chadwick Boseman
+F223	last	Boseman	M	True	26784		False	Q5066520	Chadwick Boseman
+F224	last	Stalin	M	False			False	Q855	Joseph Stalin
+F225	first	Ariana	F	True	192	2014	False	Q151892	Ariana Grande
+F226	last	Grande	F	True	5619		False	Q151892	Ariana Grande
+F227	first	Jannik	M	True	27951	2008	False	Q54812588	Jannik Sinner
+F228	last	Sinner	M	True	22624		False	Q54812588	Jannik Sinner
+F229	first	Liv	F	True	1938	2017	False	Q168763	Liv Tyler
+F230	last	Tyler	F	True	415		False	Q168763	Liv Tyler
+F231	first	Jesus	M	True	110	2004	False	Q302	Jesus Christ
+F232	last	Christ	M	True	4975		False	Q302	Jesus Christ
+F233	first	Kirsten	F	True	385	1991	False	Q76478	Kirsten Dunst
+F234	last	Dunst	F	False			False	Q76478	Kirsten Dunst
+F235	first	Quentin	M	True	455	1998	False	Q3772	Quentin Tarantino
+F236	last	Tarantino	M	True	10695		False	Q3772	Quentin Tarantino
+F237	first	Carlo	M	True	927	1974	False	Q174614	Carlo Ancelotti
+F238	last	Ancelotti	M	False			False	Q174614	Carlo Ancelotti
+F239	first	Kurt	M	True	310	1964	False	Q8446	Kurt Cobain
+F240	last	Cobain	M	False			False	Q8446	Kurt Cobain
+F241	last	Bush	M	True	304		False	Q207	George W. Bush
+F242	first	Clint	M	True	528	1980	False	Q43203	Clint Eastwood
+F243	last	Eastwood	M	True	6323		False	Q43203	Clint Eastwood
+F244	last	Kyle	M	True	1523		False	Q2964775	Chris Kyle
+F245	first	Chester	M	True	691	1960	False	Q19198	Chester Bennington
+F246	last	Bennington	M	True	9058		False	Q19198	Chester Bennington
+F247	first	Hayao	M	False			False	Q55400	Hayao Miyazaki
+F248	last	Miyazaki	M	True	37346		False	Q55400	Hayao Miyazaki
+F249	last	Hardy	M	True	310		False	Q208026	Tom Hardy
+F250	first	Gracie	F	True	372	2007	False	Q106301562	Gracie Abrams
+F251	last	Abrams	F	True	1369		False	Q106301562	Gracie Abrams
+F252	first	Laura	F	True	19	1964	False	Q220901	Laura Dern
+F253	last	Dern	F	True	29102		False	Q220901	Laura Dern
+F254	first	Alexander	M	True	33	1993	False	Q8409	Alexander the Great
+F255	last	the Great	M	False			True	Q8409	Alexander the Great

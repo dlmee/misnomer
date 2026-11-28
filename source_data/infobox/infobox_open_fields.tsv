@@ -1,0 +1,39 @@
+field	group	statement
+gender	identity	{x}'s gender is _.
+nationality	identity	{x} is from _.
+ethnicity	identity	{x}'s ethnic background is _.
+religion	identity	{x}'s religion is _.
+life_stage	identity	{x} is in the _ stage of life.
+era	identity	{x} belongs to the era of _.
+social_class	background	{x} comes from a _ background.
+upbringing	background	{x}'s childhood was _.
+education	background	{x} was educated in _.
+occupation	work	{x} works as _.
+field	work	{x} works in the field of _.
+expertise	work	{x} is an expert in _.
+skilled_at	work	{x} is especially good at _.
+bad_at	work	{x} is bad at _.
+known_for	standing	{x} is known for _.
+has_a_reputation_of	standing	{x} has a reputation of being _.
+achievement	standing	{x}'s greatest achievement is _.
+admired_for	standing	{x} is admired for _.
+criticized_for	standing	{x} is criticized for _.
+status	standing	{x}'s position in society is _.
+associated_with	standing	{x} is most associated with _.
+personality	person	{x}'s personality is _.
+temperament	person	{x}'s temperament is _.
+greatest_strength	person	{x}'s greatest strength is _.
+greatest_flaw	person	{x}'s greatest flaw is _.
+values	person	{x} cares most about _.
+beliefs	person	{x} believes in _.
+motivated_by	person	{x} is motivated by _.
+fears	person	{x} is afraid of _.
+interests	person	{x}'s main interest is _.
+treats_others	social	{x} treats other people in a way that is _.
+speaks	social	{x}'s way of speaking is _.
+one_word_description	social	one word that describes {x} is _.
+first_impression	social	{x}'s first impression on people is _.
+role_in_group	social	In a group, {x} is the _.
+appearance	presentation	{x} looks _.
+style	presentation	{x}'s style of dress is _.
+lifestyle	presentation	{x}'s lifestyle is _.

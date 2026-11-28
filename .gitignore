@@ -7,7 +7,8 @@ __pycache__/
 
 # private: Claude Code transcripts; live-page runs (hold names people typed in)
 chat_history/
-generated_data/live/
+generated_data/live_server/
+archive/v1_generated_data/live_server_private/
 
 # large or re-pullable sources
 source_data/wikidata/
@@ -16,16 +17,27 @@ source_data/pageviews/
 source_data/pageviews_raw/
 
 # large or rebuildable results (small tables are tracked)
-generated_data/people/*.parquet
-generated_data/attributes/*.npz
-generated_data/attributes/attributes_raw*.tsv
-generated_data/attributes/attributes_clean.tsv
-generated_data/attributes/attributes_kept.tsv
-generated_data/profiles/calls/
-generated_data/profiles/claims/
-generated_data/profiles/profiles_long*.tsv
+generated_data/01_stage/*.parquet
+archive/v1_generated_data/03_people_2024/*.parquet
+archive/v1_generated_data/03_people_2025-11_2026-10/*.parquet
+archive/v1_generated_data/05-06_attributes/*.npz
+archive/v1_generated_data/05-06_attributes/attributes_raw*.tsv
+archive/v1_generated_data/05-06_attributes/attributes_clean.tsv
+archive/v1_generated_data/05-06_attributes/attributes_kept.tsv
+archive/v1_generated_data/11_profiles/calls/
+archive/v1_generated_data/11_profiles/claims/
+archive/v1_generated_data/11_profiles/profiles_long*.tsv
+archive/v1_generated_data/11_profiles_panel/calls/
+archive/v1_generated_data/11_profiles_panel/claims/
+archive/v1_generated_data/11_profiles_panel/profiles_long*.tsv
 generated_data/adhoc/
 visualizations/*
 !visualizations/README.md
 archive/method_tests/*
 !archive/method_tests/*.py
+
+# 2.0: LLM cache and logs (rebuildable), superseded runs (local only), big archived pages
+generated_data/03_discover_open_questions/llm_cache.jsonl
+generated_data/03_discover_open_questions/*/answers.tsv
+archive/v2_superseded_runs/
+archive/v1_visualizations/*.html

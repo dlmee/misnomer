@@ -1,0 +1,350 @@
+split	cluster	qid	label	gender	birth_year	field	role	description	views_en
+test	247	Q52395487	Javier Milei	male	1970	politics	economist, politician and president of Argentina	economist, politician and president of Argentina since 2023	162080.0
+dev	247	Q9061	Karl Marx	male	1818	science	economist, historian, journalist	German-born philosopher (1818–1883)	208950.0
+test	75	Q18735049	Mia Khalifa	female	1993	film_tv	former pornographic film actress	Lebanese-American former pornographic film actress (born 1993)	524750.0
+dev	75	Q16224052	Angela White	female	1985	film_tv	pornographic actress, pornographic director, and model	Australian pornographic actress, pornographic director, and model (born 1985)	135295.5
+test	126	Q692	William Shakespeare	male	1564	arts_letters	playwright and poet	English playwright and poet (1564–1616)	359381.0
+dev	126	Q30875	Oscar Wilde	male	1854	arts_letters	poet, playwright, and aesthete	Irish poet, playwright, and aesthete (1854-1900)	164625.0
+test	246	Q80046	Charlize Theron	female	1975	film_tv	South African and American actress	South African and American actress (born 1975)	227283.0
+test	100	Q17712353	Nayib Bukele	male	1981	politics	President of El Salvador	President of El Salvador since 2019	155143.0
+test	20	Q275971	Roman Reigns	male	1985	sport	professional wrestler	American professional wrestler	232903.0
+dev	20	Q2124153	Chris Von Erich	male	1969	sport	professional wrestler	American professional wrestler (1969–1991)	162305.0
+test	74	Q374220	Danny Masterson	male	1976	film_tv	former actor and convicted sex offender	American former actor and convicted sex offender	226011.5
+dev	74	Q296609	Russell Brand	male	1975	film_tv	comedian, actor, podcaster and sex offender	English comedian, actor, podcaster and sex offender (born 1975)	165381.5
+test	7	Q201562	Hayley Williams	female	1988	music	singer	American singer	108704.5
+dev	7	Q110008128	Benson Boone	male	2002	music	singer	American singer	227407.0
+test	185	Q189758	Marvin Gaye	male	1939	music	R&B and soul singer	American R&B and soul singer (1939–1984)	139556.5
+dev	185	Q311241	Bobby Brown	male	1969	music	R&B singer	American R&B singer (born 1969)	116296.0
+test	244	Q9036	Nikola Tesla	male	1856	science	engineer and inventor	Serbian-American engineer and inventor (1856–1943)	238348.5
+dev	244	Q8743	Thomas Edison	male	1847	science	inventor and businessman	American inventor and businessman (1847–1931)	165153.0
+test	103	Q45661	Coco Chanel	female	1883	arts_letters	fashion designer	French fashion designer (1883–1971)	122945.0
+dev	103	Q97588420	Ashley Biden	female	1981	politics	social worker and fashion designer	American social worker and fashion designer (born 1981)	116538.0
+test	5	Q310926	Chevy Chase	male	1943	film_tv	actor, comedian and writer	American actor, comedian and writer (born 1943)	136077.0
+dev	5	Q16473	Steve Martin	male	1945	film_tv	comedian, actor, musician and writer	American comedian, actor, musician and writer (born 1945)	248177.5
+test	214	Q3183674	Jordan Belfort	male	1962	arts_letters	stockbroker	American stockbroker	125928.0
+test	108	Q317638	Jimmy Hoffa	male	1913	politics	labor union leader	American labor union leader (1913 –  1975)	125669.0
+test	54	Q213861	Jim Jones	male	1931	religion	cult leader	American cult leader (1931–1978)	151775.0
+dev	54	Q485508	Charles Manson	male	1934	crime	criminal and cult leader	American criminal and cult leader (1934–2017)	272193.5
+test	209	Q352	Adolf Hitler	male	1889	politics	Dictator of Germany	Dictator of Germany from 1933 to 1945 (1889–1945)	738795.0
+test	90	Q301646	John Gotti	male	1940	crime	crime boss	American crime boss (1940–2002)	160273.0
+test	205	Q76975	Rudolf Höss	male	1900	politics	war criminal, commandant of Auschwitz	German war criminal, commandant of Auschwitz (1901–1947)	131580.5
+dev	205	Q57109	Josef Mengele	male	1911	science	Nazi SS doctor and Military Officer at Auschwitz	Nazi SS doctor and Military Officer at Auschwitz (1911–1979)	147685.0
+test	41	Q83163	Srinivasa Ramanujan	male	1887	science	mathematician	Indian mathematician (1887–1920)	154967.0
+dev	41	Q7259	Ada Lovelace	female	1815	science	mathematician	English mathematician (1815–1852)	108522.0
+test	35	Q855	Joseph Stalin	male	1878	politics	politician and leader of the Union of Soviet Socialist Republics	politician and leader of the Union of Soviet Socialist Republics from 1924 to 1953	387902.0
+dev	35	Q35314	Nikita Khrushchev	male	1894	politics	leader of the Soviet Union	leader of the Soviet Union from 1953 to 1964	141273.0
+test	152	Q359442	Bernie Sanders	male	1941	politics	Senator from Vermont	United States Senator from Vermont	153653.0
+dev	152	Q134549	Ted Kennedy	male	1932	politics	Senator from Massachusetts	United States Senator from Massachusetts from 1962 to 2009	148455.0
+test	49	Q94035353	Livvy Dunne	female	2002	sport	artistic gymnast and Internet personality	American artistic gymnast and Internet personality	122998.5
+dev	49	Q113818347	Kai Cenat	male	2001	film_tv	internet personality and online streamer	American internet personality and online streamer (born 2001)	171527.5
+test	194	Q110738133	Lia Thomas	trans woman	1999	sport	swimmer	American swimmer	116215.5
+test	225	Q10993	Tiger Woods	male	1975	sport	golfer	American golfer	232893.5
+test	240	Q59215	Robert Redford	male	1936	film_tv	actor and director	American actor and director (1936–2025)	169387.0
+dev	240	Q106481	Alan Rickman	male	1946	film_tv	actor and director	British actor and director (1946–2016)	197395.0
+test	2	Q24174947	JoJo Siwa	non-binary	2003	film_tv	dancer, singer, actress, and YouTube personality	American dancer, singer, actress, and YouTube personality (born 2003)	217210.0
+dev	2	Q2831	Michael Jackson	male	1958	music	singer, songwriter, record producer, and dancer	American singer, songwriter, record producer, and dancer (1958–2009)	646408.0
+test	58	Q5152	Mustafa Kemal Atatürk	male	1881	politics	founding father of the Republic of Turkey	founding father of the Republic of Turkey (c. 1881–1938)	129950.5
+dev	58	Q23	George Washington	male	1732	politics	Founding Father and first U.S. president	Founding Father and first U.S. president (1732–1799)	372489.5
+test	180	Q153330	Andrew Mountbatten-Windsor	male	1960	politics	third child of Queen Elizabeth II and Prince Philip, Duke of Edinburgh	third child of Queen Elizabeth II and Prince Philip, Duke of Edinburgh (born 1960)	159465.5
+test	249	Q7365461	Ronan Farrow	male	1987	politics	journalist	American journalist	111547.5
+dev	249	Q293260	Megyn Kelly	female	1970	film_tv	journalist	American journalist	127447.5
+test	14	Q204751	Anthony Kiedis	male	1951	music	musician	American musician	151214.5
+dev	14	Q435306	Lindsey Buckingham	male	1949	music	musician	American musician	130566.0
+test	207	Q5928	Jimi Hendrix	male	1942	music	guitarist	American guitarist (1942–1970)	219925.0
+dev	207	Q272012	Eddie Van Halen	male	1955	music	rock guitarist	Dutch-American rock guitarist (1955–2020)	147759.5
+test	117	Q20029978	Finneas O'Connell	male	1997	music	musician and actor	American musician and actor (born 1997)	138236.0
+dev	117	Q106514	River Phoenix	male	1970	music	actor and musician	American actor and musician (1970–1993)	236603.0
+test	148	Q19285477	Neilia Hunter	female	1942	other	teacher and first wife of Joe Biden	American teacher and first wife of Joe Biden (1942–1972)	120338.5
+dev	148	Q21511883	Brigitte Macron	female	1953	other	teacher, spouse of French statesman Emmanuel Macron	French teacher, spouse of French statesman Emmanuel Macron	150694.0
+test	210	Q3874799	Volodymyr Zelenskyy	male	1978	politics	President of Ukraine	President of Ukraine since 2019	197744.5
+dev	210	Q7747	Vladimir Putin	male	1952	politics	President of the Russian Federation	President of the Russian Federation	473845.0
+test	179	Q717015	James Gunn	male	1966	film_tv	screenwriter, filmmaker and CEO of DC Studios	American screenwriter, filmmaker and CEO of DC Studios (born 1966)	110189.5
+test	219	Q209175	Kim Cattrall	female	1956	film_tv	British–Canadian actress	British–Canadian actress (born 1956)	118190.5
+test	164	Q58444	Liam Neeson	male	1952	film_tv	actor from Northern Ireland	actor from Northern Ireland (born 1952)	345848.5
+dev	164	Q976022	Jamie Dornan	male	1982	film_tv	Northern Irish actor	Northern Irish actor	121605.0
+test	4	Q103343	Jennifer Connelly	female	1970	film_tv	actress	American actress (born 1970)	280834.5
+dev	4	Q189226	Amanda Seyfried	female	1985	film_tv	actress	American actress (born 1985)	161143.0
+test	12	Q231270	Khloé Kardashian	female	1984	film_tv	media personality, influencer, and businesswoman	American media personality, influencer, and businesswoman	109195.0
+dev	12	Q60036	Heidi Klum	female	1973	film_tv	model, television personality and businesswoman	German-American model, television personality and businesswoman	146192.5
+test	10	Q214204	Eden Hazard	male	1991	sport	footballer	Belgian footballer (born 1991)	107511.0
+dev	10	Q99760796	Cole Palmer	male	2002	sport	footballer	English footballer (born 2002)	301216.5
+test	0	Q17410449	Brooklyn Beckham	male	1999	film_tv	model and photographer	English model and photographer	113884.0
+test	176	Q40909	Virginia Woolf	female	1882	arts_letters	modernist writer	English modernist writer (1882–1941)	135269.0
+test	21	Q181282	Enzo Ferrari	male	1898	business	racing driver and entrepreneur	Italian racing driver and entrepreneur (1898–1988)	145195.5
+dev	21	Q9673	Lewis Hamilton	male	1985	sport	racing driver	British racing driver	359372.5
+test	158	Q332400	Oswald Mosley	male	1896	politics	aristocrat and fascist politician	British aristocrat and fascist politician (1896–1980)	107889.5
+dev	158	Q11256	Fidel Castro	male	1926	politics	politician, author and revolutionary	Cuban politician, author and revolutionary (1926–2016)	174792.0
+test	168	Q220850	Timothy McVeigh	male	1968	crime	domestic anti-government terrorist	American domestic anti-government terrorist (1968–2001)	119677.5
+test	57	Q2117769	Canelo Álvarez	male	1990	sport	boxer	Mexican boxer	223071.5
+dev	57	Q318204	Floyd Mayweather	male	1977	sport	boxer	American boxer	178819.0
+test	140	Q486359	Manny Pacquiao	male	1978	sport	Filipino boxer, basketball player, singer, actor, politician and philanthropist	Filipino boxer, basketball player, singer, actor, politician and philanthropist	116658.5
+test	28	Q5284	Bill Gates	male	1955	business	businessman, investor, and philanthropist	American businessman, investor, and philanthropist (born 1955)	275562.5
+test	198	Q19878	Muammar Gaddafi	male	1942	politics	Military officer and former Brotherly Leader and Guide of the Revolution of Libya	Military officer and former Brotherly Leader and Guide of the Revolution of Libya (1969-2011)	198291.5
+test	123	Q7186	Marie Curie	female	1867	science	chemist, physicist, university teacher	Polish-born French physicist and chemist (1867–1934)	240058.5
+dev	123	Q17714	Stephen Hawking	male	1942	science	theoretical physicist, cosmologist and author	British theoretical physicist, cosmologist and author (1942–2018)	295560.5
+test	62	Q455511	Bob Ross	male	1942	arts_letters	painter, art instructor, television host, and Air Force master sergeant	American painter, art instructor, television host, and Air Force master sergeant (1942–1995)	145892.0
+dev	62	Q5582	Vincent van Gogh	male	1853	arts_letters	painter	Dutch painter (1853–1890)	217544.0
+test	55	Q354033	Joe Walsh	male	1947	music	rock musician	American rock musician	122511.0
+dev	55	Q12006	Dave Grohl	male	1969	music	rock musician	American rock musician	184487.5
+test	70	Q10665	Kim Jong-il	male	1941	film_tv	Supreme Leader of North Korea	Supreme Leader of North Korea from 1994 to 2011	111977.0
+dev	70	Q38823	Ruhollah Khomeini	male	1900	politics	Supreme Leader of Iran	Supreme Leader of Iran from 1979 to 1989	129037.0
+test	121	Q223117	Stanley Tucci	male	1960	film_tv	actor and author	American actor and author (born 1960)	225861.0
+dev	121	Q150943	Gene Hackman	male	1930	film_tv	actor and novelist	American actor and novelist (1930–2025)	142012.0
+test	46	Q210547	Aubrey Plaza	female	1984	film_tv	actress, producer and comedian	American actress, producer and comedian (born 1984)	235380.5
+test	150	Q3078773	Debbie Rowe	female	1958	other	former wife of Michael Jackson	former wife of Michael Jackson	111950.0
+test	241	Q162356	Lady Jane Greykjbh	female	1537	other	Queen of England and Ireland in July	Queen of England and Ireland in July 1553	189975.5
+test	206	Q185654	Gal Gadot	female	1985	film_tv	actress, and model; Miss Israel	Israeli actress, and model; Miss Israel 2004 (born 1985)	197393.5
+test	212	Q216936	Sean Combs	male	1969	music	Diddy touched me	Diddy touched me	848030.5
+test	196	Q254827	Ronnie Coleman	male	1964	sport	IFBB professional bodybuilder	American IFBB professional bodybuilder	134136.5
+test	245	Q23760	Rowan Atkinson	male	1955	film_tv	actor, comedian, and screenwriter	English actor, comedian, and screenwriter (born 1955)	224727.5
+dev	245	Q5145253	Colin Jost	male	1982	film_tv	comedian, actor, and screenwriter	American comedian, actor, and screenwriter	228244.5
+test	114	Q633	Neil Young	male	1945	music	singer, songwriter and filmmaker	Canadian singer, songwriter and filmmaker (born 1945)	137982.0
+dev	114	Q301818	Aaron Carter	male	1987	music	pop singer, actor and songwriter	American pop singer, actor and songwriter (1987–2022)	149272.0
+test	43	Q231237	Karen Gillan	female	1987	film_tv	actress and filmmaker	Scottish actress and filmmaker (born 1987)	150265.5
+dev	43	Q3840847	Lupita Nyong'o	female	1983	film_tv	actress and film director	Mexican-Kenyan actress and film director (born 1983)	156547.5
+test	45	Q132524	Ayn Rand	female	1905	arts_letters	essayist, journalist, literary critic	Russian-born American writer and public philosopher (1905–1982)	117064.0
+dev	45	Q16867	Edgar Allan Poe	male	1809	arts_letters	writer and literary critic	American writer and literary critic (1809–1849)	183351.5
+test	71	Q7821917	Antony Blinken	male	1962	politics	lawyer and diplomat and former United States Secretary of State	American lawyer and diplomat (born 1962) and former United States Secretary of State (2021–2025)	144263.5
+dev	71	Q66107	Henry Kissinger	male	1923	politics	diplomat and geopolitical advisor, served as U.S. Secretary of State	American diplomat and geopolitical advisor, served as U.S. Secretary of State from 1973 to 1977 (1923–2023)	152787.5
+test	177	Q4583	Anne Frank	female	1929	other	diarist	German-born Dutch Jewish diarist and Holocaust victim (1929–1945)	196184.5
+test	56	Q34969	Benjamin Franklin	male	1706	politics	polymath and statesman	American polymath and statesman (1706–1790)	256470.5
+dev	56	Q9358	Friedrich Nietzsche	male	1844	arts_letters	philosopher	German philosopher (1844-1900)	166838.5
+test	130	Q127417	Douglas MacArthur	male	1880	politics	Army general in WWI, WWII and Korea	United States Army general in WWI, WWII and Korea (1880–1964)	125886.0
+dev	130	Q317445	Richard Winters	male	1918	politics	Army Officer	United States Army Officer	109707.5
+test	115	Q232019	Erin Brockovich	female	1960	politics	environmental activist	American environmental activist	117363.0
+dev	115	Q41921	Rosa Parks	female	1913	politics	civil rights activist	civil rights activist	131556.5
+test	216	Q48231	Idi Amin	male	1925	politics	President of Uganda	President of Uganda (1971-1979)	136465.0
+test	193	Q456321	Joaquín Guzmán	male	1957	crime	drug lord	Mexican drug lord (born 1957)	182178.5
+dev	193	Q187447	Pablo Escobar	male	1949	crime	politician and drug lord	Colombian politician and drug lord (1949–1993)	301764.0
+test	174	Q307	Galileo Galilei	male	1564	science	polymath	Italian polymath (1564–1642)	145127.5
+dev	174	Q762	Leonardo da Vinci	male	1452	science	Renaissance polymath	Italian Renaissance polymath (1452−1519)	262709.5
+test	218	Q220536	Kal Penn	male	1977	film_tv	actor, author, and former White House staff member in the Barack Obama administration	American actor, author, and former White House staff member in the Barack Obama administration	111812.0
+test	242	Q13133	Michelle Obama	female	1964	politics	lawyer and former First Lady of the United States	lawyer and former First Lady of the United States (2009–2017)	190991.5
+dev	242	Q165421	Jacqueline Kennedy Onassis	female	1929	arts_letters	First Lady of the United States	First Lady of the United States from 1961 to 1963	241657.5
+test	102	Q155407	Jean-Michel Basquiat	male	1960	arts_letters	artist	American artist (1960–1988)	173101.0
+dev	102	Q4720650	Alexandra Grant	female	1973	arts_letters	artist	American artist (*1973)	150732.5
+test	80	Q7322	Christopher Columbus	male	1451	science	navigator, explorer, and colonist	Italian navigator, explorer, and colonist (1451–1506)	219637.5
+test	157	Q80048	Al Capone	male	1899	crime	gangster	American gangster (1899–1947)	200838.0
+dev	157	Q208357	Lucky Luciane	male	1897	crime	mobster	Italian American mobster (1897–1962)	111206.0
+test	65	Q722001	Luke Evans	male	1979	film_tv	actor and singer	Welsh actor and singer	134565.5
+dev	65	Q556644	Jonathan Groff	male	1985	film_tv	actor and singer	American actor and singer	123491.0
+test	165	Q5268914	Dhananjaya Yeshwant Chandrachud	male	1959	politics	Chief Justice of India	Chief Justice of India	122191.0
+test	92	Q82104	Ian Fleming	male	1908	arts_letters	author	British author (1908–1964)	114418.5
+dev	92	Q7243	Leo Tolstoy	male	1828	arts_letters	author	Russian author (1828–1910)	127707.0
+test	36	Q11975	Britney Spears	female	1981	music	singer, songwriter, actress and model	American singer, songwriter, actress and model (born 1981)	254739.5
+dev	36	Q13560423	Dove Cameron	female	1996	film_tv	actress and singer-songwriter	American actress and singer-songwriter	146852.5
+test	201	Q816459	Ben Carson	male	1951	science	Neurosurgeon and former United States Secretary of Housing and Urban Development	Neurosurgeon and former United States Secretary of Housing and Urban Development	137202.5
+test	93	Q461391	Gavin Newsom	male	1967	politics	governor of California	40th governor of California since 2019	208300.0
+dev	93	Q230654	Maria Shriver	female	1955	arts_letters	First Lady of California	First Lady of California from 2003 to 2011	135231.0
+test	217	Q116774	Frank Abagnale, Jr.	male	1948	film_tv	security consultant, former confidence trickster, check forger, impostor, and escape artist	American security consultant, former confidence trickster, check forger, impostor, and escape artist	131780.5
+test	229	Q209518	Wayne Gretzky	male	1961	sport	ice hockey player and coach	Canadian ice hockey player and coach (born 1961)	194360.0
+test	111	Q37079	Tom Cruise	male	1962	film_tv	actor and producer	American actor and producer (born 1962)	503422.5
+dev	111	Q9535	Shah Rukh Khan	male	1965	film_tv	actor, producer and television personality	Indian actor, producer and television personality	326529.5
+test	87	Q183337	David Attenborough	male	1926	film_tv	broadcaster and naturalist	British broadcaster and naturalist (born 1926)	210315.0
+test	26	Q169982	Gerard Butler	male	1969	film_tv	actor and film producer	Scottish actor and film producer (born 1969)	164955.5
+dev	26	Q146929	Ajay Devgn	male	1968	film_tv	film actor, director and producer	Indian film actor, director and producer	120714.0
+test	125	Q233693	Black Dahlia	female	1924	other	murder victim	American murder victim (1924-1947)	106833.5
+dev	125	Q506878	Emmett Till	male	1941	other	lynching victim	African-American lynching victim (1941–1955)	122068.5
+test	172	Q42775	Johnny Cash	male	1932	music	country singer	American country singer (1932–2003)	286439.0
+dev	172	Q106378786	Lainey Wilson	female	1992	music	country singer	American country singer	213722.5
+test	88	Q133151	Ozzy Osbourne	male	1948	music	musician and television personality	English musician and television personality (1948–2025)	245997.5
+test	9	Q32860369	Shai Gilgeous-Alexander	male	1998	sport	basketball player	Canadian basketball player (born 1998)	112096.5
+dev	9	Q190094	Allen Iverson	male	1975	sport	basketball player	American basketball player (born 1975)	106809.0
+test	6	Q312556	Jeff Bezos	male	1964	science	business magnate	American business magnate (born 1964)	346229.0
+dev	6	Q3218882	Larry Fink	male	1952	politics	Billionaire Business Person and Board Member, Chairman and CEO of BlackRock	American Billionaire Business Person and Board Member, Chairman and CEO of BlackRock	112825.5
+test	96	Q236527	Maya Rudolph	female	1972	film_tv	actress and comedian	American actress and comedian	224092.0
+dev	96	Q744166	Jenny Slate	female	1982	film_tv	actress and comedian	American actress and comedian (born 1982)	119844.5
+test	40	Q33391	Leon Trotsky	male	1879	politics	Marxist revolutionary	Russian Marxist revolutionary (1879–1940)	120156.0
+dev	40	Q5809	Che Guevara	male	1928	politics	Marxist revolutionary	Argentine Marxist revolutionary (1928–1967)	227052.0
+test	220	Q181900	Stan Lee	male	1922	arts_letters	comic book writer, editor, publisher, and producer	American comic book writer, editor, publisher, and producer (1922–2018)	112330.0
+test	204	Q7143713	Pat McAfee	male	1987	sport	football player and businessman	American football player and businessman (born 1987)	155265.5
+dev	204	Q4496	Mitt Romney	male	1947	business	politician and businessman	American politician and businessman (born 1947)	141505.0
+test	64	Q305177	Jensen Huang	male	1963	science	entrepreneur and business executive; co-founder and CEO of Nvidia	Taiwanese-American entrepreneur and business executive; co-founder and CEO of Nvidia (born 1963)	186262.0
+test	89	Q503013	Ron Jeremy	male	1953	film_tv	pornographic actor	American pornographic actor (born 1953)	128618.0
+test	197	Q3503829	Sundar Pichai	male	1972	business	business executive, CEO of Google LLC & Alphabet Inc.	Indian-American business executive, CEO of Google LLC & Alphabet Inc.	125088.0
+test	1	Q193815	Ryan Gosling	male	1980	film_tv	actor	Canadian actor (born 1980)	394394.5
+dev	1	Q139638	Zachary Levi	male	1980	film_tv	actor	American actor (born 1980)	118549.0
+test	78	Q33729164	Georgina Rodríguez	female	1994	film_tv	model	Argentine-Spanish model (born 1994)	131427.5
+dev	78	Q21286612	Bella Hadid	female	1996	film_tv	model	American model	134572.0
+test	235	Q44616	Wyatt Earp	male	1848	politics	lawman	American lawman (1848–1929)	134254.0
+test	101	Q43203	Clint Eastwood	male	1930	film_tv	actor and film director	American actor and film director (born 1930)	450079.0
+dev	101	Q102711	Dennis Hopper	male	1936	film_tv	actor and film director	American actor and film director (1936–2010)	107499.5
+test	61	Q48745	Lee Harvey Oswald	male	1939	other	former marine who assassinated John F. Kennedy	American former marine who assassinated John F. Kennedy (1939–1963)	168973.5
+dev	61	Q192519	Jack Ruby	male	1911	business	nightclub operator who killed American presidential assassin Lee Harvey Oswald	American nightclub operator who killed American presidential assassin Lee Harvey Oswald	111700.0
+test	119	Q221364	Jaden Smith	male	1998	film_tv	rapper and actor	American rapper and actor (born 1998)	131000.0
+dev	119	Q52440	LL Cool J	male	1968	music	rapper and actor	American rapper and actor (born 1968)	119376.5
+test	19	Q271464	Terry Crews	male	1968	film_tv	actor, television host, and American football player	American actor, television host, and American football player (born 1968)	186889.5
+dev	19	Q211987	Jon Stewart	male	1962	film_tv	comedian, writer, producer, activist, and television host	American comedian, writer, producer, activist, and television host	137309.0
+test	151	Q182580	Shirley Temple	female	1928	film_tv	actress and diplomat	American actress and diplomat (1928–2014)	148361.5
+dev	151	Q347879	Vanessa Redgrave	female	1937	film_tv	actress and activist	British actress and activist (born 1937)	126735.5
+test	182	Q15280	Gordon Ramsay	male	1966	other	chef, restaurateur, and television personality	British chef, restaurateur, and television personality (born 1966)	212469.0
+test	144	Q3752663	Fred Trump	male	1905	business	real estate developer; father of Donald Trump	American real estate developer; father of Donald Trump (1905–1999)	168238.0
+test	23	Q14539	Jason Sudeikis	male	1975	film_tv	actor and comedian	American actor and comedian	200773.5
+dev	23	Q314640	Andy Samberg	male	1978	film_tv	comedian and actor	American comedian and actor (born 1978)	174347.5
+test	25	Q7245	Mark Twain	male	1835	arts_letters	author and humorist	American author and humorist (1835–1910)	128604.5
+dev	25	Q216160	Jeremy Clarkson	male	1960	film_tv	broadcaster, journalist and writer	British broadcaster, journalist and writer	189248.0
+test	53	Q1835	Zinedine Zidane	male	1972	sport	association football player and coach	French association football player and coach	201293.0
+dev	53	Q45901	Thierry Henry	male	1977	sport	association football player and manager	French association football player and manager	212528.5
+test	32	Q218148	Zodiac Killer	male		crime	serial killer in California	serial killer in California	229933.5
+dev	32	Q357498	Gary Ridgway	male	1949	crime	serial killer	American serial killer	123230.0
+test	163	Q189599	Keith Richards	male	1943	music	musician, guitarist of the Rolling Stones	British musician, guitarist of the Rolling Stones	118162.5
+dev	163	Q128121	Mick Jagger	male	1943	music	singer and songwriter; vocalist of The Rolling Stones	British singer and songwriter; vocalist of The Rolling Stones	199464.0
+test	127	Q743162	Tucker Carlson	male	1969	arts_letters	conservative political commentator	American conservative political commentator (born 1969)	170443.5
+test	132	Q3355	Amelia Earhart	female	1897	arts_letters	aviation pioneer and author	American aviation pioneer and author (1897–1937)	159331.5
+dev	132	Q189081	Howard Hughes	male	1905	film_tv	aviator, engineer, industrialist, and film producer	American aviator, engineer, industrialist, and film producer (1905–1976)	152321.0
+test	155	Q9215	Sigmund Freud	male	1856	arts_letters	psychiatrist and founder of psychoanalysis	Austrian psychiatrist and founder of psychoanalysis (1856–1939)	180683.0
+dev	155	Q41532	Carl Jung	male	1875	science	psychiatrist and psychotherapist	Swiss psychiatrist and psychotherapist (1875–1961)	149675.5
+test	51	Q765165	Leonid Brezhnev	male	1906	politics	General Secretary of the Communist Party of the Soviet Union	General Secretary of the Communist Party of the Soviet Union (1906–1982)	107223.5
+dev	51	Q15031	Xi Jinping	male	1953	politics	General Secretary of the Chinese Communist Party	General Secretary of the Chinese Communist Party since 2012 (born 1953)	224337.5
+test	213	Q57915902	Meenakshi Chaudhary	female	1999	film_tv	model and beauty pageant titleholder	Indian model and beauty pageant titleholder	140985.0
+test	83	Q106770023	Zach Bryan	male	1996	music	country musician	American country musician	191561.5
+dev	83	Q206112	Willie Nelson	male	1933	music	country musician	American country musician (born 1933)	267942.5
+test	106	Q937	Albert Einstein	male	1879	science	inventor, mathematician, pacifist	German-born theoretical physicist (1879–1955)	410328.0
+test	195	Q365144	Caitlyn Jenner	trans woman	1949	sport	media personality and retired decathlete	American media personality and retired decathlete	259479.0
+test	175	Q39619	Alī ibn Abī Ṭālib	male	599	politics	Rashidun Caliph and first Shia Imam	4th Rashidun Caliph (r. 656–661) and first Shia Imam	111312.5
+test	138	Q1779	Louis Armstrong	male	1901	music	jazz musician, trumpeter and singer	American jazz musician, trumpeter and singer (1901–1971)	113573.0
+dev	138	Q194333	Billy Joel	male	1949	music	singer, songwriter, and pianist	American singer, songwriter, and pianist (born 1949)	224181.0
+test	60	Q314492	Ragnar Lodbrok	male	850	other	legendary king of Denmark and Sweden	legendary king of Denmark and Sweden	110405.0
+test	160	Q102142	Marianne Bachmeier	female	1950	other	vigilante justice in Germany	vigilante justice in Germany (1950-1996)	228765.0
+test	67	Q6294	Hillary Clinton	female	1947	politics	politician and diplomat	American politician and diplomat (born 1947)	198024.0
+dev	67	Q16769592	Amal Clooney	female	1978	politics	barrister and human right activist	Lebanese-British-French barrister and human right activist	128478.0
+test	129	Q2252	Buzz Aldrin	male	1930	politics	astronaut	American astronaut (born 1930)	112915.0
+test	120	Q11835959	Dzhokhar Tsarnaev	male	1993	crime	Kyrgyz-American man convicted of the Boston Marathon bombings on April	Kyrgyz-American man convicted of the Boston Marathon bombings on April 15th, 2013	113922.0
+test	73	Q55800	Oprah Winfrey	female	1954	film_tv	talk show host, actress, producer, and author	American talk show host, actress, producer, and author (born 1954)	161867.0
+dev	73	Q236475	Olivia Munn	female	1980	film_tv	actress, comedian, television personality and author	American actress, comedian, television personality and author	244097.0
+test	39	Q945750	Kurt Warner	male	1971	sport	football player	American football player (born 1971)	117535.5
+dev	39	Q316187	Eli Manning	male	1981	sport	football player	American football player (born 1981)	125703.5
+test	181	Q302	Jesus Christ	male	-5	religion	central figure of Christianity	central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)	418871.5
+test	16	Q117012	Yoko Ono	female	1933	arts_letters	artist and activist based in the United States	Japanese artist and activist based in the United States (born 1933)	184268.0
+dev	16	Q38203	Helen Keller	female	1880	politics	deafblind author, political activist, lecturer, scholar	American deafblind author, political activist, lecturer, scholar (1880-1968)	252935.0
+test	37	Q115541	Dakota Fanning	female	1994	film_tv	actress and model	American actress and model  (born 1994)	294384.0
+dev	37	Q228699	Sharon Tate	female	1943	film_tv	actress and model	American actress and model (1943–1969)	226086.5
+test	42	Q29328	Brie Larson	female	1989	film_tv	actress, singer and filmmaker	American actress, singer and filmmaker (born 1989)	150781.5
+dev	42	Q233085	Sarah Hyland	female	1990	film_tv	actress and singer	American actress and singer (born 1990)	135602.5
+test	15	Q180453	Dolly Parton	female	1946	music	singer-songwriter	American singer-songwriter (1946–2026)	265243.5
+dev	15	Q17403494	Meghan Trainor	female	1993	music	singer-songwriter	American singer-songwriter (born 1993)	137752.5
+test	68	Q254	Wolfgang Amadeus Mozart	male	1756	music	composer of the Classical period	Austrian composer of the Classical period (1756–1791)	224698.0
+test	200	Q34211	Yasser Arafat	male	1929	science	political leader and Former President of the Palestinian National Authority	Palestinian political leader (1929-2004) and Former President of the Palestinian National Authority (1994-2004)	109050.0
+test	118	Q1317	Osama bin Laden	male	1957	crime	founder of al-Qaeda	founder of al-Qaeda (1957–2011)	303804.0
+test	156	Q6159960	Jared Fogle	male	1977	film_tv	spokesperson and sex offender	American spokesperson and sex offender	115777.0
+test	248	Q714	Stevie Wonder	male	1950	music	Ghanaian singer-songwriter, composer and record producer	American and Ghanaian singer-songwriter, composer and record producer (born 1950)	187146.5
+test	223	Q188632	Roy Keane	male	1971	sport	football manager	Irish football manager	141066.0
+dev	223	Q185572	Mikel Arteta	male	1982	sport	football manager	Spanish football manager (born 1982)	154048.5
+test	91	Q14043	Bernard Madoff	male	1938	business	fraudster and financier	American fraudster and financier (1938–2021)	122927.5
+test	76	Q51056	Franz Joseph I of Austria	male	1830	politics	Emperor of Austria and King of Hungary	Emperor of Austria and King of Hungary (1830–1916)	132755.0
+dev	76	Q43063	Francesc Ferran of Austria	male	1863	politics	heir presumptive to the throne of Austria-Hungary	heir presumptive to the throne of Austria-Hungary (1863–1914)	113652.0
+test	44	Q47122	Enrique Iglesias	male	1975	music	singer, songwriter and producer	Spanish singer, songwriter and producer (born 1975)	113941.0
+dev	44	Q1450	Bruno Mars	male	1985	music	singer-songwriter and record producer	American singer-songwriter and record producer (born 1985)	281926.5
+test	142	Q7781503	Theo Von	male	1980	film_tv	comedian and podcaster	American comedian and podcaster (born 1980)	172470.5
+dev	142	Q486740	Conan O'Brien	male	1963	film_tv	television show host and comedian	American television show host and comedian	119613.0
+test	50	Q53944	Rupert Murdoch	male	1931	business	businessman	American businessman	186647.5
+dev	50	Q16730341	Bryan Johnson	male	1977	politics	businessperson	American businessperson	108003.5
+test	173	Q30547	Mother Teresa	female	1910	religion	Catholic nun and missionary	Albanian-Indian Catholic nun and missionary (1910–1997)	173485.5
+test	24	Q1354960	Mohamed Salah	male	1992	sport	association football player	Egyptian association football player (born 1992)	226118.5
+dev	24	Q615	Lionel Messi	male	1987	sport	association football player	Argentine association football player (born 1987)	787125.5
+test	154	Q8991894	Giannis Antetokounmpo	male	1994	sport	Nigerian-Greek basketball player	Nigerian-Greek basketball player (born 1994)	190080.5
+test	77	Q21621919	Post Malone	male	1995	music	singer and rapper	American singer and rapper (born 1995)	358123.5
+dev	77	Q80805	DJ Khaled	male	1975	music	DJ and rapper	American DJ and rapper (born 1975)	110059.0
+test	48	Q44077	Jessica Alba	female	1981	film_tv	actress and businesswoman	American actress and businesswoman (born 1981)	204334.0
+dev	48	Q234773	Priscilla Presley	female	1945	film_tv	actress and businesswoman	American actress and businesswoman	339202.5
+test	236	Q76433	Eva Braun	female	1912	film_tv	photographer, longtime companion and later wife of Adolf Hitler	photographer, longtime companion and later wife of Adolf Hitler (1912–1945)	120640.0
+test	18	Q299138	Kid Cudi	male	1984	music	rapper, singer-songwriter, record producer, actor and fashion designer	American rapper, singer-songwriter, record producer, actor and fashion designer (born 1984)	137017.0
+dev	18	Q130798	Kendrick Lamar	male	1987	music	rapper and songwriter	American rapper and songwriter (born 1987)	447603.5
+test	135	Q204630	Phil McGraw	male	1950	film_tv	television personality	American television personality (born 1950)	116368.0
+dev	135	Q162629	Simon Cowell	male	1959	film_tv	television personality, businessman, producer, record executive	English television personality, businessman, producer, record executive	185887.5
+test	104	Q180224	Lenny Kravitz	male	1964	music	guitarist and singer	American guitarist and singer (born 1964)	263476.0
+test	22	Q27671080	Playboi Carti	male	1996	music	rapper	American rapper	135496.0
+dev	22	Q6096	Snoop Dogg	male	1971	music	rapper	American rapper (born 1971)	438990.5
+test	17	Q193628	Sofia Coppola	female	1971	film_tv	filmmaker	American filmmaker (born 1971)	153847.0
+dev	17	Q223687	Wes Anderson	male	1969	film_tv	filmmaker	American filmmaker (born 1969)	113498.5
+test	170	Q2632	Ringo Starr	male	1940	music	musician, drummer for the Beatles	British musician, drummer for the Beatles (born 1940)	200483.0
+dev	170	Q2599	Paul McCartney	male	1942	music	musician and member of the Beatles	English musician and member of the Beatles (born 1942)	298607.5
+test	134	Q41178	Haile Selassie I	male	1892	politics	Emperor of Ethiopia	Emperor of Ethiopia from 1930 to 1974	117890.5
+test	136	Q255	Ludwig van Beethoven	male	1770	music	composer	German composer (1770-1827)	175257.0
+test	222	Q313470	Donnie Wahlberg	male	1969	film_tv	musician, singer, producer and actor	American musician, singer, producer and actor	191085.0
+dev	222	Q49004	Patrick Swayze	male	1952	film_tv	actor, producer, singer and dancer	American actor, producer, singer and dancer (1952–2009)	235818.0
+test	85	Q43989	Grigori Rasputin	male	1869	politics	mystic	Russian mystic (1869–1916)	195960.0
+dev	85	Q172684	Aleister Crowley	male	1875	arts_letters	occultist	English occultist (1875–1947)	127452.5
+test	29	Q192943	Catherine Parr	female	1512	arts_letters	sixth wife of Henry VIII of England; final queen consort of the House of Tudor	sixth wife of Henry VIII of England; final queen consort of the House of Tudor	109789.0
+dev	29	Q80823	Ana Bolena	female	1501	politics	second wife of Henry VIII of England	second wife of Henry VIII of England (died 1536)	233998.0
+test	13	Q29179	Francisco Franco	male	1892	politics	general and dictator	Spanish general and dictator (1892-1975)	120469.0
+dev	13	Q8016	Winston Churchill	male	1874	politics	statesman, soldier and writer	British statesman, soldier and writer (1874–1965)	378535.0
+test	202	Q217787	Carole King	female	1942	music	singer-songwriter and musician	American singer-songwriter and musician (born 1942)	107781.5
+dev	202	Q42402	Andrea Bocelli	male	1958	music	tenor and singer-songwriter	Italian tenor and singer-songwriter (born 1958)	125579.5
+test	208	Q8704	Walt Disney	male	1901	film_tv	animator, producer, director, screenwriter, voice actor and entrepreneur, founder of The Walt Disney Company	American animator, producer, director, screenwriter, voice actor and entrepreneur, founder of The Walt Disney Company (1901–1966)	217087.5
+test	128	Q17503525	Elizabeth Holmes	female	1984	business	biotechnology entrepreneur convicted of fraud	American biotechnology entrepreneur convicted of fraud	148843.5
+dev	128	Q106543540	Sam Bankman-Fried	male	1992	business	cryptocurrency entrepreneur convicted of fraud	American cryptocurrency entrepreneur convicted of fraud (born 1992)	178439.5
+test	34	Q215447	CM Punk	male	1978	sport	professional wrestler, actor, and retired mixed martial artist	American professional wrestler, actor, and retired mixed martial artist	130717.0
+dev	34	Q44176	Hulk Hogan	male	1953	sport	professional wrestler, actor and television personality	American professional wrestler, actor and television personality (1953–2025)	215415.0
+test	86	Q9554	Martin Luther	male	1483	religion	priest and theologian	German priest and theologian (1483–1546)	147359.0
+test	233	Q2685	Arnold Schwarzenegger	male	1947	film_tv	actor, bodybuilder, and politician	Austrian and American actor, bodybuilder, and politician (born 1947)	444669.0
+test	124	Q106807	Magnus Carlsen	male	1990	sport	chess player	Norwegian chess player (born 1990)	163792.0
+test	84	Q221048	Jackie Robinson	male	1919	sport	baseball player	American baseball player (1919–1972)	127969.0
+dev	84	Q213812	Babe Ruth	male	1895	sport	baseball player	American baseball player (1895–1948)	174963.0
+test	167	Q20983703	Hailey Bieber	female	1996	film_tv	model and television personality	American model and television personality	219313.5
+dev	167	Q234458	Irina Shayk	female	1986	film_tv	model and television personality	Russian model and television personality (born 1986)	159283.0
+test	131	Q71332523	Barbara O'Neill	female	1953	politics	promoter of alternative medicin	Australian promoter of alternative medicin	185452.0
+test	79	Q6892571	Mohammed bin Salman Al Saud	male	1985	politics	crown prince	Saudi crown prince (born 1985)	216235.5
+test	8	Q18637676	Islam Makhachev	male	1991	sport	mixed martial artist	Russian mixed martial artist	196451.0
+dev	8	Q23883298	Francis Ngannou	male	1986	sport	mixed martial artist	Cameroonian mixed martial artist	136047.0
+test	239	Q975410	Yorgos Lanthimos	male	1973	film_tv	Greek filmmaker	Greek filmmaker (born 1973)	136302.0
+test	113	Q23517	Ricky Gervais	male	1961	film_tv	comedian	British comedian	115154.5
+dev	113	Q1371229	Norm Macdonald	male	1959	film_tv	comedian	Canadian comedian (1959–2021)	168173.0
+test	211	Q236278	Tonya Harding	female	1970	sport	figure skater	American figure skater (born 1970)	123249.5
+test	47	Q1149	Indira Gandhi	female	1917	politics	Prime Minister of India	Prime Minister of India (1966-1977; 1980-1984)	235192.5
+dev	47	Q132345	Shinzō Abe	male	1954	politics	Prime Minister of Japan	Prime Minister of Japan from 2006–2007 and 2012–2020 (1954–2022)	130774.0
+test	190	Q4407963	Lauren Sánchez	female	1969	film_tv	media personality	American media personality	116644.0
+dev	190	Q47899	Paris Hilton	female	1981	film_tv	media personality	American media personality (born 1981)	207473.0
+test	11	Q3772	Quentin Tarantino	male	1963	film_tv	filmmaker and actor	American filmmaker and actor (born 1963)	278313.0
+dev	11	Q882	Charlie Chaplin	male	1889	film_tv	actor and filmmaker	English actor and filmmaker (1889–1977)	250732.5
+test	27	Q7416	Margaret Thatcher	female	1925	politics	Prime Minister of the United Kingdom	Prime Minister of the United Kingdom from 1979 to 1990	239493.0
+dev	27	Q3099714	Justin Trudeau	male	1971	politics	prime minister of Canada	23rd prime minister of Canada from 2015 to 2025	235957.0
+test	63	Q11116	Ruth Bader Ginsburg	female	1933	politics	lawyer and jurist	American lawyer and jurist (1933–2020)	136540.5
+test	109	Q705525	Peter Thiel	male	1967	business	entrepreneur and venture capitalist	German-American entrepreneur and venture capitalist (born 1967)	188225.0
+dev	109	Q312663	Eduardo Saverin	male	1982	science	entrepreneur and investor, co-founder of Facebook	Brazilian entrepreneur and investor, co-founder of Facebook	110969.5
+test	137	Q1048	Julius Caesar	male	-99	politics	Roman general and dictator	Roman general and dictator	325799.0
+dev	137	Q1430	Marcus Aurelius	male	121	politics	Roman Emperor and Stoic philosopher	16th Roman Emperor from 161 to 180 and Stoic philosopher	211057.5
+test	3	Q11613	Harry S. Truman	male	1884	politics	politician and president of the United States	politician and president of the United States from 1945 to 1953; (born 1884–1972)	231586.0
+dev	3	Q35236	Herbert Hoover	male	1874	science	president of the United States	president of the United States from 1929 to 1933 (1874–1964)	150363.0
+test	110	Q128245	Mohammad Reza I of Iran	male	1919	politics	Shah of Iran	Shah of Iran from 1941 to 1979	136052.0
+test	82	Q25089	Woody Allen	male	1935	film_tv	filmmaker, actor and comedian	American filmmaker, actor and comedian (born 1935)	195766.5
+dev	82	Q286890	Harold Ramis	male	1944	film_tv	actor, comedian, and filmmaker	American actor, comedian, and filmmaker (1944–2014)	127151.0
+test	183	Q35064	Agatha Christie	female	1890	arts_letters	mystery and detective writer	English mystery and detective writer (1890–1976)	155514.5
+dev	183	Q991	Fyodor Dostoyevsky	male	1821	arts_letters	novelist and philosopher	Russian novelist and philosopher (1821–1881)	169136.5
+test	59	Q26840238	Iga Świątek	female	2001	sport	tennis player	Polish tennis player (born 2001)	167883.5
+dev	59	Q10132	Rafael Nadal	male	1986	sport	tennis player	Spanish tennis player (born 1986)	317106.0
+test	99	Q82110	Steven Seagal	male	1952	film_tv	actor, martial artist, and film producer	American actor, martial artist, and film producer	207020.0
+dev	99	Q181678	Dolph Lundgren	male	1957	film_tv	actor and martial artist	Swedish actor and martial artist (born 1957)	133929.5
+test	230	Q483325	Ellen DeGeneres	female	1958	film_tv	comedian, television host, actress, and writer	American comedian, television host, actress, and writer (born 1958)	140445.5
+dev	230	Q14540	Tina Fey	female	1970	film_tv	actress, comedian, writer, producer, and playwright	American actress, comedian, writer, producer, and playwright	116156.0
+test	107	Q13424289	Edward Snowden	male	1983	politics	whistleblower and former NSA contractor	American whistleblower and former NSA contractor (born 1983)	195270.0
+test	141	Q60029	Oskar Schindler	male	1908	business	industrialist and Holocaust rescuer	German industrialist and Holocaust rescuer (1908–1974)	122621.0
+test	30	Q47906	Hermann Göring	male	1893	crime	Nazi politician, military leader, and convicted war criminal	German Nazi politician, military leader, and convicted war criminal (1893–1946)	143307.5
+dev	30	Q43067	Heinrich Himmler	male	1900	other	Nazi politician; leader of the German SS & main architect of the Holocaust	German Nazi politician; leader of the German SS & main architect of the Holocaust (1900-1945)	173484.0
+test	81	Q220140	Travis Barker	male	1975	music	drummer	American drummer (born 1975)	129492.5
+test	146	Q76364	Hans Zimmer	male	1957	music	film composer	German film composer (born 1957)	148515.0
+test	31	Q58912	Courteney Cox	female	1964	film_tv	actress and producer	American actress and producer (born 1964)	212666.5
+dev	31	Q37459	Nicole Kidman	female	1967	film_tv	actress, producer, and model	Australian-American actress, producer, and model (born 1967)	465801.5
+test	133	Q455880	Suge Knight	male	1965	music	record producer and music executive	American record producer and music executive	172790.5
+dev	133	Q818048	Benny Blanco	male	1988	music	pop music producer	American pop music producer (born 1988)	282137.5
+test	72	Q24313	Mike Pence	male	1959	politics	Vice President of the United States	Vice President of the United States from 2017 to 2021	111053.5
+dev	72	Q48259	Dick Cheney	male	1941	business	Vice President of the United States	Vice President of the United States from 2001 to 2009 (1941–2025)	190964.5
+test	33	Q55223040	Alexandria Ocasio-Cortez	female	1989	politics	politician	American politician (born 1989)	195548.0
+dev	33	Q3386636	Pierre Poilievre	male	1979	politics	politician	Canadian politician	130573.5
+test	94	Q23559	Benito Mussolini	male	1883	politics	Prime minister of Italy	Prime minister of Italy from 1922 to 1943	245545.0
+dev	94	Q451791	Giorgia Meloni	female	1977	politics	Prime Minister of Italy	Prime Minister of Italy since 2022	176312.0
+test	38	Q1395624	Cara Delevingne	genderfluid	1992	film_tv	model and actor	British model and actor (born 1992)	136949.5
+dev	38	Q44467	Orlando Bloom	male	1977	film_tv	actor and model	English actor and model	249122.0
+test	112	Q1939373	Rohan Marley	male	1972	sport	Son of Bob Marley	Son of Bob Marley	114778.5
+test	52	Q161819	Julie Andrews	female	1935	film_tv	actress, singer and author	British actress, singer and author (born 1935)	248080.0
+dev	52	Q228638	Isla Fisher	female	1976	film_tv	actress and author	Australian actress and author (born 1976)	156114.5
+test	69	Q42229	Mel Gibson	male	1956	film_tv	actor, director, producer and screenwriter	American actor, director, producer and screenwriter (born 1956)	292479.0
+dev	69	Q188492	Seth MacFarlane	male	1973	film_tv	writer, actor, and producer	American writer, actor, and producer (born 1973)	166101.0
+test	171	Q235328	Alison Brie	female	1982	film_tv	actress and writer	American actress and writer (born 1982)	176818.5
+dev	171	Q168724	Emma Thompson	female	1959	film_tv	actress and screenwriter	English actress and screenwriter (born 1959)	177363.0
+test	95	Q16574	Chiang Kai-shek	male	1887	politics	politician, military leader, and President of the ROC	Chinese politician, military leader, and President of the ROC (1887–1975)	123069.0
+dev	95	Q44279	Oliver Cromwell	male	1599	politics	military and political leader	English military and political leader (1599–1658)	162147.0
+test	188	Q6101	Marco Polo	male	1254	business	explorer and merchant who travelled through Asia	Venetian explorer and merchant who travelled through Asia (1254–1324)	108723.5
+test	149	Q102870	Harriet Tubman	female	1820	politics	abolitionist	African-American abolitionist (1822–1913)	109317.5
+test	169	Q49034	Hedy Lamarr	female	1914	film_tv	actress and co-inventor of an early technique for spread spectrum communications and frequency hopping	Austrian-American actress and co-inventor of an early technique for spread spectrum communications and frequency hopping (1914-2000)	151879.5
+test	139	Q8023	Nelson Mandela	male	1918	politics	President of South Africa and anti-apartheid activist	President of South Africa and anti-apartheid activist (1918–2013)	284908.0
