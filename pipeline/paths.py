@@ -19,6 +19,7 @@ STAGE_DIR = GENERATED_DIR / "01_stage"          # 01_stage_fame_buckets.py: Engl
 SAMPLE_DIR = GENERATED_DIR / "02_sample_names"  # 02_sample_names.py: targets, entourage, semi-null, null, competition
 DISCOVER_DIR = GENERATED_DIR / "03_discover_open_questions"  # 03_discover_open_questions.py: the frozen question set
 ANSWER_DIR = GENERATED_DIR / "04_answer_questions"   # 04_answer_questions.py: every test answer
+ANALYSIS_DIR = GENERATED_DIR / "05_analysis_and_visualization"  # 05_analysis_and_visualization.py: drift, tests, browser
 PEOPLE_DIR = GENERATED_DIR / "03_people"        # 03
 GRAPH_DIR = GENERATED_DIR / "04_graph"          # 04: nodes, edges, slots, targets (+ mononym_*)
 ATTRIBUTES_DIR = GENERATED_DIR / "05-06_attributes"   # 05, 06

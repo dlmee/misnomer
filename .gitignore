@@ -43,3 +43,4 @@ archive/v2_superseded_runs/
 archive/v1_visualizations/*.html
 generated_data/04_answer_questions/llm_cache.jsonl
 generated_data/04_answer_questions/*/answers.tsv
+generated_data/05_analysis_and_visualization/embed_cache.npz

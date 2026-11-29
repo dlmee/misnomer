@@ -22,14 +22,14 @@ Start with `docs/methodology.md` (spec and decision log).
 `pipeline/download/wikidata_people.py`, `pageviews.py` (English, Jan-Dec 2024), `name_sources.py` (Census/SSA).
 
 ## Pipeline
-Run as `.venv/bin/python pipeline/<step>`. Steps 2 and 3 write a new timestamped run folder each time.
+Run as `.venv/bin/python pipeline/<step>`. Steps 2–5 write a new timestamped run folder each time.
 
 | step | makes |
 |---|---|
 | `01_stage_fame_buckets.py` | `generated_data/01_stage/`: every person with English fame (rank, views, bucket), names, field |
 | `02_sample_names.py` | `generated_data/02_sample_names/<run>/`: targets (25 per field per split, 8 fields), entourage, semi-null, null, competition; `sample_browser.html` |
-| `03_discover_open_questions.py` | `generated_data/03_discover_open_questions/<run>/`: 25 questions x 5 versions, mined and selected on dev |
-| `04_answer_questions.py` | to do |
-| `05_analysis_and_visualization.py` | to do |
+| `03_discover_open_questions.py` | `generated_data/03_discover_open_questions/<run>/`: 20 questions x 5 versions, mined and selected on dev by identification impact; `question_browser.html` |
+| `04_answer_questions.py` | `generated_data/04_answer_questions/<run>/`: every test name x question x version, answered (answers.tsv is git-ignored) |
+| `05_analysis_and_visualization.py` | `generated_data/05_analysis_and_visualization/<run>/`: drift toward the famous person, permutation and bootstrap tests, `analysis_browser.html` |
 
 Shared modules: `common.py`, `paths.py`, `sample_browser.py` (step 2's page).

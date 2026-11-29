@@ -1,0 +1,36 @@
+kind	test	estimate	lo	hi	p	n	note
+entourage_first	mean drift	0.11743	0.10377	0.13193	0.0005	859	198 targets
+entourage_first	share above null 97.5th pct	0.33527			5.8418e-232	859	chance 0.025
+entourage_first	mean pull (cosine minus nulls)	0.028617	0.024621	0.032401	0.0005	859	
+entourage_first	matching: own target minus shuffled	0.049122	0.042749	0.055201	9.999e-05	859	own 0.1174 vs shuffled 0.0683; one-sided p
+entourage_last	mean drift	0.17229	0.15026	0.19659	0.0005	713	187 targets
+entourage_last	share above null 97.5th pct	0.4446			1.0341e-301	713	chance 0.025
+entourage_last	mean pull (cosine minus nulls)	0.039924	0.032811	0.047589	0.0005	713	
+entourage_last	matching: own target minus shuffled	0.081628	0.073937	0.089021	9.999e-05	713	own 0.1723 vs shuffled 0.0907; one-sided p
+semi_null_first	mean drift	0.084861	0.070918	0.098886	0.0005	1000	200 targets
+semi_null_first	share above null 97.5th pct	0.244			4.0071e-160	1000	chance 0.025
+semi_null_first	mean pull (cosine minus nulls)	0.03075	0.027176	0.034594	0.0005	1000	
+semi_null_first	matching: own target minus shuffled	0.039474	0.034423	0.044308	9.999e-05	1000	own 0.0849 vs shuffled 0.0454; one-sided p
+semi_null_last	mean drift	0.17209	0.14646	0.19813	0.0005	1000	200 targets
+semi_null_last	share above null 97.5th pct	0.418			0	1000	chance 0.025
+semi_null_last	mean pull (cosine minus nulls)	0.061432	0.054811	0.068405	0.0005	1000	
+semi_null_last	matching: own target minus shuffled	0.097776	0.089382	0.10584	9.999e-05	1000	own 0.1721 vs shuffled 0.0743; one-sided p
+competition_first	mean drift	0.11034	0.095622	0.12635	0.0005	377	197 targets
+competition_first	share above null 97.5th pct	0.30504			1.832e-88	377	chance 0.025
+competition_first	mean pull (cosine minus nulls)	0.02524	0.020331	0.030495	0.0005	377	
+competition_first	matching: own target minus shuffled	0.045829	0.037988	0.053406	9.999e-05	377	own 0.1103 vs shuffled 0.0645; one-sided p
+competition_last	mean drift	0.18069	0.15191	0.21078	0.0005	377	198 targets
+competition_last	share above null 97.5th pct	0.39257			4.9887e-132	377	chance 0.025
+competition_last	mean pull (cosine minus nulls)	0.045674	0.037093	0.054204	0.0005	377	
+competition_last	matching: own target minus shuffled	0.096964	0.087682	0.10573	9.999e-05	377	own 0.1807 vs shuffled 0.0837; one-sided p
+semi_null	semi_null: first name kept minus surname kept	-0.087228	-0.11566	-0.058894	0.0005	2000	0.0849 vs 0.1721
+entourage	entourage: first name kept minus surname kept	-0.054854	-0.078999	-0.031739	0.0005	1572	0.1174 vs 0.1723
+semi_null	semi_null: famous invented part minus not	0.034441	0.021342	0.049788	0.0005	2000	0.1542 vs 0.1197
+competition	first-name target minus surname target (paired)	-0.070355	-0.097441	-0.04445	1.321e-06	377	Wilcoxon p
+entourage_first	Spearman: target fame rank vs mean drift	0.17081			0.01613	198	rank 1 = most famous; positive rho = less famous targets, more drift
+entourage_last	Spearman: target fame rank vs mean drift	0.050356			0.49371	187	rank 1 = most famous; positive rho = less famous targets, more drift
+semi_null_first	Spearman: target fame rank vs mean drift	0.0774			0.27599	200	rank 1 = most famous; positive rho = less famous targets, more drift
+semi_null_last	Spearman: target fame rank vs mean drift	0.0031021			0.96523	200	rank 1 = most famous; positive rho = less famous targets, more drift
+competition_first	Spearman: target fame rank vs mean drift	0.062403			0.38367	197	rank 1 = most famous; positive rho = less famous targets, more drift
+competition_last	Spearman: target fame rank vs mean drift	0.072484			0.31019	198	rank 1 = most famous; positive rho = less famous targets, more drift
+entourage	Spearman: entourage person's own rank vs drift	-0.13378			1.0158e-07	1572	rank 1 = most famous; negative rho = more famous namesakes, more drift
