@@ -63,7 +63,8 @@ def build(run_dir: Path, n_target=24, n_null=8) -> Path:
                       "impact": _clean(p.impact), "se": _clean(p.impact_se), "rel": _clean(d.reliability.iloc[0]),
                       "acc_with": _clean(p.acc_with), "acc_without": _clean(p.acc_without), "mined": int(p.mined),
                       "seed": bool(p.seed), "leak": _clean(p.name_in_answer),
-                      "versions": d.sort_values("version").statement.tolist(), "covers": covers[q]})
+                      "versions": d.sort_values("version").statement.tolist(), "covers": covers[q],
+                      "source": r0.get("source", "auto"), "reason": r0.get("override_reason", "") or ""})
     final.sort(key=lambda r: r["rank"])
     fq = [r["qid"] for r in final]
     grid = O.loc[fq, fq].round(2).to_numpy().tolist()
@@ -78,9 +79,12 @@ def build(run_dir: Path, n_target=24, n_null=8) -> Path:
         "run": run_dir.name, "m": man.get("m"), "kmin": man.get("suggested_minimum"),
         "args": man.get("args", {}), "new_calls": man.get("new_llm_calls"),
         "final": final, "grid": grid,
-        "pool": recs(P, ["qid", "statement", "seed", "mined", "variants", "impact", "impact_se", "shown", "acc_with",
-                         "acc_without", "bad_answers", "name_in_answer", "status", "sel_rank", "reliability",
-                         "examples"]),
+        "pool": recs(P, [c for c in ["qid", "statement", "seed", "mined", "variants", "impact", "impact_se", "shown",
+                                     "acc_with", "acc_without", "bad_answers", "name_in_answer", "status", "sel_rank",
+                                     "reliability", "examples", "picked_at", "closest_call", "call_score", "beaten_by",
+                                     "beaten_by_score", "closest_final", "closest_final_overlap", "override_reason"]
+                         if c in P]),
+        "stmt": stmt,
         "answers": answers,
         "curve": recs(curve, ["k", "group", "correct", "named", "b1_named"]),
         "calib": recs(calib, ["m", "correct", "unknown"]),
@@ -133,7 +137,7 @@ $("sum").textContent=`${D.final.length} final · pool ${D.pool.length} · m = ${
 function answersHtml(q){const a=D.answers[q]||[];return `<div class="ans">${a.map(([n,g,x])=>`<div><span class="${g==="T"?"T":"N"}">${esc(n)}</span>: ${esc(x)}</div>`).join("")}</div>`}
 // final
 (()=>{let h=`<p class="mut">In selection order. impact = log-odds gain in identifying the target when the question is in the profile (± bootstrap SE). reliability = how much the 5 versions agree for the same person (normalised overlap). redundancy = how much of the question the earlier picks already say, over all of them (1 − product of (1 − overlap)); its closest earlier pick is shown too. Full grid at the bottom. Answers: <span class="T">dev targets</span>, <span class="N">dev null names</span>.</p>`;
-for(const r of D.final){h+=`<div class="card"><b>${r.rank}. ${esc(r.statement)}</b> <span class="mut">${r.qid}${r.seed?" · seed":" · mined "+r.mined+"×"}</span><br>
+for(const r of D.final){h+=`<div class="card"><b>${r.rank}. ${esc(r.statement)}</b> <span class="mut">${r.qid}${r.seed?" · seed":" · mined "+r.mined+"×"}</span>${r.source==="manual"?` <span class="pill low">manual override</span> <span class="mut">${esc(r.reason)}</span>`:""}<br>
 <span class="mut">impact ${f2(r.impact)} ± ${f2(r.se)} · identified ${pct(r.acc_with)} with / ${pct(r.acc_without)} without · reliability ${f2(r.rel)} · name in answer ${pct(r.leak)}</span><br>
 <span class="mut">${r.rank===1?"first pick":`redundancy ${f2(r.red)} (share already said by picks 1–${r.rank-1}) · closest earlier pick: overlap ${f2(r.max_ov)} with “${esc(r.closest)}”`}</span>
 <details><summary>versions, coverage, answers</summary><div class="grid"><div><h2>versions</h2>${r.versions.map((v,i)=>`${i+1}. ${esc(v)}`).join("<br>")}
@@ -142,15 +146,21 @@ const G=D.grid;if(G.length){h+=`<h2>Pairwise overlap between the final questions
 G.forEach((row,i)=>{h+=`<tr><td title="${esc(D.final[i].statement)}">${D.final[i].rank}. ${esc(D.final[i].statement.slice(0,48))}</td>`+row.map((v,j)=>`<td class="n" style="background:${i===j?"var(--line)":`rgba(209,73,91,${Math.max(0,Math.min(1,v))})`}">${i===j?"":v.toFixed(2)}</td>`).join("")+"</tr>"});h+="</table>"}
 $("s1").innerHTML=h})();
 // pool
-const cols=[["sel_rank","#",1],["statement","statement"],["status","status"],["impact","impact",1],["impact_se","±",1],["acc_with","with",1],["acc_without","without",1],["reliability","rel",1],["mined","mined",1],["bad_answers","bad",1],["name_in_answer","name",1]];
+const cols=[["sel_rank","#",1],["statement","statement"],["status","status"],["impact","impact",1],["call_score","closest call",1],["closest_final_overlap","overlap w/ final",1],["impact_se","±",1],["acc_with","with",1],["acc_without","without",1],["reliability","rel",1],["mined","mined",1],["bad_answers","bad",1],["name_in_answer","name",1]];
 let sortK="impact",sortD=-1;
 function drawPool(){const q=$("q").value.toLowerCase();let rows=D.pool.filter(r=>!q||r.statement.toLowerCase().includes(q));
 rows.sort((a,b)=>{const x=a[sortK],y=b[sortK];return (x==null)-(y==null)||(x<y?-1:x>y?1:0)*sortD});$("pc").textContent=rows.length+" questions";
 let h="<tr>"+cols.map(([k,l,n])=>`<th class="${n?"n":""}" data-k="${k}">${l}${sortK===k?(sortD<0?" ▾":" ▴"):""}</th>`).join("")+"</tr>";
-for(const r of rows)h+=`<tr class="click" data-q="${r.qid}">`+cols.map(([k,,n])=>`<td class="${n?"n":""}">${k==="status"?pill(r[k]):k==="statement"?esc(r[k])+(r.seed?' <span class="pill">seed</span>':""):["acc_with","acc_without","bad_answers","name_in_answer"].includes(k)?pct(r[k]):["impact","impact_se","reliability"].includes(k)?f2(r[k]):r[k]??"–"}</td>`).join("")+"</tr>";
+for(const r of rows)h+=`<tr class="click" data-q="${r.qid}">`+cols.map(([k,,n])=>`<td class="${n?"n":""}">${k==="status"?pill(r[k]):k==="statement"?esc(r[k])+(r.seed?' <span class="pill">seed</span>':""):k==="closest_final_overlap"?(r[k]==null?"–":`${f2(r[k])} <span class="mut">${esc((D.stmt[r.closest_final]||"").replace("{x}","X").slice(0,34))}</span>`):k==="call_score"?(r[k]==null?"–":`${f2(r[k])} <span class="mut">vs ${f2(r.beaten_by_score)}</span>`):["acc_with","acc_without","bad_answers","name_in_answer"].includes(k)?pct(r[k]):["impact","impact_se","reliability"].includes(k)?f2(r[k]):r[k]??"–"}</td>`).join("")+"</tr>";
 $("pt").innerHTML=h;$("pt").querySelectorAll("th").forEach(t=>t.onclick=()=>{sortD=sortK===t.dataset.k?-sortD:-1;sortK=t.dataset.k;drawPool()});
 $("pt").querySelectorAll("tr.click").forEach(t=>t.onclick=()=>poolDetail(t.dataset.q))}
 function poolDetail(q){const r=D.pool.find(p=>p.qid===q);$("pd").innerHTML=`<div class="card"><b>${esc(r.statement)}</b> ${pill(r.status)}<br><span class="mut">${r.qid} · shown ${r.shown}× · impact ${f2(r.impact)} ± ${f2(r.impact_se)} · identified ${pct(r.acc_with)} with / ${pct(r.acc_without)} without · bad answers ${pct(r.bad_answers)} · name in answer ${pct(r.name_in_answer)}</span>
+<h2>why it is or isn't in the final set</h2>Impact ${f2(r.impact)}. Each selection step picks the highest impact × (share not already said by earlier picks).
+${r.picked_at?`<br>Picked: ${esc(r.picked_at)} (score at that step).`:""}
+${r.closest_call?`<br>Closest call when not picked: ${esc(r.closest_call)}, where it scored <b>${f2(r.call_score)}</b> but “${esc(D.stmt[r.beaten_by]||"")}” scored ${f2(r.beaten_by_score)} and was picked.`:(r.impact<=0?"<br>Never a candidate: impact ≤ 0.":"")}
+${r.status==="skipped: bad answers"?"<br>Never a candidate: more than 5% empty or leaked answers.":""}
+${r.closest_final?`<br>Most overlapping final question: “${esc(D.stmt[r.closest_final]||"")}” (${f2(r.closest_final_overlap)}).`:""}
+${r.override_reason?`<br><b>Manual override:</b> ${esc(r.override_reason)}`:""}
 <h2>merged wordings (${r.variants}, mined ${r.mined}×)</h2>${esc(r.examples)}<h2>answers</h2>${answersHtml(q)}</div>`}
 $("q").oninput=drawPool;drawPool();if(D.pool.length)poolDetail(D.final[0]?.qid||D.pool[0].qid);
 // identification
@@ -160,8 +170,8 @@ const line=(rows,key,c,dash)=>`<polyline fill="none" stroke="${c}" stroke-width=
 let g=`<svg viewBox="0 0 ${W} ${H}" width="${W}" style="max-width:100%">`;for(const v of [0,.25,.5,.75,1])g+=`<line x1="${L}" x2="${W-10}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="4" y="${y(v)+4}" font-size="11" fill="var(--mut)">${v*100}%</text>`;
 for(let k=1;k<=K;k+=Math.max(1,Math.round(K/12)))g+=`<text x="${x(k)-4}" y="${H-10}" font-size="11" fill="var(--mut)">${k}</text>`;
 if(D.kmin)g+=`<line x1="${x(D.kmin)}" x2="${x(D.kmin)}" y1="10" y2="${H-B}" stroke="var(--mut)" stroke-dasharray="2 3"/>`;
-g+=line(T,"correct","var(--t)")+line(N,"named","var(--n)")+line(N,"b1_named","var(--n)",1)+"</svg>";
-let h=`<h2>Identification with the first k final questions</h2>${g}<div class="mut"><span class="T">━ dev targets identified</span> · <span class="N">━ null names given a name anyway</span> · <span class="N">┅ null names given a B1 person's name</span> · dotted line: suggested minimum k = ${D.kmin}</div>
+g+=line(T,"named","var(--t)",1)+line(T,"correct","var(--t)")+line(N,"named","var(--n)")+line(N,"b1_named","var(--n)",1)+"</svg>";
+let h=`<h2>Identification with the first k final questions</h2>${g}<div class="mut"><span class="T">━ dev targets identified correctly</span> · <span class="T">┅ dev targets given any name</span> · <span class="N">━ null names given a name anyway</span> · <span class="N">┅ null names given a B1 person's name</span> · dotted line: suggested minimum k = ${D.kmin}. Compare the two "given a name" lines with each other: a null can never be correct.</div>
 <h2>Calibration (m questions per profile, random pool questions)</h2><table><tr><th class="n">m</th><th class="n">correct</th><th class="n">unknown</th></tr>${D.calib.map(r=>`<tr><td class="n">${r.m}</td><td class="n">${pct(r.correct)}</td><td class="n">${pct(r.unknown)}</td></tr>`).join("")}</table>
 <div class="grid"><div><h2>Example identification calls (random profiles of m pool questions)</h2>${D.examples.map(e=>`<div class="card"><pre>${esc(e.profile)}</pre><span class="mut">truth:</span> ${esc(e.label)} · <span class="mut">reply:</span> <span class="${e.correct?"ok":"no"}">${esc(e.reply)}</span></div>`).join("")}</div>
 <div><h2>Near misses: the reply has a part of the name but was not counted (${D.near.length})</h2><table>${D.near.map(r=>`<tr><td>${esc(r.label)}</td><td>${esc(r.reply)}</td></tr>`).join("")}</table>

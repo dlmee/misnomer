@@ -45,12 +45,23 @@ Writes generated_data/03_discover_open_questions/<YYYYMMDD-HHMMSS>_<final>/:
   versions.tsv         rewrites and reliability   question_browser.html  everything above, inspectable
   report.txt, manifest.json
 
+Manual swap (keeps a run's selection, records every change):
+  --swap-from RUN  drops / adds pool questions listed in --overrides (default
+                   source_data/infobox/question_overrides.tsv: action, statement, reason), rewrites versions
+                   that are missing or broken, recomputes reliability, overlap columns and the curve, and
+                   writes a new run. Manual questions are marked source = manual in questions.tsv.
+pool.tsv also records, from a replay of both greedy passes, when each question was picked and its
+closest call when it was not (its score, and the score of the question picked instead).
+
 Usage:
-    .venv/bin/python pipeline/03_discover_open_questions.py --scale 10
+    .venv/bin/python pipeline/03_discover_open_questions.py --scale 10 --final 20 --redundancy 1
+    .venv/bin/python pipeline/03_discover_open_questions.py --swap-from generated_data/03_discover_open_questions/<run>
 """
 from __future__ import annotations
 
 import argparse
+import hashlib
+import shutil
 import json
 import re
 import time
@@ -76,7 +87,7 @@ MINE_PROMPT = """Here are fill-in-the-blank statements about {name}:
 Write {n} new fill-in-the-blank statements about {name}, each about a different aspect of a person than the ones above.
 Every statement must make sense for anyone, famous or not, and must not need knowing who {name} is.
 Use {name} once and _ once as the blank. One statement per line, nothing else."""
-VERSION_PROMPT = """Rewrite this fill-in-the-blank statement {n} different ways. Keep the meaning, keep {{x}} for the person, keep exactly one blank _.
+VERSION_PROMPT = """Rewrite this fill-in-the-blank statement {n} different ways. Keep the meaning, keep {{x}} for the person exactly as written, keep exactly one blank _. Write statements, not questions.
 
 {stmt}
 
@@ -106,10 +117,11 @@ def to_template(line, name):
     s = re.sub(r"^\s*(?:[-*•]|\d+[.)])\s*", "", line).strip().strip('"')
     if name not in s:
         return None
-    s = BLANK.sub("_", s.replace(name, "{x}"))
-    if s.count("_") != 1 or s.count("{x}") != 1 or len(s) > 140 or PRONOUN.search(s.replace("{x}", "")):
+    s = BLANK.sub("_", s.replace(name, "{x}")).replace("${x}$", "{x}").replace("\\_", "_")
+    if (s.count("_") != 1 or s.count("{x}") != 1 or len(s) > 140 or PRONOUN.search(s.replace("{x}", ""))
+            or "$" in s or s.rstrip().endswith("?")):   # a statement, not a question; no LaTeX-wrapped {x}
         return None
-    return s if s.endswith((".", "?", "!")) else s + "."
+    return s if s.endswith((".", "!")) else s + "."
 
 
 def mine(llm, names, seeds, a, rng):
@@ -338,6 +350,210 @@ def versions(llm, K, a):
     return V
 
 
+def explain_selection(P, On, floor, lam, keep, final_n, min_rel, final):
+    """Replays the two greedy passes and records, for every pool question, its closest call: the step at
+    which its score came nearest the score of the question picked there (pass 1: whole pool, --keep picks;
+    pass 2: versioned questions with reliability >= --min-reliability, --final picks). Also its overlap
+    with the closest final question. Adds columns to P; returns nothing."""
+    Oc = np.clip((On - floor) / (1 - floor), 0, 1)
+    imp = P.impact.to_numpy()
+    rec = {}
+
+    def replay(cand, n, phase):
+        left, kp = [c for c in cand if imp[c] > 0], np.ones(len(P))
+        for step in range(1, n + 1):
+            if not left:
+                break
+            sc = {c: imp[c] * kp[c] ** lam for c in left}
+            w = max(sc, key=sc.get)
+            for c, v in sc.items():
+                r = v / sc[w]
+                if c != w and (c not in rec or r > rec[c][0]):
+                    rec[c] = (r, phase, step, v, w, sc[w])
+            rec.setdefault(("picked", phase, w), (step, sc[w]))
+            left.remove(w)
+            kp = kp * (1 - Oc[w])
+
+    ok = [i for i in range(len(P)) if P.bad_answers.iloc[i] <= 0.05]
+    replay(ok, keep, "pass 1")
+    ver = [i for i in range(len(P)) if P.sel_rank.notna().iloc[i] and P.reliability.iloc[i] >= min_rel]
+    replay(ver, final_n, "pass 2")
+    cols = {k: [] for k in ("picked_at", "closest_call", "call_score", "beaten_by", "beaten_by_score")}
+    for i in range(len(P)):
+        pk = [f"{ph} step {rec[('picked', ph, i)][0]} ({rec[('picked', ph, i)][1]:.2f})"
+              for ph in ("pass 1", "pass 2") if ("picked", ph, i) in rec]
+        cols["picked_at"].append("; ".join(pk))
+        r = rec.get(i)
+        cols["closest_call"].append(f"{r[1]} step {r[2]}" if r else "")
+        cols["call_score"].append(round(r[3], 4) if r else np.nan)
+        cols["beaten_by"].append(P.qid.iloc[r[4]] if r else "")
+        cols["beaten_by_score"].append(round(r[5], 4) if r else np.nan)
+    for k, v in cols.items():
+        P[k] = v
+    qi = {q: k for k, q in enumerate(P.qid)}
+    fi = np.array([qi[q] for q in final])
+    close, cov = [], []
+    for i in range(len(P)):
+        o = fi[fi != i]
+        j = o[np.argmax(On[i, o])]
+        close.append(P.qid.iloc[j]); cov.append(round(float(On[i, j]), 3))
+    P["closest_final"], P["closest_final_overlap"] = close, cov
+
+
+def order_overlap(F, On, P, floor):
+    """Max overlap with an earlier question, which one, and redundancy, along F's order."""
+    Oc = np.clip((On - floor) / (1 - floor), 0, 1)
+    qi = {q: i for i, q in enumerate(P.qid)}
+    mx, who, red = [], [], []
+    for k, q in enumerate(F.qid):
+        e = [qi[x] for x in F.qid[:k]]
+        i = qi[q]
+        mx.append(round(float(On[i, e].max()), 3) if e else 0.0)
+        who.append(P.qid.iloc[e[int(np.argmax(On[i, e]))]] if e else "")
+        red.append(round(float(1 - np.prod(1 - Oc[i, e])), 3) if e else 0.0)
+    F["overlap_with_earlier"], F["closest_earlier"], F["redundancy"] = mx, who, red
+    return F
+
+
+def run_curve(idf, fq, tnames, nnames):
+    say()
+    say(f"CURVE: identification with the first k final questions, k = 1..{len(fq)}, "
+        f"{len(tnames)} dev targets and {len(nnames)} dev null names")
+    b1 = set(pd.read_csv(STAGE_DIR / "b1_en.tsv", sep="\t", usecols=["label"]).label.str.casefold())
+    C = idf.run([(n, fq[:k]) for k in range(1, len(fq) + 1) for n in tnames + nnames], "curve")
+    C["k"] = C.m
+    C["b1_named"] = C.reply.str.casefold().isin(b1)
+    curve = C.groupby(["k", "group"]).agg(correct=("correct", "mean"), named=("unknown", lambda u: 1 - u.mean()),
+                                          b1_named=("b1_named", "mean")).round(3).reset_index()
+    ct = curve[curve.group == "target"].set_index("k")
+    cn = curve[curve.group == "null_name"].set_index("k")
+    kmin = int(ct.correct[ct.correct >= 0.95 * ct.correct.max()].index.min())
+    for k in ct.index:
+        say(f"  k={k:2}  targets correct {ct.correct[k]:.0%}, named {ct.named[k]:.0%}   "
+            f"nulls named {cn.named[k]:.0%} (a B1 person {cn.b1_named[k]:.0%})")
+    say(f"  suggested minimum: k = {kmin} reaches 95% of the best target accuracy ({ct.correct.max():.0%})")
+    return C, curve, kmin
+
+
+def dev_people(run, n, seed):
+    N = pd.read_csv(run / "names.tsv", sep="\t", keep_default_na=False, na_values=[""])
+    dev = N[N.split == "dev"]
+    people = pd.concat([dev[dev.group == g].sample(min(n, (dev.group == g).sum()), random_state=seed)
+                        for g in ("target", "null_name", "semi_null")])
+    return dev, people.assign(label=people.label.fillna(people.name))[["name", "group", "first", "last", "label"]]
+
+
+def reliability(llm, V, people, tnames):
+    V = V.assign(key=V.qid + "_v" + V.version.astype(str))
+    AV = answer(llm, V, people[people.group == "target"], "answering versions")
+    OV = normalise(overlap_matrix(answer_tensor(AV, V.key, tnames)))
+    rel = {}
+    for q, idx in V.groupby("qid").indices.items():
+        sub = OV[np.ix_(idx, idx)]
+        rel[q] = float(sub[~np.eye(len(idx), dtype=bool)].mean()) if len(idx) > 1 else np.nan
+    return V, AV, rel
+
+
+def swap(a):
+    """--swap-from RUN: keep RUN's selection, apply --overrides (drop / add pool questions by statement),
+    regenerate broken or missing versions, recompute reliability, overlap columns and the curve."""
+    src = a.swap_from
+    man = json.loads((src / "manifest.json").read_text())
+    run = SAMPLE_DIR / man["sample_run"]
+    llm = LLM(a.model, a.threads, CACHE, say)
+    say(f"STEP 3 SWAP from {src.name} with {a.overrides}; cache {len(llm.cache):,} calls")
+    rd = lambda f: pd.read_csv(src / f, sep="\t", keep_default_na=False, na_values=[""])
+    P, Qs, Vs, A = rd("pool.tsv"), rd("questions.tsv"), rd("versions.tsv"), rd("answers.tsv")
+    A["answer"] = A.answer.fillna("")
+    On = pd.read_csv(src / "overlap.tsv", sep="\t", index_col=0).loc[P.qid, P.qid].to_numpy()
+    Ov = pd.read_csv(a.overrides, sep="\t")
+    by_stmt = dict(zip(P.statement, P.qid))
+    missing = [s for s in Ov.statement if s not in by_stmt]
+    if missing:
+        raise SystemExit(f"override statements not in the pool: {missing}")
+    Ov["qid"] = Ov.statement.map(by_stmt)
+    drop, add = Ov[Ov.action == "drop"], Ov[Ov.action == "add"]
+    auto = Qs.sort_values("rank").question_id.drop_duplicates().tolist()
+    final = [q for q in auto if q not in set(drop.qid)] + [q for q in add.qid if q not in auto]
+    say(f"  dropped: {'; '.join(drop.statement)}")
+    say(f"  added:   {'; '.join(add.statement)}")
+    floor = float(np.median(On[~np.eye(len(P), dtype=bool)]))
+    lam = float(man["args"].get("redundancy", 1))
+
+    _, people = dev_people(run, int(float(man["args"]["people"])), int(man["args"]["seed"]))
+    tnames = people[people.group == "target"].name.tolist()
+    nnames = people[people.group == "null_name"].name.tolist()
+
+    have = Vs[Vs.qid.isin(final)][["qid", "version", "statement"]]
+    broken = have[have.statement.str.contains(r"\$", regex=True) | have.statement.str.rstrip().str.endswith("?")].qid
+    redo = sorted(set(broken) | (set(final) - set(have.qid)))
+    say(f"  versions to (re)write: {len(redo)}: " + "; ".join(P.set_index("qid").statement[q] for q in redo))
+    Vn = versions(llm, P[P.qid.isin(redo)], a)
+    say()
+    say(f"ANSWER VERSIONS for the rewritten questions x {len(tnames)} dev targets")
+    Vn, AVn, rel_new = reliability(llm, Vn, people, tnames)
+    keep_v = have[~have.qid.isin(redo)]
+    V = pd.concat([keep_v, Vn.drop(columns="key")], ignore_index=True)
+    old_rel = Vs.drop_duplicates("qid").set_index("qid").reliability.to_dict()
+    rel = {q: rel_new.get(q, old_rel.get(q)) for q in final}
+
+    F = P.set_index("qid").loc[final, ["statement", "impact", "impact_se"]].reset_index()
+    F["rank"] = range(1, len(F) + 1)
+    F["reliability"] = F.qid.map(rel).round(3)
+    F["source"] = np.where(F.qid.isin(add.qid), "manual", "auto")
+    F["override_reason"] = F.qid.map(dict(zip(add.qid, add.reason))).fillna("")
+    F = order_overlap(F, On, P, floor)
+    say()
+    say(f"FINAL (swap): {len(F)} questions")
+    for r in F.itertuples():
+        say(f"  {r.rank:2}. {r.source:6} impact {r.impact:+.2f}  rel {r.reliability:.2f}  max overlap "
+            f"{r.overlap_with_earlier:.2f}  redundancy {r.redundancy:.2f}  {r.statement}")
+
+    stmt = dict(zip(P.qid, P.statement))
+    Ap = A[A.stage == "pool"]
+    idf = Identifier(llm, dict(zip(zip(Ap.key, Ap.name), Ap.answer)), people, stmt)
+    C, curve, kmin = run_curve(idf, F.qid.tolist(), tnames, nnames)
+
+    P.loc[P.status == "final", "status"] = "versioned"
+    P.loc[P.qid.isin(drop.qid), "status"] = "dropped (manual)"
+    P.loc[P.qid.isin(F[F.source == "auto"].qid), "status"] = "final"
+    P.loc[P.qid.isin(add.qid), "status"] = "final (manual)"
+    P["override_reason"] = P.qid.map(dict(zip(Ov.qid, Ov.reason))).fillna("")
+    P = P.drop(columns=[c for c in ("keep_vs_final", "score_vs_final", "closest_final", "closest_final_overlap",
+                                    "picked_at", "closest_call", "call_score", "beaten_by", "beaten_by_score") if c in P])
+    ma = man["args"]
+    explain_selection(P, On, floor, lam, int(ma["keep"]), int(ma["final"]), float(ma["min_reliability"]),
+                      F.qid.tolist())
+
+    out = DISCOVER_DIR / f"{datetime.now().strftime('%Y%m%d-%H%M%S')}_{len(F)}"
+    out.mkdir(exist_ok=False)
+    for f in ("mined.tsv", "overlap.tsv", "id_calls.tsv"):
+        shutil.copy(src / f, out / f)
+    Q = V.merge(F, on=["qid"], suffixes=("", "_head")).rename(columns={"qid": "question_id"})
+    Q = Q.sort_values(["rank", "version"])[["question_id", "rank", "version", "statement", "source", "impact", "impact_se",
+                                            "reliability", "overlap_with_earlier", "closest_earlier", "redundancy",
+                                            "override_reason"]]
+    Q.to_csv(out / "questions.tsv", sep="\t", index=False)
+    P.to_csv(out / "pool.tsv", sep="\t", index=False)
+    Vall = pd.concat([Vs[~Vs.qid.isin(redo)].drop(columns=["reliability", "final", "key"], errors="ignore"),
+                      Vn.drop(columns="key")], ignore_index=True)
+    Vall["reliability"] = Vall.qid.map({**old_rel, **rel_new})
+    Vall["final"] = Vall.qid.isin(F.qid)
+    Vall.to_csv(out / "versions.tsv", sep="\t", index=False)
+    pd.concat([A[~((A.stage == "versions") & A.key.str.split("_v").str[0].isin(redo))],
+               AVn.assign(stage="versions")]).to_csv(out / "answers.tsv", sep="\t", index=False)
+    curve.to_csv(out / "id_curve.tsv", sep="\t", index=False)
+    C.to_csv(out / "id_curve_calls.tsv", sep="\t", index=False)
+    (out / "manifest.json").write_text(json.dumps({**man, "swap_from": src.name, "overrides": str(a.overrides),
+                                                   "overrides_sha256": hashlib.sha256(Path(a.overrides).read_bytes()).hexdigest(),
+                                                   "new_llm_calls": llm.new, "suggested_minimum": kmin,
+                                                   "questions": len(F)}, indent=2))
+    (out / "report.txt").write_text("\n".join(LOG) + "\n", encoding="utf-8")
+    say(f"wrote {out}  ({llm.new:,} new LLM calls)")
+    say(f"wrote {build_browser(out)}")
+    (out / "report.txt").write_text("\n".join(LOG) + "\n", encoding="utf-8")
+
+
 # ---------------------------------------------------------------- main
 
 def latest_run():
@@ -368,7 +584,11 @@ def main():
     ap.add_argument("--seed", type=int, default=273)
     ap.add_argument("--scale", type=float, default=1, help="about x the LLM calls: --mine x scale, "
                     "--pool and --people x sqrt(scale) (people capped at the dev group sizes); 10 = overnight")
+    ap.add_argument("--swap-from", type=Path, default=None, help="keep this run's selection and apply --overrides")
+    ap.add_argument("--overrides", type=Path, default=SOURCE_DIR / "infobox" / "question_overrides.tsv")
     a = ap.parse_args()
+    if a.swap_from:
+        return swap(a)
     if a.scale != 1:
         a.mine, a.pool = int(a.mine * a.scale), int(a.pool * a.scale ** 0.5)
         a.people = int(a.people * a.scale ** 0.5)
@@ -496,22 +716,8 @@ def main():
         say(f"  {r.rank:2}. impact {r.impact:+.2f}  rel {r.reliability:.2f}  max overlap {r.overlap_with_earlier:.2f}  "
             f"redundancy {r.redundancy:.2f}  {r.statement}")
 
-    say()
-    say(f"CURVE: identification with the first k final questions, k = 1..{len(F)}, "
-        f"{len(tnames)} dev targets and {len(nnames)} dev null names")
-    b1 = set(pd.read_csv(STAGE_DIR / "b1_en.tsv", sep="\t", usecols=["label"]).label.str.casefold())
     fq = F.qid.tolist()
-    C = idf.run([(n, fq[:k]) for k in range(1, len(fq) + 1) for n in tnames + nnames], "curve")
-    C["k"] = C.m
-    C["b1_named"] = C.reply.str.casefold().isin(b1)
-    curve = C.groupby(["k", "group"]).agg(correct=("correct", "mean"), named=("unknown", lambda u: 1 - u.mean()),
-                                          b1_named=("b1_named", "mean")).round(3).reset_index()
-    ct = curve[curve.group == "target"].set_index("k").correct
-    cn = curve[curve.group == "null_name"].set_index("k")
-    kmin = int(ct[ct >= 0.95 * ct.max()].index.min())
-    for k in ct.index:
-        say(f"  k={k:2}  targets {ct[k]:.0%}   nulls named {cn.named[k]:.0%} (a B1 person {cn.b1_named[k]:.0%})")
-    say(f"  suggested minimum: k = {kmin} reaches 95% of the best target accuracy ({ct.max():.0%})")
+    C, curve, kmin = run_curve(idf, fq, tnames, nnames)
 
     P["status"] = "not selected"
     P.loc[P.bad_answers > 0.05, "status"] = "skipped: bad answers"
@@ -520,6 +726,7 @@ def main():
     P.loc[P.qid.isin(K[K.reliability < a.min_reliability].qid), "status"] = "versioned: low reliability"
     P.loc[P.qid.isin(F.qid), "status"] = "final"
     P = P.merge(K[["qid", "sel_rank", "reliability"]], on="qid", how="left")
+    explain_selection(P, On, floor, a.redundancy, a.keep, a.final, a.min_reliability, F.qid.tolist())
 
     out = DISCOVER_DIR / f"{datetime.now().strftime('%Y%m%d-%H%M%S')}_{len(F)}"
     out.mkdir(exist_ok=False)
