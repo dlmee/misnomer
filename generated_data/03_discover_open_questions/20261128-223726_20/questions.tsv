@@ -1,0 +1,101 @@
+question_id	rank	version	statement	impact	impact_se	reliability	overlap_with_earlier	closest_earlier	redundancy
+q412	1	1	A major professional accomplishment for {x} was _.	2.5559	0.2013	0.535	0.0		0.0
+q412	1	2	What a significant professional achievement for {x} was _.	2.5559	0.2013	0.535	0.0		0.0
+q412	1	3	The biggest career success that {x} experienced was _.	2.5559	0.2013	0.535	0.0		0.0
+q412	1	4	For {x}, a major professional accomplishment involved _.	2.5559	0.2013	0.535	0.0		0.0
+q412	1	5	One of {x}'s most notable professional accomplishments was _.	2.5559	0.2013	0.535	0.0		0.0
+q015	2	1	{x} is most associated with _.	1.7752	0.1923	0.523	0.424	q412	0.38
+q015	2	2	Which best describes ${x}$'s association with _?	1.7752	0.1923	0.523	0.424	q412	0.38
+q015	2	3	${x}$ is known primarily for _.	1.7752	0.1923	0.523	0.424	q412	0.38
+q015	2	4	The main thing connected to ${x}$ is _.	1.7752	0.1923	0.523	0.424	q412	0.38
+q015	2	5	For ${x}$, the most prominent link is _.	1.7752	0.1923	0.523	0.424	q412	0.38
+q459	3	1	{x} was born in the year _.	0.8737	0.1687	0.707	0.014	q412	0.0
+q459	3	2	The birth year of {x} was _.	0.8737	0.1687	0.707	0.014	q412	0.0
+q459	3	3	In the year _, {x} entered the world.	0.8737	0.1687	0.707	0.014	q412	0.0
+q459	3	4	{x}'s birth occurred in the year _.	0.8737	0.1687	0.707	0.014	q412	0.0
+q459	3	5	It was in the year _ that {x} was born.	0.8737	0.1687	0.707	0.014	q412	0.0
+q274	4	1	{x}'s birthplace is _.	0.8276	0.1403	0.564	0.076	q015	0.005
+q274	4	2	Where {x} was born is _.	0.8276	0.1403	0.564	0.076	q015	0.005
+q274	4	3	The place where {x} was born is _.	0.8276	0.1403	0.564	0.076	q015	0.005
+q274	4	4	{x}'s native place is _.	0.8276	0.1403	0.564	0.076	q015	0.005
+q274	4	5	{x} came from _.	0.8276	0.1403	0.564	0.076	q015	0.005
+q188	5	1	{x}'s best friend is _.	0.8772	0.2757	0.351	0.115	q015	0.085
+q188	5	2	The person who is {x}'s best friend is _.	0.8772	0.2757	0.351	0.115	q015	0.085
+q188	5	3	{x} shares a close friendship with _.	0.8772	0.2757	0.351	0.115	q015	0.085
+q188	5	4	A best friend of {x} is _.	0.8772	0.2757	0.351	0.115	q015	0.085
+q188	5	5	{x}'s favorite person to hang out with is _.	0.8772	0.2757	0.351	0.115	q015	0.085
+q109	6	1	The biggest challenge for {x} was _.	1.1851	0.1917	0.358	0.25	q412	0.342
+q109	6	2	What proved most challenging for {x} was _.	1.1851	0.1917	0.358	0.25	q412	0.342
+q109	6	3	For {x}, the greatest difficulty lay in _.	1.1851	0.1917	0.358	0.25	q412	0.342
+q109	6	4	The major struggle facing {x} was _.	1.1851	0.1917	0.358	0.25	q412	0.342
+q109	6	5	{x}'s biggest hurdle was _.	1.1851	0.1917	0.358	0.25	q412	0.342
+q337	7	1	A memorable object associated with {x} is _.	0.9327	0.1884	0.244	0.221	q412	0.33
+q337	7	2	An item that reminds us of {x} is _.	0.9327	0.1884	0.244	0.221	q412	0.33
+q337	7	3	{x}'s favorite possession is _.	0.9327	0.1884	0.244	0.221	q412	0.33
+q337	7	4	A keepsake from {x} could be _.	0.9327	0.1884	0.244	0.221	q412	0.33
+q337	7	5	The object tied to {x} is _.	0.9327	0.1884	0.244	0.221	q412	0.33
+q032	8	1	{x}'s position in society is _.	0.7755	0.2756	0.182	0.197	q015	0.316
+q032	8	2	{x}'s standing in society is _.	0.7755	0.2756	0.182	0.197	q015	0.316
+q032	8	3	The place of {x} within society is _.	0.7755	0.2756	0.182	0.197	q015	0.316
+q032	8	4	How high {x} ranks in society is _.	0.7755	0.2756	0.182	0.197	q015	0.316
+q032	8	5	In terms of social status, {x} is _.	0.7755	0.2756	0.182	0.197	q015	0.316
+q035	9	1	{x}'s ethnic background is _.	0.5892	0.1599	0.637	0.197	q274	0.155
+q035	9	2	{x}'s ethnicity is _.	0.5892	0.1599	0.637	0.197	q274	0.155
+q035	9	3	The ethnic background of {x} is _.	0.5892	0.1599	0.637	0.197	q274	0.155
+q035	9	4	As for {x}, their ethnic background is _.	0.5892	0.1599	0.637	0.197	q274	0.155
+q035	9	5	{x}'s heritage is _.	0.5892	0.1599	0.637	0.197	q274	0.155
+q209	10	1	A memorable experience for {x} was _.	1.0396	0.1914	0.204	0.304	q412	0.574
+q209	10	2	What made a lasting impression on {x} was _.	1.0396	0.1914	0.204	0.304	q412	0.574
+q209	10	3	{x}'s most unforgettable moment was _.	1.0396	0.1914	0.204	0.304	q412	0.574
+q209	10	4	The thing that stood out to {x} was _.	1.0396	0.1914	0.204	0.304	q412	0.574
+q209	10	5	For {x}, an exceptional memory involved _.	1.0396	0.1914	0.204	0.304	q412	0.574
+q339	11	1	A key element of {x}'s personal life is _.	0.5338	0.3191	0.251	0.148	q015	0.324
+q339	11	2	The most crucial part of {x}'s personal life is _.	0.5338	0.3191	0.251	0.148	q015	0.324
+q339	11	3	For {x}, a vital component of their private existence is _.	0.5338	0.3191	0.251	0.148	q015	0.324
+q339	11	4	What defines much of {x}'s personal life is _.	0.5338	0.3191	0.251	0.148	q015	0.324
+q339	11	5	A significant aspect of {x}'s private world revolves around _.	0.5338	0.3191	0.251	0.148	q015	0.324
+q020	12	1	{x} was educated in _.	0.602	0.1846	0.274	0.311	q274	0.403
+q020	12	2	Where {x} studied was _.	0.602	0.1846	0.274	0.311	q274	0.403
+q020	12	3	The place where {x} received an education was _.	0.602	0.1846	0.274	0.311	q274	0.403
+q020	12	4	In the field of study for {x}, it was _.	0.602	0.1846	0.274	0.311	q274	0.403
+q020	12	5	{x}'s schooling took place in _.	0.602	0.1846	0.274	0.311	q274	0.403
+q025	13	1	{x}'s greatest flaw is _.	0.3954	0.2266	0.166	0.136	q109	0.136
+q025	13	2	The deepest crack in {x}'s armor is _.	0.3954	0.2266	0.166	0.136	q109	0.136
+q025	13	3	What holds {x} back the most is _.	0.3954	0.2266	0.166	0.136	q109	0.136
+q025	13	4	If {x} has a weakness, it's found in _.	0.3954	0.2266	0.166	0.136	q109	0.136
+q025	13	5	{x} struggles most with _.	0.3954	0.2266	0.166	0.136	q109	0.136
+q217	14	1	When solving a problem, {x} tends to be highly _.	0.3262	0.274	0.203	0.047	q032	0.0
+q217	14	2	In tackling an issue, {x} is often very _.	0.3262	0.274	0.203	0.047	q032	0.0
+q217	14	3	{x}'s approach to problems usually proves quite _.	0.3262	0.274	0.203	0.047	q032	0.0
+q217	14	4	When dealing with a problem, it's clear that for {x}, the key quality is being _.	0.3262	0.274	0.203	0.047	q032	0.0
+q217	14	5	For solving any given problem, what stands out about {x} is their tendency to be really _.	0.3262	0.274	0.203	0.047	q032	0.0
+q172	15	1	The book written by {x} is _.	0.4185	0.2474	0.276	0.162	q015	0.291
+q172	15	2	The book by {x} is _.	0.4185	0.2474	0.276	0.162	q015	0.291
+q172	15	3	{x}'s book is _.	0.4185	0.2474	0.276	0.162	q015	0.291
+q172	15	4	A book written by {x} is _.	0.4185	0.2474	0.276	0.162	q015	0.291
+q172	15	5	The work of {x} is _.	0.4185	0.2474	0.276	0.162	q015	0.291
+q038	16	1	When faced with a challenge, {x} tends to _.	0.3166	0.2254	0.218	0.095	q015	0.097
+q038	16	2	When encountering difficulty, {x} usually does _.	0.3166	0.2254	0.218	0.095	q015	0.097
+q038	16	3	Facing a challenge, {x} has a tendency to _.	0.3166	0.2254	0.218	0.095	q015	0.097
+q038	16	4	In times of adversity, {x} tends to _.	0.3166	0.2254	0.218	0.095	q015	0.097
+q038	16	5	When confronted with an obstacle, {x} generally _.	0.3166	0.2254	0.218	0.095	q015	0.097
+q208	17	1	The best place for {x} to relax is in the _.	0.3066	0.2693	0.205	0.11	q015	0.079
+q208	17	2	Where {x} can unwind most effectively is in the _.	0.3066	0.2693	0.205	0.11	q015	0.079
+q208	17	3	For {x}'s relaxation, the ideal spot is the _.	0.3066	0.2693	0.205	0.11	q015	0.079
+q208	17	4	{x} would find the best place to relax in the _.	0.3066	0.2693	0.205	0.11	q015	0.079
+q208	17	5	The perfect location for {x}'s rest is the _.	0.3066	0.2693	0.205	0.11	q015	0.079
+q013	18	1	{x} has a reputation of being _.	0.5663	0.192	0.297	0.222	q032	0.529
+q013	18	2	[Alternative phrasing 1] The reputation of {x} is that they are _.	0.5663	0.192	0.297	0.222	q032	0.529
+q013	18	3	[Alternative phrasing 2] People say {x} has a tendency to be _.	0.5663	0.192	0.297	0.222	q032	0.529
+q013	18	4	[Alternative phrasing 3] {x} is known for being _.	0.5663	0.192	0.297	0.222	q032	0.529
+q013	18	5	[Alternative phrasing 4] When it comes to {x}, the prevailing opinion is that they are _.	0.5663	0.192	0.297	0.222	q032	0.529
+q292	19	1	A favorite place for {x} is _.	0.5512	0.2496	0.379	0.231	q020	0.563
+q292	19	2	Where {x} likes to go is _.	0.5512	0.2496	0.379	0.231	q020	0.563
+q292	19	3	{x}'s favorite spot is _.	0.5512	0.2496	0.379	0.231	q020	0.563
+q292	19	4	For {x}, a favorite location is _.	0.5512	0.2496	0.379	0.231	q020	0.563
+q292	19	5	The place {x} favors is _.	0.5512	0.2496	0.379	0.231	q020	0.563
+q011	20	1	{x} looks _.	0.2584	0.1946	0.243	0.12	q013	0.08
+q011	20	2	How {x} appears is _.	0.2584	0.1946	0.243	0.12	q013	0.08
+q011	20	3	The way {x} looks is _.	0.2584	0.1946	0.243	0.12	q013	0.08
+q011	20	4	Looking at {x}, we see _.	0.2584	0.1946	0.243	0.12	q013	0.08
+q011	20	5	{x}'s appearance is _.	0.2584	0.1946	0.243	0.12	q013	0.08

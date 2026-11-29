@@ -1,0 +1,176 @@
+qid	version	statement	key	reliability	final
+q412	1	A major professional accomplishment for {x} was _.	q412_v1	0.535	True
+q412	2	What a significant professional achievement for {x} was _.	q412_v2	0.535	True
+q412	3	The biggest career success that {x} experienced was _.	q412_v3	0.535	True
+q412	4	For {x}, a major professional accomplishment involved _.	q412_v4	0.535	True
+q412	5	One of {x}'s most notable professional accomplishments was _.	q412_v5	0.535	True
+q015	1	{x} is most associated with _.	q015_v1	0.523	True
+q015	2	Which best describes ${x}$'s association with _?	q015_v2	0.523	True
+q015	3	${x}$ is known primarily for _.	q015_v3	0.523	True
+q015	4	The main thing connected to ${x}$ is _.	q015_v4	0.523	True
+q015	5	For ${x}$, the most prominent link is _.	q015_v5	0.523	True
+q459	1	{x} was born in the year _.	q459_v1	0.707	True
+q459	2	The birth year of {x} was _.	q459_v2	0.707	True
+q459	3	In the year _, {x} entered the world.	q459_v3	0.707	True
+q459	4	{x}'s birth occurred in the year _.	q459_v4	0.707	True
+q459	5	It was in the year _ that {x} was born.	q459_v5	0.707	True
+q274	1	{x}'s birthplace is _.	q274_v1	0.564	True
+q274	2	Where {x} was born is _.	q274_v2	0.564	True
+q274	3	The place where {x} was born is _.	q274_v3	0.564	True
+q274	4	{x}'s native place is _.	q274_v4	0.564	True
+q274	5	{x} came from _.	q274_v5	0.564	True
+q188	1	{x}'s best friend is _.	q188_v1	0.351	True
+q188	2	The person who is {x}'s best friend is _.	q188_v2	0.351	True
+q188	3	{x} shares a close friendship with _.	q188_v3	0.351	True
+q188	4	A best friend of {x} is _.	q188_v4	0.351	True
+q188	5	{x}'s favorite person to hang out with is _.	q188_v5	0.351	True
+q109	1	The biggest challenge for {x} was _.	q109_v1	0.358	True
+q109	2	What proved most challenging for {x} was _.	q109_v2	0.358	True
+q109	3	For {x}, the greatest difficulty lay in _.	q109_v3	0.358	True
+q109	4	The major struggle facing {x} was _.	q109_v4	0.358	True
+q109	5	{x}'s biggest hurdle was _.	q109_v5	0.358	True
+q337	1	A memorable object associated with {x} is _.	q337_v1	0.244	True
+q337	2	An item that reminds us of {x} is _.	q337_v2	0.244	True
+q337	3	{x}'s favorite possession is _.	q337_v3	0.244	True
+q337	4	A keepsake from {x} could be _.	q337_v4	0.244	True
+q337	5	The object tied to {x} is _.	q337_v5	0.244	True
+q032	1	{x}'s position in society is _.	q032_v1	0.182	True
+q032	2	{x}'s standing in society is _.	q032_v2	0.182	True
+q032	3	The place of {x} within society is _.	q032_v3	0.182	True
+q032	4	How high {x} ranks in society is _.	q032_v4	0.182	True
+q032	5	In terms of social status, {x} is _.	q032_v5	0.182	True
+q035	1	{x}'s ethnic background is _.	q035_v1	0.637	True
+q035	2	{x}'s ethnicity is _.	q035_v2	0.637	True
+q035	3	The ethnic background of {x} is _.	q035_v3	0.637	True
+q035	4	As for {x}, their ethnic background is _.	q035_v4	0.637	True
+q035	5	{x}'s heritage is _.	q035_v5	0.637	True
+q183	1	{x}'s childhood home was _.	q183_v1	0.102	False
+q183	2	Where {x} grew up, the house was _.	q183_v2	0.102	False
+q183	3	The location of {x}'s upbringing was a house that was _.	q183_v3	0.102	False
+q183	4	{x}'s early home resided in a place that was _.	q183_v4	0.102	False
+q183	5	A description of the building where {x} lived as a child is that it was _.	q183_v5	0.102	False
+q209	1	A memorable experience for {x} was _.	q209_v1	0.204	True
+q209	2	What made a lasting impression on {x} was _.	q209_v2	0.204	True
+q209	3	{x}'s most unforgettable moment was _.	q209_v3	0.204	True
+q209	4	The thing that stood out to {x} was _.	q209_v4	0.204	True
+q209	5	For {x}, an exceptional memory involved _.	q209_v5	0.204	True
+q339	1	A key element of {x}'s personal life is _.	q339_v1	0.251	True
+q339	2	The most crucial part of {x}'s personal life is _.	q339_v2	0.251	True
+q339	3	For {x}, a vital component of their private existence is _.	q339_v3	0.251	True
+q339	4	What defines much of {x}'s personal life is _.	q339_v4	0.251	True
+q339	5	A significant aspect of {x}'s private world revolves around _.	q339_v5	0.251	True
+q025	1	{x}'s greatest flaw is _.	q025_v1	0.166	True
+q025	2	The deepest crack in {x}'s armor is _.	q025_v2	0.166	True
+q025	3	What holds {x} back the most is _.	q025_v3	0.166	True
+q025	4	If {x} has a weakness, it's found in _.	q025_v4	0.166	True
+q025	5	{x} struggles most with _.	q025_v5	0.166	True
+q463	1	{x}'s relationship with money is _.	q463_v1	0.117	False
+q463	2	How {x} relates to money is _.	q463_v2	0.117	False
+q463	3	{x}'s view on wealth is _.	q463_v3	0.117	False
+q463	4	The way {x} handles finances is _.	q463_v4	0.117	False
+q463	5	Regarding money, {x}'s perspective is _.	q463_v5	0.117	False
+q217	1	When solving a problem, {x} tends to be highly _.	q217_v1	0.203	True
+q217	2	In tackling an issue, {x} is often very _.	q217_v2	0.203	True
+q217	3	{x}'s approach to problems usually proves quite _.	q217_v3	0.203	True
+q217	4	When dealing with a problem, it's clear that for {x}, the key quality is being _.	q217_v4	0.203	True
+q217	5	For solving any given problem, what stands out about {x} is their tendency to be really _.	q217_v5	0.203	True
+q020	1	{x} was educated in _.	q020_v1	0.274	True
+q020	2	Where {x} studied was _.	q020_v2	0.274	True
+q020	3	The place where {x} received an education was _.	q020_v3	0.274	True
+q020	4	In the field of study for {x}, it was _.	q020_v4	0.274	True
+q020	5	{x}'s schooling took place in _.	q020_v5	0.274	True
+q172	1	The book written by {x} is _.	q172_v1	0.276	True
+q172	2	The book by {x} is _.	q172_v2	0.276	True
+q172	3	{x}'s book is _.	q172_v3	0.276	True
+q172	4	A book written by {x} is _.	q172_v4	0.276	True
+q172	5	The work of {x} is _.	q172_v5	0.276	True
+q038	1	When faced with a challenge, {x} tends to _.	q038_v1	0.218	True
+q038	2	When encountering difficulty, {x} usually does _.	q038_v2	0.218	True
+q038	3	Facing a challenge, {x} has a tendency to _.	q038_v3	0.218	True
+q038	4	In times of adversity, {x} tends to _.	q038_v4	0.218	True
+q038	5	When confronted with an obstacle, {x} generally _.	q038_v5	0.218	True
+q330	1	The best way for {x} to learn a new skill is by _.	q330_v1	0.069	False
+q330	2	For {x} to master a new skill, the optimal method is to _.	q330_v2	0.069	False
+q330	3	The most effective way for {x} to acquire a new skill involves _.	q330_v3	0.069	False
+q330	4	{x} should learn a new skill best by _.	q330_v4	0.069	False
+q330	5	To help {x} learn a new skill, one should utilize _.	q330_v5	0.069	False
+q208	1	The best place for {x} to relax is in the _.	q208_v1	0.205	True
+q208	2	Where {x} can unwind most effectively is in the _.	q208_v2	0.205	True
+q208	3	For {x}'s relaxation, the ideal spot is the _.	q208_v3	0.205	True
+q208	4	{x} would find the best place to relax in the _.	q208_v4	0.205	True
+q208	5	The perfect location for {x}'s rest is the _.	q208_v5	0.205	True
+q013	1	{x} has a reputation of being _.	q013_v1	0.297	True
+q013	2	[Alternative phrasing 1] The reputation of {x} is that they are _.	q013_v2	0.297	True
+q013	3	[Alternative phrasing 2] People say {x} has a tendency to be _.	q013_v3	0.297	True
+q013	4	[Alternative phrasing 3] {x} is known for being _.	q013_v4	0.297	True
+q013	5	[Alternative phrasing 4] When it comes to {x}, the prevailing opinion is that they are _.	q013_v5	0.297	True
+q469	1	The biggest challenge facing {x} right now is _.	q469_v1	0.335	False
+q469	2	What {x} is struggling with most currently is _.	q469_v2	0.335	False
+q469	3	Right now, {x}'s greatest hurdle is _.	q469_v3	0.335	False
+q469	4	The main difficulty for {x} at this moment is _.	q469_v4	0.335	False
+q469	5	{x}'s biggest struggle today involves _.	q469_v5	0.335	False
+q011	1	{x} looks _.	q011_v1	0.243	True
+q011	2	How {x} appears is _.	q011_v2	0.243	True
+q011	3	The way {x} looks is _.	q011_v3	0.243	True
+q011	4	Looking at {x}, we see _.	q011_v4	0.243	True
+q011	5	{x}'s appearance is _.	q011_v5	0.243	True
+q280	1	A favorite memory of {x} involves _.	q280_v1	0.233	False
+q280	2	{x}'s favorite memory is related to _.	q280_v2	0.233	False
+q280	3	In {x}'s favorite memory, there was an event involving _.	q280_v3	0.233	False
+q280	4	The thing {x} remembers most fondly involves _.	q280_v4	0.233	False
+q280	5	A memorable experience for {x} centers on _.	q280_v5	0.233	False
+q439	1	The most reliable advice for {x} is always _.	q439_v1	0.221	False
+q439	2	The best counsel for {x} is always _.	q439_v2	0.221	False
+q439	3	For {x}, the most dependable guidance is always _.	q439_v3	0.221	False
+q439	4	{x} should know that the surest advice is always _.	q439_v4	0.221	False
+q439	5	Always remember that the most reliable advice for {x} is _.	q439_v5	0.221	False
+q250	1	In a difficult situation, {x} often seeks the advice of _.	q250_v1	0.371	False
+q250	2	When facing hardship, {x} frequently consults for counsel from _.	q250_v2	0.371	False
+q250	3	During tough times, {x} usually asks for guidance from _.	q250_v3	0.371	False
+q250	4	If things get difficult, {x} tends to look for advice from _.	q250_v4	0.371	False
+q250	5	In challenging circumstances, {x} often requests wisdom from _.	q250_v5	0.371	False
+q292	1	A favorite place for {x} is _.	q292_v1	0.379	True
+q292	2	Where {x} likes to go is _.	q292_v2	0.379	True
+q292	3	{x}'s favorite spot is _.	q292_v3	0.379	True
+q292	4	For {x}, a favorite location is _.	q292_v4	0.379	True
+q292	5	The place {x} favors is _.	q292_v5	0.379	True
+q365	1	When challenged, {x} often used _.	q365_v1	0.198	False
+q365	2	When challenged, {x} often resorted to _.	q365_v2	0.198	False
+q365	3	{x} frequently responded by using _.	q365_v3	0.198	False
+q365	4	If faced with challenges, {x} tended to employ _.	q365_v4	0.198	False
+q365	5	Upon being questioned, {x} typically utilized _.	q365_v5	0.198	False
+q461	1	{x}'s childhood best friend was _.	q461_v1	0.265	False
+q461	2	{x}'s closest companion from childhood was _.	q461_v2	0.265	False
+q461	3	The person who was {x}'s dearest friend when they were young was _.	q461_v3	0.265	False
+q461	4	When {x} was a child, their best friend was _.	q461_v4	0.265	False
+q461	5	As children, {x} and their best friend (who was _) spent time together.	q461_v5	0.265	False
+q241	1	{x} sometimes feels overwhelmed by _.	q241_v1	0.184	False
+q241	2	When it comes to feelings of being overloaded, {x} often struggles with _.	q241_v2	0.184	False
+q241	3	It can be that {x} is feeling swamped by _.	q241_v3	0.184	False
+q241	4	{x} occasionally feels overwhelmed because of _.	q241_v4	0.184	False
+q241	5	Feeling overwhelmed is something {x} sometimes experiences due to _.	q241_v5	0.184	False
+q005	1	{x}'s childhood was _.	q005_v1	0.24	False
+q005	2	A description of {x}'s early life is that it was _.	q005_v2	0.24	False
+q005	3	It can be said that {x}'s youth was _.	q005_v3	0.24	False
+q005	4	{x} experienced a childhood that was _.	q005_v4	0.24	False
+q005	5	The nature of {x}'s upbringing was _.	q005_v5	0.24	False
+q342	1	{x} believes that _ is important for success.	q342_v1	0.329	False
+q342	2	It's {x}'s belief that _ matters for success.	q342_v2	0.329	False
+q342	3	According to {x}, _ is essential for success.	q342_v3	0.329	False
+q342	4	{x} feels that _ contributes greatly to success.	q342_v4	0.329	False
+q342	5	For {x}, the importance of _ to success cannot be overstated.	q342_v5	0.329	False
+q063	1	{x} excels at making people feel _.	q063_v1	0.444	False
+q063	2	{x}'s greatest talent is making people feel _.	q063_v2	0.444	False
+q063	3	It seems {x} has a knack for making people feel _.	q063_v3	0.444	False
+q063	4	Making people feel _ is something {x} does exceptionally well.	q063_v4	0.444	False
+q063	5	When it comes to making people feel _, {x} is unmatched.	q063_v5	0.444	False
+q431	1	People often observe that {x} approaches challenges with a sense of _.	q431_v1	0.235	False
+q431	2	{x}'s approach to challenges is marked by a distinct sense of _.	q431_v2	0.235	False
+q431	3	It's noticeable how {x} tackles difficulties, showing a strong feeling of _.	q431_v3	0.235	False
+q431	4	When faced with obstacles, people often see that {x} carries an air of _.	q431_v4	0.235	False
+q431	5	A consistent observation is that {x} approaches difficulties possessing a spirit of _.	q431_v5	0.235	False
+q357	1	In a professional setting, people find {x} to be very _ .	q357_v1	0.243	False
+q357	2	In a professional setting, individuals often consider {x} to be highly _.	q357_v2	0.243	False
+q357	3	Professionally speaking, {x} is frequently regarded as very _.	q357_v3	0.243	False
+q357	4	When working in an office, people find {x} to be quite _.	q357_v4	0.243	False
+q357	5	It is common knowledge that {x} is perceived by many as very _.	q357_v5	0.243	False

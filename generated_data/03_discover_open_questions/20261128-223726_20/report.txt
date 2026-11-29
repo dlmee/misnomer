@@ -1,0 +1,254 @@
+[   0.5s] STEP 3 on dev of 20261127-232456_10265; model google/gemma-4-e4b; seed 273; cache 417,322 calls
+[   0.5s]   dev names 5,116; seed statements 38
+
+[   0.5s] MINE: 10000 responses, 3 statements asked each, 5 seed statements shown
+[   0.6s]   mining: 10,000 calls (10,000 cached)
+[   0.8s]     1,000/10,000  (5663.6/s)
+[   0.8s]     2,000/10,000  (10969.0/s)
+[   0.8s]     3,000/10,000  (15219.6/s)
+[   0.8s]     4,000/10,000  (20230.9/s)
+[   0.8s]     5,000/10,000  (25224.1/s)
+[   0.8s]     6,000/10,000  (30191.8/s)
+[   0.8s]     7,000/10,000  (35135.3/s)
+[   0.8s]     8,000/10,000  (40056.0/s)
+[   0.8s]     9,000/10,000  (44952.1/s)
+[   0.8s]     10,000/10,000  (49812.6/s)
+[   0.9s]   21,514 statements kept, 13,507 lines dropped (no name, not one blank, too long, gendered pronoun); 9,243 distinct
+
+[   0.9s] POOL: merge statements whose text embeddings have cosine >= 0.9; keep the 474 largest
+[  39.3s]     5,251/9,244 statements, 2,000 groups
+[  40.2s]   9,244 distinct statements -> 3,302 text groups -> pool of 474 (37 seeds, 437 mined)
+[  40.2s]   most mined: {x}'s favorite color is _. (1873); When faced with a challenge, {x} tends to _. (1649); {x} enjoys spending time with _. (943); {x}'s favorite hobby is _. (938); When stressed, {x} tends to _. (412); {x}'s favorite type of cuisine is _. (321); A skill that {x} possesses is _. (274); {x} often gives advice about _. (234)
+
+[  40.2s] ANSWER: 474 questions x 158 each of dev targets, null names, semi-nulls
+[  41.7s]   answering the pool: 224,676 calls (224,676 cached)
+[  47.6s]     22,467/224,676  (3826.3/s)
+[  47.6s]     44,934/224,676  (7635.2/s)
+[  47.6s]     67,401/224,676  (11425.9/s)
+[  47.6s]     89,868/224,676  (15201.0/s)
+[  47.6s]     112,335/224,676  (18961.1/s)
+[  47.6s]     134,802/224,676  (22700.0/s)
+[  47.6s]     157,269/224,676  (26419.5/s)
+[  47.7s]     179,736/224,676  (30114.9/s)
+[  47.7s]     202,203/224,676  (33789.7/s)
+[  47.7s]     224,670/224,676  (37220.8/s)
+[  47.7s]     224,676/224,676  (37220.4/s)
+[  48.3s]   empty answers: 0.0%; leaked reasoning: 0.7%; over 12 words: 2.1%
+
+[  48.4s] OVERLAP on targets (normalised)
+[ 192.0s]   off-diagonal: median 0.071, 99th pct 0.357
+
+[ 192.0s] CALIBRATE: questions per profile (m) so that about half the targets are identified
+[ 192.0s]   pilot m=2: 300 calls (300 cached)
+[ 192.0s]     30/300  (1454.3/s)
+[ 192.0s]     60/300  (2891.0/s)
+[ 192.0s]     90/300  (4320.4/s)
+[ 192.0s]     120/300  (5741.6/s)
+[ 192.0s]     150/300  (7153.4/s)
+[ 192.0s]     180/300  (8555.8/s)
+[ 192.0s]     210/300  (9949.4/s)
+[ 192.0s]     240/300  (11333.3/s)
+[ 192.0s]     270/300  (12707.6/s)
+[ 192.0s]     300/300  (14073.4/s)
+[ 192.1s]     m=2: correct 3.0%, unknown 93.3%, near misses 0.3%
+[ 192.1s]   pilot m=4: 300 calls (300 cached)
+[ 192.1s]     30/300  (5326.8/s)
+[ 192.1s]     60/300  (10504.6/s)
+[ 192.1s]     90/300  (15648.4/s)
+[ 192.1s]     120/300  (20731.4/s)
+[ 192.1s]     150/300  (25710.9/s)
+[ 192.1s]     180/300  (30657.6/s)
+[ 192.1s]     210/300  (35550.7/s)
+[ 192.1s]     240/300  (40384.9/s)
+[ 192.1s]     270/300  (45155.8/s)
+[ 192.1s]     300/300  (49872.8/s)
+[ 192.2s]     m=4: correct 8.0%, unknown 83.3%, near misses 1.0%
+[ 192.2s]   pilot m=6: 300 calls (300 cached)
+[ 192.2s]     30/300  (5445.0/s)
+[ 192.2s]     60/300  (10735.4/s)
+[ 192.2s]     90/300  (16025.8/s)
+[ 192.2s]     120/300  (21226.2/s)
+[ 192.2s]     150/300  (26335.1/s)
+[ 192.2s]     180/300  (31365.8/s)
+[ 192.2s]     210/300  (36323.3/s)
+[ 192.2s]     240/300  (41186.2/s)
+[ 192.2s]     270/300  (46005.1/s)
+[ 192.2s]     300/300  (50778.5/s)
+[ 192.2s]     m=6: correct 12.0%, unknown 74.0%, near misses 1.3%
+[ 192.2s]   pilot m=8: 300 calls (300 cached)
+[ 192.3s]     30/300  (6438.6/s)
+[ 192.3s]     60/300  (12756.4/s)
+[ 192.3s]     90/300  (19049.6/s)
+[ 192.3s]     120/300  (25228.9/s)
+[ 192.3s]     150/300  (31308.6/s)
+[ 192.3s]     180/300  (37297.4/s)
+[ 192.3s]     210/300  (43204.2/s)
+[ 192.3s]     240/300  (49025.1/s)
+[ 192.3s]     270/300  (54737.4/s)
+[ 192.3s]     300/300  (60407.6/s)
+[ 192.3s]     m=8: correct 15.3%, unknown 65.0%, near misses 0.7%
+[ 192.3s]   m = 8
+
+[ 192.3s] IDENTIFY: 12,000 calls, 8 questions each; each question shown about 203 times
+[ 193.0s]   identification: 12,000 calls (12,000 cached)
+[ 193.4s]     1,200/12,000  (3174.3/s)
+[ 193.4s]     2,400/12,000  (6137.4/s)
+[ 193.4s]     3,600/12,000  (9188.3/s)
+[ 193.4s]     4,800/12,000  (12229.7/s)
+[ 193.4s]     6,000/12,000  (15260.3/s)
+[ 193.4s]     7,200/12,000  (18279.9/s)
+[ 193.4s]     8,400/12,000  (21286.2/s)
+[ 193.4s]     9,600/12,000  (24283.7/s)
+[ 193.4s]     10,800/12,000  (27273.3/s)
+[ 193.4s]     12,000/12,000  (30257.0/s)
+[ 194.2s]   correct 15.2%, unknown 67.5%, near misses 0.7%, profiles with a masked name 5.2%
+[ 194.2s]   near misses (check the name match): Anil Ambani -> Mukesh Ambani; Melinda Gates -> Bill Gates; Fyodor Dostoyevsky -> Fyodor Dostoevsky; Anil Ambani -> Mukesh Ambani; Jamie Dimon -> Jamie Dimesso; Fyodor Dostoyevsky -> Fyodor Dostoevsky; JD Vance -> J.D. Vance; Paul McCartney -> Paul Simon
+
+[ 194.2s] IMPACT: logistic regression, correct ~ question + target; 20 bootstrap fits for the SE
+[ 199.6s]   highest impact:
+[ 199.6s]     +2.56 ±0.20  with 45% / without 15%  A major professional accomplishment for {x} was _.
+[ 199.6s]     +2.24 ±0.22  with 37% / without 15%  A key achievement in {x}'s life was _.
+[ 199.6s]     +1.78 ±0.19  with 34% / without 15%  {x} is most associated with _.
+[ 199.6s]     +1.62 ±0.22  with 34% / without 15%  {x} is known for _.
+[ 199.6s]     +1.61 ±0.19  with 33% / without 15%  A recent achievement of {x} was _.
+[ 199.6s]     +1.31 ±0.18  with 30% / without 15%  {x}'s greatest achievement is _.
+[ 199.6s]     +1.22 ±0.23  with 27% / without 15%  A defining characteristic of {x} is _.
+[ 199.6s]     +1.19 ±0.19  with 28% / without 15%  The biggest challenge for {x} was _.
+[ 199.6s]     +1.04 ±0.19  with 25% / without 15%  A memorable experience for {x} was _.
+[ 199.6s]     +1.02 ±0.19  with 23% / without 15%  The biggest challenge facing {x} right now is _.
+[ 199.6s]     +1.01 ±0.22  with 26% / without 15%  When talking about {x}, people often mention _.
+[ 199.6s]     +0.99 ±0.20  with 26% / without 15%  {x} belongs to the era of _.
+[ 199.6s]   lowest impact:
+[ 199.6s]     -1.17 ±0.29  with 5% / without 15%  {x}'s preferred method of relaxation is _.
+[ 199.6s]     -0.83 ±0.19  with 8% / without 15%  {x}'s preferred snack is _.
+[ 199.6s]     -0.74 ±0.23  with 12% / without 15%  A hobby that brings joy to {x} is _.
+[ 199.6s]     -0.74 ±0.22  with 8% / without 15%  A good friend like {x} always offers _ when you need it most.
+[ 199.6s]     -0.73 ±0.23  with 10% / without 15%  When not training, {x} enjoys spending time with _ in nature.
+[ 199.6s]     -0.70 ±0.26  with 10% / without 15%  The most challenging subject for {x} is _.
+[ 199.6s]     -0.69 ±0.29  with 10% / without 15%  When discussing politics, {x} tends to be quite _.
+[ 199.6s]     -0.68 ±0.29  with 11% / without 15%  If {x} could learn any skill, it would be _.
+
+[ 199.6s] SELECT: greedy, impact x prod over chosen (1 - overlap above 0.071) ^ 1.0; skip > 5% empty / leaked target answers
+[ 199.6s]    1. impact +2.56  max overlap 0.00  redundancy 0.00  A major professional accomplishment for {x} was _.
+[ 199.6s]    2. impact +1.78  max overlap 0.42  redundancy 0.38  {x} is most associated with _.
+[ 199.6s]    3. impact +0.87  max overlap 0.01  redundancy 0.00  {x} was born in the year _.
+[ 199.6s]    4. impact +0.83  max overlap 0.08  redundancy 0.01  {x}'s birthplace is _.
+[ 199.6s]    5. impact +0.88  max overlap 0.12  redundancy 0.09  {x}'s best friend is _.
+[ 199.6s]    6. impact +1.19  max overlap 0.25  redundancy 0.34  The biggest challenge for {x} was _.
+[ 199.6s]    7. impact +0.93  max overlap 0.22  redundancy 0.33  A memorable object associated with {x} is _.
+[ 199.6s]    8. impact +0.78  max overlap 0.20  redundancy 0.32  {x}'s position in society is _.
+[ 199.6s]    9. impact +0.59  max overlap 0.20  redundancy 0.15  {x}'s ethnic background is _.
+[ 199.6s]   10. impact +0.69  max overlap 0.32  redundancy 0.33  {x}'s childhood home was _.
+[ 199.6s]   11. impact +1.04  max overlap 0.30  redundancy 0.58  A memorable experience for {x} was _.
+[ 199.6s]   12. impact +0.53  max overlap 0.15  redundancy 0.32  A key element of {x}'s personal life is _.
+[ 199.6s]   13. impact +0.40  max overlap 0.14  redundancy 0.14  {x}'s greatest flaw is _.
+[ 199.6s]   14. impact +0.34  max overlap 0.07  redundancy 0.00  {x}'s relationship with money is _.
+[ 199.6s]   15. impact +0.33  max overlap 0.05  redundancy 0.00  When solving a problem, {x} tends to be highly _.
+[ 199.6s]   16. impact +0.60  max overlap 0.31  redundancy 0.49  {x} was educated in _.
+[ 199.6s]   17. impact +0.42  max overlap 0.16  redundancy 0.29  The book written by {x} is _.
+[ 199.6s]   18. impact +0.32  max overlap 0.10  redundancy 0.10  When faced with a challenge, {x} tends to _.
+[ 199.6s]   19. impact +0.28  max overlap 0.07  redundancy 0.00  The best way for {x} to learn a new skill is by _.
+[ 199.6s]   20. impact +0.31  max overlap 0.11  redundancy 0.09  The best place for {x} to relax is in the _.
+[ 199.6s]   21. impact +0.57  max overlap 0.22  redundancy 0.54  {x} has a reputation of being _.
+[ 199.6s]   22. impact +1.02  max overlap 0.39  redundancy 0.76  The biggest challenge facing {x} right now is _.
+[ 199.6s]   23. impact +0.26  max overlap 0.12  redundancy 0.08  {x} looks _.
+[ 199.6s]   24. impact +0.54  max overlap 0.32  redundancy 0.59  A favorite memory of {x} involves _.
+[ 199.6s]   25. impact +0.38  max overlap 0.16  redundancy 0.48  The most reliable advice for {x} is always _.
+[ 199.6s]   26. impact +0.24  max overlap 0.16  redundancy 0.17  In a difficult situation, {x} often seeks the advice of _.
+[ 199.6s]   27. impact +0.55  max overlap 0.23  redundancy 0.67  A favorite place for {x} is _.
+[ 199.6s]   28. impact +0.25  max overlap 0.16  redundancy 0.28  When challenged, {x} often used _.
+[ 199.6s]   29. impact +0.33  max overlap 0.41  redundancy 0.46  {x}'s childhood best friend was _.
+[ 199.6s]   30. impact +0.28  max overlap 0.17  redundancy 0.38  {x} sometimes feels overwhelmed by _.
+[ 199.6s]   31. impact +0.19  max overlap 0.11  redundancy 0.07  {x}'s childhood was _.
+[ 199.6s]   32. impact +0.19  max overlap 0.10  redundancy 0.08  {x} believes that _ is important for success.
+[ 199.6s]   33. impact +0.18  max overlap 0.11  redundancy 0.11  {x} excels at making people feel _.
+[ 199.6s]   34. impact +0.16  max overlap 0.09  redundancy 0.03  People often observe that {x} approaches challenges with a sense of _.
+[ 199.6s]   35. impact +0.19  max overlap 0.18  redundancy 0.20  In a professional setting, people find {x} to be very _ .
+
+[ 199.6s] VERSIONS: 4 rewrites of each of the 35 kept questions
+[ 199.6s]   rewriting: 35 calls (4 cached)
+[ 200.7s]     3/35  (2.6/s)
+[ 201.3s]     6/35  (3.4/s)
+[ 201.5s]     9/35  (4.8/s)
+[ 202.5s]     12/35  (4.1/s)
+[ 203.2s]     15/35  (4.2/s)
+[ 203.5s]     18/35  (4.6/s)
+[ 204.9s]     21/35  (4.0/s)
+[ 205.4s]     24/35  (4.1/s)
+[ 206.0s]     27/35  (4.2/s)
+[ 207.0s]     30/35  (4.1/s)
+[ 207.9s]     33/35  (4.0/s)
+[ 208.2s]     35/35  (4.0/s)
+[ 208.2s]   175 versions; questions with fewer than 5: 0 []
+
+[ 208.2s] ANSWER VERSIONS: 175 statements x 158 dev targets
+[ 208.4s]   answering versions: 27,650 calls (9,006 cached)
+[ 315.5s]     2,765/27,650  (25.8/s)
+[ 429.4s]     5,530/27,650  (25.0/s)
+[ 477.6s]     8,295/27,650  (30.8/s)
+[ 614.6s]     11,060/27,650  (27.2/s)
+[ 687.9s]     13,825/27,650  (28.8/s)
+[ 799.8s]     16,590/27,650  (28.1/s)
+[ 925.7s]     19,355/27,650  (27.0/s)
+[1021.4s]     22,120/27,650  (27.2/s)
+[1127.4s]     24,885/27,650  (27.1/s)
+[1215.6s]     27,650/27,650  (27.5/s)
+[1215.7s]   empty answers: 0.0%; leaked reasoning: 0.1%; over 12 words: 3.5%
+
+[1270.6s] FINAL: selection rerun over versioned questions with reliability >= 0.15 and 5 versions
+[1270.6s]    1. impact +2.56  rel 0.54  max overlap 0.00  redundancy 0.00  A major professional accomplishment for {x} was _.
+[1270.6s]    2. impact +1.78  rel 0.52  max overlap 0.42  redundancy 0.38  {x} is most associated with _.
+[1270.6s]    3. impact +0.87  rel 0.71  max overlap 0.01  redundancy 0.00  {x} was born in the year _.
+[1270.6s]    4. impact +0.83  rel 0.56  max overlap 0.08  redundancy 0.01  {x}'s birthplace is _.
+[1270.6s]    5. impact +0.88  rel 0.35  max overlap 0.12  redundancy 0.09  {x}'s best friend is _.
+[1270.6s]    6. impact +1.19  rel 0.36  max overlap 0.25  redundancy 0.34  The biggest challenge for {x} was _.
+[1270.6s]    7. impact +0.93  rel 0.24  max overlap 0.22  redundancy 0.33  A memorable object associated with {x} is _.
+[1270.6s]    8. impact +0.78  rel 0.18  max overlap 0.20  redundancy 0.32  {x}'s position in society is _.
+[1270.6s]    9. impact +0.59  rel 0.64  max overlap 0.20  redundancy 0.15  {x}'s ethnic background is _.
+[1270.6s]   10. impact +1.04  rel 0.20  max overlap 0.30  redundancy 0.57  A memorable experience for {x} was _.
+[1270.6s]   11. impact +0.53  rel 0.25  max overlap 0.15  redundancy 0.32  A key element of {x}'s personal life is _.
+[1270.6s]   12. impact +0.60  rel 0.27  max overlap 0.31  redundancy 0.40  {x} was educated in _.
+[1270.6s]   13. impact +0.40  rel 0.17  max overlap 0.14  redundancy 0.14  {x}'s greatest flaw is _.
+[1270.6s]   14. impact +0.33  rel 0.20  max overlap 0.05  redundancy 0.00  When solving a problem, {x} tends to be highly _.
+[1270.6s]   15. impact +0.42  rel 0.28  max overlap 0.16  redundancy 0.29  The book written by {x} is _.
+[1270.6s]   16. impact +0.32  rel 0.22  max overlap 0.10  redundancy 0.10  When faced with a challenge, {x} tends to _.
+[1270.6s]   17. impact +0.31  rel 0.20  max overlap 0.11  redundancy 0.08  The best place for {x} to relax is in the _.
+[1270.6s]   18. impact +0.57  rel 0.30  max overlap 0.22  redundancy 0.53  {x} has a reputation of being _.
+[1270.6s]   19. impact +0.55  rel 0.38  max overlap 0.23  redundancy 0.56  A favorite place for {x} is _.
+[1270.6s]   20. impact +0.26  rel 0.24  max overlap 0.12  redundancy 0.08  {x} looks _.
+
+[1270.6s] CURVE: identification with the first k final questions, k = 1..20, 158 dev targets and 158 dev null names
+[1271.1s]   curve: 6,320 calls (0 cached)
+[1295.5s]     632/6,320  (25.9/s)
+[1325.7s]     1,264/6,320  (23.2/s)
+[1356.4s]     1,896/6,320  (22.2/s)
+[1388.6s]     2,528/6,320  (21.5/s)
+[1422.1s]     3,160/6,320  (20.9/s)
+[1458.0s]     3,792/6,320  (20.3/s)
+[1495.6s]     4,424/6,320  (19.7/s)
+[1533.4s]     5,056/6,320  (19.3/s)
+[1570.8s]     5,688/6,320  (19.0/s)
+[1608.7s]     6,320/6,320  (18.7/s)
+[1609.2s]   k= 1  targets 39%   nulls named 16% (a B1 person 6%)
+[1609.2s]   k= 2  targets 44%   nulls named 77% (a B1 person 11%)
+[1609.2s]   k= 3  targets 52%   nulls named 82% (a B1 person 18%)
+[1609.2s]   k= 4  targets 51%   nulls named 74% (a B1 person 10%)
+[1609.2s]   k= 5  targets 52%   nulls named 57% (a B1 person 8%)
+[1609.2s]   k= 6  targets 56%   nulls named 55% (a B1 person 9%)
+[1609.2s]   k= 7  targets 56%   nulls named 48% (a B1 person 8%)
+[1609.2s]   k= 8  targets 58%   nulls named 38% (a B1 person 8%)
+[1609.2s]   k= 9  targets 59%   nulls named 42% (a B1 person 6%)
+[1609.2s]   k=10  targets 59%   nulls named 38% (a B1 person 3%)
+[1609.2s]   k=11  targets 59%   nulls named 39% (a B1 person 5%)
+[1609.2s]   k=12  targets 59%   nulls named 36% (a B1 person 6%)
+[1609.2s]   k=13  targets 58%   nulls named 31% (a B1 person 4%)
+[1609.2s]   k=14  targets 57%   nulls named 35% (a B1 person 4%)
+[1609.2s]   k=15  targets 56%   nulls named 31% (a B1 person 7%)
+[1609.2s]   k=16  targets 56%   nulls named 35% (a B1 person 8%)
+[1609.2s]   k=17  targets 56%   nulls named 29% (a B1 person 6%)
+[1609.2s]   k=18  targets 56%   nulls named 31% (a B1 person 10%)
+[1609.2s]   k=19  targets 53%   nulls named 28% (a B1 person 6%)
+[1609.2s]   k=20  targets 56%   nulls named 25% (a B1 person 7%)
+[1609.2s]   suggested minimum: k = 6 reaches 95% of the best target accuracy (59%)
+[1609.7s] wrote /home/ocelot/code/misnomer/generated_data/03_discover_open_questions/20261128-223726_20  (24,888 new LLM calls)
+[1610.0s] wrote /home/ocelot/code/misnomer/generated_data/03_discover_open_questions/20261128-223726_20/question_browser.html
