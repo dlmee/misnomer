@@ -14,7 +14,10 @@ picks up where it left off. Calls go in chunks of --chunk so progress and memory
                LM Studio's parallel setting first, then set --threads from the best rate.
   --limit N    only the first N names per group (smoke test).
 
-Writes generated_data/04_answer_questions/<YYYYMMDD-HHMMSS>_<answers>/:
+--model picks the LM Studio model (default gemma-4-e4b). Thinking is skipped with a prefilled closed thinking
+block in the model's own format (llm.THINK_FORMATS); each non-default model gets its own cache file.
+
+Writes generated_data/04_answer_questions/<YYYYMMDD-HHMMSS>_<answers>_<model>/:
   answers.tsv    one row per answer: name_id, group, split, name, question_id, rank, version, sample, answer, flag
                  (flag: empty / leak / "")
   report.txt     counts, speed, empty and leak rates per group
@@ -36,10 +39,15 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from llm import ANSWER_MAX_TOKENS, ANSWER_SYSTEM, ANSWER_THOUGHT, LEAK, LLM, clean_answer
+from llm import ANSWER_MAX_TOKENS, ANSWER_SYSTEM, ANSWER_THOUGHT, LEAK, LLM, clean_answer, model_slug, think_format
 from paths import ANSWER_DIR, DISCOVER_DIR, SAMPLE_DIR
 
-CACHE = ANSWER_DIR / "llm_cache.jsonl"
+DEFAULT_MODEL = "google/gemma-4-e4b"
+
+
+def cache_for(model):
+    """gemma keeps the original cache file; other models get their own."""
+    return ANSWER_DIR / ("llm_cache.jsonl" if model == DEFAULT_MODEL else f"llm_cache_{model_slug(model)}.jsonl")
 GROUPS = ["target", "entourage", "semi_null", "null_name", "competition"]
 T0 = time.time()
 LOG: list[str] = []
@@ -70,7 +78,7 @@ def probe(model, Q, N, rng):
     prompts = [s.replace("{x}", n) for s, n in zip(stm, names)]
     best = None
     for t in (4, 8, 16, 32):
-        llm = LLM(model, t, CACHE, lambda *_: None, use_cache=False)
+        llm = LLM(model, t, cache_for(model), lambda *_: None, use_cache=False)
         t0 = time.time()
         llm.run(prompts, "probe", 0.0, ANSWER_MAX_TOKENS, system=ANSWER_SYSTEM, thought=ANSWER_THOUGHT)
         rate = len(prompts) / (time.time() - t0)
@@ -87,7 +95,7 @@ def main():
     ap.add_argument("--groups", default=",".join(GROUPS))
     ap.add_argument("--samples", type=int, default=1, help="answers per prompt (> 1 needs --temperature > 0)")
     ap.add_argument("--temperature", type=float, default=0.0)
-    ap.add_argument("--model", default="google/gemma-4-e4b")
+    ap.add_argument("--model", default=DEFAULT_MODEL, help="LM Studio model id")
     ap.add_argument("--threads", type=int, default=4)
     ap.add_argument("--chunk", type=int, default=20000, help="calls per chunk")
     ap.add_argument("--limit", type=int, default=0, help="first N names per group (smoke test)")
@@ -107,6 +115,8 @@ def main():
     if a.limit:
         N = N.groupby("group", group_keys=False).head(a.limit)
     say(f"STEP 4: {a.split} names of {srun.name} x questions of {qrun.name}; model {a.model}")
+    th = think_format(a.model)
+    say(f"  thinking: {'skipped with prefill ' + repr(th.format(t='...')) if th else 'no prefill known for this model'}")
     say(f"  questions: {Q.question_id.nunique()} x {Q.version.nunique()} versions = {len(Q)} statements")
     say("  names: " + ", ".join(f"{g} {(N.group == g).sum():,}" for g in groups) + f"; total {len(N):,}")
     ANSWER_DIR.mkdir(parents=True, exist_ok=True)
@@ -115,7 +125,7 @@ def main():
 
     total = len(N) * len(Q) * a.samples
     say(f"  {total:,} answers ({len(Q) * a.samples} per name), {a.threads} parallel requests")
-    llm = LLM(a.model, a.threads, CACHE, say)
+    llm = LLM(a.model, a.threads, cache_for(a.model), say)
     say(f"  cache: {len(llm.cache):,} calls")
 
     # one job per (name, statement, sample); names stay together so a stopped run leaves whole names done
@@ -147,12 +157,12 @@ def main():
     for line in S.round(4).to_string().splitlines():
         say("    " + line)
 
-    run = ANSWER_DIR / f"{datetime.now().strftime('%Y%m%d-%H%M%S')}_{len(A)}"
+    run = ANSWER_DIR / f"{datetime.now().strftime('%Y%m%d-%H%M%S')}_{len(A)}_{model_slug(a.model)}"
     run.mkdir(exist_ok=False)
     A.drop(columns="statement").to_csv(run / "answers.tsv", sep="\t", index=False)
     (run / "report.txt").write_text("\n".join(LOG) + "\n", encoding="utf-8")
     (run / "manifest.json").write_text(json.dumps({
-        "args": {k: str(v) for k, v in vars(a).items()}, "questions_run": qrun.name, "sample_run": srun.name,
+        "args": {k: str(v) for k, v in vars(a).items()}, "model": a.model, "thinking_prefill": th, "questions_run": qrun.name, "sample_run": srun.name,
         "inputs": {"questions.tsv": sha256(qfile), "names.tsv": sha256(srun / "names.tsv")},
         "names": len(N), "statements": len(Q), "answers": len(A), "new_llm_calls": llm.new,
         "outputs": {"answers.tsv": sha256(run / "answers.tsv")}}, indent=2))

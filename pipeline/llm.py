@@ -17,8 +17,20 @@ CHAT_URL = "http://172.17.96.1:1234/v1/chat/completions"
 EMBED_URL = "http://172.17.96.1:1234/v1/embeddings"
 EMBED_MODEL = "text-embedding-bge-base-en-v1.5"
 
-# Closed thinking block, prefilled: gemma otherwise thinks and runs out of tokens (see the smoke test).
+# Closed thinking block, prefilled: these models otherwise think and run out of tokens. Format per model family;
+# qwen3.5-9b checked 2026-11-29 on 200 prompts: its own empty block "<think>\n\n</think>\n\n" (the thought text is
+# not used) gave 0 leaks and ~3-word answers; "<think>{thought}</think>" leaked reasoning into 3.5% of answers
+# and often repeated the sentence with the name. Models not listed get no prefill.
 THINK = "<|channel>thought\n{t}<channel|>"
+THINK_FORMATS = {"gemma": THINK, "qwen": "<think>\n\n</think>\n\n"}
+
+
+def think_format(model):
+    return next((f for k, f in THINK_FORMATS.items() if k in model.lower()), None)
+
+
+def model_slug(model):
+    return re.sub(r"[^a-z0-9]+", "-", model.lower().split("/")[-1]).strip("-")
 ANSWER_SYSTEM = "Complete the sentence by filling in the blank. Reply with only the words that fill the blank."
 ANSWER_THOUGHT = "I will reply with only the words that fill the blank, nothing else."
 ANSWER_MAX_TOKENS = 24
@@ -34,7 +46,7 @@ class LLM:
     def __init__(self, model, threads, cache: Path, say=print, use_cache=True):
         self.model, self.threads, self.lock = model, threads, threading.Lock()
         self.cache_path, self.say, self.use_cache = Path(cache), say, use_cache
-        self.cache = {}
+        self.cache, self.think = {}, think_format(model)
         if use_cache and self.cache_path.exists():
             for line in self.cache_path.open(encoding="utf-8"):
                 r = json.loads(line)
@@ -69,8 +81,8 @@ class LLM:
         bodies = []
         for i, p in enumerate(prompts):
             msgs = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": p}]
-            if thought:
-                msgs.append({"role": "assistant", "content": THINK.format(t=thought)})
+            if thought and self.think:
+                msgs.append({"role": "assistant", "content": self.think.format(t=thought)})
             b = {"model": self.model, "temperature": temperature, "max_tokens": max_tokens, "messages": msgs}
             if seeds is not None:
                 b["seed"] = int(seeds[i])

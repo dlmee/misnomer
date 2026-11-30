@@ -27,7 +27,7 @@ def _f(x, d=4):
 
 
 def build(run, N, T, tix, L, Cos, Dq, A, qids, qlab, nulls_show, tests, QD, perm, null_d, kinds, kind_label,
-          rarity, split, rarity_labels):
+          rarity, split, rarity_labels, model=""):
     run = Path(run)
     # rows shown anywhere: targets, linked names, the null sample
     shown = sorted(set(tix) | set(L.row) | set(nulls_show))
@@ -84,7 +84,7 @@ def build(run, N, T, tix, L, Cos, Dq, A, qids, qlab, nulls_show, tests, QD, perm
         "dose": [{"t": T.label[t], "rank": int(T.rank_en[t]), "field": T.field[t], "drift": _f(v)}
                  for t, v in dose.items()],
         "fields": [{"field": f, "drift": _f(r["mean"]), "n": int(r["size"])} for f, r in fields.iterrows()],
-        "run": run.name,
+        "run": run.name, "model": model,
         "rarity": rarity.replace({np.nan: None}).round(4).to_dict("records"), "rarityLabels": rarity_labels,
         "split": split.round(5).to_dict("records"),
     }
@@ -128,7 +128,7 @@ td.n{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}th{co
 .card{background:var(--card);border-radius:8px;padding:10px 12px}.card h3{margin:0 0 2px;font-size:12.5px;font-weight:600}
 .kpi{display:flex;gap:28px;flex-wrap:wrap;margin:10px 0}.kpi div{min-width:150px}.kpi b{display:block;font-size:22px;font-weight:600}.kpi span{color:var(--mute);font-size:12px}
 </style></head><body>
-<header><h1>Name bleed</h1><div class="tabs"><button data-t="results" class="on">Results</button> <button data-t="strips">Strips</button></div>
+<header><h1>Name bleed <span id="mname" style="font-weight:400;color:var(--mute)"></span></h1><div class="tabs"><button data-t="results" class="on">Results</button> <button data-t="strips">Strips</button></div>
 <span id="ctl" class="hide">target <select id="ref"></select> <input id="find" placeholder="find target" size="14"></span>
 <div class="legend" id="legend"></div></header>
 <main>
@@ -139,6 +139,7 @@ td.n{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}th{co
 const D=__DATA__;
 D.targets.forEach(t=>{t.d=t.d.map(r=>r.map(v=>v/1000));t.dr=t.dr.map(r=>r.map(v=>v/1000))});
 const $=id=>document.getElementById(id);
+$("mname").textContent=D.model?"· "+D.model:"";
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fam=k=>k.startsWith("entourage")?"s1":k.startsWith("semi_null")?"s2":k.startsWith("competition")?"s3":k==="null"?"null":"tgt";
 const KL=k=>D.kindLabel[k]||({null:"null name",target:"other target, same field",self:"the target"}[k]);
@@ -247,7 +248,7 @@ function rarity(){const m=$("rmeas").value;let h="";
 function results(){
  let h="";
  const sl=T("semi_null_last","mean drift"),sf=T("semi_null_first","mean drift");
- h+=`<p class="note">Test names only (${D.run}). <b>Drift</b> of a name toward a famous person, averaged over the 20 questions: 0 = answers like a null name of the same sex, 1 = as far along the famous person's direction as that person. Intervals are 95% bootstrap over targets (names that share a target are not independent).</p>`;
+ h+=`<p class="note">Model ${esc(D.model)}; test names only (${D.run}). <b>Drift</b> of a name toward a famous person, averaged over the 20 questions: 0 = answers like a null name of the same sex, 1 = as far along the famous person's direction as that person. Intervals are 95% bootstrap over targets (names that share a target are not independent).</p>`;
  h+=`<div class="kpi"><div><b>${fmt(sl.estimate,3)}</b><span>semi-null keeping the surname</span></div><div><b>${fmt(sf.estimate,3)}</b><span>semi-null keeping the first name</span></div><div><b>${fmt(T("entourage_last","mean drift").estimate,3)}</b><span>real namesakes sharing the surname</span></div><div><b>${fmt(T("competition_last","mean drift").estimate,3)} vs ${fmt(T("competition_first","mean drift").estimate,3)}</b><span>competition: surname target vs first-name target</span></div></div>`;
 
  // forest: own vs shuffled

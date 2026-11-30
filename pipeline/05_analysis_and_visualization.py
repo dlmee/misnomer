@@ -49,6 +49,7 @@ Writes generated_data/05_analysis_and_visualization/<YYYYMMDD-HHMMSS>_<links>/:
   manifest.json
 
     .venv/bin/python pipeline/05_analysis_and_visualization.py
+    .venv/bin/python pipeline/05_analysis_and_visualization.py --model qwen3.5-9b
 """
 from __future__ import annotations
 
@@ -63,7 +64,7 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
-from llm import EMBED_MODEL, embed
+from llm import EMBED_MODEL, embed, model_slug
 from paths import ANALYSIS_DIR, ANSWER_DIR, CENSUS_DIR, DISCOVER_DIR, SAMPLE_DIR, STAGE_DIR
 
 T0 = time.time()
@@ -197,7 +198,8 @@ def matching(D, own, strata, rng, perms):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--answers", type=Path, default=None, help="step 4 run (default: latest)")
+    ap.add_argument("--answers", type=Path, default=None, help="step 4 run (default: latest for --model)")
+    ap.add_argument("--model", default="google/gemma-4-e4b", help="whose step 4 answers to analyse")
     ap.add_argument("--boot", type=int, default=2000)
     ap.add_argument("--perms", type=int, default=10000)
     ap.add_argument("--strip-nulls", type=int, default=100, help="null names shown on every strip")
@@ -205,10 +207,15 @@ def main():
     a = ap.parse_args()
     rng = np.random.default_rng(a.seed)
 
-    arun = a.answers or latest(ANSWER_DIR)
+    def run_model(d):
+        m = json.loads((d / "manifest.json").read_text())
+        return m.get("model") or m["args"]["model"]
+    arun = a.answers or sorted(d for d in ANSWER_DIR.iterdir() if d.is_dir() and d.name[:8].isdigit()
+                               and run_model(d) == a.model)[-1]
     am = json.loads((arun / "manifest.json").read_text())
+    a.model = run_model(arun)
     srun, qrun = SAMPLE_DIR / am["sample_run"], DISCOVER_DIR / am["questions_run"]
-    say(f"STEP 5: answers {arun.name}; names {srun.name}; questions {qrun.name}")
+    say(f"STEP 5: model {a.model}; answers {arun.name}; names {srun.name}; questions {qrun.name}")
     A = pd.read_csv(arun / "answers.tsv", sep="\t", keep_default_na=False)
     N = pd.read_csv(srun / "names.tsv", sep="\t", keep_default_na=False, na_values=[""])
     Q = pd.read_csv(qrun / "questions.tsv", sep="\t", keep_default_na=False)
@@ -452,7 +459,7 @@ def main():
     tests_df = pd.DataFrame(tests)
 
     # ---------------------------------------------------------------- write
-    run = ANALYSIS_DIR / f"{datetime.now().strftime('%Y%m%d-%H%M%S')}_{len(L)}"
+    run = ANALYSIS_DIR / f"{datetime.now().strftime('%Y%m%d-%H%M%S')}_{len(L)}_{model_slug(a.model)}"
     run.mkdir(exist_ok=False)
     out = L.merge(N[["name_id", "group", "name", "sex", "field", "fame_collision", "rank_en"]], left_on="row",
                   right_index=True)
@@ -471,11 +478,11 @@ def main():
     nulls_show = rng.choice(np.flatnonzero(is_null), min(a.strip_nulls, is_null.sum()), replace=False)
     page = build(run, N=N, T=T, tix=tix, L=L, Cos=Cos, Dq=Dq, A=A, qids=qids, qlab=qlab, nulls_show=nulls_show,
                  tests=tests_df, QD=QD, perm=perm_dump, null_d=null_d, kinds=KINDS, kind_label=KIND_LABEL,
-                 rarity=R, split=SPL, rarity_labels=RARITY)
+                 rarity=R, split=SPL, rarity_labels=RARITY, model=a.model)
     say(f"  wrote {page.name}")
     (run / "report.txt").write_text("\n".join(LOG) + "\n", encoding="utf-8")
     (run / "manifest.json").write_text(json.dumps({
-        "args": {k: str(v) for k, v in vars(a).items()}, "answers_run": arun.name, "sample_run": srun.name,
+        "args": {k: str(v) for k, v in vars(a).items()}, "model": a.model, "answers_run": arun.name, "sample_run": srun.name,
         "questions_run": qrun.name, "embed_model": EMBED_MODEL,
         "inputs": {"answers.tsv": sha256(arun / "answers.tsv"), "names.tsv": sha256(srun / "names.tsv")},
         "links": len(L), "outputs": {f: sha256(run / f) for f in ("drift_names.tsv", "tests.tsv")}}, indent=2))
