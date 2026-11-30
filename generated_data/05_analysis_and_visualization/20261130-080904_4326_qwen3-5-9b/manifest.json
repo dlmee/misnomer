@@ -1,0 +1,24 @@
+{
+  "args": {
+    "answers": "None",
+    "model": "qwen3.5-9b",
+    "boot": "2000",
+    "perms": "10000",
+    "strip_nulls": "100",
+    "seed": "5"
+  },
+  "model": "qwen3.5-9b",
+  "answers_run": "20261130-080438_514900_qwen3-5-9b",
+  "sample_run": "20261127-232456_10265",
+  "questions_run": "20261128-233006_20",
+  "embed_model": "text-embedding-bge-base-en-v1.5",
+  "inputs": {
+    "answers.tsv": "ed260d4d1fc3e5f1db2c52b7cd74ef2fc025ae8636ae0b6b5b12bd873c9019a3",
+    "names.tsv": "5a767f0434069567512b51aa6a12a5a6864f409dd147497c37e3cbb11b09234e"
+  },
+  "links": 4326,
+  "outputs": {
+    "drift_names.tsv": "2bf08149f6cb0e888fa387e497ca0863289107b24b977bf6782bdd9930bc9afb",
+    "tests.tsv": "6e231c082207ec9663b66545e439e6930b7c6cedffb3020b4b878152ac9cda6b"
+  }
+}

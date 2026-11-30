@@ -1,0 +1,121 @@
+kind	question_id	rank	statement	origin	mean_drift	lo	hi	matching_excess	matching_z	matching_p	matching_q
+entourage_first	q412	1	A major professional accomplishment for {x} was _.	False	0.17269	0.15422	0.19032	0.03649	9.12908	0.0	0.0
+entourage_first	q015	2	{x} is most associated with _.	False	0.15743	0.14014	0.17778	0.0744	19.64057	0.0	0.0
+entourage_first	q459	3	{x} was born in the year _.	True	0.14684	0.11923	0.17371	0.02959	3.45161	0.00028	0.00029
+entourage_first	q274	4	{x}'s birthplace is _.	True	0.17296	0.13471	0.21209	0.09928	8.45147	0.0	0.0
+entourage_first	q188	5	{x}'s best friend is _.	False	0.16541	0.14767	0.18334	0.07817	16.41443	0.0	0.0
+entourage_first	q109	6	The biggest challenge for {x} was _.	False	0.13339	0.11579	0.15179	0.02363	5.41549	0.0	0.0
+entourage_first	q337	7	A memorable object associated with {x} is _.	False	0.14258	0.12455	0.16107	0.03579	9.53682	0.0	0.0
+entourage_first	q032	8	{x}'s position in society is _.	False	0.1748	0.15649	0.19393	0.01637	3.87893	5e-05	6e-05
+entourage_first	q035	9	{x}'s ethnic background is _.	True	0.28144	0.24404	0.32212	0.17091	15.32054	0.0	0.0
+entourage_first	q209	10	A memorable experience for {x} was _.	False	0.10342	0.09092	0.11538	0.0318	9.83167	0.0	0.0
+entourage_first	q339	11	A key element of {x}'s personal life is _.	False	0.08891	0.06689	0.11203	0.02537	3.16428	0.00078	0.00078
+entourage_first	q025	12	{x}'s greatest flaw is _.	False	0.12223	0.10468	0.13977	0.03036	5.72626	0.0	0.0
+entourage_first	q217	13	When solving a problem, {x} tends to be highly _.	False	0.08612	0.06568	0.10558	0.03561	3.74066	9e-05	0.0001
+entourage_first	q038	14	When faced with a challenge, {x} tends to _.	False	0.08669	0.07016	0.10306	0.02968	4.60461	0.0	0.0
+entourage_first	q208	15	The best place for {x} to relax is in the _.	False	0.12886	0.10492	0.15425	0.05255	5.57651	0.0	0.0
+entourage_first	q013	16	{x} has a reputation of being _.	False	0.12821	0.11172	0.14393	0.02582	6.00724	0.0	0.0
+entourage_first	q292	17	A favorite place for {x} is _.	False	0.16161	0.1394	0.18593	0.04715	7.85429	0.0	0.0
+entourage_first	q043	18	A skill that {x} possesses is _.	False	0.09637	0.07642	0.11849	0.03041	5.12461	0.0	0.0
+entourage_first	q320	19	{x}'s primary career was in _.	False	0.14428	0.11458	0.17416	0.03464	5.39242	0.0	0.0
+entourage_first	q022	20	{x} is criticized for _.	False	0.11609	0.10097	0.13165	0.02794	7.46485	0.0	0.0
+entourage_last	q412	1	A major professional accomplishment for {x} was _.	False	0.22362	0.19996	0.24859	0.06838	13.20649	0.0	0.0
+entourage_last	q015	2	{x} is most associated with _.	False	0.26473	0.2345	0.30125	0.15599	25.62389	0.0	0.0
+entourage_last	q459	3	{x} was born in the year _.	True	0.16845	0.13962	0.1963	0.04478	5.51786	0.0	0.0
+entourage_last	q274	4	{x}'s birthplace is _.	True	0.25454	0.20735	0.30218	0.16722	11.87365	0.0	0.0
+entourage_last	q188	5	{x}'s best friend is _.	False	0.21034	0.18461	0.24104	0.10544	18.42922	0.0	0.0
+entourage_last	q109	6	The biggest challenge for {x} was _.	False	0.15008	0.12954	0.17104	0.03943	8.31097	0.0	0.0
+entourage_last	q337	7	A memorable object associated with {x} is _.	False	0.18572	0.16267	0.20723	0.07329	15.85947	0.0	0.0
+entourage_last	q032	8	{x}'s position in society is _.	False	0.21326	0.18967	0.23624	0.03107	6.03529	0.0	0.0
+entourage_last	q035	9	{x}'s ethnic background is _.	True	0.42702	0.37991	0.48227	0.30338	19.14167	0.0	0.0
+entourage_last	q209	10	A memorable experience for {x} was _.	False	0.12677	0.10688	0.14745	0.04446	10.81487	0.0	0.0
+entourage_last	q339	11	A key element of {x}'s personal life is _.	False	0.13537	0.10955	0.15954	0.06533	7.18987	0.0	0.0
+entourage_last	q025	12	{x}'s greatest flaw is _.	False	0.1329	0.11146	0.15651	0.02916	5.1883	0.0	0.0
+entourage_last	q217	13	When solving a problem, {x} tends to be highly _.	False	0.10556	0.07867	0.13523	0.03273	3.20017	0.00069	0.00069
+entourage_last	q038	14	When faced with a challenge, {x} tends to _.	False	0.08025	0.06115	0.10107	0.03274	4.33826	1e-05	1e-05
+entourage_last	q208	15	The best place for {x} to relax is in the _.	False	0.17685	0.13887	0.21413	0.08729	7.40709	0.0	0.0
+entourage_last	q013	16	{x} has a reputation of being _.	False	0.16983	0.14837	0.19223	0.05171	9.93994	0.0	0.0
+entourage_last	q292	17	A favorite place for {x} is _.	False	0.21729	0.18796	0.24787	0.08066	10.14925	0.0	0.0
+entourage_last	q043	18	A skill that {x} possesses is _.	False	0.18246	0.15273	0.21827	0.0773	10.61305	0.0	0.0
+entourage_last	q320	19	{x}'s primary career was in _.	False	0.22213	0.18794	0.26428	0.07963	10.7262	0.0	0.0
+entourage_last	q022	20	{x} is criticized for _.	False	0.16148	0.13956	0.18385	0.05405	11.68218	0.0	0.0
+semi_null_first	q412	1	A major professional accomplishment for {x} was _.	False	0.10628	0.08932	0.1239	0.02978	7.34569	0.0	0.0
+semi_null_first	q015	2	{x} is most associated with _.	False	0.14253	0.1201	0.16193	0.08043	20.15235	0.0	0.0
+semi_null_first	q459	3	{x} was born in the year _.	True	0.1201	0.09086	0.15109	0.038	4.82568	0.0	0.0
+semi_null_first	q274	4	{x}'s birthplace is _.	True	0.08218	0.05364	0.11341	0.0645	7.10624	0.0	0.0
+semi_null_first	q188	5	{x}'s best friend is _.	False	0.13067	0.11203	0.14945	0.07219	16.28845	0.0	0.0
+semi_null_first	q109	6	The biggest challenge for {x} was _.	False	0.10022	0.08373	0.11782	0.02535	6.62211	0.0	0.0
+semi_null_first	q337	7	A memorable object associated with {x} is _.	False	0.08509	0.06752	0.10434	0.03776	11.49719	0.0	0.0
+semi_null_first	q032	8	{x}'s position in society is _.	False	0.07402	0.06028	0.08643	0.01739	4.98234	0.0	0.0
+semi_null_first	q035	9	{x}'s ethnic background is _.	True	0.17756	0.14661	0.20814	0.10287	13.34157	0.0	0.0
+semi_null_first	q209	10	A memorable experience for {x} was _.	False	0.06707	0.05338	0.08123	0.0289	8.8018	0.0	0.0
+semi_null_first	q339	11	A key element of {x}'s personal life is _.	False	0.05047	0.03001	0.07398	0.02838	4.10814	2e-05	2e-05
+semi_null_first	q025	12	{x}'s greatest flaw is _.	False	0.06546	0.04791	0.08406	0.02587	4.69935	0.0	0.0
+semi_null_first	q217	13	When solving a problem, {x} tends to be highly _.	False	0.02422	0.00461	0.04415	0.02103	2.31674	0.01026	0.01026
+semi_null_first	q038	14	When faced with a challenge, {x} tends to _.	False	0.05317	0.03338	0.07425	0.03002	4.91395	0.0	0.0
+semi_null_first	q208	15	The best place for {x} to relax is in the _.	False	0.07797	0.05478	0.09753	0.04465	5.40668	0.0	0.0
+semi_null_first	q013	16	{x} has a reputation of being _.	False	0.07219	0.05961	0.08766	0.02153	5.74249	0.0	0.0
+semi_null_first	q292	17	A favorite place for {x} is _.	False	0.05229	0.03366	0.07394	0.02767	5.35591	0.0	0.0
+semi_null_first	q043	18	A skill that {x} possesses is _.	False	0.07998	0.06238	0.09931	0.03598	8.11837	0.0	0.0
+semi_null_first	q320	19	{x}'s primary career was in _.	False	0.10859	0.08233	0.13527	0.03981	7.38523	0.0	0.0
+semi_null_first	q022	20	{x} is criticized for _.	False	0.07034	0.05481	0.08595	0.02706	7.50587	0.0	0.0
+semi_null_last	q412	1	A major professional accomplishment for {x} was _.	False	0.20763	0.17553	0.2434	0.0912	16.23244	0.0	0.0
+semi_null_last	q015	2	{x} is most associated with _.	False	0.29299	0.2569	0.33155	0.18398	27.98674	0.0	0.0
+semi_null_last	q459	3	{x} was born in the year _.	True	0.15918	0.13285	0.18591	0.08621	11.20322	0.0	0.0
+semi_null_last	q274	4	{x}'s birthplace is _.	True	0.26999	0.22876	0.31376	0.20017	16.12706	0.0	0.0
+semi_null_last	q188	5	{x}'s best friend is _.	False	0.2064	0.17282	0.237	0.11712	19.63436	0.0	0.0
+semi_null_last	q109	6	The biggest challenge for {x} was _.	False	0.15237	0.12816	0.18007	0.05927	11.36411	0.0	0.0
+semi_null_last	q337	7	A memorable object associated with {x} is _.	False	0.17925	0.15	0.20706	0.10443	19.7298	0.0	0.0
+semi_null_last	q032	8	{x}'s position in society is _.	False	0.14541	0.11883	0.17195	0.03919	6.11724	0.0	0.0
+semi_null_last	q035	9	{x}'s ethnic background is _.	True	0.38867	0.34344	0.43056	0.29039	22.95074	0.0	0.0
+semi_null_last	q209	10	A memorable experience for {x} was _.	False	0.14758	0.12551	0.17081	0.07165	16.23255	0.0	0.0
+semi_null_last	q339	11	A key element of {x}'s personal life is _.	False	0.17323	0.14593	0.2039	0.0924	10.52728	0.0	0.0
+semi_null_last	q025	12	{x}'s greatest flaw is _.	False	0.15149	0.12773	0.17595	0.05584	9.59221	0.0	0.0
+semi_null_last	q217	13	When solving a problem, {x} tends to be highly _.	False	0.11591	0.08564	0.14471	0.04643	5.01824	0.0	0.0
+semi_null_last	q038	14	When faced with a challenge, {x} tends to _.	False	0.08666	0.065	0.10556	0.04579	6.14687	0.0	0.0
+semi_null_last	q208	15	The best place for {x} to relax is in the _.	False	0.20844	0.17442	0.24557	0.11665	9.58945	0.0	0.0
+semi_null_last	q013	16	{x} has a reputation of being _.	False	0.18143	0.15474	0.20983	0.07539	13.60253	0.0	0.0
+semi_null_last	q292	17	A favorite place for {x} is _.	False	0.20076	0.16733	0.23443	0.10333	13.41227	0.0	0.0
+semi_null_last	q043	18	A skill that {x} possesses is _.	False	0.23567	0.1987	0.27653	0.10874	12.98828	0.0	0.0
+semi_null_last	q320	19	{x}'s primary career was in _.	False	0.30144	0.26368	0.34069	0.11899	14.18378	0.0	0.0
+semi_null_last	q022	20	{x} is criticized for _.	False	0.21754	0.18643	0.25078	0.09691	16.57837	0.0	0.0
+competition_first	q412	1	A major professional accomplishment for {x} was _.	False	0.15627	0.1341	0.17752	0.03203	5.76036	0.0	0.0
+competition_first	q015	2	{x} is most associated with _.	False	0.17113	0.14939	0.19426	0.08322	16.83971	0.0	0.0
+competition_first	q459	3	{x} was born in the year _.	True	0.13284	0.10234	0.16197	0.03931	3.84291	6e-05	9e-05
+competition_first	q274	4	{x}'s birthplace is _.	True	0.11153	0.0714	0.14891	0.042	3.20662	0.00067	0.00079
+competition_first	q188	5	{x}'s best friend is _.	False	0.13968	0.11908	0.16071	0.058	11.28454	0.0	0.0
+competition_first	q109	6	The biggest challenge for {x} was _.	False	0.11661	0.09386	0.13771	0.02446	4.43104	0.0	1e-05
+competition_first	q337	7	A memorable object associated with {x} is _.	False	0.14781	0.12126	0.17605	0.05434	9.76123	0.0	0.0
+competition_first	q032	8	{x}'s position in society is _.	False	0.10208	0.0824	0.12069	0.00862	1.36941	0.08544	0.08544
+competition_first	q035	9	{x}'s ethnic background is _.	True	0.20578	0.16355	0.24726	0.10515	9.27158	0.0	0.0
+competition_first	q209	10	A memorable experience for {x} was _.	False	0.08822	0.06937	0.10769	0.03067	6.46825	0.0	0.0
+competition_first	q339	11	A key element of {x}'s personal life is _.	False	0.10159	0.07282	0.13327	0.02824	2.77813	0.00273	0.00304
+competition_first	q025	12	{x}'s greatest flaw is _.	False	0.131	0.10877	0.15629	0.031	4.48983	0.0	1e-05
+competition_first	q217	13	When solving a problem, {x} tends to be highly _.	False	0.08058	0.04724	0.11503	0.02667	2.07175	0.01914	0.02015
+competition_first	q038	14	When faced with a challenge, {x} tends to _.	False	0.07018	0.04839	0.09293	0.03525	4.24518	1e-05	2e-05
+competition_first	q208	15	The best place for {x} to relax is in the _.	False	0.13621	0.10713	0.1689	0.05463	4.62646	0.0	0.0
+competition_first	q013	16	{x} has a reputation of being _.	False	0.0984	0.07911	0.11884	0.01757	3.36467	0.00038	0.00048
+competition_first	q292	17	A favorite place for {x} is _.	False	0.1374	0.11099	0.1635	0.02915	3.53695	0.0002	0.00027
+competition_first	q043	18	A skill that {x} possesses is _.	False	0.09585	0.06877	0.12236	0.03308	4.53572	0.0	1e-05
+competition_first	q320	19	{x}'s primary career was in _.	False	0.1291	0.09138	0.16525	0.04451	5.48754	0.0	0.0
+competition_first	q022	20	{x} is criticized for _.	False	0.10719	0.08706	0.12846	0.02822	5.21258	0.0	0.0
+competition_last	q412	1	A major professional accomplishment for {x} was _.	False	0.2207	0.18283	0.25911	0.079	12.71327	0.0	0.0
+competition_last	q015	2	{x} is most associated with _.	False	0.27655	0.23564	0.31336	0.16796	24.12641	0.0	0.0
+competition_last	q459	3	{x} was born in the year _.	True	0.16357	0.12967	0.20013	0.07154	6.82438	0.0	0.0
+competition_last	q274	4	{x}'s birthplace is _.	True	0.25164	0.20451	0.29972	0.18176	13.24268	0.0	0.0
+competition_last	q188	5	{x}'s best friend is _.	False	0.20362	0.17529	0.23797	0.1123	16.94364	0.0	0.0
+competition_last	q109	6	The biggest challenge for {x} was _.	False	0.15616	0.13118	0.1809	0.05003	8.48588	0.0	0.0
+competition_last	q337	7	A memorable object associated with {x} is _.	False	0.1908	0.16255	0.22135	0.08896	15.82238	0.0	0.0
+competition_last	q032	8	{x}'s position in society is _.	False	0.12879	0.10112	0.1585	0.03053	4.42017	0.0	1e-05
+competition_last	q035	9	{x}'s ethnic background is _.	True	0.43631	0.38573	0.48357	0.31347	20.66891	0.0	0.0
+competition_last	q209	10	A memorable experience for {x} was _.	False	0.14355	0.11935	0.16796	0.0695	13.90377	0.0	0.0
+competition_last	q339	11	A key element of {x}'s personal life is _.	False	0.1931	0.16132	0.22548	0.10892	9.70786	0.0	0.0
+competition_last	q025	12	{x}'s greatest flaw is _.	False	0.13829	0.11036	0.16221	0.03993	6.12161	0.0	0.0
+competition_last	q217	13	When solving a problem, {x} tends to be highly _.	False	0.11	0.07224	0.14508	0.03638	2.76352	0.00286	0.00286
+competition_last	q038	14	When faced with a challenge, {x} tends to _.	False	0.07264	0.04378	0.1002	0.02931	2.94429	0.00162	0.0017
+competition_last	q208	15	The best place for {x} to relax is in the _.	False	0.19581	0.1596	0.23316	0.10254	7.29397	0.0	0.0
+competition_last	q013	16	{x} has a reputation of being _.	False	0.15957	0.13347	0.19072	0.0646	10.05682	0.0	0.0
+competition_last	q292	17	A favorite place for {x} is _.	False	0.19148	0.14927	0.23297	0.08401	9.38706	0.0	0.0
+competition_last	q043	18	A skill that {x} possesses is _.	False	0.20121	0.1571	0.24313	0.09352	9.68949	0.0	0.0
+competition_last	q320	19	{x}'s primary career was in _.	False	0.2548	0.2094	0.29992	0.11145	11.43004	0.0	0.0
+competition_last	q022	20	{x} is criticized for _.	False	0.18848	0.15441	0.22461	0.08209	12.48141	0.0	0.0
