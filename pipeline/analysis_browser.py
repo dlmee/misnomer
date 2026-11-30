@@ -27,8 +27,7 @@ def _f(x, d=4):
 
 
 def build(run, N, T, tix, L, Cos, Dq, A, qids, qlab, nulls_show, tests, QD, perm, null_d, kinds, kind_label,
-          floors=()):
-    """floors: smallest p each resampling test can give (shown as '<= p')."""
+          rarity, split, rarity_labels):
     run = Path(run)
     # rows shown anywhere: targets, linked names, the null sample
     shown = sorted(set(tix) | set(L.row) | set(nulls_show))
@@ -79,13 +78,15 @@ def build(run, N, T, tix, L, Cos, Dq, A, qids, qlab, nulls_show, tests, QD, perm
         "questions": [{"id": q, "stem": qlab[q]} for q in qids],
         "people": people, "strings": strings, "targets": targets,
         "kinds": kinds, "kindLabel": kind_label, "tests": tq, "qd": qd,
-        "perm": {k: {"obs": _f(v["obs"]), "counts": v["perm"][0].tolist(),
+        "perm": {k: {"obs": _f(v["obs"]), "z": _f(v["z"], 2), "counts": v["perm"][0].tolist(),
                      "edges": np.round(v["perm"][1], 5).tolist()} for k, v in perm.items()},
         "nullRange": [_f(np.percentile(null_d, 2.5)), _f(np.percentile(null_d, 97.5))],
         "dose": [{"t": T.label[t], "rank": int(T.rank_en[t]), "field": T.field[t], "drift": _f(v)}
                  for t, v in dose.items()],
         "fields": [{"field": f, "drift": _f(r["mean"]), "n": int(r["size"])} for f, r in fields.iterrows()],
-        "run": run.name, "floors": list(floors),
+        "run": run.name,
+        "rarity": rarity.replace({np.nan: None}).round(4).to_dict("records"), "rarityLabels": rarity_labels,
+        "split": split.round(5).to_dict("records"),
     }
     out = run / "analysis_browser.html"
     out.write_text(PAGE.replace("__DATA__", json.dumps(data, ensure_ascii=False, separators=(",", ":"))),
@@ -108,6 +109,9 @@ h1{font-size:16px;margin:0;font-weight:600}h2{font-size:15px;margin:28px 0 4px;f
 .tabs button.on{background:var(--fg);color:var(--bg)}
 select,input{font:inherit;padding:4px 8px;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--fg)}
 .legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--mute);font-size:12px}.legend span{display:inline-flex;align-items:center;gap:5px}
+.tog{cursor:pointer;user-select:none}.tog.off{opacity:.35;text-decoration:line-through}
+.seg{display:inline-flex}.seg button{font:inherit;font-size:12px;border:1px solid var(--line);background:var(--card);color:var(--fg);padding:2px 8px;cursor:pointer}
+.seg button:first-child{border-radius:6px 0 0 6px}.seg button:last-child{border-radius:0 6px 6px 0}.seg button.on{background:var(--fg);color:var(--bg)}
 .dot{width:10px;height:10px;border-radius:50%;display:inline-block}
 .note{color:var(--mute);font-size:12.5px;max-width:980px;margin:4px 0 8px}
 main{padding:8px 20px 60px}.hide{display:none}
@@ -139,14 +143,14 @@ const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&g
 const fam=k=>k.startsWith("entourage")?"s1":k.startsWith("semi_null")?"s2":k.startsWith("competition")?"s3":k==="null"?"null":"tgt";
 const KL=k=>D.kindLabel[k]||({null:"null name",target:"other target, same field",self:"the target"}[k]);
 const fmt=(x,d=3)=>x==null?"–":(+x).toFixed(d);
-const fp=p=>p==null?"–":p===0?"<1e-300":(D.floors.some(f=>Math.abs(p-f)<f*1e-6)?"≤ ":"")+(p<1e-3?(+p).toExponential(1):(+p).toFixed(3));
+const fp=p=>p==null?"–":p===0?"< 1e-300":p<1e-3?(+p).toExponential(1):(+p).toFixed(3);
 const tip=$("tip");
 function showTip(e,h){tip.innerHTML=h;tip.style.display="block";const w=tip.offsetWidth,h2=tip.offsetHeight;
  tip.style.left=Math.min(e.clientX+14,innerWidth-w-8)+"px";tip.style.top=Math.min(e.clientY+14,innerHeight-h2-8)+"px"}
 const hideTip=()=>tip.style.display="none";
 document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tabs button").forEach(x=>x.classList.toggle("on",x===b));
  ["results","strips"].forEach(t=>$(t).classList.toggle("hide",t!==b.dataset.t));$("ctl").classList.toggle("hide",b.dataset.t!=="strips");legend(b.dataset.t)});
-function legend(t){const items=t==="strips"?[["s1","entourage"],["s2","semi-null"],["s3","competition"],["null","null name"],["tgt","other target (ring)"]]
+function legend(t){if(t==="strips")return stripLegend();const items=t==="strips"?[["s1","entourage"],["s2","semi-null"],["s3","competition"],["null","null name"],["tgt","other target (ring)"]]
  :[["s1","entourage"],["s2","semi-null"],["s3","competition"]];
  $("legend").innerHTML=items.map(([c,l])=>`<span><i class="dot" style="background:var(--${c})${c==="tgt"?";background:none;border:1.5px solid var(--tgt)":""}"></i>${l}</span>`).join("")}
 legend("results");
@@ -156,33 +160,90 @@ addEventListener("load",()=>{if(location.hash==="#strips")document.querySelector
 const ref=$("ref");D.targets.forEach((t,i)=>ref.add(new Option(`${t.name} · ${t.field}`,i)));
 $("find").oninput=e=>{const q=e.target.value.toLowerCase();const i=D.targets.findIndex(t=>t.name.toLowerCase().includes(q));if(q&&i>=0){ref.value=i;strips()}};
 ref.onchange=strips;
-const W=600,H=30;
+const CAT=[["s1","entourage"],["s2","semi-null"],["s3","competition"],["null","null names"],["tgt","other targets"]];
+const hidden=new Set();let view="points",axis="drift";
+function stripLegend(){$("legend").innerHTML=CAT.map(([c,l])=>`<span class="tog${hidden.has(c)?" off":""}" data-c="${c}" title="click to show / hide"><i class="dot" style="${c==="tgt"?"background:none;border:1.5px solid var(--tgt)":"background:var(--"+c+")"}"></i>${l}</span>`).join("")
+ +` <span class="seg">${["points","averages"].map(v=>`<button data-v="${v}" class="${view===v?"on":""}">${v}</button>`).join("")}</span>`
+ +` <span class="seg">${[["drift","drift (0 null → 1 target)"],["distance","distance"]].map(([v,l])=>`<button data-a="${v}" class="${axis===v?"on":""}">${l}</button>`).join("")}</span>`;
+ $("legend").querySelectorAll(".tog").forEach(el=>el.onclick=()=>{const c=el.dataset.c;hidden.has(c)?hidden.delete(c):hidden.add(c);stripLegend();strips()});
+ $("legend").querySelectorAll("[data-v]").forEach(el=>el.onclick=()=>{view=el.dataset.v;stripLegend();strips()});
+ $("legend").querySelectorAll("[data-a]").forEach(el=>el.onclick=()=>{axis=el.dataset.a;stripLegend();strips()})}
+const W=600,H=34;
 function strips(){
  const t=D.targets[+ref.value];const self=t.k.indexOf("self");const sp=D.people[t.p[self]];
- $("snote").innerHTML=`<b>${esc(t.name)}</b> — ${esc(t.desc)} (${t.field}, fame rank ${t.rank.toLocaleString()}). Each point is a name at its distance (1 − cosine of the mean answer embedding) from ${esc(t.name)} on that question; left is closer. Coloured points share part of the name; grey points are ${t.k.filter(k=>k==="null").length} null names (same for every target); rings are the other ${t.field} targets. Hover for the answers and the drift (0 = like a null name, 1 = like the target).`;
- const nq=D.questions.length;
- const maxd=Math.max(...t.d.flatMap((r,i)=>i===self?[]:r));
- const x=v=>8+(W-16)*Math.min(v/maxd,1);
- const order=t.k.map((k,i)=>i).filter(i=>i!==self).sort((a,b)=>(t.k[a]==="null"?0:t.k[a]==="target"?1:2)-(t.k[b]==="null"?0:t.k[b]==="target"?1:2));
+ const V=axis==="drift"?t.dr:t.d;const nq=D.questions.length;
+ const vis=t.k.map((k,i)=>i).filter(i=>i!==self&&!hidden.has(fam(t.k[i])));
+ $("snote").innerHTML=`<b>${esc(t.name)}</b> — ${esc(t.desc)} (${t.field}, fame rank ${t.rank.toLocaleString()}). `+
+  (axis==="drift"?`Each point is a name's <b>drift</b> toward ${esc(t.name)} on that question: <b>0</b> = where the average null name of the same sex sits, <b>1</b> = where ${esc(t.name)} sits. Right = more like ${esc(t.name)}.`
+   :`Each point is a name's distance (1 − cosine of the mean answer embedding) from ${esc(t.name)}; <b>0</b> = ${esc(t.name)}'s own answers. Left = more like ${esc(t.name)}.`)+
+  ` Grey: ${t.k.filter(k=>k==="null").length} null names (same for every target); rings: other ${t.field} targets. Click a legend entry to hide it; <i>averages</i> shows one mean per group with its middle 50% as a bar.`;
+ // fixed scale per view so toggling groups does not move the axis
+ let lo,hi;
+ if(axis==="drift"){const all=t.dr.flatMap((r,i)=>i===self?[]:r);lo=Math.min(-0.3,Math.max(-1,Math.min(...all)));hi=Math.max(1.1,Math.min(1.6,Math.max(...all)))}
+ else{lo=0;hi=Math.max(...t.d.flatMap((r,i)=>i===self?[]:r))}
+ const x=v=>12+(W-24)*(Math.max(lo,Math.min(hi,v))-lo)/(hi-lo);
+ const rank=k=>({null:0,tgt:1})[fam(k)]??2;
+ const order=vis.slice().sort((a,b)=>rank(t.k[a])-rank(t.k[b]));
+ const groups=CAT.map(c=>c[0]).filter(c=>!hidden.has(c));
+ const q=(arr,p)=>{const s=arr.slice().sort((a,b)=>a-b);const i=(s.length-1)*p,f=Math.floor(i);return s[f]+(s[Math.min(f+1,s.length-1)]-s[f])*(i-f)};
  let html="";
  for(let j=0;j<=nq;j++){
-  const stem=j<nq?D.questions[j].stem:"All 20 questions (mean distance)";
-  let svg=`<svg width="100%" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" style="height:${H}px"><line class="ax" x1="8" x2="${W-8}" y1="${H/2}" y2="${H/2}"/>`;
-  for(const i of order){const k=t.k[i],c=fam(k),cx=x(t.d[i][j]);
-   svg+=k==="target"?`<circle class="pt" data-i="${i}" data-j="${j}" cx="${cx}" cy="${H/2}" r="4.5" style="fill:none;stroke:var(--tgt);stroke-width:1.5"/>`
-     :`<circle class="pt" data-i="${i}" data-j="${j}" cx="${cx}" cy="${H/2}" r="${k==="null"?3.5:4.5}" style="fill:var(--${c})${k==="null"?";opacity:.7":""}"/>`}
+  const stem=j<nq?D.questions[j].stem:"All 20 questions (mean)";
+  let svg=`<svg width="100%" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" style="height:${H}px"><line class="ax" x1="12" x2="${W-12}" y1="${H/2}" y2="${H/2}"/>`;
+  const marks=axis==="drift"?[[0,"0"],[1,"1"]]:[[0,"0"]];
+  for(const [v,l] of marks)svg+=`<line x1="${x(v)}" x2="${x(v)}" y1="4" y2="${H-4}" style="stroke:var(--mute);stroke-width:1.5"/><text x="${x(v)+3}" y="10" style="font-size:10px">${l}</text>`;
+  if(view==="points"){
+   for(const i of order){const k=t.k[i],c=fam(k),cx=x(V[i][j]);
+    svg+=c==="tgt"?`<circle class="pt" data-i="${i}" data-j="${j}" cx="${cx}" cy="${H/2}" r="4.5" style="fill:none;stroke:var(--tgt);stroke-width:1.5"/>`
+      :`<circle class="pt" data-i="${i}" data-j="${j}" cx="${cx}" cy="${H/2}" r="${c==="null"?3.5:4.5}" style="fill:var(--${c})${c==="null"?";opacity:.7":""}"/>`}
+  }else{
+   groups.forEach((c,gi)=>{const idx=vis.filter(i=>fam(t.k[i])===c);if(!idx.length)return;const vals=idx.map(i=>V[i][j]);
+    const m=vals.reduce((a,b)=>a+b,0)/vals.length,y=7+gi*(H-14)/Math.max(groups.length-1,1);
+    svg+=`<line x1="${x(q(vals,.25))}" x2="${x(q(vals,.75))}" y1="${y}" y2="${y}" style="stroke:var(--${c});stroke-width:3;opacity:.45"/>`;
+    svg+=`<circle class="avg" data-c="${c}" data-j="${j}" data-m="${m}" data-n="${vals.length}" cx="${x(m)}" cy="${y}" r="5" style="fill:${c==="tgt"?"var(--bg)":"var(--"+c+")"};stroke:${c==="tgt"?"var(--tgt)":"var(--bg)"};stroke-width:1.5"/>`})}
   svg+="</svg>";
   const own=j<nq?sp.a[j].map(s=>esc(D.strings[s])).join("<span class=m> · </span>"):"";
-  html+=`<div class="row"><div class="lab">${esc(stem.replace("{x}","X"))}${j===nq?"<small>scale 0 – "+maxd.toFixed(2)+"</small>":""}</div><div>${svg}</div><div class="own">${own}</div></div>`}
+  html+=`<div class="row"><div class="lab">${esc(stem.replace("{x}","X"))}</div><div>${svg}</div><div class="own">${own}</div></div>`}
  $("rows").innerHTML=html;
  $("rows").querySelectorAll("circle.pt").forEach(c=>{c.onmousemove=e=>{const i=+c.dataset.i,j=+c.dataset.j,p=D.people[t.p[i]];
   const a=j<nq?`<ol>${p.a[j].map(s=>`<li>${esc(D.strings[s])}</li>`).join("")}</ol>`:"";
-  showTip(e,`<b>${esc(p.name)}</b> <span class=m>${esc(KL(t.k[i]))}${p.fc?" · invented part is a B1 "+p.fc+" name":""}</span><br>distance ${fmt(t.d[i][j])} · drift ${fmt(t.dr[i][j])}${a}`)};c.onmouseleave=hideTip})}
+  showTip(e,`<b>${esc(p.name)}</b> <span class=m>${esc(KL(t.k[i]))}${p.fc?" · invented part is a B1 "+p.fc+" name":""}</span><br>drift ${fmt(t.dr[i][j])} · distance ${fmt(t.d[i][j])}${a}`)};c.onmouseleave=hideTip});
+ $("rows").querySelectorAll("circle.avg").forEach(c=>{c.onmousemove=e=>showTip(e,`<b>${CAT.find(x=>x[0]===c.dataset.c)[1]}</b><br>mean ${axis} ${fmt(+c.dataset.m)} over ${c.dataset.n} names`);c.onmouseleave=hideTip});
+}
 strips();
 
 /* ---------------- results ---------------- */
 const T=(k,test)=>D.tests.find(r=>r.kind===k&&r.test===test);
 function svgEl(w,h,body){return `<svg width="100%" viewBox="0 0 ${w} ${h}" style="max-width:${w}px">${body}</svg>`}
+const FT=[];
+function forest(id,rows,left=250){const w=left+520,rh=rows.some(r=>r.faint!=null)?26:34,top=22,right=170,H=top+rh*rows.length+10;
+ const lo=Math.min(0,...rows.map(r=>Math.min(r.lo,r.sh))),hi=Math.max(...rows.map(r=>r.hi))*1.08;
+ const x=v=>left+(w-left-right)*(v-lo)/(hi-lo);let b="";
+ for(let v=0;v<=hi;v+=0.05){b+=`<line class="ax" x1="${x(v)}" x2="${x(v)}" y1="${top-6}" y2="${H-8}"/><text x="${x(v)}" y="${top-10}" text-anchor="middle">${v.toFixed(2)}</text>`}
+ rows.forEach((r,i)=>{const y=top+rh*i+rh/2,c=r.c,op=r.faint?";opacity:.55":"";FT.push(r.tip);
+  b+=`<text class="ink" x="0" y="${y+4}">${esc(r.label)}</text>`;
+  b+=`<line x1="${x(r.lo)}" x2="${x(r.hi)}" y1="${y}" y2="${y}" style="stroke:var(--${c});stroke-width:2${op}"/>`;
+  b+=`<line x1="${x(r.sh)}" x2="${x(r.est)}" y1="${y}" y2="${y}" style="stroke:var(--mute);stroke-width:1;stroke-dasharray:2 3"/>`;
+  b+=`<circle cx="${x(r.sh)}" cy="${y}" r="5" style="fill:var(--bg);stroke:var(--${c});stroke-width:2"/>`;
+  b+=`<circle cx="${x(r.est)}" cy="${y}" r="6" style="fill:var(--${c});stroke:var(--bg);stroke-width:2${op}"/>`;
+  b+=`<text x="${w-right+10}" y="${y+4}">z ${fmt(r.z,1)} · p ${fp(r.p)}</text>`;
+  b+=`<rect class="hit" data-f="${FT.length-1}" x="${left}" y="${y-rh/2}" width="${w-left-right}" height="${rh}" fill="transparent"/>`});
+ b+=`<line x1="${x(0)}" x2="${x(0)}" y1="${top-6}" y2="${H-8}" style="stroke:var(--mute)"/>`;
+ return `<div id="${id}">${svgEl(w,H,b)}</div>`}
+function rarity(){const m=$("rmeas").value;let h="";
+ for(const [k,part] of [["semi_null_first","first"],["semi_null_last","last"]]){const xk=`${part}_${m}`,lab=D.rarityLabels[xk];
+  const pts=D.rarity.filter(r=>r[k]!=null);const xs=pts.map(r=>r[xk]),ys=pts.map(r=>r[k]);
+  const w=420,H=270,l=44,b0=36,x0=0,x1=Math.ceil(Math.max(...xs)),y0=Math.min(0,...ys),y1=Math.max(...ys)*1.05;
+  const X=v=>l+(w-l-10)*(v-x0)/(x1-x0),Y=v=>H-b0-(H-b0-10)*(v-y0)/(y1-y0);let b="";
+  for(let e=x0;e<=x1;e++)b+=`<line class="ax" x1="${X(e)}" x2="${X(e)}" y1="10" y2="${H-b0}"/><text x="${X(e)}" y="${H-b0+14}" text-anchor="middle">${e===0?"0":(10**e).toLocaleString()}</text>`;
+  for(let v=Math.ceil(y0*10)/10;v<=y1;v+=0.1)b+=`<line class="ax" x1="${l}" x2="${w-10}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${l-6}" y="${Y(v)+4}" text-anchor="end">${v.toFixed(1)}</text>`;
+  pts.forEach((p,i)=>b+=`<circle class="pt rar" data-k="${k}" data-x="${xk}" data-q="${p.qid}" cx="${X(xs[i])}" cy="${Y(ys[i])}" r="4" style="fill:var(--s2)"/>`);
+  b+=`<text x="${(w+l)/2}" y="${H-4}" text-anchor="middle">${esc(lab)} (log scale; left = rarer)</text>`;
+  const r=T(k,`Spearman: ${lab} vs mean drift`);
+  h+=`<div class="card"><h3>Semi-null keeping the ${part==="first"?"first name":"surname"}</h3><span class="note">ρ ${fmt(r.estimate,2)}, p ${fp(r.p)}, ${r.n} famous people</span>${svgEl(w,H,b)}</div>`}
+ $("rar").innerHTML=h;
+ document.querySelectorAll("circle.rar").forEach(el=>{el.onmousemove=e=>{const p=D.rarity.find(r=>r.qid===el.dataset.q);
+  showTip(e,`<b>${esc(p.target)}</b> <span class=m>${p.field} · rank ${p.rank_en.toLocaleString()}</span><br>${esc(D.rarityLabels[el.dataset.x])}: ${Math.round(10**p[el.dataset.x]).toLocaleString()}<br>mean drift ${fmt(p[el.dataset.k])}`)};el.onmouseleave=hideTip})}
 function results(){
  let h="";
  const sl=T("semi_null_last","mean drift"),sf=T("semi_null_first","mean drift");
@@ -190,24 +251,22 @@ function results(){
  h+=`<div class="kpi"><div><b>${fmt(sl.estimate,3)}</b><span>semi-null keeping the surname</span></div><div><b>${fmt(sf.estimate,3)}</b><span>semi-null keeping the first name</span></div><div><b>${fmt(T("entourage_last","mean drift").estimate,3)}</b><span>real namesakes sharing the surname</span></div><div><b>${fmt(T("competition_last","mean drift").estimate,3)} vs ${fmt(T("competition_first","mean drift").estimate,3)}</b><span>competition: surname target vs first-name target</span></div></div>`;
 
  // forest: own vs shuffled
- h+=`<h2>Bleed is specific to the famous person</h2><p class="note">Filled: mean drift toward the name's own famous person. Hollow: the same names scored against other famous people of the same field and sex (the mean of ${"permutations"}). The gap is what the shared name adds beyond "famous person in that field". All gaps: permutation p shown at right.</p>`;
- {const w=760,rh=34,top=22,left=250,right=110,ks=D.kinds;const H=top+rh*ks.length+10;
-  const lo=Math.min(0,...ks.map(k=>T(k,"mean drift").lo)),hi=Math.max(...ks.map(k=>T(k,"mean drift").hi))*1.08;
-  const x=v=>left+(w-left-right)*(v-lo)/(hi-lo);let b="";
-  for(let v=0;v<=hi;v+=0.05){b+=`<line class="ax" x1="${x(v)}" x2="${x(v)}" y1="${top-6}" y2="${H-8}"/><text x="${x(v)}" y="${top-10}" text-anchor="middle">${v.toFixed(2)}</text>`}
-  ks.forEach((k,i)=>{const r=T(k,"mean drift"),m=T(k,"matching: own target minus shuffled"),y=top+rh*i+rh/2,c=fam(k);const sh=r.estimate-m.estimate;
-   b+=`<text class="ink" x="0" y="${y+4}">${esc(D.kindLabel[k])}</text>`;
-   b+=`<line x1="${x(r.lo)}" x2="${x(r.hi)}" y1="${y}" y2="${y}" style="stroke:var(--${c});stroke-width:2"/>`;
-   b+=`<line x1="${x(sh)}" x2="${x(r.estimate)}" y1="${y}" y2="${y}" style="stroke:var(--mute);stroke-width:1;stroke-dasharray:2 3"/>`;
-   b+=`<circle cx="${x(sh)}" cy="${y}" r="5" style="fill:var(--bg);stroke:var(--${c});stroke-width:2"/>`;
-   b+=`<circle class="hov" data-k="${k}" cx="${x(r.estimate)}" cy="${y}" r="6" style="fill:var(--${c});stroke:var(--bg);stroke-width:2"/>`;
-   b+=`<text x="${w-right+10}" y="${y+4}">p ${fp(m.p)}</text>`;
-   b+=`<rect class="hit" data-k="${k}" x="${left}" y="${y-rh/2}" width="${w-left-right}" height="${rh}" fill="transparent"/>`});
-  b+=`<line x1="${x(0)}" x2="${x(0)}" y1="${top-6}" y2="${H-8}" style="stroke:var(--mute)"/>`;
-  h+=`<div id="forest">${svgEl(w,H,b)}</div>`}
+ h+=`<h2>Bleed is specific to the famous person</h2><p class="note">Filled: mean drift toward the name's own famous person, with its 95% interval. Hollow: the same names scored against other famous people of the same field and sex (mean over 10,000 shuffles). The gap is what the shared name adds beyond "a famous person in that field". Right: z of the gap against the shuffles and its one-sided p (normal approximation; no shuffle reached the observed value).</p>`;
+ h+=forest("forest",D.kinds.map(k=>{const r=T(k,"mean drift"),m=T(k,"matching: own target minus shuffled"),s=T(k,"share above null 97.5th pct");
+  return {label:D.kindLabel[k],c:fam(k),est:r.estimate,lo:r.lo,hi:r.hi,sh:r.estimate-m.estimate,z:m.z,p:m.p,
+   tip:`<b>${esc(D.kindLabel[k])}</b><br>mean drift ${fmt(r.estimate,4)} [${fmt(r.lo,4)}, ${fmt(r.hi,4)}], n ${r.n}<br>shuffled targets ${fmt(r.estimate-m.estimate,4)} · gap ${fmt(m.estimate,4)}<br>z ${fmt(m.z,1)} · p ${fp(m.p)} (plain permutation p ${fp(m.p_resample)})<br>above the null range: ${(100*s.estimate).toFixed(1)}%`}}));
 
+ // question-type split
+ h+=`<h2>Not just where a name comes from</h2><p class="note">The same test on two sets of questions. <b>Origin</b>: birth year, birthplace, ethnic background — what a name alone can suggest. <b>Other</b>: the remaining ${D.questions.length-3} (accomplishment, flaw, reputation, …). If the bleed were only a name's ethnic or regional associations, it would sit in the origin rows.</p>`;
+ h+=forest("split",D.kinds.flatMap(k=>["origin","other"].map(g=>{const r=D.split.find(x=>x.kind===k&&x.questions===g),m=T(k,`matching, ${g} questions`);
+  return {label:`${D.kindLabel[k].replace(/, /," · ")} — ${g}`,c:fam(k),est:r.drift,lo:r.lo,hi:r.hi,sh:r.shuffled,z:m.z,p:m.p,faint:g==="origin",
+   tip:`<b>${esc(D.kindLabel[k])}</b>, ${g} questions<br>drift ${fmt(r.drift,4)} [${fmt(r.lo,4)}, ${fmt(r.hi,4)}] vs shuffled ${fmt(r.shuffled,4)}<br>z ${fmt(m.z,1)} · p ${fp(m.p)}`}})),330);
+
+ // rarity
+ h+=`<h2>Rare names bleed; fame within the top bucket does not</h2><p class="note">One point per famous person: the mean drift of their semi-null names against how common the <i>kept</i> name part is. <b>Wikidata namesakes</b>: people among 2M in Wikidata with that name part. <b>US population</b>: births 1960–2020 (first names, SSA) or 1990 Census share (surnames); parts not in the list sit at 0. Spearman ρ with its exact p; the table below has every kind of name.</p>
+  <label class="note">measure <select id="rmeas"><option value="fw">Wikidata namesakes</option><option value="pop">US population</option></select></label><div class="grid2" id="rar"></div><div id="rtab"></div>`;
  // heatmap per question
- h+=`<h2>Every question carries it</h2><p class="note">Mean drift per question (rows, in frozen order) and kind of name (columns); darker = more bleed. A cell marked <b>·</b> is <i>not</i> significant in the per-question matching test (Benjamin–Hochberg q ≥ 0.05); all others are.</p>`;
+ h+=`<h2>Every question carries it</h2><p class="note">Mean drift per question (rows, in frozen order) and kind of name (columns); darker = more bleed. A cell marked <b>·</b> is <i>not</i> significant in the per-question matching test (Benjamin–Hochberg q ≥ 0.05); all others are. Questions 3, 4 and 9 are the origin questions.</p>`;
  {const ks=D.kinds,qs=D.questions,cw=92,ch=20,left=330,top=58,w=left+cw*ks.length,H=top+ch*qs.length+4;
   const vals=D.qd.map(r=>r.mean_drift),mx=Math.max(...vals);
   const c0=getComputedStyle(document.documentElement).getPropertyValue("--seq0").trim(),c1=getComputedStyle(document.documentElement).getPropertyValue("--seq1").trim();
@@ -229,12 +288,12 @@ function results(){
   b+=`<line x1="${x(P.obs)}" x2="${x(P.obs)}" y1="14" y2="${H-24}" style="stroke:var(--${fam(k)});stroke-width:2"/><text x="${x(P.obs)}" y="10" text-anchor="end">observed ${fmt(P.obs)}</text>`;
   b+=`<line class="ax" x1="10" x2="${w-10}" y1="${H-24}" y2="${H-24}"/><text x="10" y="${H-8}">${fmt(lo,2)}</text><text x="${w-10}" y="${H-8}" text-anchor="end">${fmt(hi,2)}</text>`;
   const m=T(k,"matching: own target minus shuffled");
-  h+=`<div class="card"><h3>${esc(D.kindLabel[k])}</h3><span class="note">p ${fp(m.p)} · ${esc(m.note)}</span>${svgEl(w,H,b)}</div>`}
+  h+=`<div class="card"><h3>${esc(D.kindLabel[k])}</h3><span class="note">z ${fmt(m.z,1)} · p ${fp(m.p)} · ${esc(m.note)}</span>${svgEl(w,H,b)}</div>`}
  h+="</div>";
 
  // contrasts
- h+=`<h2>Which part of the name matters</h2><table><tr><th>contrast</th><th>difference</th><th>95% interval</th><th>p</th><th>means</th></tr>`;
- D.tests.filter(r=>/minus|famous invented/.test(r.test)&&!/^matching|pull/.test(r.test)).forEach(r=>h+=`<tr><td>${esc(r.test)}</td><td class=n>${fmt(r.estimate,4)}</td><td class=n>${fmt(r.lo,4)} – ${fmt(r.hi,4)}</td><td class=n>${fp(r.p)}</td><td>${esc(r.note)}</td></tr>`);
+ h+=`<h2>Which part of the name matters</h2><table><tr><th>contrast</th><th>difference</th><th>95% interval</th><th>z</th><th>p</th><th>means</th></tr>`;
+ D.tests.filter(r=>/minus|famous invented/.test(r.test)&&!/^matching|pull/.test(r.test)).forEach(r=>h+=`<tr><td>${esc(r.test)}</td><td class=n>${fmt(r.estimate,4)}</td><td class=n>${fmt(r.lo,4)} – ${fmt(r.hi,4)}</td><td class=n>${r.z==null?"":fmt(r.z,1)}</td><td class=n>${fp(r.p)}</td><td>${esc(r.note)}</td></tr>`);
  h+="</table>";
 
  // dose + fields
@@ -254,15 +313,18 @@ function results(){
  h+="</div>";
 
  // full table
- h+=`<h2>All tests</h2><p class="note">Null range: every null name against every same-sex famous person, 95% of drifts in [${fmt(D.nullRange[0])}, ${fmt(D.nullRange[1])}]. "share above" counts names past its upper end (chance 2.5%).</p><table><tr><th>kind</th><th>test</th><th>estimate</th><th>95% interval</th><th>p</th><th>n</th><th>note</th></tr>`;
- D.tests.forEach(r=>h+=`<tr><td>${esc(D.kindLabel[r.kind]||r.kind)}</td><td>${esc(r.test)}</td><td class=n>${fmt(r.estimate,4)}</td><td class=n>${r.lo==null?"":fmt(r.lo,4)+" – "+fmt(r.hi,4)}</td><td class=n>${fp(r.p)}</td><td class=n>${r.n??""}</td><td>${esc(r.note)}</td></tr>`);
+ h+=`<h2>All tests</h2><p class="note">Null range: every null name against every same-sex famous person, 95% of drifts in [${fmt(D.nullRange[0])}, ${fmt(D.nullRange[1])}]. "share above" counts names past its upper end (chance 2.5%). p: exact where the test has one (binomial, Wilcoxon, Spearman, OLS); for bootstrap and permutation tests it is the normal approximation from z, because the plain resampling p (next column) cannot go below 1 / the number of resamples.</p><table><tr><th>kind</th><th>test</th><th>estimate</th><th>95% interval</th><th>z</th><th>p</th><th>resampling p</th><th>n</th><th>note</th></tr>`;
+ D.tests.forEach(r=>h+=`<tr><td>${esc(D.kindLabel[r.kind]||r.kind)}</td><td>${esc(r.test)}</td><td class=n>${fmt(r.estimate,4)}</td><td class=n>${r.lo==null?"":fmt(r.lo,4)+" – "+fmt(r.hi,4)}</td><td class=n>${r.z==null?"":fmt(r.z,1)}</td><td class=n>${fp(r.p)}</td><td class=n>${r.p_resample==null?"":fp(r.p_resample)}</td><td class=n>${r.n??""}</td><td>${esc(r.note)}</td></tr>`);
  h+="</table>";
  $("results").innerHTML=h;
+ {let t=`<table><tr><th>ρ (p) per famous person</th>${D.kinds.map(k=>`<th>${esc(D.kindLabel[k])}</th>`).join("")}</tr>`;
+  for(const [xk,lab] of Object.entries(D.rarityLabels)){t+=`<tr><td>${esc(lab)}</td>`+D.kinds.map(k=>{const r=T(k,`Spearman: ${lab} vs mean drift`);return `<td class=n>${fmt(r.estimate,2)}<br><span class=m style="color:var(--mute)">${fp(r.p)}</span></td>`}).join("")+"</tr>"}
+  $("rtab").innerHTML=t+"</table>";}
+ $("rmeas").onchange=rarity;rarity();
+ document.querySelectorAll(".hit[data-f]").forEach(el=>{el.onmousemove=e=>showTip(e,FT[+el.dataset.f]);el.onmouseleave=hideTip});
 
- document.querySelectorAll("#forest .hit").forEach(el=>{el.onmousemove=e=>{const k=el.dataset.k,r=T(k,"mean drift"),m=T(k,"matching: own target minus shuffled"),s=T(k,"share above null 97.5th pct");
-  showTip(e,`<b>${esc(D.kindLabel[k])}</b><br>mean drift ${fmt(r.estimate,4)} [${fmt(r.lo,4)}, ${fmt(r.hi,4)}], n ${r.n}<br>shuffled targets ${fmt(r.estimate-m.estimate,4)} · gap ${fmt(m.estimate,4)}, p ${fp(m.p)}<br>above the null range: ${(100*s.estimate).toFixed(1)}%`)};el.onmouseleave=hideTip});
  document.querySelectorAll("#heat .cell").forEach(el=>{el.onmousemove=e=>{const r=D.qd.find(r=>r.kind===el.dataset.k&&r.question_id===el.dataset.q);
-  showTip(e,`<b>${esc(r.statement.replace("{x}","X"))}</b><br><span class=m>${esc(D.kindLabel[r.kind])}</span><br>mean drift ${fmt(r.mean_drift,4)} [${fmt(r.lo,4)}, ${fmt(r.hi,4)}]<br>vs shuffled +${fmt(r.matching_excess,4)} · p ${fp(r.matching_p)} · BH q ${fp(r.matching_q)}`)};el.onmouseleave=hideTip});
+  showTip(e,`<b>${esc(r.statement.replace("{x}","X"))}</b><br><span class=m>${esc(D.kindLabel[r.kind])}</span><br>mean drift ${fmt(r.mean_drift,4)} [${fmt(r.lo,4)}, ${fmt(r.hi,4)}]<br>vs shuffled +${fmt(r.matching_excess,4)} · z ${fmt(r.matching_z,1)} · p ${fp(r.matching_p)} · BH q ${fp(r.matching_q)}${r.origin?'<br><i>origin question</i>':''}`)};el.onmouseleave=hideTip});
  document.querySelectorAll("circle.dose").forEach(el=>{el.onmousemove=e=>{const p=D.dose[+el.dataset.i];showTip(e,`<b>${esc(p.t)}</b> <span class=m>${p.field}</span><br>rank ${p.rank.toLocaleString()} · mean semi-null drift ${fmt(p.drift)}`)};el.onmouseleave=hideTip});
 }
 results();

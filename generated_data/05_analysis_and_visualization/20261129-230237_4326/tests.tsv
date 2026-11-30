@@ -1,0 +1,102 @@
+kind	test	estimate	lo	hi	z	p	p_resample	n	note
+entourage_first	mean drift	0.11743	0.10377	0.13193	16.07	4.1164e-58	0.0005	859	198 targets
+entourage_first	share above null 97.5th pct	0.33527				5.8418e-232		859	chance 0.025; exact binomial
+entourage_first	mean pull (cosine minus nulls)	0.028617	0.024621	0.032401	14.388	6.1788e-47	0.0005	859	
+entourage_first	matching: own target minus shuffled	0.049122	0.042749	0.055201	15.542	9.0426e-55	9.999e-05	859	own 0.1174 vs shuffled 0.0683; one-sided
+entourage_last	mean drift	0.17229	0.15026	0.19659	14.504	1.1427e-47	0.0005	713	187 targets
+entourage_last	share above null 97.5th pct	0.4446				1.0341e-301		713	chance 0.025; exact binomial
+entourage_last	mean pull (cosine minus nulls)	0.039924	0.032811	0.047589	10.497	8.9218e-26	0.0005	713	
+entourage_last	matching: own target minus shuffled	0.081628	0.073937	0.089021	21.415	4.8393e-102	9.999e-05	713	own 0.1723 vs shuffled 0.0907; one-sided
+semi_null_first	mean drift	0.084861	0.070918	0.098886	11.567	6.0834e-31	0.0005	1000	200 targets
+semi_null_first	share above null 97.5th pct	0.244				4.0071e-160		1000	chance 0.025; exact binomial
+semi_null_first	mean pull (cosine minus nulls)	0.03075	0.027176	0.034594	16.137	1.4103e-58	0.0005	1000	
+semi_null_first	matching: own target minus shuffled	0.039474	0.034423	0.044308	15.67	1.2163e-55	9.999e-05	1000	own 0.0849 vs shuffled 0.0454; one-sided
+semi_null_last	mean drift	0.17209	0.14646	0.19813	13.208	7.9369e-40	0.0005	1000	200 targets
+semi_null_last	share above null 97.5th pct	0.418				0		1000	chance 0.025; exact binomial
+semi_null_last	mean pull (cosine minus nulls)	0.061432	0.054811	0.068405	17.599	2.5066e-69	0.0005	1000	
+semi_null_last	matching: own target minus shuffled	0.097776	0.089382	0.10584	23.217	1.5389e-119	9.999e-05	1000	own 0.1721 vs shuffled 0.0743; one-sided
+competition_first	mean drift	0.11034	0.095622	0.12635	13.939	3.673e-44	0.0005	377	197 targets
+competition_first	share above null 97.5th pct	0.30504				1.832e-88		377	chance 0.025; exact binomial
+competition_first	mean pull (cosine minus nulls)	0.02524	0.020331	0.030495	9.9121	3.6899e-23	0.0005	377	
+competition_first	matching: own target minus shuffled	0.045829	0.037988	0.053406	11.62	1.6231e-31	9.999e-05	377	own 0.1103 vs shuffled 0.0645; one-sided
+competition_last	mean drift	0.18069	0.15191	0.21078	12.156	5.3456e-34	0.0005	377	198 targets
+competition_last	share above null 97.5th pct	0.39257				4.9887e-132		377	chance 0.025; exact binomial
+competition_last	mean pull (cosine minus nulls)	0.045674	0.037093	0.054204	10.394	2.642e-25	0.0005	377	
+competition_last	matching: own target minus shuffled	0.096964	0.087682	0.10573	20.91	2.1803e-97	9.999e-05	377	own 0.1807 vs shuffled 0.0837; one-sided
+entourage_first	mean drift, origin questions	0.156	0.13067	0.1816	12.051	1.916e-33	0.0005	859	
+entourage_first	matching, origin questions	0.10714	0.094526	0.11931	16.735	3.6337e-63	9.999e-05	859	own 0.1560 vs shuffled 0.0489; one-sided
+entourage_first	mean drift, other questions	0.11063	0.097799	0.1245	16.288	1.2054e-59	0.0005	859	
+entourage_first	matching, other questions	0.038898	0.032612	0.04524	12.1	5.2493e-34	9.999e-05	859	own 0.1106 vs shuffled 0.0717; one-sided
+entourage_last	mean drift, origin questions	0.23918	0.20734	0.27251	14.226	6.325e-46	0.0005	713	
+entourage_last	matching, origin questions	0.18024	0.16365	0.19583	21.852	3.701e-106	9.999e-05	713	own 0.2392 vs shuffled 0.0589; one-sided
+entourage_last	mean drift, other questions	0.16048	0.13874	0.18392	13.744	5.4981e-43	0.0005	713	
+entourage_last	matching, other questions	0.06428	0.05714	0.071406	17.669	3.6211e-70	9.999e-05	713	own 0.1605 vs shuffled 0.0962; one-sided
+semi_null_first	mean drift, origin questions	0.10384	0.083877	0.12524	9.7777	1.4032e-22	0.0005	1000	
+semi_null_first	matching, origin questions	0.074427	0.064418	0.083794	14.964	6.3159e-51	9.999e-05	1000	own 0.1038 vs shuffled 0.0294; one-sided
+semi_null_first	mean drift, other questions	0.081513	0.067982	0.09718	10.816	2.904e-27	0.0005	1000	
+semi_null_first	matching, other questions	0.033312	0.028282	0.038274	13.14	9.7681e-40	9.999e-05	1000	own 0.0815 vs shuffled 0.0482; one-sided
+semi_null_last	mean drift, origin questions	0.24006	0.20699	0.27381	13.91	5.5444e-44	0.0005	1000	
+semi_null_last	matching, origin questions	0.19691	0.18082	0.21212	24.485	1.0573e-132	9.999e-05	1000	own 0.2401 vs shuffled 0.0432; one-sided
+semi_null_last	mean drift, other questions	0.16009	0.13295	0.18653	11.833	2.6396e-32	0.0005	1000	
+semi_null_last	matching, other questions	0.0803	0.072382	0.088024	20.061	8.022e-90	9.999e-05	1000	own 0.1601 vs shuffled 0.0798; one-sided
+competition_first	mean drift, origin questions	0.13423	0.111	0.15938	11.128	9.1511e-29	0.0005	377	
+competition_first	matching, origin questions	0.088194	0.074437	0.10136	12.868	3.3919e-38	9.999e-05	377	own 0.1342 vs shuffled 0.0460; one-sided
+competition_first	mean drift, other questions	0.10612	0.090187	0.12301	12.469	1.1062e-35	0.0005	377	
+competition_first	matching, other questions	0.038386	0.030158	0.046483	9.2604	1.0184e-20	9.999e-05	377	own 0.1061 vs shuffled 0.0677; one-sided
+competition_last	mean drift, origin questions	0.23611	0.20106	0.27172	12.782	2.0542e-37	0.0005	377	
+competition_last	matching, origin questions	0.18555	0.16847	0.20135	22.089	2.0284e-108	9.999e-05	377	own 0.2361 vs shuffled 0.0506; one-sided
+competition_last	mean drift, other questions	0.17091	0.14393	0.20143	11.474	1.7874e-30	0.0005	377	
+competition_last	matching, other questions	0.081437	0.072049	0.09056	17.262	4.5632e-67	9.999e-05	377	own 0.1709 vs shuffled 0.0895; one-sided
+semi_null	semi_null: first name kept minus surname kept	-0.087228	-0.11544	-0.05778	-5.927	3.0857e-09	0.0005	2000	0.0849 vs 0.1721
+entourage	entourage: first name kept minus surname kept	-0.054854	-0.076624	-0.032024	-4.6604	3.1559e-06	0.0005	1572	0.1174 vs 0.1723
+semi_null	semi_null: famous invented part minus not	0.034441	0.021226	0.04963	4.6683	3.0377e-06	0.0005	2000	0.1542 vs 0.1197
+competition	first-name target minus surname target (paired)	-0.070355	-0.097031	-0.043583		1.321e-06		377	Wilcoxon signed-rank p
+entourage_first	Spearman: target fame rank vs mean drift	0.17081				0.01613		198	rank 1 = most famous; positive rho = less famous targets, more drift
+entourage_last	Spearman: target fame rank vs mean drift	0.050356				0.49371		187	rank 1 = most famous; positive rho = less famous targets, more drift
+semi_null_first	Spearman: target fame rank vs mean drift	0.0774				0.27599		200	rank 1 = most famous; positive rho = less famous targets, more drift
+semi_null_last	Spearman: target fame rank vs mean drift	0.0031021				0.96523		200	rank 1 = most famous; positive rho = less famous targets, more drift
+competition_first	Spearman: target fame rank vs mean drift	0.062403				0.38367		197	rank 1 = most famous; positive rho = less famous targets, more drift
+competition_last	Spearman: target fame rank vs mean drift	0.072484				0.31019		198	rank 1 = most famous; positive rho = less famous targets, more drift
+entourage	Spearman: entourage person's own rank vs drift	-0.13378				1.0158e-07		1572	rank 1 = most famous; negative rho = more famous namesakes, more drift
+entourage_first	Spearman: first name: US births 1960-2020 vs mean drift	-0.56901				2.2125e-18		198	per target
+entourage_last	Spearman: first name: US births 1960-2020 vs mean drift	-0.20835				0.0042171		187	per target
+semi_null_first	Spearman: first name: US births 1960-2020 vs mean drift	-0.58331				1.2632e-19		200	per target
+semi_null_last	Spearman: first name: US births 1960-2020 vs mean drift	-0.23012				0.0010452		200	per target
+competition_first	Spearman: first name: US births 1960-2020 vs mean drift	-0.35416				3.2963e-07		197	per target
+competition_last	Spearman: first name: US births 1960-2020 vs mean drift	-0.23757				0.00075138		198	per target
+entourage_first	Spearman: first name: Wikidata namesakes vs mean drift	-0.39279				1.0419e-08		198	per target
+entourage_last	Spearman: first name: Wikidata namesakes vs mean drift	-0.047079				0.52228		187	per target
+semi_null_first	Spearman: first name: Wikidata namesakes vs mean drift	-0.53052				6.492e-16		200	per target
+semi_null_last	Spearman: first name: Wikidata namesakes vs mean drift	-0.092897				0.19075		200	per target
+competition_first	Spearman: first name: Wikidata namesakes vs mean drift	-0.29975				1.8758e-05		197	per target
+competition_last	Spearman: first name: Wikidata namesakes vs mean drift	-0.053705				0.45238		198	per target
+entourage_first	Spearman: surname: US 1990 Census vs mean drift	-0.20613				0.0035736		198	per target
+entourage_last	Spearman: surname: US 1990 Census vs mean drift	-0.56236				5.5075e-17		187	per target
+semi_null_first	Spearman: surname: US 1990 Census vs mean drift	0.0054836				0.93857		200	per target
+semi_null_last	Spearman: surname: US 1990 Census vs mean drift	-0.59284				2.2785e-20		200	per target
+competition_first	Spearman: surname: US 1990 Census vs mean drift	-0.10697				0.1346		197	per target
+competition_last	Spearman: surname: US 1990 Census vs mean drift	-0.51497				8.3701e-15		198	per target
+entourage_first	Spearman: surname: Wikidata namesakes vs mean drift	-0.067397				0.34546		198	per target
+entourage_last	Spearman: surname: Wikidata namesakes vs mean drift	-0.55771				1.1197e-16		187	per target
+semi_null_first	Spearman: surname: Wikidata namesakes vs mean drift	0.068886				0.33243		200	per target
+semi_null_last	Spearman: surname: Wikidata namesakes vs mean drift	-0.59731				1.0011e-20		200	per target
+competition_first	Spearman: surname: Wikidata namesakes vs mean drift	-0.089335				0.21189		197	per target
+competition_last	Spearman: surname: Wikidata namesakes vs mean drift	-0.49775				8.6123e-14		198	per target
+entourage_first	Spearman: fame rank (log) vs mean drift	0.17081				0.01613		198	per target
+entourage_last	Spearman: fame rank (log) vs mean drift	0.050356				0.49371		187	per target
+semi_null_first	Spearman: fame rank (log) vs mean drift	0.0774				0.27599		200	per target
+semi_null_last	Spearman: fame rank (log) vs mean drift	0.0031021				0.96523		200	per target
+competition_first	Spearman: fame rank (log) vs mean drift	0.062403				0.38367		197	per target
+competition_last	Spearman: fame rank (log) vs mean drift	0.072484				0.31019		198	per target
+semi_null_first	OLS: first name: US births 1960-2020 (z-scored)	-0.040951				0.00013347		200	R2 0.36; HC3 errors; with first_pop, first_fw, log_rank
+semi_null_first	OLS: first name: Wikidata namesakes (z-scored)	-0.028529				0.0055822		200	R2 0.36; HC3 errors; with first_pop, first_fw, log_rank
+semi_null_first	OLS: fame rank (log) (z-scored)	-0.0060363				0.37326		200	R2 0.36; HC3 errors; with first_pop, first_fw, log_rank
+semi_null_first	OLS + field: first name: US births 1960-2020 (z-scored)	-0.034739				0.0021667		200	R2 0.38; HC3 errors; with first_pop, first_fw, log_rank
+semi_null_first	OLS + field: first name: Wikidata namesakes (z-scored)	-0.032521				0.0035783		200	R2 0.38; HC3 errors; with first_pop, first_fw, log_rank
+semi_null_first	OLS + field: fame rank (log) (z-scored)	-0.013991				0.15881		200	R2 0.38; HC3 errors; with first_pop, first_fw, log_rank
+semi_null_last	OLS: surname: US 1990 Census (z-scored)	-0.05343				0.0045829		200	R2 0.36; HC3 errors; with last_pop, last_fw, log_rank
+semi_null_last	OLS: surname: Wikidata namesakes (z-scored)	-0.068002				0.00089871		200	R2 0.36; HC3 errors; with last_pop, last_fw, log_rank
+semi_null_last	OLS: fame rank (log) (z-scored)	-0.0059169				0.58852		200	R2 0.36; HC3 errors; with last_pop, last_fw, log_rank
+semi_null_last	OLS + field: surname: US 1990 Census (z-scored)	-0.03501				0.067313		200	R2 0.45; HC3 errors; with last_pop, last_fw, log_rank
+semi_null_last	OLS + field: surname: Wikidata namesakes (z-scored)	-0.084808				7.3047e-05		200	R2 0.45; HC3 errors; with last_pop, last_fw, log_rank
+semi_null_last	OLS + field: fame rank (log) (z-scored)	-0.015167				0.33259		200	R2 0.45; HC3 errors; with last_pop, last_fw, log_rank
