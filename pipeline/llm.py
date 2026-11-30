@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 import threading
 import time
@@ -16,6 +17,13 @@ import numpy as np
 CHAT_URL = "http://172.17.96.1:1234/v1/chat/completions"
 EMBED_URL = "http://172.17.96.1:1234/v1/embeddings"
 EMBED_MODEL = "text-embedding-bge-base-en-v1.5"
+# Claude models go to the Anthropic API (key in ANTHROPIC_PERSONAL_KEY). Thinking is turned off with
+# thinking={"type": "disabled"}; temperature and seeds are not accepted (default sampling, temperature 1).
+ANTHROPIC_URL = "https://api.anthropic.com/v1/messages"
+
+
+def is_claude(model):
+    return model.lower().startswith("claude")
 
 # Closed thinking block, prefilled: these models otherwise think and run out of tokens. Format per model family;
 # qwen3.5-9b checked 2026-11-29 on 200 prompts: its own empty block "<think>\n\n</think>\n\n" (the thought text is
@@ -32,9 +40,22 @@ def think_format(model):
 def model_slug(model):
     return re.sub(r"[^a-z0-9]+", "-", model.lower().split("/")[-1]).strip("-")
 ANSWER_SYSTEM = "Complete the sentence by filling in the blank. Reply with only the words that fill the blank."
+# claude-haiku-5-5 refused unknown names with the plain prompt ("I don't have reliable information about...");
+# checked 2026-11-30 on 8 prompts: this wording answered 7 of 8 (ethnic background still refused).
+ANSWER_SYSTEM_CLAUDE = (ANSWER_SYSTEM + " If you're not sure, then just take your best guess. "
+                        "Never say you don't know; always fill the blank.")
+
+
+def answer_system(model):
+    return ANSWER_SYSTEM_CLAUDE if is_claude(model) else ANSWER_SYSTEM
+
+
 ANSWER_THOUGHT = "I will reply with only the words that fill the blank, nothing else."
 ANSWER_MAX_TOKENS = 24
 # reasoning that leaked into an answer (checked on the 2026-11-28 run: ~0.4% of answers, all of this shape)
+# a refusal to answer instead of a guess (Claude: "I don't know who X is", "I'm not sure..."); flagged "refusal"
+REFUSAL = re.compile(r"^<refusal>|\bI (?:don't|do not) (?:know|have)\b|\bI'm not (?:sure|certain|aware)\b|"
+                     r"\b(?:no|any) (?:reliable |specific )?information\b|\bI can't (?:say|reliably)\b", re.I)
 LEAK = re.compile(r"\bthe user\b|self-correction|\bI (?:will|need|cannot|can't|don't)\b|\bthe blank\b|<\|channel|^\*", re.I)
 
 
@@ -57,16 +78,28 @@ class LLM:
         key = hashlib.sha256(json.dumps(body, sort_keys=True).encode()).hexdigest()
         if self.use_cache and key in self.cache:
             return self.cache[key]
-        req = urllib.request.Request(CHAT_URL, json.dumps(body).encode(), {"Content-Type": "application/json"})
-        for i in range(3):
+        if is_claude(body["model"]):
+            req = urllib.request.Request(ANTHROPIC_URL, json.dumps(body).encode(), {
+                "content-type": "application/json", "anthropic-version": "2023-06-01",
+                "x-api-key": os.environ["ANTHROPIC_PERSONAL_KEY"]})
+        else:
+            req = urllib.request.Request(CHAT_URL, json.dumps(body).encode(), {"Content-Type": "application/json"})
+        tries = 8 if is_claude(body["model"]) else 3
+        for i in range(tries):
             try:
                 with urllib.request.urlopen(req, timeout=300) as r:
-                    out = (json.load(r)["choices"][0]["message"]["content"] or "").strip()
+                    j = json.load(r)
+                if "choices" in j:
+                    out = (j["choices"][0]["message"]["content"] or "").strip()
+                elif j.get("stop_reason") == "refusal":
+                    out = "<refusal>"
+                else:
+                    out = "".join(b.get("text", "") for b in j["content"] if b["type"] == "text").strip()
                 break
-            except Exception as e:  # noqa: BLE001
-                if i == 2:
+            except Exception as e:  # noqa: BLE001  (429 / 529 / network: back off and retry)
+                if i == tries - 1:
                     return f"<error: {e}>"
-                time.sleep(2)
+                time.sleep(min(2 ** i, 60))
         with self.lock:
             self.cache[key] = out
             self.new += 1
@@ -79,7 +112,14 @@ class LLM:
     def run(self, prompts, what, temperature, max_tokens, system=None, thought=None, seeds=None):
         """prompts: list of user strings. seeds: per-prompt sampling seeds (for temperature > 0)."""
         bodies = []
-        for i, p in enumerate(prompts):
+        if is_claude(self.model):
+            for p in prompts:
+                b = {"model": self.model, "max_tokens": max_tokens, "thinking": {"type": "disabled"},
+                     "messages": [{"role": "user", "content": p}]}
+                if system:
+                    b["system"] = system
+                bodies.append(b)
+        for i, p in enumerate(prompts if not is_claude(self.model) else []):
             msgs = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": p}]
             if thought and self.think:
                 msgs.append({"role": "assistant", "content": self.think.format(t=thought)})

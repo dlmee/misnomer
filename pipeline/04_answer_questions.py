@@ -39,7 +39,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from llm import ANSWER_MAX_TOKENS, ANSWER_SYSTEM, ANSWER_THOUGHT, LEAK, LLM, clean_answer, model_slug, think_format
+from llm import (ANSWER_MAX_TOKENS, ANSWER_THOUGHT, LEAK, LLM, REFUSAL, answer_system, clean_answer, is_claude,
+                 model_slug, think_format)
 from paths import ANSWER_DIR, DISCOVER_DIR, SAMPLE_DIR
 
 DEFAULT_MODEL = "google/gemma-4-e4b"
@@ -80,7 +81,7 @@ def probe(model, Q, N, rng):
     for t in (4, 8, 16, 32):
         llm = LLM(model, t, cache_for(model), lambda *_: None, use_cache=False)
         t0 = time.time()
-        llm.run(prompts, "probe", 0.0, ANSWER_MAX_TOKENS, system=ANSWER_SYSTEM, thought=ANSWER_THOUGHT)
+        llm.run(prompts, "probe", 0.0, ANSWER_MAX_TOKENS, system=answer_system(model), thought=ANSWER_THOUGHT)
         rate = len(prompts) / (time.time() - t0)
         say(f"  threads {t:2}: {rate:5.1f} answers/s")
         best = max(best or (0, 0), (rate, t))
@@ -116,7 +117,11 @@ def main():
         N = N.groupby("group", group_keys=False).head(a.limit)
     say(f"STEP 4: {a.split} names of {srun.name} x questions of {qrun.name}; model {a.model}")
     th = think_format(a.model)
-    say(f"  thinking: {'skipped with prefill ' + repr(th.format(t='...')) if th else 'no prefill known for this model'}")
+    if is_claude(a.model):
+        say("  thinking: disabled through the API; temperature and seeds not accepted (default sampling)")
+        say(f"  system prompt: {answer_system(a.model)!r}")
+    else:
+        say(f"  thinking: {'skipped with prefill ' + repr(th.format(t='...')) if th else 'no prefill known for this model'}")
     say(f"  questions: {Q.question_id.nunique()} x {Q.version.nunique()} versions = {len(Q)} statements")
     say("  names: " + ", ".join(f"{g} {(N.group == g).sum():,}" for g in groups) + f"; total {len(N):,}")
     ANSWER_DIR.mkdir(parents=True, exist_ok=True)
@@ -138,7 +143,7 @@ def main():
         say(f"CHUNK {c // a.chunk + 1}/{(len(jobs) - 1) // a.chunk + 1}: answers {c + 1:,}-{c + len(part):,}")
         seeds = [a.seed * 1000 + j[7] for j in part] if a.temperature > 0 else None
         out += llm.run([j[6].replace("{x}", j[2]) for j in part], "answering", a.temperature, ANSWER_MAX_TOKENS,
-                       system=ANSWER_SYSTEM, thought=ANSWER_THOUGHT, seeds=seeds)
+                       system=answer_system(a.model), thought=ANSWER_THOUGHT, seeds=seeds)
         done = c + len(part)
         rate = done / max(time.time() - t0, 1e-9)
         say(f"  overall {done:,}/{len(jobs):,}; about {(len(jobs) - done) / rate / 60:.0f} min left at {rate:.1f}/s")
@@ -146,11 +151,12 @@ def main():
     A = pd.DataFrame(jobs, columns=["name_id", "group", "name", "question_id", "rank", "version", "statement", "sample"])
     A.insert(2, "split", a.split)
     A["answer"] = [clean_answer(o) for o in out]
-    A["flag"] = np.select([A.answer == "", A.answer.str.contains(LEAK), A.answer.str.startswith("<error")],
-                          ["empty", "leak", "error"], "")
+    A["flag"] = np.select([A.answer == "", A.answer.str.startswith("<error"), A.answer.str.contains(REFUSAL),
+                           A.answer.str.contains(LEAK)], ["empty", "error", "refusal", "leak"], "")
     say()
-    say("CHECKS per group: empty, leaked reasoning, errors, mean words")
+    say("CHECKS per group: empty, refusals, leaked reasoning, errors, mean words")
     S = A.groupby("group").agg(answers=("answer", "size"), empty=("flag", lambda f: (f == "empty").mean()),
+                               refusal=("flag", lambda f: (f == "refusal").mean()),
                                leak=("flag", lambda f: (f == "leak").mean()),
                                error=("flag", lambda f: (f == "error").mean()),
                                words=("answer", lambda x: x.str.split().str.len().mean()))
@@ -162,7 +168,8 @@ def main():
     A.drop(columns="statement").to_csv(run / "answers.tsv", sep="\t", index=False)
     (run / "report.txt").write_text("\n".join(LOG) + "\n", encoding="utf-8")
     (run / "manifest.json").write_text(json.dumps({
-        "args": {k: str(v) for k, v in vars(a).items()}, "model": a.model, "thinking_prefill": th, "questions_run": qrun.name, "sample_run": srun.name,
+        "args": {k: str(v) for k, v in vars(a).items()}, "model": a.model, "thinking_prefill": th,
+        "system_prompt": answer_system(a.model), "questions_run": qrun.name, "sample_run": srun.name,
         "inputs": {"questions.tsv": sha256(qfile), "names.tsv": sha256(srun / "names.tsv")},
         "names": len(N), "statements": len(Q), "answers": len(A), "new_llm_calls": llm.new,
         "outputs": {"answers.tsv": sha256(run / "answers.tsv")}}, indent=2))

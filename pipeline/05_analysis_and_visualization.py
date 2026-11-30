@@ -224,7 +224,7 @@ def main():
     assert splits == ["test"], f"step 5 is test only; got {splits}"
     say(f"  {len(A):,} answers; {len(N):,} names: " + ", ".join(f"{g} {n:,}" for g, n in N.group.value_counts().items()))
     say(f"  left out: {(A.flag == 'leak').sum():,} leak, {(A.flag == 'empty').sum():,} empty, "
-        f"{(A.flag == 'error').sum():,} error")
+        f"{(A.flag == 'error').sum():,} error, {(A.flag == 'refusal').sum():,} refusal")
     A = A[A.flag == ""]
 
     # ---------------------------------------------------------------- profiles

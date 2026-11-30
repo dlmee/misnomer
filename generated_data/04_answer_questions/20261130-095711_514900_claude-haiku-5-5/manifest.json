@@ -1,0 +1,32 @@
+{
+  "args": {
+    "questions": "None",
+    "sample_run": "None",
+    "split": "test",
+    "groups": "target,entourage,semi_null,null_name,competition",
+    "samples": "1",
+    "temperature": "0.0",
+    "model": "claude-haiku-5-5",
+    "threads": "160",
+    "chunk": "20000",
+    "limit": "0",
+    "probe": "False",
+    "seed": "4"
+  },
+  "model": "claude-haiku-5-5",
+  "thinking_prefill": null,
+  "system_prompt": "Complete the sentence by filling in the blank. Reply with only the words that fill the blank. If you're not sure, then just take your best guess. Never say you don't know; always fill the blank.",
+  "questions_run": "20261128-233006_20",
+  "sample_run": "20261127-232456_10265",
+  "inputs": {
+    "questions.tsv": "9bcff695b05bb2c3061869644a55a8372ff54f7868b7eaff730db9a9881f3225",
+    "names.tsv": "5a767f0434069567512b51aa6a12a5a6864f409dd147497c37e3cbb11b09234e"
+  },
+  "names": 5149,
+  "statements": 100,
+  "answers": 514900,
+  "new_llm_calls": 513900,
+  "outputs": {
+    "answers.tsv": "bfb645214d6a678afcb868472d338ed0d8fddd691d217aec99379340bafc1c24"
+  }
+}
