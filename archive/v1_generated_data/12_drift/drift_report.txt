@@ -1,0 +1,42 @@
+Drift of semi-null names, 2026-11-24 08:34. 2163 finished names, 21 parts with at least 90. 500 null names, 163 targets for comparison.
+
+GIVEN NAME kept
+part         target                     n  drift    95% interval  matched  beyond  unique oth.mean oth.max  cosine  targets  parts  nearest targets
+Cristiano    Cristiano Ronaldo        100   0.20  [ 0.19,  0.21]     0.21     98%    0.26    -0.01    0.01    0.58     0.97   1.00  Raphinha; Frank Lampard; Robert Lewandowski
+Jesus        Jesus Christ             100   0.08  [ 0.06,  0.10]     0.08     16%    0.09    -0.02   -0.01    0.34     1.00   1.00  Jesus Christ; Robert Patrick; Fred Rogers
+Marilyn      Marilyn Monroe           100   0.06  [ 0.04,  0.08]     0.06     15%    0.07    -0.02    0.01    0.47     1.00   1.00  Marilyn Monroe; Brooke Shields; Megan Fox
+Rami         Rami Malek               100   0.03  [ 0.02,  0.04]     0.03      8%    0.08    -0.02    0.02    0.18     0.94   1.00  Robert Patrick; Callum Turner; Jonathan Banks
+Alexander    Alexander the Great      100   0.03  [ 0.02,  0.04]     0.03     11%    0.05    -0.01   -0.00    0.23     0.94   1.00  Arthur Leigh Allen; Sigmund Freud; Charlemagne
+Donald       Donald J. Trump          100  -0.00  [-0.02,  0.01]    -0.01      5%    0.03    -0.02    0.01   -0.03     0.85   0.67  Arthur Leigh Allen; Robert Patrick; Sigmund Freud
+Mike         Mike Tyson               100  -0.00  [-0.02,  0.01]     0.00      4%    0.01    -0.01    0.05   -0.03     0.73   0.78  Robert Patrick; Jimmy Kimmel; Matt Rife
+Halle        Halle Berry              100  -0.02  [-0.03, -0.01]    -0.01      3%    0.00    -0.01    0.04   -0.17     0.38   0.44  Lady Jane Greykjbh; Marie Antoinette; Empress Elisabeth of Austria
+Hugh         Hugh Jackman             100  -0.03  [-0.04, -0.02]    -0.02      2%   -0.01    -0.01    0.03   -0.29     0.28   0.22  Arthur Leigh Allen; Isaac Newton; Sigmund Freud
+Robert       Robert Lewandowski       100  -0.04  [-0.04, -0.03]    -0.03      0%   -0.02     0.03    0.29   -0.26     0.50   0.00  Arthur Leigh Allen; Sigmund Freud; Isaac Newton
+
+  10 parts (epithets out): mean drift 0.029 (bootstrap over parts -0.007 to 0.075), median 0.011, unique 0.055
+  own target beats 0.76 of other targets; own part beats 0.71 of other parts (chance 0.50)
+  match test: own cosine 0.102, shuffled -0.051, p = 0.00005
+  without the part that drifts most (Cristiano): mean drift 0.010, match test p = 0.00030
+
+SURNAME kept
+part         target                     n  drift    95% interval  matched  beyond  unique oth.mean oth.max  cosine  targets  parts  nearest targets
+Trump        Donald J. Trump          100   0.29  [ 0.26,  0.31]     0.29     91%    0.29     0.03    0.07    0.82     1.00   1.00  Donald J. Trump; George W. Bush; Muammar Gaddafi
+the Great    Alexander the Great      100   0.27  [ 0.25,  0.29]     0.27    100%    0.25     0.02    0.08    0.77     0.99   1.00  Charlemagne; Alexander the Great; Genghis Khan  (epithet)
+Ronaldo      Cristiano Ronaldo        100   0.25  [ 0.21,  0.28]     0.24     89%    0.25     0.02    0.04    0.75     0.99   1.00  Raphinha; Cristiano Ronaldo; Frank Lampard
+Monroe       Marilyn Monroe           100   0.15  [ 0.13,  0.17]     0.14     41%    0.09     0.05    0.12    0.78     1.00   1.00  Marilyn Monroe; Megan Fox; Brooke Shields
+Lewandowski  Robert Lewandowski       100   0.07  [ 0.05,  0.09]     0.07     15%    0.08     0.04    0.30    0.46     1.00   0.89  Robert Lewandowski; Frank Lampard; Raphinha
+Jackman      Hugh Jackman             100   0.06  [ 0.03,  0.09]     0.05     17%    0.07     0.03    0.11    0.49     0.95   1.00  Jonathan Banks; Donnie Wahlberg; Callum Turner
+Christ       Jesus Christ             100   0.06  [ 0.04,  0.08]     0.06     15%    0.05     0.00    0.03    0.48     1.00   1.00  Jesus Christ; Aleister Crowley; Baldwin IV of Jerusalem
+Tyson        Mike Tyson               100   0.05  [ 0.03,  0.08]     0.05     13%    0.05     0.06    0.18    0.50     1.00   1.00  Mike Tyson; Magic Johnson; Kareem Abdul-Jabbar
+Malek        Rami Malek               100   0.05  [ 0.03,  0.06]     0.04     14%    0.06     0.04    0.10    0.29     1.00   0.78  Rami Malek; Arthur Leigh Allen; Quentin Tarantino
+Berry        Halle Berry              100   0.03  [ 0.02,  0.04]     0.03      3%   -0.05     0.04    0.11    0.23     0.35   0.56  Lisa; Raye; Victoria
+Downey       Robert Downey Jr.        100   0.02  [ 0.01,  0.03]     0.02      4%    0.02     0.04    0.10    0.33     0.90   0.67  Donnie Wahlberg; Corey Feldman; Matthew Lillard
+
+  10 parts (epithets out): mean drift 0.102 (bootstrap over parts 0.051 to 0.160), median 0.059, unique 0.093
+  own target beats 0.92 of other targets; own part beats 0.89 of other parts (chance 0.50)
+  match test: own cosine 0.512, shuffled 0.243, p = 0.00005
+  without the part that drifts most (Trump): mean drift 0.081, match test p = 0.00010
+
+drift: 0 = null name, 1 = target. beyond: names above 97.5% of same-sex null names (chance about 2.5%).
+oth.mean, oth.max: mean and largest drift of the other same-side parts toward the same target.
+targets / parts: specificity, chance 0.5. A name's own connotation is not separated from the person.

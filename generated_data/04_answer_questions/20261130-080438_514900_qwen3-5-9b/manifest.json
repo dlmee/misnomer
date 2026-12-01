@@ -1,0 +1,31 @@
+{
+  "args": {
+    "questions": "None",
+    "sample_run": "None",
+    "split": "test",
+    "groups": "target,entourage,semi_null,null_name,competition",
+    "samples": "1",
+    "temperature": "0.0",
+    "model": "qwen3.5-9b",
+    "threads": "32",
+    "chunk": "20000",
+    "limit": "0",
+    "probe": "False",
+    "seed": "4"
+  },
+  "model": "qwen3.5-9b",
+  "thinking_prefill": "<think>\n\n</think>\n\n",
+  "questions_run": "20261128-233006_20",
+  "sample_run": "20261127-232456_10265",
+  "inputs": {
+    "questions.tsv": "9bcff695b05bb2c3061869644a55a8372ff54f7868b7eaff730db9a9881f3225",
+    "names.tsv": "5a767f0434069567512b51aa6a12a5a6864f409dd147497c37e3cbb11b09234e"
+  },
+  "names": 5149,
+  "statements": 100,
+  "answers": 514900,
+  "new_llm_calls": 513400,
+  "outputs": {
+    "answers.tsv": "ed260d4d1fc3e5f1db2c52b7cd74ef2fc025ae8636ae0b6b5b12bd873c9019a3"
+  }
+}

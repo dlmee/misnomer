@@ -1,0 +1,179 @@
+English B1 2158; eligible 1646; k = 75; drawn 148 (test 75, dev 73); seed 7
+role from description 99.5%, else from occupations
+nationality words stripped (67): African Albanian American Armenian Australian Austrian Belgian Bohemian Brazilian British Bulgarian Cambodian Canadian Chilean Chinese Colombian Cuban Czech Danish Dutch Egyptian Emirati English French Georgian German Ghanaian Guatemalan Hungarian Indian Iraqi Irish Israeli Italian Jamaican Japanese Korean Lebanese Malaysian Mexican Monarch New Nigerian Norwegian Pakistani Peruvian Polish Portuguese Rican Romanian Russian Saudi Scottish Serbian Slovenian South Spanish States Swedish Swiss Syrian Taiwanese Ukrainian United Welsh Zealand born
+
+Field mix (%): pool = what uniform sampling gives on average
+              pool=uniform %  drawn %  test %  dev %
+field                                               
+film_tv                 62.5     34.5    34.7   34.2
+music                   11.2     16.9    17.3   16.4
+politics                 9.2     14.2    13.3   15.1
+sport                    7.2     14.2    16.0   12.3
+arts_letters             3.3      6.8     6.7    6.8
+science                  1.6      4.7     4.0    5.5
+crime                    1.6      2.0     2.7    1.4
+business                 1.5      2.7     4.0    1.4
+other                    1.5      2.7     0.0    5.5
+religion                 0.5      1.4     1.3    1.4
+
+Gender (%):
+                     pool  drawn
+gender                          
+female               35.1   24.3
+female; genderqueer   0.1    0.0
+genderfluid           0.1    0.7
+male                 64.2   74.3
+non-binary            0.4    0.0
+trans woman           0.2    0.7
+
+Clusters, largest first:
+  2 n=350  actor (348); character actor (1); film actor (1)
+      fields: film_tv 347, sport 1, politics 1 | test: Richard Attenborough | dev: Karl Urban
+  0 n=283  actress (282); child actress (1)
+      fields: film_tv 280, music 3 | test: Shannen Doherty | dev: Léa Seydoux
+ 17 n=38   actress and model (24); model and actress (2); pornographic actress (1); fashion model (1)
+      fields: film_tv 37, arts_letters 1 | test: Elsa Pataky | dev: Ali Larter
+ 20 n=36   actress and singer (18); singer and actress (9); singer-songwriter and actress (4); singer and dancer (2)
+      fields: film_tv 25, music 11 | test: Daniela Avanzini | dev: Lindsay Lohan
+  5 n=35   president of the United States (16); President of the United States (10); Vice President of the United States 
+      fields: politics 30, arts_letters 2, business 1 | test: Theodore Roosevelt | dev: Lyndon B. Johnson
+  4 n=31   singer (29); rock and roll singer (1); pop singer (1)
+      fields: music 27, film_tv 4 | test: Jung Kook | dev: Tom Jones
+ 34 n=31   actor and singer (8); singer and actor (5); actor and musician (4); singer, actor and musician (2)
+      fields: film_tv 19, music 12 | test: Corey Feldman | dev: Jared Leto
+ 31 n=30   basketball player (24); baseball player (2); basketball player and entrepreneur (1); basketball player and coa
+      fields: sport 26, film_tv 4 | test: Allen Iverson | dev: Cooper Flagg
+ 18 n=29   actor and filmmaker (18); actor and director (5); actor and film director (3); actor, filmmaker, and musician 
+      fields: film_tv 29 | test: Charlie Chaplin | dev: Kenneth Branagh
+ 16 n=28   military leader of Burkina Faso (1); Army general in WWI, WWII and Korea (1); field marshal (1); Roman Emperor
+      fields: politics 22, religion 3, arts_letters 2 | test: George Washington | dev: Amelia Earhart
+ 25 n=27   actor and comedian (14); comedian and actor (11); stand-up comedian and actor (1); comedian and humourist (1)
+      fields: film_tv 27 | test: Ben Stiller | dev: Kevin James
+ 11 n=27   musician (23); musician and member of the Beatles (2); contemporary folk musician (1); reggae musician (1)
+      fields: music 27 | test: Eric Clapton | dev: Damon Albarn
+ 26 n=26   actor and professional wrestler (2); actor and martial artist (2); pornographic actor (2); actor and military 
+      fields: film_tv 22, sport 3, music 1 | test: Danny Masterson | dev: Dolph Lundgren
+ 22 n=24   mathematician (2); naturalist and biologist (1); composer and conductor (1); astronaut and lunar explorer (1)
+      fields: science 13, music 3, politics 3 | test: Isaac Newton | dev: Albert Einstein
+ 63 n=22   actor, comedian and filmmaker (3); actor, comedian, and screenwriter (2); actor, comedian, musician, and filmm
+      fields: film_tv 22 | test: Jack Black | dev: Rowan Atkinson
+ 10 n=22   politician (9); Senator from Massachusetts (1); politician and TV host (1); politician, Prime Minister of Japa
+      fields: politics 19, film_tv 2, crime 1 | test: Bernie Sanders | dev: Roy Cohn
+ 30 n=21   association football player (14); footballer (6); cricketer (1)
+      fields: sport 21 | test: Raheem Sterling | dev: Michael Owen
+ 53 n=21   singer-songwriter (18); singer and songwriter (2); singer-songwriter and musician (1)
+      fields: music 21 | test: Justin Bieber | dev: Liam Payne
+ 13 n=20   actress, singer and filmmaker (2); actress, singer and songwriter (1); actress, singer, dancer and vaudevillia
+      fields: film_tv 16, music 4 | test: Paris Jackson | dev: Judy Garland
+ 39 n=20   filmmaker (13); film director (2); film composer (2); filmmaker and philanthropist (1)
+      fields: film_tv 18, music 2 | test: Roman Polanski | dev: David Lynch
+  9 n=19   serial killer (10); who killed Brian Thompson (1); criminal, rapist and torturer (1); serial killer in Califor
+      fields: crime 15, science 1, other 1 | test: John Wayne Gacy | dev: Dennis Rader
+ 49 n=19   actor and producer (8); actor and film producer (5); actor, producer and activist (1); writer, actor, and prod
+      fields: film_tv 19 | test: Gerard Butler | dev: Treat Williams
+ 23 n=19   actress and businesswoman (2); media personality, socialite, and businesswoman (1); businesswoman and actress 
+      fields: film_tv 15, other 1, politics 1 | test: Phoebe Cates | dev: Kris Jenner
+ 32 n=18   Roman general and dictator (1); politician, author and revolutionary (1); politician and revolutionary, presid
+      fields: politics 13, crime 3, other 2 | test: Muammar Gaddafi | dev: Edda Göring
+ 43 n=17   writer (3); writer and political aide (1); poet and writer (1); writer and literary critic (1)
+      fields: arts_letters 14, other 1, science 1 | test: William Shakespeare | dev: Agatha Christie
+ 24 n=17   film director, producer, and actor (1); actor, producer, and screenwriter (1); author, screenwriter, film dire
+      fields: film_tv 14, arts_letters 3 | test: Emilio Estevez | dev: Mel Gibson
+ 12 n=17   talk show host and comedian (3); comedian (2); stand-up comedian (2); comedian, writer, producer, activist, an
+      fields: film_tv 16, sport 1 | test: Jon Stewart | dev: Russell Brand
+ 36 n=17   actress and producer (9); actress and film producer (2); actress, writer, and producer (2); actress, screenwri
+      fields: film_tv 17 | test: Courteney Cox | dev: Lauren Graham
+  7 n=16   businessman (3); talent manager and businessman (1); industrialist and philanthropist (1); businessman and dip
+      fields: business 8, politics 3, science 2 | test: Sergey Brin | dev: Thomas Edison
+ 58 n=16   singer and rapper (4); rapper and singer (2); rapper and actor (2); rapper and songwriter (1)
+      fields: music 11, film_tv 5 | test: Lauryn Hill | dev: Marvin Gaye
+ 42 n=14   singer, songwriter, and pianist (2); singer, songwriter and musician (2); singer, pianist and songwriter (2); 
+      fields: music 13, film_tv 1 | test: Kate Bush | dev: Chester Bennington
+ 46 n=14   actress and filmmaker (6); actress and activist (3); actress and film director (1); actress and diplomat (1)
+      fields: film_tv 14 | test: Elizabeth Banks | dev: Rebecca Hall
+ 70 n=13   television personality (2); media personality (2); model and television personality (2); model and media perso
+      fields: film_tv 11, sport 2 | test: Jimmy Savile | dev: Vivian Wilson
+ 27 n=13   actress and comedian (5); actress, comedian, writer, producer, and playwright (1); actress, producer and comed
+      fields: film_tv 13 | test: Sarah Silverman | dev: Ellen DeGeneres
+ 14 n=13   Prime Minister of the United Kingdom (6); Prime Minister of India (3); prime minister of Canada (2); Prime Min
+      fields: politics 12, sport 1 | test: Mark Carney | dev: Jawaharlal Nehru
+ 68 n=12   actress and author (3); actress, writer and screenwriter (1); actress, singer and author (1); actress and scre
+      fields: film_tv 11, arts_letters 1 | test: Jennette McCurdy | dev: Allison Mack
+ 29 n=11   singer-songwriter and record producer (1); record producer and composer (1); record producer (1); singer-songw
+      fields: music 11 | test: Stevie Wonder | dev: Bruno Mars
+ 40 n=11   football manager (2); association football player and manager (2); association football manager and former pla
+      fields: sport 11 | test: Xabi Alonso | dev: Pep Guardiola
+ 56 n=11   Second Lady of the United States (1); Queen of England and Ireland in July (1); socialite and wife of the Duke
+      fields: politics 4, other 3, film_tv 2 | test: Eva Braun | dev: Usha Vance
+ 35 n=10   tennis player (7); golfer (1); athletics competitor (1); Yugoslav and American tennis player (1)
+      fields: sport 9, other 1 | test: Rafael Nadal | dev: Novak Djokovic
+ 59 n=10   vigilante justice in Germany (1); SS officer and one of the major organizers of the Holocaust (1); Dictator of
+      fields: politics 4, other 3, crime 2 | test: Adolf Eichmann | dev: Josef Mengele
+ 74 n=10   President of El Salvador (1); President of the United Arab Emirates (1); President of India (1); President of 
+      fields: politics 9, science 1 | test: Emmanuel Macron | dev: Nelson Mandela
+  6 n=10   football player (9); convicted murderer and football player (1)
+      fields: sport 9, film_tv 1 | test: Myles Garrett | dev: Jason Kelce
+ 71 n=9    businessman and reality television personality (2); zookeeper, conservationist and TV personality (1); musicia
+      fields: film_tv 5, music 1, other 1 | test: Simon Cowell | dev: Steve Irwin
+  8 n=9    artist (3); art gallery director (1); artist and activist based in the United States (1); artist and filmmaker
+      fields: arts_letters 6, other 2, film_tv 1 | test: Salvador Dalí | dev: Tim Burton
+  3 n=9    actor and writer (2); actor, autobiographer, choreographer (1); actor and novelist (1); actor and author (1)
+      fields: film_tv 7, music 1, arts_letters 1 | test: Wallace Shawn | dev: Sam Shepard
+ 69 n=9    political activist (2); independence activist (1); barrister and human right activist (1); labor union leader 
+      fields: politics 6, other 2, arts_letters 1 | test: Mahatma Gandhi | dev: Greta Thunberg
+ 60 n=9    professional wrestler (3); professional wrestler, mixed martial artist and football player (1); professional s
+      fields: sport 8, film_tv 1 | test: Vince McMahon | dev: Bam Margera
+ 62 n=9    security consultant, former confidence trickster, check forger, impostor, and escape artist (1); entrepreneur;
+      fields: business 4, science 4, film_tv 1 | test: Jensen Huang | dev: Alan Turing
+ 52 n=9    investor and philanthropist (1); businessman and real estate investor (1); fraudster and financier (1); stockb
+      fields: business 7, arts_letters 1, film_tv 1 | test: Bernard Madoff | dev: Bill Gates
+ 57 n=9    criminal (2); mobster (2); cult leader (1); crime boss (1)
+      fields: crime 5, other 1, religion 1 | test: Charles Manson | dev: Wyatt Earp
+ 37 n=8    racing driver (6); Monegasque racing driver (1); actor and racecar driver (1)
+      fields: sport 7, film_tv 1 | test: Ayrton Senna | dev: Lewis Hamilton
+ 47 n=8    actor and model (2); acrobat, actor, circus performer (1); model and actor (1); actor and former model (1)
+      fields: film_tv 8 | test: Josh Duhamel | dev: Cara Delevingne
+ 48 n=8    president and co-founder of Anthropic (1); far-right activist and organiser, online influencer and convicted c
+      fields: arts_letters 3, science 2, business 1 | test: Jordan Peterson | dev: Helen Keller
+ 45 n=8    rock musician (6); rock singer (1); musician, guitarist of the Rolling Stones (1)
+      fields: music 8 | test: Kurt Cobain | dev: Joe Walsh
+ 38 n=8    Director of the Federal Bureau of Investigation (1); Secretary of Health and Human Services (1); General Secre
+      fields: politics 7, business 1 | test: Scott Bessent | dev: Xi Jinping
+ 21 n=8    mixed martial artist (3); kickboxer and mixed martial arts fighter (1); businessman, former kickboxer, dating 
+      fields: sport 7, film_tv 1 | test: Khamzat Chimaev | dev: Arman Tsarukyan
+ 54 n=7    journalist (3); essayist, journalist, literary critic (1); author and journalist (1); writer and journalist (1
+      fields: arts_letters 3, film_tv 2, politics 1 | test: Megyn Kelly | dev: Ernest Hemingway
+ 44 n=7    guitarist (2); guitarist and singer (2); rock guitarist (1); guitarist and musician (1)
+      fields: music 7 | test: Jimi Hendrix | dev: Lenny Kravitz
+ 15 n=6    boxer (5); professional boxer (1)
+      fields: sport 6 | test: Canelo Álvarez | dev: Floyd Mayweather
+ 64 n=6    Supreme Leader of North Korea (2); leader of the Soviet Union (2); chairman of the Chinese Communist Party and
+      fields: politics 5, film_tv 1 | test: Kim Jong-il | dev: Nikita Khrushchev
+ 50 n=6    lawyer and former First Lady of the United States (1); woman, youngest confirmed mother in medical history (1)
+      fields: other 2, film_tv 2, politics 1 | test: Kai Trump | dev: Lina Medina
+ 51 n=6    philanthropist and novelist (1); novelist, playwright, and screenwriter (1); novelist (1); novelist and writer
+      fields: arts_letters 4, business 1, film_tv 1 | test: Fyodor Dostoyevsky | dev: Jane Austen
+ 72 n=6    drummer (3); singer and drummer (1); drummer, singer, and songwriter (1); musician, drummer for the Beatles (1
+      fields: music 6 | test: Travis Barker | dev: Ringo Starr
+  1 n=5    rapper (5)
+      fields: music 5 | test: Snoop Dogg | dev: Mac Miller
+ 65 n=5    country singer (4); country singer and actor (1)
+      fields: music 5 | test: Billy Ray Cyrus | dev: Ella Langley
+ 19 n=4    singer-songwriter, YouTuber and influencer (1); photographer, musician and animal rights activist (1); singer 
+      fields: music 4 | test: Alex Warren | dev: Neil Young
+ 41 n=4    whistleblower and former NSA contractor (1); US Navy SEAL and author (1); National security advisor of India (
+      fields: politics 2, other 1, arts_letters 1 | test: Ajit Kumar Doval | dev: Edward Snowden
+ 61 n=4    painter (2); painter, art instructor, television host, and Air Force master sergeant (1); painter and sculptor
+      fields: arts_letters 4 | test: Frida Kahlo | dev: Vincent van Gogh
+ 28 n=3    chess player (2); ice hockey player and coach (1)
+      fields: sport 3 | test: Magnus Carlsen | dev: Bobby Fischer
+ 55 n=2    Internet personality (1); YouTuber and Internet personality (1)
+      fields: film_tv 2 | test: Sophie Rain | dev: Logan Paul
+ 67 n=2    religious leader and founder of the Latter Day Saint movement (1); Baptist minister and civil rights leader (1
+      fields: religion 2 | test: Martin Luther King Jr. | dev: Joseph Smith
+ 66 n=2    Prime minister of Italy (1); Prime Minister of Italy (1)
+      fields: politics 2 | test: Benito Mussolini | dev: Giorgia Meloni
+ 73 n=2    abolitionist (2)
+      fields: politics 2 | test: Harriet Tubman | dev: 
+ 33 n=1    former Formula driver (1)
+      fields: sport 1 | test: Niki Lauda | dev: 

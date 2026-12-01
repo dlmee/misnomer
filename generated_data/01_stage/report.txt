@@ -1,0 +1,153 @@
+[   0.0s] FAME (English Wikipedia)
+[   0.7s]   read sitelinks_en      2,157,864 rows
+[   1.9s]   window 202401 .. 202412 (12 months)
+[   5.8s]   202401:  2,814,703,342 views on person articles (105,748,723 of them under an older title), 1,968,563 articles read
+[   9.7s]   202402:  2,433,095,682 views on person articles (86,142,526 of them under an older title), 1,972,982 articles read
+[  13.8s]   202403:  2,505,654,516 views on person articles (92,383,492 of them under an older title), 1,981,290 articles read
+[  17.9s]   202404:  2,334,480,380 views on person articles (89,096,148 of them under an older title), 1,988,577 articles read
+[  22.8s]   202405:  2,339,804,653 views on person articles (89,725,443 of them under an older title), 1,996,544 articles read
+[  27.3s]   202406:  2,273,477,835 views on person articles (89,430,481 of them under an older title), 1,998,910 articles read
+[  34.6s]   202407:  2,465,587,172 views on person articles (114,235,147 of them under an older title), 2,007,231 articles read
+[  39.7s]   202408:  2,443,156,529 views on person articles (93,311,342 of them under an older title), 2,012,728 articles read
+[  44.0s]   202409:  2,273,701,352 views on person articles (82,912,065 of them under an older title), 2,017,660 articles read
+[  48.2s]   202410:  2,343,100,196 views on person articles (80,217,654 of them under an older title), 2,023,346 articles read
+[  52.1s]   202411:  2,378,945,737 views on person articles (80,001,170 of them under an older title), 2,027,680 articles read
+[  56.5s]   202412:  2,394,169,806 views on person articles (83,637,357 of them under an older title), 2,033,629 articles read
+[  56.5s]   118,193 of 2,157,864 English person articles had no views in the window (created after it, or never read); left out
+[  57.6s]   57,042 people got more than half their views under an older title (renamed article)
+
+[  57.8s] ATTRIBUTES (Wikidata)
+[  58.5s]   read labels_en         2,479,356 rows
+[  59.3s]   read labels_mul          725,891 rows
+[  61.8s]   label: English 97.4%, from 'mul' 2.6%, none 0.0%
+[  61.8s]   read entity_labels        23,847 rows
+[  62.2s]   read gender            2,592,513 rows
+[  78.1s]   read occupation        4,217,417 rows
+[  95.0s]   read citizenship       2,311,443 rows
+[ 108.8s]   read birth             2,298,059 rows
+[ 149.4s]   gender       known for 100.0%
+[ 149.4s]   occupations  known for 94.2%
+[ 149.4s]   citizenship  known for 81.8%
+[ 149.4s]   birth_year   known for 90.7%
+
+[ 149.5s] NAME PARTS (known name from the label)
+[ 149.7s]   read name_labels_en      605,990 rows
+[ 149.9s]   read name_labels_mul     415,329 rows
+[ 150.3s]   read family            1,645,872 rows
+[ 157.5s]   regnal names without a surname: 1,776 (e.g. James VI and I, John Paul II, Lil Nas X); epithet surnames removed: 65
+[ 158.1s]   two-part names 96.6%, one-word names 2.7%, no usable name 0.7% (digits, brackets, 'The ...')
+[ 158.2s]   family-first order fixed for 27,157 people; first name not a plain word for 24,941
+
+[ 159.3s] DESCRIPTIONS (English Wikidata short descriptions, cache source_data/wikidata/descriptions_en.tsv)
+[ 159.3s]   10,260 wanted, 10,256 cached, 4 to fetch
+[ 159.3s]   --offline: not fetching; those people get an empty description
+[ 159.3s]   with a description: 10,254/10,260
+[ 160.1s]   field from the description for 8,807 people, from occupations for the rest
+
+[ 160.1s] NAME SOURCES (for step 2's invented names)
+[ 160.1s]   ssa_first_names_1960_2020.tsv     102,313 rows
+[ 160.1s]   census_1990_surnames.tsv           88,799 rows
+
+[ 160.1s] BUCKETS
+[ 160.1s]                  people  min_views  max_views
+[ 160.1s]     bucket_en                                
+[ 160.1s]     B1 >=99.9      2040   106281.5  4361188.5
+[ 160.1s]     B2 99-99.9    18357    17250.0   106232.0
+[ 160.1s]     B3 95-99      81585     2577.0    17249.5
+[ 160.1s]     B4 80-95     306057      310.0     2576.5
+[ 160.1s]     B5 50-80     613414       54.0      309.5
+[ 160.1s]     B6 <50      1018218        0.0       53.5
+
+[ 160.1s] B1: 2,040 people (median monthly views >= 106,282)
+[ 160.1s]   two-part name with a plain first name 1,823, one-word 187, no usable name 7
+[ 160.1s]   field mix (%):
+[ 160.1s]                   B1 %
+[ 160.1s]     field             
+[ 160.1s]     film_tv       50.8
+[ 160.1s]     music         13.8
+[ 160.1s]     politics      12.8
+[ 160.1s]     sport         12.0
+[ 160.1s]     arts_letters   3.1
+[ 160.1s]     business       2.6
+[ 160.1s]     science        1.7
+[ 160.1s]     crime          1.7
+[ 160.1s]     religion       0.8
+[ 160.1s]     other          0.6
+[ 160.1s]   gender (%):
+[ 160.1s]                  B1 %
+[ 160.1s]     gender           
+[ 160.1s]     male         66.2
+[ 160.1s]     female       33.1
+[ 160.1s]     non-binary    0.2
+[ 160.1s]     trans woman   0.2
+[ 160.1s]     genderfluid   0.1
+[ 160.1s]   born: median 1968, before 1900 9.5%, unknown 0.2%
+[ 160.1s]   top 15 by median monthly views:
+[ 160.1s]                            rank_en   views_en  views_mean_en         field                                                        description_en
+[ 160.1s]     label                                                                                                                                       
+[ 160.1s]     Cleopatra                    1  4361188.5     4177669.00      politics                 Queen of Ptolemaic Kingdom of Egypt from 51 to 30 BCE
+[ 160.1s]     XXXTentacion                 2  1658453.5     3054620.92         music                                           American rapper (1998–2018)
+[ 160.1s]     Donald J. Trump              3  1578294.5     2289547.25      politics                President of the United States (2017–2021; since 2025)
+[ 160.1s]     Sabrina Carpenter            4  1170854.5     1054319.42         music                    American singer-songwriter and actress (born 1999)
+[ 160.1s]     Ansel Adams                  5  1157871.0     1225064.33  arts_letters                American photographer and environmentalist (1902–1984)
+[ 160.1s]     Cristiano Ronaldo            6  1131679.0     1249042.33         sport                    Portuguese association football player (born 1985)
+[ 160.1s]     Elon Musk                    7  1117726.5     1554886.92      business                                      American businessman (born 1971)
+[ 160.1s]     Taylor Swift                 8  1113044.5     1524356.33         music                                American singer-songwriter (born 1989)
+[ 160.1s]     Joe Biden                    9  1071811.5     1287125.08      politics                       46th President of the United States (2021–2025)
+[ 160.1s]     Chappell Roan               10   901817.0      894890.92         music                            American singer and songwriter (born 1998)
+[ 160.1s]     Sean Combs                  11   848030.5     1172374.33         music                                                      Diddy touched me
+[ 160.1s]     Alia Bhatt                  12   826129.5      875138.17       film_tv                                                       British actress
+[ 160.1s]     Lionel Messi                13   787125.5      842346.75         sport                     Argentine association football player (born 1987)
+[ 160.1s]     Adolf Hitler                14   738795.0      743470.67      politics                     Dictator of Germany from 1933 to 1945 (1889–1945)
+[ 160.1s]     Robert F. Kennedy Jr.       15   713383.0     1115217.00      politics  26th United States Secretary of Health and Human Services since 2025
+
+[ 160.1s] PER FIELD (two-part names with a plain first name): how deep the N most famous go
+[ 161.6s]                   in_B1  people  #50 rank  #50 views  #50 bucket  #100 rank  #100 views  #100 bucket             #100 is
+[ 161.6s]     field                                                                                                               
+[ 161.6s]     film_tv        1011  151277       161     332889           1        251      278252            1      Jack Nicholson
+[ 161.6s]     sport           229  620523       486     220368           1        945      162311            1   Odell Beckham Jr.
+[ 161.6s]     music           221  115809       334     249554           1        827      173886            1  Christina Aguilera
+[ 161.6s]     politics        178  365125       404     233998           1       1136      147685            1       Josef Mengele
+[ 161.6s]     arts_letters     57  213775      1751     117064           1       3153       80805            2      Akira Toriyama
+[ 161.6s]     business         51   32898      1991     108003           1       4344       64958            2        Reid Hoffman
+[ 161.6s]     crime            31    3037      3316      78319           2       6249       49771            2           Joe Gallo
+[ 161.6s]     science          28  162531      3195      80284           2       5973       51602            2          Jim Simons
+[ 161.6s]     other            10  238307      6070      50920           2       9834       33973            2         Polly Klaas
+[ 161.6s]     religion          7   43756      8653      38130           2      16140       21709            2      Thomas Cranmer
+[ 161.6s]   B1 people whose description moved them to another field than their occupations: 171, e.g.
+[ 161.6s]                      field_occupations     field                                                                          description_en
+[ 161.6s]     label                                                                                                                               
+[ 161.6s]     Donald J. Trump           business  politics                                  President of the United States (2017–2021; since 2025)
+[ 161.6s]     LeBron James               film_tv     sport                                                  American basketball player (born 1984)
+[ 161.6s]     Jennifer Lopez             film_tv     music                                                 American singer and actress (born 1969)
+[ 161.6s]     Ronald Reagan              film_tv  politics                                         40th President of the United States (1981–1989)
+[ 161.6s]     Ariana Grande              film_tv     music                                      American singer-songwriter and actress (born 1993)
+[ 161.6s]     Andrew Tate                film_tv  business  American-British businessman, former kickboxer, dating coach and manosphere influencer
+[ 161.6s]     Mahatma Gandhi        arts_letters  politics                                                Indian independence activist (1869–1948)
+[ 161.6s]     Mike Tyson                 film_tv     sport                                        American boxer and media personality (born 1966)
+[ 161.6s]     Melania Trump         arts_letters  politics                                 First Lady of the United States (2017–2021; since 2025)
+[ 161.6s]     Madonna                    film_tv     music                                    American singer, songwriter, and actress (born 1958)
+[ 161.6s]     Jeffrey Epstein           business     crime                                         American sex offender and financier (1953–2019)
+[ 161.6s]     Shaquille O'Neal           film_tv     sport                                                  American basketball player (born 1972)
+
+[ 161.6s] SPOT CHECKS
+[ 161.7s]                             rank_en   views_en  views_mean_en   pct_en  bucket_en      first      last         field  views_renamed_share
+[ 161.7s]     label                                                                                                                                
+[ 161.7s]     Donald J. Trump               3  1578294.5    2289547.250  100.000          1     Donald     Trump      politics                0.012
+[ 161.7s]     JD Vance                     44   498260.0    1960238.000   99.998          1         JD     Vance      politics                0.614
+[ 161.7s]     Kamala Harris               117   365557.5    2453250.750   99.994          1     Kamala    Harris      politics                0.004
+[ 161.7s]     Virat Kohli                  35   545920.5     500180.167   99.998          1      Virat     Kohli         sport                0.003
+[ 161.7s]     Alia Bhatt                   12   826129.5     875138.167   99.999          1       Alia     Bhatt       film_tv                0.000
+[ 161.7s]     Taylor Swift                  8  1113044.5    1524356.333  100.000          1     Taylor     Swift         music                0.006
+[ 161.7s]     Cristiano Ronaldo             6  1131679.0    1249042.333  100.000          1  Cristiano   Ronaldo         sport                0.011
+[ 161.7s]     Albert Einstein              79   410328.0     510860.250   99.996          1     Albert  Einstein       science                0.009
+[ 161.7s]     Ansel Adams                   5  1157871.0    1225064.333  100.000          1      Ansel     Adams  arts_letters                0.000
+[ 161.7s]     Cleopatra                     1  4361188.5    4177669.000  100.000          1  Cleopatra      None      politics                0.004
+[ 161.7s]     Jesus Christ                 75   418871.5     442694.667   99.996          1      Jesus      None      religion                0.112
+[ 161.7s]     John Paul II                910   165667.0     164126.000   99.955          1  John Paul      None      religion                0.233
+[ 161.7s]     Mother Teresa               832   173485.5     182949.417   99.959          1     Teresa      None      religion                0.019
+[ 161.7s]     Jet Li                     3704    72788.0      78958.333   99.818          2        Jet        Li       film_tv                0.011
+[ 161.7s]     Martin Luther King Jr.      286   265873.0     374236.667   99.986          1     Martin      King      religion                0.019
+[ 161.7s]     Elon Musk                     7  1117726.5    1554886.917  100.000          1       Elon      Musk      business                0.015
+
+[ 166.5s] WROTE /home/ocelot/code/misnomer/generated_data/01_stage: people_en.parquet (2,039,671 rows), b1_en.tsv (2,040 rows), report.txt, manifest.json

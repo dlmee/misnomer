@@ -1,0 +1,51 @@
+cluster	size	top_roles	fields	test	dev
+1	521	actor (518); film actor (3)	film_tv 515, music 4, politics 2	Vera Farmiga	Elle Fanning
+5	74	actor and singer (27); singer and actor (12); actor and musician (6); singer-songwriter and actor (3)	film_tv 51, music 23	Ansel Elgort	Jared Leto
+27	49	actor and author (4); actor, comedian and filmmaker (3); actor and writer (3); comedian, actor, and writer (2)	film_tv 47, arts_letters 2	Alison Brie	Woody Allen
+3	42	actor and comedian (20); comedian and actor (11); comedian (2); stand-up comedian (2)	film_tv 41, sport 1	Ben Stiller	Ricky Gervais
+23	37	actor and filmmaker (21); actor and film director (6); actor and director (6); actor and screenwriter (1)	film_tv 37	Robert Redford	Alan Rickman
+10	37	actor and model (24); model and actor (5); actor, dancer and model (2); architect and model (1)	film_tv 36, arts_letters 1	Margaret Qualley	Pamela Anderson
+12	33	rapper (9); singer and rapper (5); rapper and actor (4); rapper and singer (3)	music 28, film_tv 4, sport 1	Sidhu Moose Wala	Nick Cannon
+35	33	media personality (3); model and television personality (2); journalist (2); internet personality and online streamer (1)	film_tv 23, sport 3, other 2	Bobbi Kristina Brown	Megyn Kelly
+32	32	association football player (19); football player and manager (2); football manager (2); association football manager and former player (2)	sport 31, film_tv 1	Jamie Vardy	Alex Ferguson
+9	31	president of the United States (15); President of the United States (10); Vice President of the United States (3); politician and president of the United States (1)	politics 28, science 1, business 1	Andrew Jackson	Joe Biden
+7	31	basketball player (25); baseball player (2); basketball player and entrepreneur (1); basketball player and coach (1)	sport 27, film_tv 4	Dennis Rodman	Stephen Curry
+2	30	singer (20); country singer (3); singer and dancer (1); guitarist and singer (1)	music 27, film_tv 3	Buddy Holly	Linda Ronstadt
+14	30	professional wrestler (15); actor and professional wrestler (2); professional wrestler and football player (1); professional wrestler, mixed martial artist and football player (1)	sport 24, film_tv 5, music 1	Kevin Von Erich	Ronnie Coleman
+26	28	musician (18); country musician (2); artist (2); guitarist (2)	music 26, arts_letters 2	Marilyn Manson	Chris Cornell
+34	26	Founding Father, U.S. president (2); Roman general and dictator (1); Army general in WWI, WWII and Korea (1); politician and revolutionary, president of Iraq (1)	politics 21, religion 2, other 1	Richard Winters	Marcus Aurelius
+49	25	singer, songwriter, and pianist (2); singer and drummer (1); singer and songwriter; vocalist of The Rolling Stones (1); record producer and songwriter (1)	music 23, film_tv 2	Benny Blanco	Louis Armstrong
+41	24	actor and activist (3); actor and military officer (1); actor, producer and activist (1); actor, autobiographer, choreographer (1)	film_tv 22, music 1, sport 1	Shirley Temple	Liam Neeson
+11	23	actor and film producer (8); film director, producer, and actor (1); actor, producer, and screenwriter (1); film actor, director and producer (1)	film_tv 22, arts_letters 1	Andy Warhol	Gerard Butler
+29	23	actor and producer (18); writer and television producer (1); writer, actor, and producer (1); actor, producer and novelist (1)	film_tv 22, arts_letters 1	Rebel Wilson	Colin Firth
+19	23	singer-songwriter (20); singer and songwriter (2); singer-songwriter and musician (1)	music 23	Billie Eilish	Meghan Trainor
+47	23	politician (6); politician and lawyer (3); conservative political commentator (2); painter (2)	politics 16, arts_letters 5, business 1	Ted Kennedy	Marvin Heemeyer
+39	21	writer (2); author (2); essayist, journalist, literary critic (1); poet and writer (1)	arts_letters 19, film_tv 1, sport 1	Edgar Allan Poe	Agatha Christie
+33	21	cryptocurrency entrepreneur convicted of fraud (1); security consultant, former confidence trickster, check forger, impostor, and escape artist (1); entrepreneur who founded KFC (1); investor and philanthropist (1)	business 11, film_tv 4, science 3	Frank Abagnale, Jr.	Jensen Huang
+8	21	filmmaker (14); film director (1); filmmaker and philanthropist (1); filmmaker and explorer (1)	film_tv 20, arts_letters 1	John Hughes	Guy Ritchie
+18	19	businessperson (4); actor and businessperson (2); business magnate (2); businessperson, former chief executive officer of Microsoft (1)	business 8, politics 3, film_tv 3	Rupert Murdoch	Jessica Alba
+46	19	Marxist revolutionary (2); independence activist (1); abolitionist (1); politician, author and revolutionary (1)	politics 12, arts_letters 3, science 3	Charlie Kirk	Malala Yousafzai
+22	18	football player (15); convicted murderer and football player (1); football player and sports analyst (1); football coach (1)	sport 17, film_tv 1	Bill Belichick	Cam Newton
+20	16	mathematician (2); occultist (1); mathematician and domestic terrorist (1); polymath (1)	science 10, arts_letters 4, politics 2	Aleister Crowley	Leonardo da Vinci
+16	16	naturalist and biologist (1); astronaut and lunar explorer (1); theoretical physicist, cosmologist and author (1); astronaut (1)	science 7, politics 4, other 2	Christopher Columbus	Martin Luther
+6	15	footballer (15)	sport 14, business 1	Phil Foden	Cole Palmer
+4	15	lawyer and former First Lady of the United States (1); First Lady of the United States (1); President of El Salvador (1); banker and chairperson of the U.S. Atomic Energy Commission (1)	politics 8, arts_letters 3, other 3	Debbie Rowe	Michelle Obama
+24	14	tennis player (7); chess player (2); golfer (1); swimmer (1)	sport 14	Tiger Woods	Iga Świątek
+25	14	mixed martial artist (5); actor and martial artist (2); Hong Kong–American martial artist and actor (1); professional wrestler, actor, and retired mixed martial artist (1)	sport 9, film_tv 5	Israel Adesanya	Francis Ngannou
+48	14	Shah of Iran (1); third child of Queen Elizabeth II and Prince Philip, Duke of Edinburgh (1); Queen of England and Ireland in July (1); sixth wife of Henry VIII of England; final queen consort of the House of Tudor (1)	politics 11, other 2, arts_letters 1	Francesc Ferran of Austria	Mohammed bin Rashid Al Maktoum
+44	12	racing driver (7); Monegasque racing driver (1); racing driver and entrepreneur (1); actor and racecar driver (1)	sport 10, business 1, film_tv 1	Charles Leclerc	Carlos Sainz Jr.
+37	12	serial killer (9); serial killer in California (1); murder victim (1); serial killer, rapist, burglar and former police officer (1)	crime 9, other 2, politics 1	Zodiac Killer	David Berkowitz
+15	11	Prime Minister of India (4); Prime Minister of Japan (1); Prime Minister of Pakistan (1); President of India (1)	politics 10, sport 1	Indira Gandhi	Jawaharlal Nehru
+17	11	rock musician (7); rock singer (1); musician, guitarist of the Rolling Stones (1); musician, drummer for the Beatles (1)	music 11	Eddie Van Halen	Courtney Love
+38	11	Supreme Leader of North Korea (3); leader of the Soviet Union (2); General Secretary of the Chinese Communist Party (1); politician, military leader, and President of the ROC (1)	politics 10, film_tv 1	Mikhail Gorbachev	Ruhollah Khomeini
+21	11	internet entrepreneur and celebrity (1); entrepreneur and investor, co-founder of Facebook (1); stockbroker (1); investor and entrepreneur (1)	business 6, film_tv 2, science 2	Jordan Belfort	Larry Page
+36	11	pornographic actor (2); pornographic actor, pornographic director, and model (1); former pornographic film actor (1); actor, model and former pornographic actor (1)	film_tv 11	Harvey Weinstein	Lana Rhoades
+40	10	vigilante justice in Germany (1); SS officer and one of the major organizers of the Holocaust (1); Dictator of Germany (1); Nazi politician and Propaganda Minister (1)	politics 5, other 2, crime 1	Joseph Goebbels	Josef Mengele
+42	9	model (8); fashion model (1)	film_tv 9	Cindy Crawford	Naomi Campbell
+0	8	Kyrgyz-American man convicted of the Boston Marathon bombings on April (1); whistleblower and former NSA contractor (1); nightclub operator who killed American presidential assassin Lee Harvey Oswald (1); assassin of U.S. Senator Robert F. Kennedy (1)	other 3, crime 2, politics 1	Jack Ruby	George Floyd
+30	7	boxer (6); professional boxer (1)	sport 7	Deontay Wilder	Benjamin Whittaker
+28	7	Prime Minister of the United Kingdom (6); prime minister of Canada (1)	politics 7	Tony Blair	Boris Johnson
+43	6	mobster (2); domestic anti-government terrorist (1); crime boss (1); lawman (1)	crime 5, politics 1	Al Capone	Timothy McVeigh
+45	5	film composer (2); composer and conductor (1); composer of the Classical period (1); composer (1)	music 5	Ludwig van Beethoven	Hans Zimmer
+31	4	politician and drug lord (1); cult leader (1); drug lord (1); criminal and cult leader (1)	crime 3, religion 1	Joaquín Guzmán	Jim Jones
+13	3	kickboxer and mixed martial arts fighter (1); businessperson, former kickboxer, dating coach and manosphere influencer (1); boxer and mixed martial arts fighter (1)	sport 2, film_tv 1	Conor McGregor	

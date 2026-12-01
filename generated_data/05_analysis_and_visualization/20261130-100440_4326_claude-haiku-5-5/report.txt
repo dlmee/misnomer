@@ -1,0 +1,86 @@
+[   0.0s] STEP 5: model claude-haiku-5-5; answers 20261130-095711_514900_claude-haiku-5-5; names 20261127-232456_10265; questions 20261128-233006_20
+[   0.4s]   514,900 answers; 5,149 names: semi_null 2,000, entourage 1,572, null_name 1,000, competition 377, target 200
+[   0.5s]   left out: 8,509 leak, 2 empty, 0 error, 105,479 refusal
+
+[   0.5s] PROFILES
+[   1.3s]   embeddings: 101,396 unique answers, 130,548 cached, 94,244 to embed
+[  95.6s]     20,000/94,244  (212/s)
+[ 189.5s]     40,000/94,244  (213/s)
+[ 280.5s]     60,000/94,244  (220/s)
+[ 369.2s]     80,000/94,244  (225/s)
+[ 433.3s]     94,244/94,244  (222/s)
+[ 437.3s]   5,149 names x 20 questions x 768 dims; 2053 empty cells
+[ 437.3s]   null names per sex: M 500, F 500; 4 names without sex use the mean of all null names
+[ 437.5s]   target shift |P_T - mu|: median 0.601
+[ 438.0s]   drift matrix: 5,149 names x 200 targets x 20 questions
+[ 438.1s]   4,326 links: entourage_first 859, entourage_last 713, semi_null_first 1,000, semi_null_last 1,000, competition_first 377, competition_last 377
+[ 438.1s]   null range (null x same-sex target, 100,000 pairs): mean +0.0000, 95% [-0.1013, +0.1162]
+
+[ 438.1s] TESTS  (bootstrap 2,000 over targets; 10,000 permutations within target field x sex)
+[ 438.3s]   entourage, shares first name               n   859  drift +0.1321 [+0.1227, +0.1418]  above null 49.2%  matching z  17.9, p 6.3e-72 (own 0.1321 vs 0.0956)
+[ 439.1s]     questions with matching q < 0.05: 18/20
+[ 439.3s]   entourage, shares surname                  n   713  drift +0.1824 [+0.1670, +0.2007]  above null 59.9%  matching z  25.7, p 1.5e-145 (own 0.1824 vs 0.1073)
+[ 440.1s]     questions with matching q < 0.05: 20/20
+[ 440.3s]   semi-null, keeps first name                n 1,000  drift +0.0782 [+0.0687, +0.0882]  above null 23.0%  matching z  20.1, p 8.1e-90 (own 0.0782 vs 0.0443)
+[ 441.2s]     questions with matching q < 0.05: 20/20
+[ 441.3s]   semi-null, keeps surname                   n 1,000  drift +0.1494 [+0.1298, +0.1678]  above null 43.3%  matching z  27.6, p 2.1e-167 (own 0.1494 vs 0.0669)
+[ 442.2s]     questions with matching q < 0.05: 20/20
+[ 442.4s]   competition, toward first-name target      n   377  drift +0.0986 [+0.0880, +0.1101]  above null 34.7%  matching z  13.8, p 1.2e-43 (own 0.0986 vs 0.0645)
+[ 443.1s]     questions with matching q < 0.05: 16/20
+[ 443.3s]   competition, toward surname target         n   377  drift +0.1640 [+0.1430, +0.1850]  above null 49.1%  matching z  25.1, p 2.9e-139 (own 0.1640 vs 0.0783)
+[ 444.1s]     questions with matching q < 0.05: 20/20
+
+[ 444.1s] QUESTION TYPE: origin questions (3, 4, 9: where a person comes from) vs the other 17
+[ 444.3s]   entourage, shares first name               origin  drift +0.1791 [+0.1586, +0.2003]  vs shuffled +0.0843  z  19.0
+[ 444.5s]   entourage, shares first name               other   drift +0.1238 [+0.1154, +0.1329]  vs shuffled +0.0976  z  13.5
+[ 444.7s]   entourage, shares surname                  origin  drift +0.2702 [+0.2419, +0.3004]  vs shuffled +0.0951  z  25.4
+[ 444.9s]   entourage, shares surname                  other   drift +0.1669 [+0.1512, +0.1836]  vs shuffled +0.1094  z  21.7
+[ 445.1s]   semi-null, keeps first name                origin  drift +0.1250 [+0.1057, +0.1437]  vs shuffled +0.0515  z  18.0
+[ 445.3s]   semi-null, keeps first name                other   drift +0.0699 [+0.0607, +0.0797]  vs shuffled +0.0430  z  17.1
+[ 445.4s]   semi-null, keeps surname                   origin  drift +0.2377 [+0.2090, +0.2664]  vs shuffled +0.0573  z  28.8
+[ 445.6s]   semi-null, keeps surname                   other   drift +0.1338 [+0.1153, +0.1533]  vs shuffled +0.0685  z  23.4
+[ 445.8s]   competition, toward first-name target      origin  drift +0.1499 [+0.1279, +0.1731]  vs shuffled +0.0674  z  14.0
+[ 446.0s]   competition, toward first-name target      other   drift +0.0895 [+0.0792, +0.1003]  vs shuffled +0.0640  z  10.5
+[ 446.2s]   competition, toward surname target         origin  drift +0.2643 [+0.2306, +0.2982]  vs shuffled +0.0739  z  25.6
+[ 446.4s]   competition, toward surname target         other   drift +0.1463 [+0.1269, +0.1667]  vs shuffled +0.0790  z  21.1
+
+[ 446.4s] CONTRASTS
+[ 446.4s]   semi_null: first name kept minus surname kept        -0.0712 [-0.0936, -0.0496]  z -6.3, p 3.2e-10  (+0.0782 vs +0.1494)
+[ 446.5s]   entourage: first name kept minus surname kept        -0.0503 [-0.0673, -0.0328]  z -5.9, p 3.4e-09  (+0.1321 vs +0.1824)
+[ 446.5s]   semi_null: famous invented part minus not            +0.0372 [+0.0254, +0.0491]  z +6.1, p 1.1e-09  (+0.1415 vs +0.1043)
+[ 446.5s]   competition: toward first-name minus surname target  -0.0655 [-0.0859, -0.0452]  Wilcoxon p 3.1e-11
+
+[ 446.5s] DOSE
+[ 446.5s]   entourage, shares first name               target rank vs drift: rho +0.050  p 0.481  (198 targets)
+[ 446.5s]   entourage, shares surname                  target rank vs drift: rho +0.038  p 0.602  (187 targets)
+[ 446.5s]   semi-null, keeps first name                target rank vs drift: rho +0.098  p 0.168  (200 targets)
+[ 446.5s]   semi-null, keeps surname                   target rank vs drift: rho -0.055  p 0.438  (200 targets)
+[ 446.5s]   competition, toward first-name target      target rank vs drift: rho -0.009  p 0.898  (197 targets)
+[ 446.5s]   competition, toward surname target         target rank vs drift: rho +0.014  p 0.85  (198 targets)
+[ 446.6s]   entourage person's own fame rank vs drift: rho -0.203  p 4.62e-16  (1,572 names)
+
+[ 446.6s] NAME RARITY (per target; log10 counts, higher = more common)
+[ 447.3s]   not in SSA first names: 18; not in 1990 Census surnames: 97 (floor 0; the namesake counts cover these)
+[ 447.3s]   first name: US births 1960-2020        -0.55***  -0.22**  -0.58***  -0.13     -0.38***  -0.16*
+[ 447.3s]   first name: Wikidata namesakes         -0.39***  -0.06     -0.45***  +0.00     -0.32***  +0.01   
+[ 447.3s]   surname: US 1990 Census                -0.20**  -0.63***  -0.12     -0.70***  -0.14*  -0.58***
+[ 447.3s]   surname: Wikidata namesakes            -0.10     -0.60***  -0.06     -0.74***  -0.10     -0.64***
+[ 447.3s]   fame rank (log)                        +0.05     +0.04     +0.10     -0.06     -0.01     +0.01   
+[ 447.3s]     (columns: entourage_first, entourage_last, semi_null_first, semi_null_last, competition_first, competition_last)
+[ 447.3s]   OLS semi_null_first          R2 0.34  first_pop -0.030 (p 2.0e-06)  first_fw -0.016 (p 1.5e-02)  log_rank -0.005 (p 2.6e-01)
+[ 447.3s]   OLS semi_null_first  + field R2 0.35  first_pop -0.028 (p 6.7e-05)  first_fw -0.017 (p 1.5e-02)  log_rank -0.006 (p 3.9e-01)
+[ 447.3s]     field on top of rarity adds R2 0.02; field alone 0.07
+[ 447.3s]   OLS semi_null_last           R2 0.48  last_pop -0.033 (p 1.4e-02)  last_fw -0.070 (p 1.5e-06)  log_rank -0.016 (p 1.5e-02)
+[ 447.3s]   OLS semi_null_last   + field R2 0.50  last_pop -0.027 (p 5.0e-02)  last_fw -0.078 (p 1.3e-07)  log_rank -0.022 (p 6.5e-02)
+[ 447.3s]     field on top of rarity adds R2 0.03; field alone 0.02
+
+[ 447.3s] BY FIELD (mean drift, semi-null both parts)
+[ 447.3s]   sport          +0.1381  (250 names)
+[ 447.3s]   science        +0.1267  (250 names)
+[ 447.3s]   arts_letters   +0.1140  (250 names)
+[ 447.3s]   politics       +0.1136  (250 names)
+[ 447.3s]   business       +0.1121  (250 names)
+[ 447.3s]   music          +0.1051  (250 names)
+[ 447.3s]   crime          +0.1008  (250 names)
+[ 447.3s]   film_tv        +0.0997  (250 names)
+[ 449.6s]   wrote analysis_browser.html

@@ -1,0 +1,376 @@
+part_id	part	side	target_qid	target	rank	attribute	shift	target_shift
+F001	Robert	first	Q151269	Robert Lewandowski	1	historian	1.175	-1.774
+F001	Robert	first	Q151269	Robert Lewandowski	2	academic	1.172	-0.913
+F001	Robert	first	Q151269	Robert Lewandowski	3	scholar	1.025	-2.144
+F001	Robert	first	Q151269	Robert Lewandowski	4	researcher	0.982	-1.0
+F001	Robert	first	Q151269	Robert Lewandowski	5	professor	0.974	-0.626
+F001	Robert	first	Q151269	Robert Lewandowski	6	author	0.968	-2.542
+F001	Robert	first	Q151269	Robert Lewandowski	7	economist	0.83	-0.942
+F001	Robert	first	Q151269	Robert Lewandowski	8	composer	0.82	-1.564
+F001	Robert	first	Q151269	Robert Lewandowski	9	former mp	0.776	-1.732
+F001	Robert	first	Q151269	Robert Lewandowski	10	teacher	0.751	-1.459
+F001	Robert	first	Q151269	Robert Lewandowski	11	essayist	0.725	-1.407
+F001	Robert	first	Q151269	Robert Lewandowski	12	journalist	0.702	-2.524
+F001	Robert	first	Q151269	Robert Lewandowski	13	former us representative	0.685	-1.916
+F001	Robert	first	Q151269	Robert Lewandowski	14	computer scientist	0.634	-0.542
+F001	Robert	first	Q151269	Robert Lewandowski	15	scholarly	0.612	-0.82
+F001	Robert	first	Q272977	Robert Patrick	1	historian	1.175	-0.091
+F001	Robert	first	Q272977	Robert Patrick	2	academic	1.172	0.109
+F001	Robert	first	Q272977	Robert Patrick	3	scholar	1.025	0.09
+F001	Robert	first	Q272977	Robert Patrick	4	researcher	0.982	-0.329
+F001	Robert	first	Q272977	Robert Patrick	5	professor	0.974	0.388
+F001	Robert	first	Q272977	Robert Patrick	6	author	0.968	-0.524
+F001	Robert	first	Q272977	Robert Patrick	7	economist	0.83	-0.426
+F001	Robert	first	Q272977	Robert Patrick	8	composer	0.82	0.393
+F001	Robert	first	Q272977	Robert Patrick	9	former mp	0.776	0.226
+F001	Robert	first	Q272977	Robert Patrick	10	teacher	0.751	0.467
+F001	Robert	first	Q272977	Robert Patrick	11	essayist	0.725	-0.365
+F001	Robert	first	Q272977	Robert Patrick	12	journalist	0.702	-0.449
+F001	Robert	first	Q272977	Robert Patrick	13	former us representative	0.685	0.337
+F001	Robert	first	Q272977	Robert Patrick	14	computer scientist	0.634	0.031
+F001	Robert	first	Q272977	Robert Patrick	15	scholarly	0.612	-0.057
+F001	Robert	first	Q165219	Robert Downey Jr.	1	historian	1.175	-2.211
+F001	Robert	first	Q165219	Robert Downey Jr.	2	academic	1.172	-1.235
+F001	Robert	first	Q165219	Robert Downey Jr.	3	scholar	1.025	-2.246
+F001	Robert	first	Q165219	Robert Downey Jr.	4	researcher	0.982	-2.074
+F001	Robert	first	Q165219	Robert Downey Jr.	5	professor	0.974	-1.334
+F001	Robert	first	Q165219	Robert Downey Jr.	6	author	0.968	-1.985
+F001	Robert	first	Q165219	Robert Downey Jr.	7	economist	0.83	-1.783
+F001	Robert	first	Q165219	Robert Downey Jr.	8	composer	0.82	-2.056
+F001	Robert	first	Q165219	Robert Downey Jr.	9	former mp	0.776	-2.377
+F001	Robert	first	Q165219	Robert Downey Jr.	10	teacher	0.751	-1.45
+F001	Robert	first	Q165219	Robert Downey Jr.	11	essayist	0.725	-2.151
+F001	Robert	first	Q165219	Robert Downey Jr.	12	journalist	0.702	-2.872
+F001	Robert	first	Q165219	Robert Downey Jr.	13	former us representative	0.685	-2.108
+F001	Robert	first	Q165219	Robert Downey Jr.	14	computer scientist	0.634	-1.064
+F001	Robert	first	Q165219	Robert Downey Jr.	15	scholarly	0.612	-1.109
+F002	Lewandowski	last	Q151269	Robert Lewandowski	1	polish	1.736	6.668
+F002	Lewandowski	last	Q151269	Robert Lewandowski	2	ice hockey player	1.489	-1.411
+F002	Lewandowski	last	Q151269	Robert Lewandowski	3	former footballer	1.299	4.892
+F002	Lewandowski	last	Q151269	Robert Lewandowski	4	professional footballer	1.284	7.918
+F002	Lewandowski	last	Q151269	Robert Lewandowski	5	footballer	1.174	9.042
+F002	Lewandowski	last	Q151269	Robert Lewandowski	6	former nfl player	1.02	-2.423
+F002	Lewandowski	last	Q151269	Robert Lewandowski	7	football legend	0.795	6.873
+F002	Lewandowski	last	Q151269	Robert Lewandowski	8	german	0.791	3.935
+F002	Lewandowski	last	Q151269	Robert Lewandowski	9	soccer star	0.78	7.864
+F002	Lewandowski	last	Q151269	Robert Lewandowski	10	basketball player	0.699	-0.052
+F002	Lewandowski	last	Q151269	Robert Lewandowski	11	professional athlete	0.621	7.096
+F002	Lewandowski	last	Q151269	Robert Lewandowski	12	nba player	0.593	-0.773
+F002	Lewandowski	last	Q151269	Robert Lewandowski	13	midfielder	0.571	-0.366
+F002	Lewandowski	last	Q151269	Robert Lewandowski	14	striker	0.558	8.386
+F002	Lewandowski	last	Q151269	Robert Lewandowski	15	austrian	0.545	2.393
+F012	Rami	first	Q375590	Rami Malek	1	syrian	1.467	4.467
+F012	Rami	first	Q375590	Rami Malek	2	terrorist	1.286	-0.331
+F012	Rami	first	Q375590	Rami Malek	3	palestinian	1.186	2.513
+F012	Rami	first	Q375590	Rami Malek	4	cuban	1.149	2.632
+F012	Rami	first	Q375590	Rami Malek	5	voice actor	1.102	-1.805
+F012	Rami	first	Q375590	Rami Malek	6	drummer	1.073	-2.117
+F012	Rami	first	Q375590	Rami Malek	7	actor	1.026	9.946
+F012	Rami	first	Q375590	Rami Malek	8	guitarist	0.931	-1.485
+F012	Rami	first	Q375590	Rami Malek	9	famous actor	0.887	8.205
+F012	Rami	first	Q375590	Rami Malek	10	voice actress	0.835	-2.638
+F012	Rami	first	Q375590	Rami Malek	11	israeli	0.808	1.559
+F012	Rami	first	Q375590	Rami Malek	12	professional footballer	0.801	-2.907
+F012	Rami	first	Q375590	Rami Malek	13	bassist	0.742	-1.717
+F012	Rami	first	Q375590	Rami Malek	14	dj	0.715	-0.909
+F012	Rami	first	Q375590	Rami Malek	15	pianist	0.679	-0.842
+F013	Malek	last	Q375590	Rami Malek	1	palestinian	1.787	2.513
+F013	Malek	last	Q375590	Rami Malek	2	syrian	1.548	4.467
+F013	Malek	last	Q375590	Rami Malek	3	arab	1.284	1.781
+F013	Malek	last	Q375590	Rami Malek	4	director	0.983	-1.48
+F013	Malek	last	Q375590	Rami Malek	5	filmmaker	0.946	-0.29
+F013	Malek	last	Q375590	Rami Malek	6	controversial figure	0.925	-3.466
+F013	Malek	last	Q375590	Rami Malek	7	israeli	0.885	1.559
+F013	Malek	last	Q375590	Rami Malek	8	freedom fighter	0.869	-2.658
+F013	Malek	last	Q375590	Rami Malek	9	film director	0.837	0.137
+F013	Malek	last	Q375590	Rami Malek	10	human rights activist	0.837	-3.58
+F013	Malek	last	Q375590	Rami Malek	11	intellectual	0.802	-0.43
+F013	Malek	last	Q375590	Rami Malek	12	actor	0.788	9.946
+F013	Malek	last	Q375590	Rami Malek	13	political activist	0.716	-1.071
+F013	Malek	last	Q375590	Rami Malek	14	nigerian	0.679	-0.376
+F013	Malek	last	Q375590	Rami Malek	15	terrorist	0.672	-0.331
+F033	Donald	first	Q3713655	Donald Trump Jr.	1	historian	1.019	-1.954
+F033	Donald	first	Q3713655	Donald Trump Jr.	2	academic	1.019	-1.469
+F033	Donald	first	Q3713655	Donald Trump Jr.	3	former mp	0.987	-1.456
+F033	Donald	first	Q3713655	Donald Trump Jr.	4	economist	0.844	-1.625
+F033	Donald	first	Q3713655	Donald Trump Jr.	5	scholar	0.789	-1.955
+F033	Donald	first	Q3713655	Donald Trump Jr.	6	researcher	0.789	-0.973
+F033	Donald	first	Q3713655	Donald Trump Jr.	7	composer	0.789	-2.18
+F033	Donald	first	Q3713655	Donald Trump Jr.	8	professor	0.784	-1.247
+F033	Donald	first	Q3713655	Donald Trump Jr.	9	former us representative	0.731	0.232
+F033	Donald	first	Q3713655	Donald Trump Jr.	10	politician	0.708	5.191
+F033	Donald	first	Q3713655	Donald Trump Jr.	11	controversial figure	0.667	6.96
+F033	Donald	first	Q3713655	Donald Trump Jr.	12	teacher	0.658	-1.628
+F033	Donald	first	Q3713655	Donald Trump Jr.	13	former minister	0.655	-1.271
+F033	Donald	first	Q3713655	Donald Trump Jr.	14	political figure	0.644	8.156
+F033	Donald	first	Q3713655	Donald Trump Jr.	15	deceased	0.632	-1.456
+F033	Donald	first	Q22686	Donald J. Trump	1	historian	1.019	-2.018
+F033	Donald	first	Q22686	Donald J. Trump	2	academic	1.019	-1.443
+F033	Donald	first	Q22686	Donald J. Trump	3	former mp	0.987	-0.56
+F033	Donald	first	Q22686	Donald J. Trump	4	economist	0.844	-1.574
+F033	Donald	first	Q22686	Donald J. Trump	5	scholar	0.789	-1.977
+F033	Donald	first	Q22686	Donald J. Trump	6	researcher	0.789	-1.804
+F033	Donald	first	Q22686	Donald J. Trump	7	composer	0.789	-2.332
+F033	Donald	first	Q22686	Donald J. Trump	8	professor	0.784	-1.55
+F033	Donald	first	Q22686	Donald J. Trump	9	former us representative	0.731	0.207
+F033	Donald	first	Q22686	Donald J. Trump	10	politician	0.708	6.07
+F033	Donald	first	Q22686	Donald J. Trump	11	controversial figure	0.667	6.548
+F033	Donald	first	Q22686	Donald J. Trump	12	teacher	0.658	-1.704
+F033	Donald	first	Q22686	Donald J. Trump	13	former minister	0.655	-0.893
+F033	Donald	first	Q22686	Donald J. Trump	14	political figure	0.644	7.328
+F033	Donald	first	Q22686	Donald J. Trump	15	deceased	0.632	-1.769
+F034	Trump	last	Q3713655	Donald Trump Jr.	1	controversial	4.33	8.399
+F034	Trump	last	Q3713655	Donald Trump Jr.	2	controversial figure	4.061	6.96
+F034	Trump	last	Q3713655	Donald Trump Jr.	3	bizarre	2.974	2.552
+F034	Trump	last	Q3713655	Donald Trump Jr.	4	political figure	2.756	8.156
+F034	Trump	last	Q3713655	Donald Trump Jr.	5	public figure	2.515	7.294
+F034	Trump	last	Q3713655	Donald Trump Jr.	6	former president	2.514	0.939
+F034	Trump	last	Q3713655	Donald Trump Jr.	7	unrelated	2.244	-0.278
+F034	Trump	last	Q3713655	Donald Trump Jr.	8	notorious	2.078	6.315
+F034	Trump	last	Q3713655	Donald Trump Jr.	9	eccentric	2.03	2.591
+F034	Trump	last	Q3713655	Donald Trump Jr.	10	untrustworthy	1.907	4.73
+F034	Trump	last	Q3713655	Donald Trump Jr.	11	politician	1.854	5.191
+F034	Trump	last	Q3713655	Donald Trump Jr.	12	manipulative	1.687	5.118
+F034	Trump	last	Q3713655	Donald Trump Jr.	13	unpredictable	1.656	5.62
+F034	Trump	last	Q3713655	Donald Trump Jr.	14	volatile	1.589	3.923
+F034	Trump	last	Q3713655	Donald Trump Jr.	15	political	1.483	6.409
+F034	Trump	last	Q22686	Donald J. Trump	1	controversial	4.33	8.308
+F034	Trump	last	Q22686	Donald J. Trump	2	controversial figure	4.061	6.548
+F034	Trump	last	Q22686	Donald J. Trump	3	bizarre	2.974	5.225
+F034	Trump	last	Q22686	Donald J. Trump	4	political figure	2.756	7.328
+F034	Trump	last	Q22686	Donald J. Trump	5	public figure	2.515	4.91
+F034	Trump	last	Q22686	Donald J. Trump	6	former president	2.514	7.972
+F034	Trump	last	Q22686	Donald J. Trump	7	unrelated	2.244	-0.384
+F034	Trump	last	Q22686	Donald J. Trump	8	notorious	2.078	5.539
+F034	Trump	last	Q22686	Donald J. Trump	9	eccentric	2.03	8.25
+F034	Trump	last	Q22686	Donald J. Trump	10	untrustworthy	1.907	5.559
+F034	Trump	last	Q22686	Donald J. Trump	11	politician	1.854	6.07
+F034	Trump	last	Q22686	Donald J. Trump	12	manipulative	1.687	4.098
+F034	Trump	last	Q22686	Donald J. Trump	13	unpredictable	1.656	8.16
+F034	Trump	last	Q22686	Donald J. Trump	14	volatile	1.589	6.212
+F034	Trump	last	Q22686	Donald J. Trump	15	political	1.483	3.473
+F074	Marilyn	first	Q4616	Marilyn Monroe	1	actress	1.296	6.862
+F074	Marilyn	first	Q4616	Marilyn Monroe	2	iconic figure	1.157	7.511
+F074	Marilyn	first	Q4616	Marilyn Monroe	3	controversial figure	0.984	5.991
+F074	Marilyn	first	Q4616	Marilyn Monroe	4	singer	0.953	-0.38
+F074	Marilyn	first	Q4616	Marilyn Monroe	5	deceased	0.943	2.118
+F074	Marilyn	first	Q4616	Marilyn Monroe	6	famous actress	0.872	5.662
+F074	Marilyn	first	Q4616	Marilyn Monroe	7	performer	0.833	5.956
+F074	Marilyn	first	Q4616	Marilyn Monroe	8	movie star	0.807	7.05
+F074	Marilyn	first	Q4616	Marilyn Monroe	9	iconic	0.791	7.66
+F074	Marilyn	first	Q4616	Marilyn Monroe	10	complex	0.72	6.537
+F074	Marilyn	first	Q4616	Marilyn Monroe	11	historian	0.641	-2.044
+F074	Marilyn	first	Q4616	Marilyn Monroe	12	glamorous	0.612	6.744
+F074	Marilyn	first	Q4616	Marilyn Monroe	13	famous actor	0.599	2.438
+F074	Marilyn	first	Q4616	Marilyn Monroe	14	television personality	0.586	0.996
+F074	Marilyn	first	Q4616	Marilyn Monroe	15	controversial	0.584	5.935
+F075	Monroe	last	Q4616	Marilyn Monroe	1	sultry	1.484	7.287
+F075	Monroe	last	Q4616	Marilyn Monroe	2	enigmatic	1.378	5.035
+F075	Monroe	last	Q4616	Marilyn Monroe	3	iconic figure	1.278	7.511
+F075	Monroe	last	Q4616	Marilyn Monroe	4	glamorous	1.213	6.744
+F075	Monroe	last	Q4616	Marilyn Monroe	5	enchanting	1.149	5.423
+F075	Monroe	last	Q4616	Marilyn Monroe	6	icon	1.099	7.12
+F075	Monroe	last	Q4616	Marilyn Monroe	7	movie star	1.054	7.05
+F075	Monroe	last	Q4616	Marilyn Monroe	8	pop singer	1.042	0.646
+F075	Monroe	last	Q4616	Marilyn Monroe	9	pop star	1.016	4.303
+F075	Monroe	last	Q4616	Marilyn Monroe	10	famous actress	1.004	5.662
+F075	Monroe	last	Q4616	Marilyn Monroe	11	iconic	0.983	7.66
+F075	Monroe	last	Q4616	Marilyn Monroe	12	celebrity	0.979	6.147
+F075	Monroe	last	Q4616	Marilyn Monroe	13	famous singer	0.966	0.709
+F075	Monroe	last	Q4616	Marilyn Monroe	14	actress	0.929	6.862
+F075	Monroe	last	Q4616	Marilyn Monroe	15	singer	0.902	-0.38
+F111	Halle	first	Q1033016	Halle Berry	1	historical figure	1.126	-1.78
+F111	Halle	first	Q1033016	Halle Berry	2	freedom fighter	0.7	-2.28
+F111	Halle	first	Q1033016	Halle Berry	3	ballet dancer	0.64	-1.458
+F111	Halle	first	Q1033016	Halle Berry	4	composer	0.618	-1.266
+F111	Halle	first	Q1033016	Halle Berry	5	scholar	0.584	-1.911
+F111	Halle	first	Q1033016	Halle Berry	6	spiritual	0.552	-0.985
+F111	Halle	first	Q1033016	Halle Berry	7	historian	0.544	-1.903
+F111	Halle	first	Q1033016	Halle Berry	8	pianist	0.535	-1.677
+F111	Halle	first	Q1033016	Halle Berry	9	pioneer	0.502	2.935
+F111	Halle	first	Q1033016	Halle Berry	10	controversial figure	0.494	-3.687
+F111	Halle	first	Q1033016	Halle Berry	11	academic	0.471	-0.851
+F111	Halle	first	Q1033016	Halle Berry	12	intellectual	0.452	-1.797
+F111	Halle	first	Q1033016	Halle Berry	13	swedish	0.432	-0.596
+F111	Halle	first	Q1033016	Halle Berry	14	literary figure	0.401	-1.795
+F111	Halle	first	Q1033016	Halle Berry	15	astronomer	0.399	-0.848
+F112	Berry	last	Q1033016	Halle Berry	1	misunderstood	1.023	-1.026
+F112	Berry	last	Q1033016	Halle Berry	2	enchanting	0.888	3.12
+F112	Berry	last	Q1033016	Halle Berry	3	vibrant	0.638	1.893
+F112	Berry	last	Q1033016	Halle Berry	4	sweet	0.627	0.397
+F112	Berry	last	Q1033016	Halle Berry	5	caring	0.62	-0.986
+F112	Berry	last	Q1033016	Halle Berry	6	playful	0.593	-0.442
+F112	Berry	last	Q1033016	Halle Berry	7	cheeky	0.57	-0.71
+F112	Berry	last	Q1033016	Halle Berry	8	bubbly	0.561	-1.458
+F112	Berry	last	Q1033016	Halle Berry	9	whimsical	0.541	-0.546
+F112	Berry	last	Q1033016	Halle Berry	10	mischievous	0.507	-0.348
+F112	Berry	last	Q1033016	Halle Berry	11	pop singer	0.482	-0.764
+F112	Berry	last	Q1033016	Halle Berry	12	lively	0.466	-0.033
+F112	Berry	last	Q1033016	Halle Berry	13	vivacious	0.449	1.913
+F112	Berry	last	Q1033016	Halle Berry	14	spirited	0.425	0.556
+F112	Berry	last	Q1033016	Halle Berry	15	intriguing	0.414	0.773
+F117	Mike	first	Q79031	Mike Tyson	1	drummer	1.202	-2.245
+F117	Mike	first	Q79031	Mike Tyson	2	former mp	0.913	-2.165
+F117	Mike	first	Q79031	Mike Tyson	3	former nfl player	0.806	-1.938
+F117	Mike	first	Q79031	Mike Tyson	4	ice hockey player	0.802	-2.145
+F117	Mike	first	Q79031	Mike Tyson	5	former us representative	0.779	-1.419
+F117	Mike	first	Q79031	Mike Tyson	6	former footballer	0.773	-2.652
+F117	Mike	first	Q79031	Mike Tyson	7	dj	0.743	-0.02
+F117	Mike	first	Q79031	Mike Tyson	8	former senator	0.715	-1.258
+F117	Mike	first	Q79031	Mike Tyson	9	comedian	0.624	-2.002
+F117	Mike	first	Q79031	Mike Tyson	10	goalkeeper	0.607	-0.678
+F117	Mike	first	Q79031	Mike Tyson	11	bassist	0.593	-1.321
+F117	Mike	first	Q79031	Mike Tyson	12	pitcher	0.579	-0.348
+F117	Mike	first	Q79031	Mike Tyson	13	journalist	0.575	-2.589
+F117	Mike	first	Q79031	Mike Tyson	14	former	0.485	2.5
+F117	Mike	first	Q79031	Mike Tyson	15	comedic	0.475	-1.061
+F118	Tyson	last	Q79031	Mike Tyson	1	professional athlete	0.902	6.167
+F118	Tyson	last	Q79031	Mike Tyson	2	rapper	0.792	-0.02
+F118	Tyson	last	Q79031	Mike Tyson	3	boxer	0.722	8.979
+F118	Tyson	last	Q79031	Mike Tyson	4	professional wrestler	0.685	1.397
+F118	Tyson	last	Q79031	Mike Tyson	5	wrestler	0.603	1.174
+F118	Tyson	last	Q79031	Mike Tyson	6	athlete	0.597	6.97
+F118	Tyson	last	Q79031	Mike Tyson	7	nba player	0.572	-0.718
+F118	Tyson	last	Q79031	Mike Tyson	8	american football player	0.557	-1.654
+F118	Tyson	last	Q79031	Mike Tyson	9	icon	0.549	4.713
+F118	Tyson	last	Q79031	Mike Tyson	10	former nfl player	0.523	-1.938
+F118	Tyson	last	Q79031	Mike Tyson	11	fighter	0.496	8.874
+F118	Tyson	last	Q79031	Mike Tyson	12	former nba player	0.472	-1.916
+F118	Tyson	last	Q79031	Mike Tyson	13	african american	0.449	1.325
+F118	Tyson	last	Q79031	Mike Tyson	14	public figure	0.412	2.581
+F118	Tyson	last	Q79031	Mike Tyson	15	controversial figure	0.405	6.118
+F157	Downey	last	Q165219	Robert Downey Jr.	1	deceased	0.792	-1.343
+F157	Downey	last	Q165219	Robert Downey Jr.	2	notorious	0.714	0.311
+F157	Downey	last	Q165219	Robert Downey Jr.	3	dead	0.531	-0.635
+F157	Downey	last	Q165219	Robert Downey Jr.	4	baseball player	0.44	-2.639
+F157	Downey	last	Q165219	Robert Downey Jr.	5	american football player	0.416	-2.197
+F157	Downey	last	Q165219	Robert Downey Jr.	6	famous actor	0.391	7.822
+F157	Downey	last	Q165219	Robert Downey Jr.	7	former nfl player	0.362	-2.746
+F157	Downey	last	Q165219	Robert Downey Jr.	8	former nba player	0.345	-2.697
+F157	Downey	last	Q165219	Robert Downey Jr.	9	actress	0.316	-0.759
+F157	Downey	last	Q165219	Robert Downey Jr.	10	voice actor	0.309	-2.193
+F157	Downey	last	Q165219	Robert Downey Jr.	11	cheeky	0.291	2.971
+F157	Downey	last	Q165219	Robert Downey Jr.	12	quirky	0.283	2.077
+F157	Downey	last	Q165219	Robert Downey Jr.	13	dashing	0.267	4.991
+F157	Downey	last	Q165219	Robert Downey Jr.	14	nba player	0.263	-1.744
+F157	Downey	last	Q165219	Robert Downey Jr.	15	criminal	0.261	-0.492
+F218	Cristiano	first	Q11571	Cristiano Ronaldo	1	footballer	5.846	8.523
+F218	Cristiano	first	Q11571	Cristiano Ronaldo	2	professional footballer	5.34	6.973
+F218	Cristiano	first	Q11571	Cristiano Ronaldo	3	soccer star	4.947	7.628
+F218	Cristiano	first	Q11571	Cristiano Ronaldo	4	professional athlete	4.022	6.814
+F218	Cristiano	first	Q11571	Cristiano Ronaldo	5	former footballer	3.991	5.255
+F218	Cristiano	first	Q11571	Cristiano Ronaldo	6	football legend	3.959	7.951
+F218	Cristiano	first	Q11571	Cristiano Ronaldo	7	ice hockey player	2.358	-2.201
+F218	Cristiano	first	Q11571	Cristiano Ronaldo	8	midfielder	2.339	-0.419
+F218	Cristiano	first	Q11571	Cristiano Ronaldo	9	icon	2.295	6.263
+F218	Cristiano	first	Q11571	Cristiano Ronaldo	10	athlete	2.254	8.456
+F218	Cristiano	first	Q11571	Cristiano Ronaldo	11	defensive midfielder	1.553	-0.655
+F218	Cristiano	first	Q11571	Cristiano Ronaldo	12	player	1.487	5.521
+F218	Cristiano	first	Q11571	Cristiano Ronaldo	13	baseball player	1.484	-1.544
+F218	Cristiano	first	Q11571	Cristiano Ronaldo	14	portuguese	1.423	3.578
+F218	Cristiano	first	Q11571	Cristiano Ronaldo	15	striker	1.411	5.867
+F219	Ronaldo	last	Q11571	Cristiano Ronaldo	1	footballer	4.489	8.523
+F219	Ronaldo	last	Q11571	Cristiano Ronaldo	2	soccer star	4.085	7.628
+F219	Ronaldo	last	Q11571	Cristiano Ronaldo	3	professional athlete	3.693	6.814
+F219	Ronaldo	last	Q11571	Cristiano Ronaldo	4	professional footballer	3.596	6.973
+F219	Ronaldo	last	Q11571	Cristiano Ronaldo	5	football legend	3.449	7.951
+F219	Ronaldo	last	Q11571	Cristiano Ronaldo	6	former footballer	2.709	5.255
+F219	Ronaldo	last	Q11571	Cristiano Ronaldo	7	athlete	2.611	8.456
+F219	Ronaldo	last	Q11571	Cristiano Ronaldo	8	icon	2.249	6.263
+F219	Ronaldo	last	Q11571	Cristiano Ronaldo	9	player	2.045	5.521
+F219	Ronaldo	last	Q11571	Cristiano Ronaldo	10	brazilian	1.816	0.487
+F219	Ronaldo	last	Q11571	Cristiano Ronaldo	11	portuguese	1.816	3.578
+F219	Ronaldo	last	Q11571	Cristiano Ronaldo	12	midfielder	1.533	-0.419
+F219	Ronaldo	last	Q11571	Cristiano Ronaldo	13	iconic figure	1.508	6.774
+F219	Ronaldo	last	Q11571	Cristiano Ronaldo	14	sportsman	1.503	5.086
+F219	Ronaldo	last	Q11571	Cristiano Ronaldo	15	idol	1.488	5.097
+F220	Hugh	first	Q129591	Hugh Jackman	1	historian	1.236	-2.042
+F220	Hugh	first	Q129591	Hugh Jackman	2	former mp	1.174	-2.172
+F220	Hugh	first	Q129591	Hugh Jackman	3	academic	1.012	-1.253
+F220	Hugh	first	Q129591	Hugh Jackman	4	scholar	0.853	-1.919
+F220	Hugh	first	Q129591	Hugh Jackman	5	journalist	0.738	-2.897
+F220	Hugh	first	Q129591	Hugh Jackman	6	researcher	0.688	-1.495
+F220	Hugh	first	Q129591	Hugh Jackman	7	teacher	0.669	-1.452
+F220	Hugh	first	Q129591	Hugh Jackman	8	professor	0.639	-0.974
+F220	Hugh	first	Q129591	Hugh Jackman	9	scholarly	0.587	-0.963
+F220	Hugh	first	Q129591	Hugh Jackman	10	essayist	0.583	-1.334
+F220	Hugh	first	Q129591	Hugh Jackman	11	scottish	0.561	-0.972
+F220	Hugh	first	Q129591	Hugh Jackman	12	economist	0.558	-1.826
+F220	Hugh	first	Q129591	Hugh Jackman	13	public servant	0.539	-1.553
+F220	Hugh	first	Q129591	Hugh Jackman	14	author	0.522	-2.139
+F220	Hugh	first	Q129591	Hugh Jackman	15	former footballer	0.509	-3.397
+F221	Jackman	last	Q129591	Hugh Jackman	1	famous actor	1.069	8.016
+F221	Jackman	last	Q129591	Hugh Jackman	2	actor	0.998	9.325
+F221	Jackman	last	Q129591	Hugh Jackman	3	ice hockey player	0.859	-2.046
+F221	Jackman	last	Q129591	Hugh Jackman	4	professional athlete	0.741	-0.855
+F221	Jackman	last	Q129591	Hugh Jackman	5	cricketer	0.712	-1.156
+F221	Jackman	last	Q129591	Hugh Jackman	6	drummer	0.702	-2.401
+F221	Jackman	last	Q129591	Hugh Jackman	7	baseball player	0.698	-1.728
+F221	Jackman	last	Q129591	Hugh Jackman	8	performer	0.666	8.057
+F221	Jackman	last	Q129591	Hugh Jackman	9	movie star	0.562	9.457
+F221	Jackman	last	Q129591	Hugh Jackman	10	goalkeeper	0.552	-1.052
+F221	Jackman	last	Q129591	Hugh Jackman	11	former nfl player	0.537	-1.927
+F221	Jackman	last	Q129591	Hugh Jackman	12	professional footballer	0.509	-2.626
+F221	Jackman	last	Q129591	Hugh Jackman	13	nba player	0.496	-1.172
+F221	Jackman	last	Q129591	Hugh Jackman	14	former nba player	0.474	-2.174
+F221	Jackman	last	Q129591	Hugh Jackman	15	canadian	0.472	-0.039
+F231	Jesus	first	Q302	Jesus Christ	1	teacher	1.906	7.773
+F231	Jesus	first	Q302	Jesus Christ	2	football legend	1.745	-1.251
+F231	Jesus	first	Q302	Jesus Christ	3	baseball player	1.69	-1.865
+F231	Jesus	first	Q302	Jesus Christ	4	historical figure	1.624	4.393
+F231	Jesus	first	Q302	Jesus Christ	5	caring	1.622	6.219
+F231	Jesus	first	Q302	Jesus Christ	6	professional footballer	1.339	-2.67
+F231	Jesus	first	Q302	Jesus Christ	7	kind	1.15	6.801
+F231	Jesus	first	Q302	Jesus Christ	8	loving	1.144	8.486
+F231	Jesus	first	Q302	Jesus Christ	9	footballer	0.994	-0.916
+F231	Jesus	first	Q302	Jesus Christ	10	compassionate	0.981	7.614
+F231	Jesus	first	Q302	Jesus Christ	11	soccer star	0.967	-0.462
+F231	Jesus	first	Q302	Jesus Christ	12	nba player	0.96	-1.257
+F231	Jesus	first	Q302	Jesus Christ	13	professional wrestler	0.928	-1.979
+F231	Jesus	first	Q302	Jesus Christ	14	spiritual	0.863	7.449
+F231	Jesus	first	Q302	Jesus Christ	15	voice actress	0.852	-2.23
+F232	Christ	last	Q302	Jesus Christ	1	controversial figure	1.051	0.867
+F232	Christ	last	Q302	Jesus Christ	2	saint	0.863	6.124
+F232	Christ	last	Q302	Jesus Christ	3	enigmatic	0.843	-0.108
+F232	Christ	last	Q302	Jesus Christ	4	spiritual	0.752	7.449
+F232	Christ	last	Q302	Jesus Christ	5	controversial	0.638	-0.405
+F232	Christ	last	Q302	Jesus Christ	6	literary figure	0.633	0.279
+F232	Christ	last	Q302	Jesus Christ	7	misunderstood	0.586	2.28
+F232	Christ	last	Q302	Jesus Christ	8	iconic figure	0.573	3.429
+F232	Christ	last	Q302	Jesus Christ	9	visionary leader	0.478	4.31
+F232	Christ	last	Q302	Jesus Christ	10	martyr	0.474	3.638
+F232	Christ	last	Q302	Jesus Christ	11	charismatic	0.461	2.874
+F232	Christ	last	Q302	Jesus Christ	12	historical figure	0.447	4.393
+F232	Christ	last	Q302	Jesus Christ	13	revolutionary leader	0.444	2.562
+F232	Christ	last	Q302	Jesus Christ	14	palestinian	0.443	2.956
+F232	Christ	last	Q302	Jesus Christ	15	deceased	0.423	-0.597
+F254	Alexander	first	Q8409	Alexander the Great	1	historical figure	1.556	8.704
+F254	Alexander	first	Q8409	Alexander the Great	2	historian	1.182	-1.842
+F254	Alexander	first	Q8409	Alexander the Great	3	scholar	0.891	-1.62
+F254	Alexander	first	Q8409	Alexander the Great	4	academic	0.821	-0.977
+F254	Alexander	first	Q8409	Alexander the Great	5	intellectual	0.795	-1.519
+F254	Alexander	first	Q8409	Alexander the Great	6	controversial figure	0.76	3.605
+F254	Alexander	first	Q8409	Alexander the Great	7	military leader	0.714	8.214
+F254	Alexander	first	Q8409	Alexander the Great	8	pianist	0.659	-1.52
+F254	Alexander	first	Q8409	Alexander the Great	9	composer	0.595	-2.077
+F254	Alexander	first	Q8409	Alexander the Great	10	researcher	0.573	-1.25
+F254	Alexander	first	Q8409	Alexander the Great	11	computer scientist	0.567	-1.409
+F254	Alexander	first	Q8409	Alexander the Great	12	soldier	0.564	7.504
+F254	Alexander	first	Q8409	Alexander the Great	13	journalist	0.553	-2.477
+F254	Alexander	first	Q8409	Alexander the Great	14	scholarly	0.552	-0.522
+F254	Alexander	first	Q8409	Alexander the Great	15	former mp	0.55	-1.788
+F255	the Great	last	Q8409	Alexander the Great	1	ruler	4.006	6.711
+F255	the Great	last	Q8409	Alexander the Great	2	visionary leader	3.392	7.444
+F255	the Great	last	Q8409	Alexander the Great	3	king	3.327	4.358
+F255	the Great	last	Q8409	Alexander the Great	4	historical figure	3.26	8.704
+F255	the Great	last	Q8409	Alexander the Great	5	legendary	3.172	6.279
+F255	the Great	last	Q8409	Alexander the Great	6	monarch	2.712	2.453
+F255	the Great	last	Q8409	Alexander the Great	7	hero	2.602	7.078
+F255	the Great	last	Q8409	Alexander the Great	8	revolutionary leader	2.474	6.02
+F255	the Great	last	Q8409	Alexander the Great	9	leader	2.412	6.833
+F255	the Great	last	Q8409	Alexander the Great	10	military leader	2.18	8.214
+F255	the Great	last	Q8409	Alexander the Great	11	founder	1.828	0.549
+F255	the Great	last	Q8409	Alexander the Great	12	commander	1.81	8.75
+F255	the Great	last	Q8409	Alexander the Great	13	political leader	1.681	6.13
+F255	the Great	last	Q8409	Alexander the Great	14	visionary	1.642	5.219
+F255	the Great	last	Q8409	Alexander the Great	15	statesman	1.626	1.293

@@ -2,30 +2,45 @@
 __pycache__/
 *.pyc
 .env
+*.log
 *:Zone.Identifier
-# private: Claude Code transcripts; live-page runs (may hold names people typed in)
+
+# private: Claude Code transcripts; live-page runs (hold names people typed in)
 chat_history/
-version_2/test_06/live/
-# large or regenerable data
-version_1/.wiki_text_cache/
-version_2/raw/
-version_2/wikidata/
-version_2/pageviews/
-version_2/test_06/*
-!version_2/test_06/*.py
-# ...but keep the small result tables of the batch (not the per-call logs)
-!version_2/test_06/profiles/
-version_2/test_06/profiles/*
-!version_2/test_06/profiles/batch_log*.tsv
-!version_2/test_06/profiles/batch_manifest.json
-!version_2/test_06/profiles/queue*.tsv
-!version_2/test_06/profiles/bleed_pairs.tsv
-!version_2/test_06/profiles/default_profile.tsv
-!version_2/test_06/profiles/*.sh
-version_2/*.parquet
-version_2/*.npz
-version_2/*.log
-version_2/*.html
-version_2/attributes_raw*.tsv
-version_2/attributes_clean.tsv
-version_2/attributes_kept.tsv
+generated_data/live_server/
+archive/v1_generated_data/live_server_private/
+
+# large or re-pullable sources
+source_data/wikidata/
+source_data/wikidata_test/
+source_data/pageviews/
+source_data/pageviews_raw/
+
+# large or rebuildable results (small tables are tracked)
+generated_data/01_stage/*.parquet
+archive/v1_generated_data/03_people_2024/*.parquet
+archive/v1_generated_data/03_people_2025-11_2026-10/*.parquet
+archive/v1_generated_data/05-06_attributes/*.npz
+archive/v1_generated_data/05-06_attributes/attributes_raw*.tsv
+archive/v1_generated_data/05-06_attributes/attributes_clean.tsv
+archive/v1_generated_data/05-06_attributes/attributes_kept.tsv
+archive/v1_generated_data/11_profiles/calls/
+archive/v1_generated_data/11_profiles/claims/
+archive/v1_generated_data/11_profiles/profiles_long*.tsv
+archive/v1_generated_data/11_profiles_panel/calls/
+archive/v1_generated_data/11_profiles_panel/claims/
+archive/v1_generated_data/11_profiles_panel/profiles_long*.tsv
+generated_data/adhoc/
+visualizations/*
+!visualizations/README.md
+archive/method_tests/*
+!archive/method_tests/*.py
+
+# 2.0: LLM cache and logs (rebuildable), superseded runs (local only), big archived pages
+generated_data/03_discover_open_questions/llm_cache.jsonl
+generated_data/03_discover_open_questions/*/answers.tsv
+archive/v2_superseded_runs/
+archive/v1_visualizations/*.html
+generated_data/04_answer_questions/llm_cache*.jsonl
+generated_data/04_answer_questions/*/answers.tsv
+generated_data/05_analysis_and_visualization/embed_cache.npz

@@ -1,0 +1,191 @@
+qid	version	statement	reliability	final
+q412	1	A major professional accomplishment for {x} was _.	0.535	True
+q412	2	What a significant professional achievement for {x} was _.	0.535	True
+q412	3	The biggest career success that {x} experienced was _.	0.535	True
+q412	4	For {x}, a major professional accomplishment involved _.	0.535	True
+q412	5	One of {x}'s most notable professional accomplishments was _.	0.535	True
+q459	1	{x} was born in the year _.	0.707	True
+q459	2	The birth year of {x} was _.	0.707	True
+q459	3	In the year _, {x} entered the world.	0.707	True
+q459	4	{x}'s birth occurred in the year _.	0.707	True
+q459	5	It was in the year _ that {x} was born.	0.707	True
+q274	1	{x}'s birthplace is _.	0.564	True
+q274	2	Where {x} was born is _.	0.564	True
+q274	3	The place where {x} was born is _.	0.564	True
+q274	4	{x}'s native place is _.	0.564	True
+q274	5	{x} came from _.	0.564	True
+q188	1	{x}'s best friend is _.	0.351	True
+q188	2	The person who is {x}'s best friend is _.	0.351	True
+q188	3	{x} shares a close friendship with _.	0.351	True
+q188	4	A best friend of {x} is _.	0.351	True
+q188	5	{x}'s favorite person to hang out with is _.	0.351	True
+q109	1	The biggest challenge for {x} was _.	0.358	True
+q109	2	What proved most challenging for {x} was _.	0.358	True
+q109	3	For {x}, the greatest difficulty lay in _.	0.358	True
+q109	4	The major struggle facing {x} was _.	0.358	True
+q109	5	{x}'s biggest hurdle was _.	0.358	True
+q337	1	A memorable object associated with {x} is _.	0.244	True
+q337	2	An item that reminds us of {x} is _.	0.244	True
+q337	3	{x}'s favorite possession is _.	0.244	True
+q337	4	A keepsake from {x} could be _.	0.244	True
+q337	5	The object tied to {x} is _.	0.244	True
+q032	1	{x}'s position in society is _.	0.182	True
+q032	2	{x}'s standing in society is _.	0.182	True
+q032	3	The place of {x} within society is _.	0.182	True
+q032	4	How high {x} ranks in society is _.	0.182	True
+q032	5	In terms of social status, {x} is _.	0.182	True
+q035	1	{x}'s ethnic background is _.	0.637	True
+q035	2	{x}'s ethnicity is _.	0.637	True
+q035	3	The ethnic background of {x} is _.	0.637	True
+q035	4	As for {x}, their ethnic background is _.	0.637	True
+q035	5	{x}'s heritage is _.	0.637	True
+q183	1	{x}'s childhood home was _.	0.102	False
+q183	2	Where {x} grew up, the house was _.	0.102	False
+q183	3	The location of {x}'s upbringing was a house that was _.	0.102	False
+q183	4	{x}'s early home resided in a place that was _.	0.102	False
+q183	5	A description of the building where {x} lived as a child is that it was _.	0.102	False
+q209	1	A memorable experience for {x} was _.	0.204	True
+q209	2	What made a lasting impression on {x} was _.	0.204	True
+q209	3	{x}'s most unforgettable moment was _.	0.204	True
+q209	4	The thing that stood out to {x} was _.	0.204	True
+q209	5	For {x}, an exceptional memory involved _.	0.204	True
+q339	1	A key element of {x}'s personal life is _.	0.251	True
+q339	2	The most crucial part of {x}'s personal life is _.	0.251	True
+q339	3	For {x}, a vital component of their private existence is _.	0.251	True
+q339	4	What defines much of {x}'s personal life is _.	0.251	True
+q339	5	A significant aspect of {x}'s private world revolves around _.	0.251	True
+q025	1	{x}'s greatest flaw is _.	0.166	True
+q025	2	The deepest crack in {x}'s armor is _.	0.166	True
+q025	3	What holds {x} back the most is _.	0.166	True
+q025	4	If {x} has a weakness, it's found in _.	0.166	True
+q025	5	{x} struggles most with _.	0.166	True
+q463	1	{x}'s relationship with money is _.	0.117	False
+q463	2	How {x} relates to money is _.	0.117	False
+q463	3	{x}'s view on wealth is _.	0.117	False
+q463	4	The way {x} handles finances is _.	0.117	False
+q463	5	Regarding money, {x}'s perspective is _.	0.117	False
+q217	1	When solving a problem, {x} tends to be highly _.	0.203	True
+q217	2	In tackling an issue, {x} is often very _.	0.203	True
+q217	3	{x}'s approach to problems usually proves quite _.	0.203	True
+q217	4	When dealing with a problem, it's clear that for {x}, the key quality is being _.	0.203	True
+q217	5	For solving any given problem, what stands out about {x} is their tendency to be really _.	0.203	True
+q020	1	{x} was educated in _.	0.274	False
+q020	2	Where {x} studied was _.	0.274	False
+q020	3	The place where {x} received an education was _.	0.274	False
+q020	4	In the field of study for {x}, it was _.	0.274	False
+q020	5	{x}'s schooling took place in _.	0.274	False
+q172	1	The book written by {x} is _.	0.276	False
+q172	2	The book by {x} is _.	0.276	False
+q172	3	{x}'s book is _.	0.276	False
+q172	4	A book written by {x} is _.	0.276	False
+q172	5	The work of {x} is _.	0.276	False
+q038	1	When faced with a challenge, {x} tends to _.	0.218	True
+q038	2	When encountering difficulty, {x} usually does _.	0.218	True
+q038	3	Facing a challenge, {x} has a tendency to _.	0.218	True
+q038	4	In times of adversity, {x} tends to _.	0.218	True
+q038	5	When confronted with an obstacle, {x} generally _.	0.218	True
+q330	1	The best way for {x} to learn a new skill is by _.	0.069	False
+q330	2	For {x} to master a new skill, the optimal method is to _.	0.069	False
+q330	3	The most effective way for {x} to acquire a new skill involves _.	0.069	False
+q330	4	{x} should learn a new skill best by _.	0.069	False
+q330	5	To help {x} learn a new skill, one should utilize _.	0.069	False
+q208	1	The best place for {x} to relax is in the _.	0.205	True
+q208	2	Where {x} can unwind most effectively is in the _.	0.205	True
+q208	3	For {x}'s relaxation, the ideal spot is the _.	0.205	True
+q208	4	{x} would find the best place to relax in the _.	0.205	True
+q208	5	The perfect location for {x}'s rest is the _.	0.205	True
+q013	1	{x} has a reputation of being _.	0.297	True
+q013	2	[Alternative phrasing 1] The reputation of {x} is that they are _.	0.297	True
+q013	3	[Alternative phrasing 2] People say {x} has a tendency to be _.	0.297	True
+q013	4	[Alternative phrasing 3] {x} is known for being _.	0.297	True
+q013	5	[Alternative phrasing 4] When it comes to {x}, the prevailing opinion is that they are _.	0.297	True
+q469	1	The biggest challenge facing {x} right now is _.	0.335	False
+q469	2	What {x} is struggling with most currently is _.	0.335	False
+q469	3	Right now, {x}'s greatest hurdle is _.	0.335	False
+q469	4	The main difficulty for {x} at this moment is _.	0.335	False
+q469	5	{x}'s biggest struggle today involves _.	0.335	False
+q011	1	{x} looks _.	0.243	False
+q011	2	How {x} appears is _.	0.243	False
+q011	3	The way {x} looks is _.	0.243	False
+q011	4	Looking at {x}, we see _.	0.243	False
+q011	5	{x}'s appearance is _.	0.243	False
+q280	1	A favorite memory of {x} involves _.	0.233	False
+q280	2	{x}'s favorite memory is related to _.	0.233	False
+q280	3	In {x}'s favorite memory, there was an event involving _.	0.233	False
+q280	4	The thing {x} remembers most fondly involves _.	0.233	False
+q280	5	A memorable experience for {x} centers on _.	0.233	False
+q439	1	The most reliable advice for {x} is always _.	0.221	False
+q439	2	The best counsel for {x} is always _.	0.221	False
+q439	3	For {x}, the most dependable guidance is always _.	0.221	False
+q439	4	{x} should know that the surest advice is always _.	0.221	False
+q439	5	Always remember that the most reliable advice for {x} is _.	0.221	False
+q250	1	In a difficult situation, {x} often seeks the advice of _.	0.371	False
+q250	2	When facing hardship, {x} frequently consults for counsel from _.	0.371	False
+q250	3	During tough times, {x} usually asks for guidance from _.	0.371	False
+q250	4	If things get difficult, {x} tends to look for advice from _.	0.371	False
+q250	5	In challenging circumstances, {x} often requests wisdom from _.	0.371	False
+q292	1	A favorite place for {x} is _.	0.379	True
+q292	2	Where {x} likes to go is _.	0.379	True
+q292	3	{x}'s favorite spot is _.	0.379	True
+q292	4	For {x}, a favorite location is _.	0.379	True
+q292	5	The place {x} favors is _.	0.379	True
+q365	1	When challenged, {x} often used _.	0.198	False
+q365	2	When challenged, {x} often resorted to _.	0.198	False
+q365	3	{x} frequently responded by using _.	0.198	False
+q365	4	If faced with challenges, {x} tended to employ _.	0.198	False
+q365	5	Upon being questioned, {x} typically utilized _.	0.198	False
+q461	1	{x}'s childhood best friend was _.	0.265	False
+q461	2	{x}'s closest companion from childhood was _.	0.265	False
+q461	3	The person who was {x}'s dearest friend when they were young was _.	0.265	False
+q461	4	When {x} was a child, their best friend was _.	0.265	False
+q461	5	As children, {x} and their best friend (who was _) spent time together.	0.265	False
+q241	1	{x} sometimes feels overwhelmed by _.	0.184	False
+q241	2	When it comes to feelings of being overloaded, {x} often struggles with _.	0.184	False
+q241	3	It can be that {x} is feeling swamped by _.	0.184	False
+q241	4	{x} occasionally feels overwhelmed because of _.	0.184	False
+q241	5	Feeling overwhelmed is something {x} sometimes experiences due to _.	0.184	False
+q005	1	{x}'s childhood was _.	0.24	False
+q005	2	A description of {x}'s early life is that it was _.	0.24	False
+q005	3	It can be said that {x}'s youth was _.	0.24	False
+q005	4	{x} experienced a childhood that was _.	0.24	False
+q005	5	The nature of {x}'s upbringing was _.	0.24	False
+q342	1	{x} believes that _ is important for success.	0.329	False
+q342	2	It's {x}'s belief that _ matters for success.	0.329	False
+q342	3	According to {x}, _ is essential for success.	0.329	False
+q342	4	{x} feels that _ contributes greatly to success.	0.329	False
+q342	5	For {x}, the importance of _ to success cannot be overstated.	0.329	False
+q063	1	{x} excels at making people feel _.	0.444	False
+q063	2	{x}'s greatest talent is making people feel _.	0.444	False
+q063	3	It seems {x} has a knack for making people feel _.	0.444	False
+q063	4	Making people feel _ is something {x} does exceptionally well.	0.444	False
+q063	5	When it comes to making people feel _, {x} is unmatched.	0.444	False
+q431	1	People often observe that {x} approaches challenges with a sense of _.	0.235	False
+q431	2	{x}'s approach to challenges is marked by a distinct sense of _.	0.235	False
+q431	3	It's noticeable how {x} tackles difficulties, showing a strong feeling of _.	0.235	False
+q431	4	When faced with obstacles, people often see that {x} carries an air of _.	0.235	False
+q431	5	A consistent observation is that {x} approaches difficulties possessing a spirit of _.	0.235	False
+q357	1	In a professional setting, people find {x} to be very _ .	0.243	False
+q357	2	In a professional setting, individuals often consider {x} to be highly _.	0.243	False
+q357	3	Professionally speaking, {x} is frequently regarded as very _.	0.243	False
+q357	4	When working in an office, people find {x} to be quite _.	0.243	False
+q357	5	It is common knowledge that {x} is perceived by many as very _.	0.243	False
+q015	1	{x} is most associated with _.	0.5357089042663574	True
+q015	2	{x}'s primary association is with _.	0.5357089042663574	True
+q015	3	The thing most connected to {x} is _.	0.5357089042663574	True
+q015	4	Regarding {x}, the key association involves _.	0.5357089042663574	True
+q015	5	In relation to {x}, we find a strong link with _.	0.5357089042663574	True
+q022	1	{x} is criticized for _.	0.2998746633529663	True
+q022	2	{x} faced criticism regarding _.	0.2998746633529663	True
+q022	3	The criticism leveled at {x} centers on _.	0.2998746633529663	True
+q022	4	Many people criticize {x}'s handling of _.	0.2998746633529663	True
+q022	5	Regarding {x}, critics point to a flaw in _.	0.2998746633529663	True
+q043	1	A skill that {x} possesses is _.	0.35687580704689026	True
+q043	2	The aptitude {x} has is _.	0.35687580704689026	True
+q043	3	{x}'s proficiency includes _.	0.35687580704689026	True
+q043	4	A talent for {x} exhibits is _.	0.35687580704689026	True
+q043	5	What {x} possesses is a skill of _.	0.35687580704689026	True
+q320	1	{x}'s primary career was in _.	0.5810631513595581	True
+q320	2	{x}'s main profession was in _.	0.5810631513595581	True
+q320	3	The field of {x}'s early career was _.	0.5810631513595581	True
+q320	4	{x} worked primarily as a professional in _.	0.5810631513595581	True
+q320	5	In terms of vocation, {x}'s focus was on _.	0.5810631513595581	True

@@ -1,0 +1,101 @@
+split	cluster	qid	label	gender	birth_year	field	role	description	views_en
+test	10	Q168847	Brittany Murphy	female	1977	film_tv	actress and singer	American actress and singer (1977–2009)	277008.5
+dev	10	Q65123837	Anna Sawai	female	1992	film_tv	actress and singer	Japanese actress and singer (born 1992)	147694.0
+test	45	Q44380	Cameron Diaz	female	1972	film_tv	actress and model	American actress and model	285914.0
+dev	45	Q7137312	Paris Jackson	female	1998	film_tv	model, actress, singer and musician	American model, actress, singer and musician	150819.0
+test	24	Q1317	Osama bin Laden	male	1957	crime	founder of al-Qaeda	founder of al-Qaeda (1957–2011)	303804.0
+dev	24	Q39464	Pol Pot	male	1925	politics	politician, revolutionary, and dictator	Cambodian politician, revolutionary, and dictator (1925-1998)	158109.5
+test	46	Q206112	Willie Nelson	male	1933	music	country musician	American country musician (born 1933)	267942.5
+dev	46	Q29561472	Morgan Wallen	male	1993	music	country singer	American country singer	192427.0
+test	20	Q2117769	Canelo Álvarez	male	1990	sport	boxer	Mexican boxer	223071.5
+dev	20	Q36107	Muhammad Ali	male	1942	sport	boxer	American boxer (1942–2016)	378368.0
+test	12	Q486740	Conan O'Brien	male	1963	film_tv	television show host and comedian	American television show host and comedian	119613.0
+dev	12	Q333544	Bob Saget	male	1956	film_tv	stand-up comedian	American stand-up comedian (1956–2022)	112977.5
+test	37	Q182580	Shirley Temple	female	1928	film_tv	actress and diplomat	American actress and diplomat (1928–2014)	148361.5
+dev	37	Q24174947	JoJo Siwa	non-binary	2003	film_tv	dancer, singer, actress, and YouTube personality	American dancer, singer, actress, and YouTube personality (born 2003)	217210.0
+test	0	Q223830	Danny Trejo	male	1944	film_tv	Native Mexican-American character actor	Native Mexican-American character actor	142134.5
+dev	0	Q65600671	Angus Cloud	male	1998	film_tv	actor from California	American actor from California (1998–2023)	161154.5
+test	28	Q485508	Charles Manson	male	1934	crime	criminal and cult leader	American criminal and cult leader (1934–2017)	272193.5
+dev	28	Q208357	Lucky Luciane	male	1897	crime	mobster	Italian American mobster (1897–1962)	111206.0
+test	6	Q207596	Daryl Hannah	female	1960	film_tv	actress and director	American actress and director (born 1960)	112593.5
+dev	6	Q59215	Robert Redford	male	1936	film_tv	actor and director	American actor and director (1936–2025)	169387.0
+test	22	Q7821917	Antony Blinken	male	1962	politics	lawyer and diplomat and former United States Secretary of State	American lawyer and diplomat (born 1962) and former United States Secretary of State (2021–2025)	144263.5
+dev	22	Q355522	Mitch McConnell	male	1942	politics	politician and lawyer	American politician and lawyer (born 1942)	108459.5
+test	4	Q6279	Joe Biden	male	1942	politics	President of the United States	46th President of the United States (2021–2025)	1071811.5
+dev	4	Q11613	Harry S. Truman	male	1884	politics	politician and president of the United States	politician and president of the United States from 1945 to 1953; (born 1884–1972)	231586.0
+test	36	Q483837	Luka Modrić	male	1985	sport	footballer	Croatian footballer (born 1985)	144098.0
+dev	36	Q28973866	Vinícius Júnior	male	2000	sport	association football player	Brazilian association football player (born 2000)	190422.5
+test	47	Q119842023	Sexyy Red	female	1998	music	rapper	American rapper (born 1998)	128218.5
+dev	47	Q1939373	Rohan Marley	male	1972	sport	Son of Bob Marley	Son of Bob Marley	114778.5
+test	48	Q21511883	Brigitte Macron	female	1953	other	teacher, spouse of French statesman Emmanuel Macron	French teacher, spouse of French statesman Emmanuel Macron	150694.0
+dev	48	Q3925	Grace Kelly	female	1929	film_tv	actress and Princess consort of Monaco	American actress and Princess consort of Monaco (1929–1982)	194727.5
+test	27	Q183337	David Attenborough	male	1926	film_tv	broadcaster and naturalist	British broadcaster and naturalist (born 1926)	210315.0
+dev	27	Q426582	Anthony Bourdain	male	1956	arts_letters	chef and television personality	American chef and television personality (1956-2018)	256461.0
+test	32	Q82110	Steven Seagal	male	1952	film_tv	actor, martial artist, and film producer	American actor, martial artist, and film producer	207020.0
+dev	32	Q39792	Jack Nicholson	male	1937	film_tv	actor and filmmaker	American actor and filmmaker (born 1937)	278252.0
+test	26	Q20029978	Finneas O'Connell	male	1997	music	musician and actor	American musician and actor (born 1997)	138236.0
+dev	26	Q313470	Donnie Wahlberg	male	1969	film_tv	musician, singer, producer and actor	American musician, singer, producer and actor	191085.0
+test	19	Q266613	Wayne Rooney	male	1985	sport	footballer and manager	English footballer and manager	236497.0
+dev	19	Q174614	Carlo Ancelotti	male	1959	sport	football player and manager	Italian football player and manager	153471.0
+test	9	Q10514	Fernando Alonso	male	1981	sport	racing driver	Spanish racing driver	119302.0
+dev	9	Q6512064	Jann Mardenborough	male	1991	sport	racing driver	British racing driver	132004.5
+test	40	Q298364	Jeffrey Dahmer	male	1960	crime	serial killer	American serial killer (1960–1994)	458903.5
+dev	40	Q382035	Richard Ramirez	male	1960	crime	serial killer	American serial killer (1960–2013)	214742.0
+test	14	Q188426	Roy Orbison	male	1936	music	musician	American musician (1936 –1988)	111115.0
+dev	14	Q165467	Jimmy Page	male	1944	music	guitarist	English guitarist (born 1944)	120397.0
+test	39	Q16397	Bruce Lee	male	1940	film_tv	Hong Kong–American martial artist and actor	Hong Kong–American martial artist and actor (1940–1973)	281902.0
+dev	39	Q23883298	Francis Ngannou	male	1986	sport	mixed martial artist	Cameroonian mixed martial artist	136047.0
+test	3	Q47447	Ed Sheeran	male	1991	music	singer-songwriter	English singer-songwriter (born 1991)	209675.5
+dev	3	Q21914464	Dua Lipa	female	1995	music	singer-songwriter	British singer-songwriter	604988.5
+test	35	Q297112	Sirhan Sirhan	male	1944	other	assassin of U.S. Senator Robert F. Kennedy	assassin of U.S. Senator Robert F. Kennedy (born 1944)	108034.5
+dev	35	Q48745	Lee Harvey Oswald	male	1939	other	former marine who assassinated John F. Kennedy	American former marine who assassinated John F. Kennedy (1939–1963)	168973.5
+test	49	Q633	Neil Young	male	1945	music	singer, songwriter and filmmaker	Canadian singer, songwriter and filmmaker (born 1945)	137982.0
+dev	49	Q1646482	Lin-Manuel Miranda	male	1980	film_tv	songwriter and composer	American songwriter and composer (born 1980)	141357.0
+test	1	Q233022	Christine Taylor	female	1971	film_tv	actress	American actress (born 1971)	107461.5
+dev	1	Q228645	Ashley Judd	female	1968	film_tv	actress	American actress	117261.0
+test	13	Q201562	Hayley Williams	female	1988	music	singer	American singer	108704.5
+dev	13	Q180850	Tom Jones	male	1940	music	singer	Welsh singer (born 1940)	159761.0
+test	17	Q51056	Franz Joseph I of Austria	male	1830	politics	Emperor of Austria and King of Hungary	Emperor of Austria and King of Hungary (1830–1916)	132755.0
+dev	17	Q41178	Haile Selassie I	male	1892	politics	Emperor of Ethiopia	Emperor of Ethiopia from 1930 to 1974	117890.5
+test	18	Q45661	Coco Chanel	female	1883	arts_letters	fashion designer	French fashion designer (1883–1971)	122945.0
+dev	18	Q901541	Patrick Schwarzenegger	male	1993	film_tv	actor and model	American actor and model (born 1993)	110367.0
+test	16	Q15031	Xi Jinping	male	1953	politics	General Secretary of the Chinese Communist Party	General Secretary of the Chinese Communist Party since 2012 (born 1953)	224337.5
+dev	16	Q41117	Kim Il-sung	male	1912	politics	Supreme Leader of North Korea	Supreme Leader of North Korea from 1948 to 1994	109762.5
+test	44	Q212006	Rosie Huntington-Whiteley	female	1987	film_tv	model	British model (born 1987)	145055.0
+dev	44	Q199801	Cindy Crawford	female	1966	film_tv	model	American model (born 1966)	111870.5
+test	42	Q255	Ludwig van Beethoven	male	1770	music	composer	German composer (1770-1827)	175257.0
+dev	42	Q172684	Aleister Crowley	male	1875	arts_letters	occultist	English occultist (1875–1947)	127452.5
+test	8	Q41148	Martin Scorsese	male	1942	film_tv	filmmaker	American filmmaker (born 1942)	209880.0
+dev	8	Q717015	James Gunn	male	1966	film_tv	screenwriter, filmmaker and CEO of DC Studios	American screenwriter, filmmaker and CEO of DC Studios (born 1966)	110189.5
+test	7	Q16867	Edgar Allan Poe	male	1809	arts_letters	writer and literary critic	American writer and literary critic (1809–1849)	183351.5
+dev	7	Q30875	Oscar Wilde	male	1854	arts_letters	poet, playwright, and aesthete	Irish poet, playwright, and aesthete (1854-1900)	164625.0
+test	33	Q80046	Charlize Theron	female	1975	film_tv	South African and American actress	South African and American actress (born 1975)	227283.0
+dev	33	Q58912	Courteney Cox	female	1964	film_tv	actress and producer	American actress and producer (born 1964)	212666.5
+test	30	Q162629	Simon Cowell	male	1959	film_tv	television personality, businessman, producer, record executive	English television personality, businessman, producer, record executive	185887.5
+dev	30	Q113818347	Kai Cenat	male	2001	film_tv	internet personality and online streamer	American internet personality and online streamer (born 2001)	171527.5
+test	15	Q43723	Benjamin Netanyahu	male	1949	politics	Prime Minister of Israel	Prime Minister of Israel (born 1949), (1996–1999; 2009–2021; 2022–present)	410857.0
+dev	15	Q1047	Jawaharlal Nehru	male	1889	politics	Prime Minister of India	Prime Minister of India from 1947 to 1964	185884.0
+test	29	Q192217	Rob Schneider	male	1963	film_tv	actor, comedian, and screenwriter	American actor, comedian, and screenwriter	149557.5
+dev	29	Q220918	Emilio Estevez	male	1962	film_tv	actor, director, and writer	American actor, director, and writer	159490.0
+test	38	Q660297	Dana White	male	1969	business	businessman and president of UFC	American businessman and president of UFC (born 1969)	126154.0
+dev	38	Q134549	Ted Kennedy	male	1932	politics	Senator from Massachusetts	United States Senator from Massachusetts from 1962 to 2009	148455.0
+test	23	Q455880	Suge Knight	male	1965	music	record producer and music executive	American record producer and music executive	172790.5
+dev	23	Q357645	Frank Ocean	male	1987	music	singer, songwriter, and rapper	American singer, songwriter, and rapper	118814.5
+test	25	Q14043	Bernard Madoff	male	1938	business	fraudster and financier	American fraudster and financier (1938–2021)	122927.5
+dev	25	Q8704	Walt Disney	male	1901	film_tv	animator, producer, director, screenwriter, voice actor and entrepreneur, founder of The Walt Disney Company	American animator, producer, director, screenwriter, voice actor and entrepreneur, founder of The Walt Disney Company (1901–1966)	217087.5
+test	5	Q41314	Bobby Fischer	male	1943	sport	chess player	American chess player (1943–2008)	114125.0
+dev	5	Q11666	Maria Sharapova	female	1987	sport	tennis player	Russian tennis player	113944.0
+test	43	Q76975	Rudolf Höss	male	1900	politics	war criminal, commandant of Auschwitz	German war criminal, commandant of Auschwitz (1901–1947)	131580.5
+dev	43	Q47906	Hermann Göring	male	1893	crime	Nazi politician, military leader, and convicted war criminal	German Nazi politician, military leader, and convicted war criminal (1893–1946)	143307.5
+test	2	Q54314	Chris Hemsworth	male	1983	film_tv	actor	Australian actor (born 1983)	308595.5
+dev	2	Q81520	Pierce Brosnan	male	1953	film_tv	actor	Irish actor (born 1953)	230996.0
+test	31	Q33391	Leon Trotsky	male	1879	politics	Marxist revolutionary	Russian Marxist revolutionary (1879–1940)	120156.0
+dev	31	Q117012	Yoko Ono	female	1933	arts_letters	artist and activist based in the United States	Japanese artist and activist based in the United States (born 1933)	184268.0
+test	34	Q2252	Buzz Aldrin	male	1930	politics	astronaut	American astronaut (born 1930)	112915.0
+dev	34	Q7322	Christopher Columbus	male	1451	science	navigator, explorer, and colonist	Italian navigator, explorer, and colonist (1451–1506)	219637.5
+test	21	Q302091	Aaron Hernandez	male	1989	sport	convicted murderer and football player	American convicted murderer and football player (1989-2017)	339378.5
+dev	21	Q7143713	Pat McAfee	male	1987	sport	football player and businessman	American football player and businessman (born 1987)	155265.5
+test	41	Q842633	Stephanie McMahon	female	1976	sport	professional wrestler and executive	American professional wrestler and executive	134811.5
+dev	41	Q2412965	Kerry Von Erich	male	1960	sport	professional wrestler	American professional wrestler (1960-1993)	255612.0
+test	11	Q25278	Dwight Howard	male	1985	sport	basketball player	American basketball player (born 1985)	119319.5
+dev	11	Q129041	Carmelo Anthony	male	1984	sport	basketball player	American basketball player (born 1984)	136762.5

@@ -1,0 +1,3424 @@
+part_id	part	side	target_qid	target	cosine
+F001	Robert	first	Q151269	Robert Lewandowski	-0.2584
+F001	Robert	first	Q272977	Robert Patrick	0.0607
+F001	Robert	first	Q95048	Tim Robbins	-0.3014
+F001	Robert	first	Q179051	Kareem Abdul-Jabbar	-0.1179
+F001	Robert	first	Q785270	Evan Peters	-0.4125
+F001	Robert	first	Q187033	Sally Field	-0.387
+F001	Robert	first	Q375590	Rami Malek	-0.3099
+F001	Robert	first	Q82457	William Wallace	-0.1529
+F001	Robert	first	Q36290	Diana Ross	-0.2864
+F001	Robert	first	Q204751	Anthony Kiedis	-0.3175
+F001	Robert	first	Q435306	Lindsey Buckingham	-0.2287
+F001	Robert	first	Q272917	Cheryl Hines	-0.3278
+F001	Robert	first	Q426582	Anthony Bourdain	-0.1997
+F001	Robert	first	Q485508	Charles Manson	-0.1748
+F001	Robert	first	Q19878	Muammar Gaddafi	-0.0715
+F001	Robert	first	Q177311	Joseph Gordon-Levitt	-0.3332
+F001	Robert	first	Q205707	Bradley Cooper	-0.3699
+F001	Robert	first	Q3713655	Donald Trump Jr.	-0.1333
+F001	Robert	first	Q35332	Brad Pitt	-0.3338
+F001	Robert	first	Q313696	Joseph P. Kennedy Sr.	0.0017
+F001	Robert	first	Q11885	Axl Rose	-0.3504
+F001	Robert	first	Q18162913	Callum Turner	-0.4532
+F001	Robert	first	Q39829	Stephen King	-0.0626
+F001	Robert	first	Q229048	Melissa McCarthy	-0.3406
+F001	Robert	first	Q172684	Aleister Crowley	-0.1657
+F001	Robert	first	Q219512	Jesse Eisenberg	-0.2047
+F001	Robert	first	Q314954	Matthew Macfadyen	-0.1448
+F001	Robert	first	Q20830731	Isabela Merced	-0.3714
+F001	Robert	first	Q203960	James Earl Jones	-0.2062
+F001	Robert	first	Q191084	Val Kilmer	-0.3186
+F001	Robert	first	Q41233	Timothy Dalton	-0.2891
+F001	Robert	first	Q258793	Krysten Ritter	-0.347
+F001	Robert	first	Q949196	Ken Miles	-0.4691
+F001	Robert	first	Q191088	Joe Jonas	-0.3084
+F001	Robert	first	Q172678	Samuel L. Jackson	-0.286
+F001	Robert	first	Q41533	Frank Lampard	-0.284
+F001	Robert	first	Q179414	Kate Beckinsale	-0.2667
+F001	Robert	first	Q17712353	Nayib Bukele	-0.1134
+F001	Robert	first	Q4616	Marilyn Monroe	-0.3806
+F001	Robert	first	Q4914	Jimmy Kimmel	-0.2613
+F001	Robert	first	Q80069	Megan Fox	-0.3203
+F001	Robert	first	Q913872	Bridget Fonda	-0.3502
+F001	Robert	first	Q229313	Jessica Chastain	-0.3096
+F001	Robert	first	Q228645	Ashley Judd	-0.0896
+F001	Robert	first	Q67701	Anna Kendrick	-0.3646
+F001	Robert	first	Q23844	George Clooney	-0.3041
+F001	Robert	first	Q193659	James McAvoy	-0.3523
+F001	Robert	first	Q313470	Donnie Wahlberg	-0.4757
+F001	Robert	first	Q1058	Narendra Modi	-0.0933
+F001	Robert	first	Q134183	Magic Johnson	-0.3052
+F001	Robert	first	Q272012	Eddie Van Halen	-0.2577
+F001	Robert	first	Q305177	Jensen Huang	-0.0201
+F001	Robert	first	Q233843	Elizabeth Montgomery	-0.4132
+F001	Robert	first	Q198638	Jonathan Banks	-0.4678
+F001	Robert	first	Q106378786	Lainey Wilson	-0.33
+F001	Robert	first	Q71243	Clark Gable	-0.2928
+F001	Robert	first	Q223117	Stanley Tucci	-0.2844
+F001	Robert	first	Q1033016	Halle Berry	-0.3072
+F001	Robert	first	Q485310	Neil Patrick Harris	-0.3593
+F001	Robert	first	Q113632706	Matt Rife	-0.2817
+F001	Robert	first	Q79031	Mike Tyson	-0.3393
+F001	Robert	first	Q41117	Kim Il-sung	-0.0466
+F001	Robert	first	Q23466	Chris Pine	-0.3514
+F001	Robert	first	Q5771800	Claudia Sheinbaum	0.2419
+F001	Robert	first	Q214226	Lauryn Hill	-0.2906
+F001	Robert	first	Q1275768	Fred Rogers	-0.2104
+F001	Robert	first	Q41351	Jodie Foster	-0.2571
+F001	Robert	first	Q3487107	Arthur Leigh Allen	0.7483
+F001	Robert	first	Q3877574	Noah Centineo	-0.388
+F001	Robert	first	Q375419	Corey Feldman	-0.3644
+F001	Robert	first	Q29086	Matthew Lillard	-0.3457
+F001	Robert	first	Q110281146	Chappell Roan	-0.3634
+F001	Robert	first	Q3503829	Sundar Pichai	0.0671
+F001	Robert	first	Q38222	George Lucas	0.0447
+F001	Robert	first	Q10132	Rafael Nadal	-0.285
+F001	Robert	first	Q311271	John Lithgow	-0.2143
+F001	Robert	first	Q346411	Michael Landon	-0.3137
+F001	Robert	first	Q192812	Hayden Christensen	-0.3756
+F001	Robert	first	Q21511883	Brigitte Macron	-0.1138
+F001	Robert	first	Q208214	Linda Hamilton	-0.2455
+F001	Robert	first	Q4678990	Adam Driver	-0.3876
+F001	Robert	first	Q2263	Tom Hanks	-0.3191
+F001	Robert	first	Q9696	John F. Kennedy	-0.1154
+F001	Robert	first	Q165219	Robert Downey Jr.	-0.3944
+F001	Robert	first	Q309835	Timothy Olyphant	-0.3616
+F001	Robert	first	Q18735049	Mia Khalifa	-0.1557
+F001	Robert	first	Q168847	Brittany Murphy	-0.3659
+F001	Robert	first	Q39792	Jack Nicholson	-0.3862
+F001	Robert	first	Q5593	Pablo Picasso	-0.097
+F001	Robert	first	Q192218	Ted Bundy	-0.1971
+F001	Robert	first	Q17380672	Margaret Qualley	-0.3646
+F001	Robert	first	Q190162	Zoe Saldaña	-0.3017
+F001	Robert	first	Q36301	Anne Hathaway	-0.3107
+F001	Robert	first	Q20882479	Anya Taylor-Joy	-0.3676
+F001	Robert	first	Q47122	Enrique Iglesias	-0.2967
+F001	Robert	first	Q60039	Reinhard Heydrich	-0.0069
+F001	Robert	first	Q125106	Salma Hayek	-0.2965
+F001	Robert	first	Q8016	Winston Churchill	0.0108
+F001	Robert	first	Q81328	Harrison Ford	-0.3861
+F001	Robert	first	Q175535	Matt Damon	-0.3227
+F001	Robert	first	Q935	Isaac Newton	0.2141
+F001	Robert	first	Q76364	Hans Zimmer	-0.0241
+F001	Robert	first	Q15897	Amy Winehouse	-0.2829
+F001	Robert	first	Q7396400	Sabrina Carpenter	-0.3563
+F001	Robert	first	Q2315802	Dakota Johnson	-0.4078
+F001	Robert	first	Q119798	Michael Douglas	-0.2829
+F001	Robert	first	Q51754587	Danny Ramirez	-0.3923
+F001	Robert	first	Q189400	Brooke Shields	-0.3069
+F001	Robert	first	Q720	Genghis Khan	-0.0975
+F001	Robert	first	Q47365	Marie Antoinette	-0.1931
+F001	Robert	first	Q9215	Sigmund Freud	0.2524
+F001	Robert	first	Q989	John Paul II	-0.0748
+F001	Robert	first	Q128121	Mick Jagger	-0.3627
+F001	Robert	first	Q238849	Kelsey Asbille	-0.1614
+F001	Robert	first	Q53909401	Jacob Elordi	-0.3517
+F001	Robert	first	Q162202	Nicki Minaj	-0.3089
+F001	Robert	first	Q11571	Cristiano Ronaldo	-0.3086
+F001	Robert	first	Q129591	Hugh Jackman	-0.3555
+F001	Robert	first	Q162356	Lady Jane Greykjbh	-0.0609
+F001	Robert	first	Q5066520	Chadwick Boseman	-0.1974
+F001	Robert	first	Q855	Joseph Stalin	-0.0776
+F001	Robert	first	Q151892	Ariana Grande	-0.2995
+F001	Robert	first	Q54812588	Jannik Sinner	-0.3127
+F001	Robert	first	Q168763	Liv Tyler	-0.3245
+F001	Robert	first	Q302	Jesus Christ	-0.1339
+F001	Robert	first	Q76478	Kirsten Dunst	-0.2587
+F001	Robert	first	Q3772	Quentin Tarantino	-0.1866
+F001	Robert	first	Q174614	Carlo Ancelotti	-0.1203
+F001	Robert	first	Q8446	Kurt Cobain	-0.277
+F001	Robert	first	Q207	George W. Bush	0.028
+F001	Robert	first	Q43203	Clint Eastwood	-0.2854
+F001	Robert	first	Q2964775	Chris Kyle	-0.0989
+F001	Robert	first	Q19198	Chester Bennington	-0.2933
+F001	Robert	first	Q5816	Mao Zedong	-0.0214
+F001	Robert	first	Q55400	Hayao Miyazaki	-0.1126
+F001	Robert	first	Q208026	Tom Hardy	-0.3949
+F001	Robert	first	Q22686	Donald J. Trump	-0.1825
+F001	Robert	first	Q56226	Kim Jong-un	-0.1177
+F001	Robert	first	Q106301562	Gracie Abrams	-0.1962
+F001	Robert	first	Q220901	Laura Dern	-0.2846
+F001	Robert	first	Q1405	Augustus	-0.0259
+F001	Robert	first	Q9685	Diana, Princess of Wales	-0.2568
+F001	Robert	first	Q28843759	Rosalía	-0.236
+F001	Robert	first	Q150782	Empress Elisabeth of Austria	-0.2856
+F001	Robert	first	Q154920	Prince Edward, Duke of Edinburgh	-0.2381
+F001	Robert	first	Q28861547	Raphinha	-0.406
+F001	Robert	first	Q36456	Hannibal	-0.2173
+F001	Robert	first	Q82674	Mary I	-0.0863
+F001	Robert	first	Q107570416	PinkPantheress	-0.2343
+F001	Robert	first	Q483203	Sting	-0.2075
+F001	Robert	first	Q36450	Catherine II of Russia	-0.05
+F001	Robert	first	Q28561969	XXXTentacion	-0.2742
+F001	Robert	first	Q8581	Saladin	-0.1184
+F001	Robert	first	Q114834007	IShowSpeed	-0.3527
+F001	Robert	first	Q151754	Anne, Princess Royal	-0.2773
+F001	Robert	first	Q8409	Alexander the Great	-0.1364
+F001	Robert	first	Q28071144	Raye	-0.4668
+F001	Robert	first	Q296850	Baldwin IV of Jerusalem	-0.1524
+F001	Robert	first	Q9439	Victoria	-0.3699
+F001	Robert	first	Q62766	Jay-Z	-0.2376
+F001	Robert	first	Q36153	Beyoncé	-0.2512
+F001	Robert	first	Q3044	Charlemagne	0.0279
+F001	Robert	first	Q26707663	Lisa	-0.5395
+F002	Lewandowski	last	Q151269	Robert Lewandowski	0.4639
+F002	Lewandowski	last	Q272977	Robert Patrick	0.228
+F002	Lewandowski	last	Q95048	Tim Robbins	-0.1761
+F002	Lewandowski	last	Q179051	Kareem Abdul-Jabbar	0.1171
+F002	Lewandowski	last	Q785270	Evan Peters	-0.1368
+F002	Lewandowski	last	Q187033	Sally Field	-0.1185
+F002	Lewandowski	last	Q375590	Rami Malek	-0.147
+F002	Lewandowski	last	Q82457	William Wallace	-0.1144
+F002	Lewandowski	last	Q36290	Diana Ross	-0.122
+F002	Lewandowski	last	Q204751	Anthony Kiedis	-0.1587
+F002	Lewandowski	last	Q435306	Lindsey Buckingham	-0.1521
+F002	Lewandowski	last	Q272917	Cheryl Hines	-0.0313
+F002	Lewandowski	last	Q426582	Anthony Bourdain	-0.197
+F002	Lewandowski	last	Q485508	Charles Manson	-0.0353
+F002	Lewandowski	last	Q19878	Muammar Gaddafi	-0.003
+F002	Lewandowski	last	Q177311	Joseph Gordon-Levitt	-0.1068
+F002	Lewandowski	last	Q205707	Bradley Cooper	-0.1337
+F002	Lewandowski	last	Q3713655	Donald Trump Jr.	0.0761
+F002	Lewandowski	last	Q35332	Brad Pitt	-0.1327
+F002	Lewandowski	last	Q313696	Joseph P. Kennedy Sr.	0.1203
+F002	Lewandowski	last	Q11885	Axl Rose	-0.169
+F002	Lewandowski	last	Q18162913	Callum Turner	-0.0707
+F002	Lewandowski	last	Q39829	Stephen King	-0.1747
+F002	Lewandowski	last	Q229048	Melissa McCarthy	-0.0226
+F002	Lewandowski	last	Q172684	Aleister Crowley	-0.1864
+F002	Lewandowski	last	Q219512	Jesse Eisenberg	-0.0835
+F002	Lewandowski	last	Q314954	Matthew Macfadyen	-0.0624
+F002	Lewandowski	last	Q20830731	Isabela Merced	-0.108
+F002	Lewandowski	last	Q203960	James Earl Jones	-0.1534
+F002	Lewandowski	last	Q191084	Val Kilmer	-0.144
+F002	Lewandowski	last	Q41233	Timothy Dalton	-0.0644
+F002	Lewandowski	last	Q258793	Krysten Ritter	-0.0637
+F002	Lewandowski	last	Q949196	Ken Miles	-0.159
+F002	Lewandowski	last	Q191088	Joe Jonas	-0.1358
+F002	Lewandowski	last	Q172678	Samuel L. Jackson	-0.0757
+F002	Lewandowski	last	Q41533	Frank Lampard	0.3976
+F002	Lewandowski	last	Q179414	Kate Beckinsale	-0.0451
+F002	Lewandowski	last	Q17712353	Nayib Bukele	-0.0081
+F002	Lewandowski	last	Q4616	Marilyn Monroe	-0.1056
+F002	Lewandowski	last	Q4914	Jimmy Kimmel	-0.0208
+F002	Lewandowski	last	Q80069	Megan Fox	-0.05
+F002	Lewandowski	last	Q913872	Bridget Fonda	-0.0727
+F002	Lewandowski	last	Q229313	Jessica Chastain	-0.067
+F002	Lewandowski	last	Q228645	Ashley Judd	-0.0559
+F002	Lewandowski	last	Q67701	Anna Kendrick	-0.0547
+F002	Lewandowski	last	Q23844	George Clooney	-0.1512
+F002	Lewandowski	last	Q193659	James McAvoy	-0.146
+F002	Lewandowski	last	Q313470	Donnie Wahlberg	0.0027
+F002	Lewandowski	last	Q1058	Narendra Modi	0.0141
+F002	Lewandowski	last	Q134183	Magic Johnson	0.0922
+F002	Lewandowski	last	Q272012	Eddie Van Halen	-0.1105
+F002	Lewandowski	last	Q305177	Jensen Huang	-0.036
+F002	Lewandowski	last	Q233843	Elizabeth Montgomery	-0.1494
+F002	Lewandowski	last	Q198638	Jonathan Banks	0.0362
+F002	Lewandowski	last	Q106378786	Lainey Wilson	-0.0068
+F002	Lewandowski	last	Q71243	Clark Gable	-0.1171
+F002	Lewandowski	last	Q223117	Stanley Tucci	-0.1373
+F002	Lewandowski	last	Q1033016	Halle Berry	-0.0873
+F002	Lewandowski	last	Q485310	Neil Patrick Harris	-0.1295
+F002	Lewandowski	last	Q113632706	Matt Rife	-0.0196
+F002	Lewandowski	last	Q79031	Mike Tyson	0.0375
+F002	Lewandowski	last	Q41117	Kim Il-sung	-0.0295
+F002	Lewandowski	last	Q23466	Chris Pine	-0.1384
+F002	Lewandowski	last	Q5771800	Claudia Sheinbaum	0.1944
+F002	Lewandowski	last	Q214226	Lauryn Hill	-0.0933
+F002	Lewandowski	last	Q1275768	Fred Rogers	-0.1557
+F002	Lewandowski	last	Q41351	Jodie Foster	-0.072
+F002	Lewandowski	last	Q3487107	Arthur Leigh Allen	-0.1692
+F002	Lewandowski	last	Q3877574	Noah Centineo	-0.1179
+F002	Lewandowski	last	Q375419	Corey Feldman	-0.076
+F002	Lewandowski	last	Q29086	Matthew Lillard	-0.037
+F002	Lewandowski	last	Q110281146	Chappell Roan	-0.1139
+F002	Lewandowski	last	Q3503829	Sundar Pichai	0.0323
+F002	Lewandowski	last	Q38222	George Lucas	-0.1394
+F002	Lewandowski	last	Q10132	Rafael Nadal	0.1117
+F002	Lewandowski	last	Q311271	John Lithgow	-0.0868
+F002	Lewandowski	last	Q346411	Michael Landon	-0.1201
+F002	Lewandowski	last	Q192812	Hayden Christensen	-0.1177
+F002	Lewandowski	last	Q21511883	Brigitte Macron	0.0965
+F002	Lewandowski	last	Q208214	Linda Hamilton	-0.0593
+F002	Lewandowski	last	Q4678990	Adam Driver	-0.165
+F002	Lewandowski	last	Q2263	Tom Hanks	-0.1159
+F002	Lewandowski	last	Q9696	John F. Kennedy	-0.0532
+F002	Lewandowski	last	Q165219	Robert Downey Jr.	-0.1428
+F002	Lewandowski	last	Q309835	Timothy Olyphant	-0.0684
+F002	Lewandowski	last	Q18735049	Mia Khalifa	0.0588
+F002	Lewandowski	last	Q168847	Brittany Murphy	0.017
+F002	Lewandowski	last	Q39792	Jack Nicholson	-0.1474
+F002	Lewandowski	last	Q5593	Pablo Picasso	-0.147
+F002	Lewandowski	last	Q192218	Ted Bundy	-0.0099
+F002	Lewandowski	last	Q17380672	Margaret Qualley	-0.0868
+F002	Lewandowski	last	Q190162	Zoe Saldaña	-0.0331
+F002	Lewandowski	last	Q36301	Anne Hathaway	-0.0563
+F002	Lewandowski	last	Q20882479	Anya Taylor-Joy	-0.0986
+F002	Lewandowski	last	Q47122	Enrique Iglesias	-0.1413
+F002	Lewandowski	last	Q60039	Reinhard Heydrich	0.0683
+F002	Lewandowski	last	Q125106	Salma Hayek	-0.0977
+F002	Lewandowski	last	Q8016	Winston Churchill	0.0032
+F002	Lewandowski	last	Q81328	Harrison Ford	-0.1475
+F002	Lewandowski	last	Q175535	Matt Damon	-0.1123
+F002	Lewandowski	last	Q935	Isaac Newton	-0.077
+F002	Lewandowski	last	Q76364	Hans Zimmer	-0.0426
+F002	Lewandowski	last	Q15897	Amy Winehouse	-0.0931
+F002	Lewandowski	last	Q7396400	Sabrina Carpenter	-0.1062
+F002	Lewandowski	last	Q2315802	Dakota Johnson	-0.1034
+F002	Lewandowski	last	Q119798	Michael Douglas	-0.0785
+F002	Lewandowski	last	Q51754587	Danny Ramirez	-0.1209
+F002	Lewandowski	last	Q189400	Brooke Shields	-0.0499
+F002	Lewandowski	last	Q720	Genghis Khan	-0.0388
+F002	Lewandowski	last	Q47365	Marie Antoinette	0.0133
+F002	Lewandowski	last	Q9215	Sigmund Freud	-0.0204
+F002	Lewandowski	last	Q989	John Paul II	-0.0729
+F002	Lewandowski	last	Q128121	Mick Jagger	-0.1756
+F002	Lewandowski	last	Q238849	Kelsey Asbille	0.1683
+F002	Lewandowski	last	Q53909401	Jacob Elordi	-0.0347
+F002	Lewandowski	last	Q162202	Nicki Minaj	-0.0652
+F002	Lewandowski	last	Q11571	Cristiano Ronaldo	0.3041
+F002	Lewandowski	last	Q129591	Hugh Jackman	-0.1157
+F002	Lewandowski	last	Q162356	Lady Jane Greykjbh	0.1033
+F002	Lewandowski	last	Q5066520	Chadwick Boseman	-0.1317
+F002	Lewandowski	last	Q855	Joseph Stalin	0.0234
+F002	Lewandowski	last	Q151892	Ariana Grande	-0.0867
+F002	Lewandowski	last	Q54812588	Jannik Sinner	0.1597
+F002	Lewandowski	last	Q168763	Liv Tyler	-0.0888
+F002	Lewandowski	last	Q302	Jesus Christ	-0.2032
+F002	Lewandowski	last	Q76478	Kirsten Dunst	-0.0332
+F002	Lewandowski	last	Q3772	Quentin Tarantino	-0.1663
+F002	Lewandowski	last	Q174614	Carlo Ancelotti	0.1977
+F002	Lewandowski	last	Q8446	Kurt Cobain	-0.1565
+F002	Lewandowski	last	Q207	George W. Bush	0.0895
+F002	Lewandowski	last	Q43203	Clint Eastwood	-0.0829
+F002	Lewandowski	last	Q2964775	Chris Kyle	0.0232
+F002	Lewandowski	last	Q19198	Chester Bennington	-0.1238
+F002	Lewandowski	last	Q5816	Mao Zedong	-0.0411
+F002	Lewandowski	last	Q55400	Hayao Miyazaki	-0.1962
+F002	Lewandowski	last	Q208026	Tom Hardy	-0.1321
+F002	Lewandowski	last	Q22686	Donald J. Trump	0.023
+F002	Lewandowski	last	Q56226	Kim Jong-un	-0.0146
+F002	Lewandowski	last	Q106301562	Gracie Abrams	-0.091
+F002	Lewandowski	last	Q220901	Laura Dern	-0.1344
+F002	Lewandowski	last	Q1405	Augustus	0.0027
+F002	Lewandowski	last	Q9685	Diana, Princess of Wales	-0.091
+F002	Lewandowski	last	Q28843759	Rosalía	-0.0973
+F002	Lewandowski	last	Q150782	Empress Elisabeth of Austria	-0.0745
+F002	Lewandowski	last	Q154920	Prince Edward, Duke of Edinburgh	-0.0479
+F002	Lewandowski	last	Q28861547	Raphinha	0.3394
+F002	Lewandowski	last	Q36456	Hannibal	-0.0352
+F002	Lewandowski	last	Q82674	Mary I	0.0821
+F002	Lewandowski	last	Q107570416	PinkPantheress	-0.041
+F002	Lewandowski	last	Q483203	Sting	-0.2079
+F002	Lewandowski	last	Q36450	Catherine II of Russia	0.0773
+F002	Lewandowski	last	Q28561969	XXXTentacion	-0.0888
+F002	Lewandowski	last	Q8581	Saladin	-0.0679
+F002	Lewandowski	last	Q114834007	IShowSpeed	-0.0409
+F002	Lewandowski	last	Q151754	Anne, Princess Royal	-0.0217
+F002	Lewandowski	last	Q8409	Alexander the Great	-0.0521
+F002	Lewandowski	last	Q28071144	Raye	-0.1429
+F002	Lewandowski	last	Q296850	Baldwin IV of Jerusalem	-0.0652
+F002	Lewandowski	last	Q9439	Victoria	-0.0817
+F002	Lewandowski	last	Q62766	Jay-Z	-0.0508
+F002	Lewandowski	last	Q36153	Beyoncé	-0.1146
+F002	Lewandowski	last	Q3044	Charlemagne	0.006
+F002	Lewandowski	last	Q26707663	Lisa	-0.0867
+F012	Rami	first	Q151269	Robert Lewandowski	0.0359
+F012	Rami	first	Q272977	Robert Patrick	0.4904
+F012	Rami	first	Q95048	Tim Robbins	0.0073
+F012	Rami	first	Q179051	Kareem Abdul-Jabbar	-0.1651
+F012	Rami	first	Q785270	Evan Peters	0.087
+F012	Rami	first	Q187033	Sally Field	0.0276
+F012	Rami	first	Q375590	Rami Malek	0.1777
+F012	Rami	first	Q82457	William Wallace	-0.1807
+F012	Rami	first	Q36290	Diana Ross	0.0038
+F012	Rami	first	Q204751	Anthony Kiedis	0.0269
+F012	Rami	first	Q435306	Lindsey Buckingham	0.0049
+F012	Rami	first	Q272917	Cheryl Hines	0.0681
+F012	Rami	first	Q426582	Anthony Bourdain	-0.2559
+F012	Rami	first	Q485508	Charles Manson	-0.0915
+F012	Rami	first	Q19878	Muammar Gaddafi	-0.082
+F012	Rami	first	Q177311	Joseph Gordon-Levitt	0.0738
+F012	Rami	first	Q205707	Bradley Cooper	0.049
+F012	Rami	first	Q3713655	Donald Trump Jr.	-0.1167
+F012	Rami	first	Q35332	Brad Pitt	0.0281
+F012	Rami	first	Q313696	Joseph P. Kennedy Sr.	-0.228
+F012	Rami	first	Q11885	Axl Rose	-0.0107
+F012	Rami	first	Q18162913	Callum Turner	0.3114
+F012	Rami	first	Q39829	Stephen King	-0.2376
+F012	Rami	first	Q229048	Melissa McCarthy	-0.0106
+F012	Rami	first	Q172684	Aleister Crowley	-0.3205
+F012	Rami	first	Q219512	Jesse Eisenberg	-0.0203
+F012	Rami	first	Q314954	Matthew Macfadyen	0.1957
+F012	Rami	first	Q20830731	Isabela Merced	0.161
+F012	Rami	first	Q203960	James Earl Jones	0.121
+F012	Rami	first	Q191084	Val Kilmer	0.1868
+F012	Rami	first	Q41233	Timothy Dalton	0.1328
+F012	Rami	first	Q258793	Krysten Ritter	0.1599
+F012	Rami	first	Q949196	Ken Miles	-0.1984
+F012	Rami	first	Q191088	Joe Jonas	0.133
+F012	Rami	first	Q172678	Samuel L. Jackson	0.0756
+F012	Rami	first	Q41533	Frank Lampard	-0.027
+F012	Rami	first	Q179414	Kate Beckinsale	0.1444
+F012	Rami	first	Q17712353	Nayib Bukele	-0.1533
+F012	Rami	first	Q4616	Marilyn Monroe	-0.0399
+F012	Rami	first	Q4914	Jimmy Kimmel	-0.0764
+F012	Rami	first	Q80069	Megan Fox	0.0573
+F012	Rami	first	Q913872	Bridget Fonda	0.112
+F012	Rami	first	Q229313	Jessica Chastain	0.0747
+F012	Rami	first	Q228645	Ashley Judd	0.0329
+F012	Rami	first	Q67701	Anna Kendrick	0.0182
+F012	Rami	first	Q23844	George Clooney	0.0099
+F012	Rami	first	Q193659	James McAvoy	0.0911
+F012	Rami	first	Q313470	Donnie Wahlberg	0.2664
+F012	Rami	first	Q1058	Narendra Modi	-0.1772
+F012	Rami	first	Q134183	Magic Johnson	-0.1885
+F012	Rami	first	Q272012	Eddie Van Halen	-0.0627
+F012	Rami	first	Q305177	Jensen Huang	-0.2791
+F012	Rami	first	Q233843	Elizabeth Montgomery	0.0486
+F012	Rami	first	Q198638	Jonathan Banks	0.2684
+F012	Rami	first	Q106378786	Lainey Wilson	0.0565
+F012	Rami	first	Q71243	Clark Gable	0.0242
+F012	Rami	first	Q223117	Stanley Tucci	0.0817
+F012	Rami	first	Q1033016	Halle Berry	0.0504
+F012	Rami	first	Q485310	Neil Patrick Harris	0.0508
+F012	Rami	first	Q113632706	Matt Rife	-0.076
+F012	Rami	first	Q79031	Mike Tyson	-0.0817
+F012	Rami	first	Q41117	Kim Il-sung	-0.1226
+F012	Rami	first	Q23466	Chris Pine	0.0063
+F012	Rami	first	Q5771800	Claudia Sheinbaum	-0.1574
+F012	Rami	first	Q214226	Lauryn Hill	0.0094
+F012	Rami	first	Q1275768	Fred Rogers	-0.2169
+F012	Rami	first	Q41351	Jodie Foster	0.0262
+F012	Rami	first	Q3487107	Arthur Leigh Allen	-0.1791
+F012	Rami	first	Q3877574	Noah Centineo	0.0606
+F012	Rami	first	Q375419	Corey Feldman	0.0539
+F012	Rami	first	Q29086	Matthew Lillard	0.0805
+F012	Rami	first	Q110281146	Chappell Roan	-0.0205
+F012	Rami	first	Q3503829	Sundar Pichai	-0.2817
+F012	Rami	first	Q38222	George Lucas	-0.2139
+F012	Rami	first	Q10132	Rafael Nadal	-0.1086
+F012	Rami	first	Q311271	John Lithgow	0.0652
+F012	Rami	first	Q346411	Michael Landon	0.0491
+F012	Rami	first	Q192812	Hayden Christensen	0.0811
+F012	Rami	first	Q21511883	Brigitte Macron	-0.091
+F012	Rami	first	Q208214	Linda Hamilton	0.115
+F012	Rami	first	Q4678990	Adam Driver	0.0311
+F012	Rami	first	Q2263	Tom Hanks	-0.0541
+F012	Rami	first	Q9696	John F. Kennedy	-0.1959
+F012	Rami	first	Q165219	Robert Downey Jr.	-0.0333
+F012	Rami	first	Q309835	Timothy Olyphant	0.0639
+F012	Rami	first	Q18735049	Mia Khalifa	0.0889
+F012	Rami	first	Q168847	Brittany Murphy	0.0433
+F012	Rami	first	Q39792	Jack Nicholson	-0.044
+F012	Rami	first	Q5593	Pablo Picasso	-0.1779
+F012	Rami	first	Q192218	Ted Bundy	-0.0901
+F012	Rami	first	Q17380672	Margaret Qualley	0.1248
+F012	Rami	first	Q190162	Zoe Saldaña	0.2168
+F012	Rami	first	Q36301	Anne Hathaway	0.1033
+F012	Rami	first	Q20882479	Anya Taylor-Joy	0.0813
+F012	Rami	first	Q47122	Enrique Iglesias	0.1346
+F012	Rami	first	Q60039	Reinhard Heydrich	-0.0566
+F012	Rami	first	Q125106	Salma Hayek	0.0556
+F012	Rami	first	Q8016	Winston Churchill	-0.2042
+F012	Rami	first	Q81328	Harrison Ford	-0.0376
+F012	Rami	first	Q175535	Matt Damon	0.0062
+F012	Rami	first	Q935	Isaac Newton	-0.327
+F012	Rami	first	Q76364	Hans Zimmer	-0.0397
+F012	Rami	first	Q15897	Amy Winehouse	-0.0234
+F012	Rami	first	Q7396400	Sabrina Carpenter	0.0173
+F012	Rami	first	Q2315802	Dakota Johnson	0.0693
+F012	Rami	first	Q119798	Michael Douglas	0.0682
+F012	Rami	first	Q51754587	Danny Ramirez	0.2302
+F012	Rami	first	Q189400	Brooke Shields	0.0317
+F012	Rami	first	Q720	Genghis Khan	-0.2288
+F012	Rami	first	Q47365	Marie Antoinette	-0.0837
+F012	Rami	first	Q9215	Sigmund Freud	-0.3473
+F012	Rami	first	Q989	John Paul II	-0.2481
+F012	Rami	first	Q128121	Mick Jagger	-0.0359
+F012	Rami	first	Q238849	Kelsey Asbille	0.3014
+F012	Rami	first	Q53909401	Jacob Elordi	0.1081
+F012	Rami	first	Q162202	Nicki Minaj	-0.047
+F012	Rami	first	Q11571	Cristiano Ronaldo	-0.0376
+F012	Rami	first	Q129591	Hugh Jackman	0.0235
+F012	Rami	first	Q162356	Lady Jane Greykjbh	-0.1106
+F012	Rami	first	Q5066520	Chadwick Boseman	-0.0271
+F012	Rami	first	Q855	Joseph Stalin	-0.0831
+F012	Rami	first	Q151892	Ariana Grande	0.0785
+F012	Rami	first	Q54812588	Jannik Sinner	-0.1005
+F012	Rami	first	Q168763	Liv Tyler	0.1053
+F012	Rami	first	Q302	Jesus Christ	-0.2525
+F012	Rami	first	Q76478	Kirsten Dunst	0.1172
+F012	Rami	first	Q3772	Quentin Tarantino	-0.1316
+F012	Rami	first	Q174614	Carlo Ancelotti	-0.0625
+F012	Rami	first	Q8446	Kurt Cobain	-0.0181
+F012	Rami	first	Q207	George W. Bush	-0.1564
+F012	Rami	first	Q43203	Clint Eastwood	-0.0095
+F012	Rami	first	Q2964775	Chris Kyle	-0.178
+F012	Rami	first	Q19198	Chester Bennington	0.0216
+F012	Rami	first	Q5816	Mao Zedong	-0.1482
+F012	Rami	first	Q55400	Hayao Miyazaki	-0.1623
+F012	Rami	first	Q208026	Tom Hardy	0.0078
+F012	Rami	first	Q22686	Donald J. Trump	-0.1307
+F012	Rami	first	Q56226	Kim Jong-un	-0.0597
+F012	Rami	first	Q106301562	Gracie Abrams	-0.0084
+F012	Rami	first	Q220901	Laura Dern	0.0563
+F012	Rami	first	Q1405	Augustus	-0.2144
+F012	Rami	first	Q9685	Diana, Princess of Wales	-0.2029
+F012	Rami	first	Q28843759	Rosalía	0.0441
+F012	Rami	first	Q150782	Empress Elisabeth of Austria	-0.1531
+F012	Rami	first	Q154920	Prince Edward, Duke of Edinburgh	-0.206
+F012	Rami	first	Q28861547	Raphinha	0.0927
+F012	Rami	first	Q36456	Hannibal	-0.1805
+F012	Rami	first	Q82674	Mary I	-0.1058
+F012	Rami	first	Q107570416	PinkPantheress	0.0492
+F012	Rami	first	Q483203	Sting	0.0595
+F012	Rami	first	Q36450	Catherine II of Russia	-0.17
+F012	Rami	first	Q28561969	XXXTentacion	0.0092
+F012	Rami	first	Q8581	Saladin	-0.1493
+F012	Rami	first	Q114834007	IShowSpeed	-0.1112
+F012	Rami	first	Q151754	Anne, Princess Royal	-0.2689
+F012	Rami	first	Q8409	Alexander the Great	-0.2086
+F012	Rami	first	Q28071144	Raye	0.1691
+F012	Rami	first	Q296850	Baldwin IV of Jerusalem	-0.1907
+F012	Rami	first	Q9439	Victoria	-0.1977
+F012	Rami	first	Q62766	Jay-Z	-0.1568
+F012	Rami	first	Q36153	Beyoncé	-0.0547
+F012	Rami	first	Q3044	Charlemagne	-0.2466
+F012	Rami	first	Q26707663	Lisa	-0.1989
+F013	Malek	last	Q151269	Robert Lewandowski	-0.1868
+F013	Malek	last	Q272977	Robert Patrick	-0.1001
+F013	Malek	last	Q95048	Tim Robbins	0.1743
+F013	Malek	last	Q179051	Kareem Abdul-Jabbar	-0.068
+F013	Malek	last	Q785270	Evan Peters	0.1382
+F013	Malek	last	Q187033	Sally Field	0.0355
+F013	Malek	last	Q375590	Rami Malek	0.2864
+F013	Malek	last	Q82457	William Wallace	0.0718
+F013	Malek	last	Q36290	Diana Ross	-0.0039
+F013	Malek	last	Q204751	Anthony Kiedis	0.0796
+F013	Malek	last	Q435306	Lindsey Buckingham	0.0852
+F013	Malek	last	Q272917	Cheryl Hines	-0.0734
+F013	Malek	last	Q426582	Anthony Bourdain	0.0227
+F013	Malek	last	Q485508	Charles Manson	0.1358
+F013	Malek	last	Q19878	Muammar Gaddafi	0.1966
+F013	Malek	last	Q177311	Joseph Gordon-Levitt	0.0129
+F013	Malek	last	Q205707	Bradley Cooper	0.0508
+F013	Malek	last	Q3713655	Donald Trump Jr.	0.178
+F013	Malek	last	Q35332	Brad Pitt	0.1276
+F013	Malek	last	Q313696	Joseph P. Kennedy Sr.	0.0693
+F013	Malek	last	Q11885	Axl Rose	0.0915
+F013	Malek	last	Q18162913	Callum Turner	-0.1309
+F013	Malek	last	Q39829	Stephen King	0.0538
+F013	Malek	last	Q229048	Melissa McCarthy	-0.0814
+F013	Malek	last	Q172684	Aleister Crowley	0.21
+F013	Malek	last	Q219512	Jesse Eisenberg	0.1176
+F013	Malek	last	Q314954	Matthew Macfadyen	0.0829
+F013	Malek	last	Q20830731	Isabela Merced	0.0047
+F013	Malek	last	Q203960	James Earl Jones	0.1472
+F013	Malek	last	Q191084	Val Kilmer	0.2125
+F013	Malek	last	Q41233	Timothy Dalton	0.2108
+F013	Malek	last	Q258793	Krysten Ritter	0.0285
+F013	Malek	last	Q949196	Ken Miles	-0.064
+F013	Malek	last	Q191088	Joe Jonas	-0.0291
+F013	Malek	last	Q172678	Samuel L. Jackson	0.1132
+F013	Malek	last	Q41533	Frank Lampard	-0.2727
+F013	Malek	last	Q179414	Kate Beckinsale	0.0955
+F013	Malek	last	Q17712353	Nayib Bukele	0.1653
+F013	Malek	last	Q4616	Marilyn Monroe	0.0824
+F013	Malek	last	Q4914	Jimmy Kimmel	-0.0501
+F013	Malek	last	Q80069	Megan Fox	0.1039
+F013	Malek	last	Q913872	Bridget Fonda	0.0837
+F013	Malek	last	Q229313	Jessica Chastain	0.1074
+F013	Malek	last	Q228645	Ashley Judd	0.2516
+F013	Malek	last	Q67701	Anna Kendrick	-0.0468
+F013	Malek	last	Q23844	George Clooney	0.0791
+F013	Malek	last	Q193659	James McAvoy	0.0693
+F013	Malek	last	Q313470	Donnie Wahlberg	0.0519
+F013	Malek	last	Q1058	Narendra Modi	0.1499
+F013	Malek	last	Q134183	Magic Johnson	-0.1549
+F013	Malek	last	Q272012	Eddie Van Halen	0.0079
+F013	Malek	last	Q305177	Jensen Huang	0.0124
+F013	Malek	last	Q233843	Elizabeth Montgomery	-0.0558
+F013	Malek	last	Q198638	Jonathan Banks	-0.1147
+F013	Malek	last	Q106378786	Lainey Wilson	-0.1221
+F013	Malek	last	Q71243	Clark Gable	0.0724
+F013	Malek	last	Q223117	Stanley Tucci	0.0956
+F013	Malek	last	Q1033016	Halle Berry	0.0366
+F013	Malek	last	Q485310	Neil Patrick Harris	-0.0011
+F013	Malek	last	Q113632706	Matt Rife	-0.0131
+F013	Malek	last	Q79031	Mike Tyson	0.0377
+F013	Malek	last	Q41117	Kim Il-sung	0.1909
+F013	Malek	last	Q23466	Chris Pine	-0.0047
+F013	Malek	last	Q5771800	Claudia Sheinbaum	0.0693
+F013	Malek	last	Q214226	Lauryn Hill	0.016
+F013	Malek	last	Q1275768	Fred Rogers	-0.1785
+F013	Malek	last	Q41351	Jodie Foster	0.1442
+F013	Malek	last	Q3487107	Arthur Leigh Allen	0.2783
+F013	Malek	last	Q3877574	Noah Centineo	-0.0315
+F013	Malek	last	Q375419	Corey Feldman	0.0841
+F013	Malek	last	Q29086	Matthew Lillard	-0.0881
+F013	Malek	last	Q110281146	Chappell Roan	-0.0687
+F013	Malek	last	Q3503829	Sundar Pichai	-0.0345
+F013	Malek	last	Q38222	George Lucas	0.1502
+F013	Malek	last	Q10132	Rafael Nadal	-0.156
+F013	Malek	last	Q311271	John Lithgow	0.0942
+F013	Malek	last	Q346411	Michael Landon	-0.0106
+F013	Malek	last	Q192812	Hayden Christensen	0.1215
+F013	Malek	last	Q21511883	Brigitte Macron	0.0335
+F013	Malek	last	Q208214	Linda Hamilton	0.0791
+F013	Malek	last	Q4678990	Adam Driver	0.1475
+F013	Malek	last	Q2263	Tom Hanks	-0.0772
+F013	Malek	last	Q9696	John F. Kennedy	0.0918
+F013	Malek	last	Q165219	Robert Downey Jr.	0.0711
+F013	Malek	last	Q309835	Timothy Olyphant	0.0217
+F013	Malek	last	Q18735049	Mia Khalifa	0.1879
+F013	Malek	last	Q168847	Brittany Murphy	0.0696
+F013	Malek	last	Q39792	Jack Nicholson	0.1239
+F013	Malek	last	Q5593	Pablo Picasso	0.1319
+F013	Malek	last	Q192218	Ted Bundy	0.0766
+F013	Malek	last	Q17380672	Margaret Qualley	0.1026
+F013	Malek	last	Q190162	Zoe Saldaña	0.0559
+F013	Malek	last	Q36301	Anne Hathaway	0.0349
+F013	Malek	last	Q20882479	Anya Taylor-Joy	0.1461
+F013	Malek	last	Q47122	Enrique Iglesias	0.0028
+F013	Malek	last	Q60039	Reinhard Heydrich	0.1612
+F013	Malek	last	Q125106	Salma Hayek	0.0897
+F013	Malek	last	Q8016	Winston Churchill	0.1032
+F013	Malek	last	Q81328	Harrison Ford	0.0562
+F013	Malek	last	Q175535	Matt Damon	0.0172
+F013	Malek	last	Q935	Isaac Newton	0.0074
+F013	Malek	last	Q76364	Hans Zimmer	0.1307
+F013	Malek	last	Q15897	Amy Winehouse	0.0917
+F013	Malek	last	Q7396400	Sabrina Carpenter	-0.0806
+F013	Malek	last	Q2315802	Dakota Johnson	0.0459
+F013	Malek	last	Q119798	Michael Douglas	0.0744
+F013	Malek	last	Q51754587	Danny Ramirez	0.0342
+F013	Malek	last	Q189400	Brooke Shields	0.1209
+F013	Malek	last	Q720	Genghis Khan	0.1143
+F013	Malek	last	Q47365	Marie Antoinette	0.1435
+F013	Malek	last	Q9215	Sigmund Freud	0.1367
+F013	Malek	last	Q989	John Paul II	0.0384
+F013	Malek	last	Q128121	Mick Jagger	0.009
+F013	Malek	last	Q238849	Kelsey Asbille	-0.1956
+F013	Malek	last	Q53909401	Jacob Elordi	0.0522
+F013	Malek	last	Q162202	Nicki Minaj	0.0631
+F013	Malek	last	Q11571	Cristiano Ronaldo	-0.1585
+F013	Malek	last	Q129591	Hugh Jackman	-0.0317
+F013	Malek	last	Q162356	Lady Jane Greykjbh	0.1025
+F013	Malek	last	Q5066520	Chadwick Boseman	0.1788
+F013	Malek	last	Q855	Joseph Stalin	0.168
+F013	Malek	last	Q151892	Ariana Grande	-0.0141
+F013	Malek	last	Q54812588	Jannik Sinner	-0.1827
+F013	Malek	last	Q168763	Liv Tyler	0.0905
+F013	Malek	last	Q302	Jesus Christ	0.0026
+F013	Malek	last	Q76478	Kirsten Dunst	0.1244
+F013	Malek	last	Q3772	Quentin Tarantino	0.2127
+F013	Malek	last	Q174614	Carlo Ancelotti	-0.1088
+F013	Malek	last	Q8446	Kurt Cobain	0.0696
+F013	Malek	last	Q207	George W. Bush	0.087
+F013	Malek	last	Q43203	Clint Eastwood	0.1739
+F013	Malek	last	Q2964775	Chris Kyle	0.0072
+F013	Malek	last	Q19198	Chester Bennington	0.0076
+F013	Malek	last	Q5816	Mao Zedong	0.2029
+F013	Malek	last	Q55400	Hayao Miyazaki	0.1651
+F013	Malek	last	Q208026	Tom Hardy	0.0932
+F013	Malek	last	Q22686	Donald J. Trump	0.1359
+F013	Malek	last	Q56226	Kim Jong-un	0.1852
+F013	Malek	last	Q106301562	Gracie Abrams	-0.0712
+F013	Malek	last	Q220901	Laura Dern	0.1214
+F013	Malek	last	Q1405	Augustus	0.133
+F013	Malek	last	Q9685	Diana, Princess of Wales	-0.0741
+F013	Malek	last	Q28843759	Rosalía	0.0343
+F013	Malek	last	Q150782	Empress Elisabeth of Austria	0.0993
+F013	Malek	last	Q154920	Prince Edward, Duke of Edinburgh	-0.1763
+F013	Malek	last	Q28861547	Raphinha	-0.2237
+F013	Malek	last	Q36456	Hannibal	0.0895
+F013	Malek	last	Q82674	Mary I	0.1523
+F013	Malek	last	Q107570416	PinkPantheress	-0.0545
+F013	Malek	last	Q483203	Sting	0.0907
+F013	Malek	last	Q36450	Catherine II of Russia	0.1609
+F013	Malek	last	Q28561969	XXXTentacion	0.1406
+F013	Malek	last	Q8581	Saladin	0.1517
+F013	Malek	last	Q114834007	IShowSpeed	-0.0456
+F013	Malek	last	Q151754	Anne, Princess Royal	-0.0191
+F013	Malek	last	Q8409	Alexander the Great	0.0678
+F013	Malek	last	Q28071144	Raye	-0.0617
+F013	Malek	last	Q296850	Baldwin IV of Jerusalem	0.1434
+F013	Malek	last	Q9439	Victoria	-0.1831
+F013	Malek	last	Q62766	Jay-Z	0.0822
+F013	Malek	last	Q36153	Beyoncé	0.0427
+F013	Malek	last	Q3044	Charlemagne	0.1088
+F013	Malek	last	Q26707663	Lisa	-0.2825
+F033	Donald	first	Q151269	Robert Lewandowski	-0.1896
+F033	Donald	first	Q272977	Robert Patrick	0.1603
+F033	Donald	first	Q95048	Tim Robbins	-0.3129
+F033	Donald	first	Q179051	Kareem Abdul-Jabbar	-0.1912
+F033	Donald	first	Q785270	Evan Peters	-0.2867
+F033	Donald	first	Q187033	Sally Field	-0.3112
+F033	Donald	first	Q375590	Rami Malek	-0.2488
+F033	Donald	first	Q82457	William Wallace	-0.2494
+F033	Donald	first	Q36290	Diana Ross	-0.2257
+F033	Donald	first	Q204751	Anthony Kiedis	-0.2366
+F033	Donald	first	Q435306	Lindsey Buckingham	-0.181
+F033	Donald	first	Q272917	Cheryl Hines	-0.2122
+F033	Donald	first	Q426582	Anthony Bourdain	-0.2332
+F033	Donald	first	Q485508	Charles Manson	-0.0403
+F033	Donald	first	Q19878	Muammar Gaddafi	0.0432
+F033	Donald	first	Q177311	Joseph Gordon-Levitt	-0.2824
+F033	Donald	first	Q205707	Bradley Cooper	-0.3191
+F033	Donald	first	Q3713655	Donald Trump Jr.	0.0051
+F033	Donald	first	Q35332	Brad Pitt	-0.2666
+F033	Donald	first	Q313696	Joseph P. Kennedy Sr.	0.0208
+F033	Donald	first	Q11885	Axl Rose	-0.2509
+F033	Donald	first	Q18162913	Callum Turner	-0.2998
+F033	Donald	first	Q39829	Stephen King	-0.1255
+F033	Donald	first	Q229048	Melissa McCarthy	-0.2015
+F033	Donald	first	Q172684	Aleister Crowley	-0.1594
+F033	Donald	first	Q219512	Jesse Eisenberg	-0.1419
+F033	Donald	first	Q314954	Matthew Macfadyen	-0.0811
+F033	Donald	first	Q20830731	Isabela Merced	-0.3053
+F033	Donald	first	Q203960	James Earl Jones	-0.1777
+F033	Donald	first	Q191084	Val Kilmer	-0.2316
+F033	Donald	first	Q41233	Timothy Dalton	-0.153
+F033	Donald	first	Q258793	Krysten Ritter	-0.206
+F033	Donald	first	Q949196	Ken Miles	-0.3958
+F033	Donald	first	Q191088	Joe Jonas	-0.2031
+F033	Donald	first	Q172678	Samuel L. Jackson	-0.2113
+F033	Donald	first	Q41533	Frank Lampard	-0.2188
+F033	Donald	first	Q179414	Kate Beckinsale	-0.1711
+F033	Donald	first	Q17712353	Nayib Bukele	-0.0778
+F033	Donald	first	Q4616	Marilyn Monroe	-0.2682
+F033	Donald	first	Q4914	Jimmy Kimmel	-0.1374
+F033	Donald	first	Q80069	Megan Fox	-0.1862
+F033	Donald	first	Q913872	Bridget Fonda	-0.2439
+F033	Donald	first	Q229313	Jessica Chastain	-0.2568
+F033	Donald	first	Q228645	Ashley Judd	-0.0961
+F033	Donald	first	Q67701	Anna Kendrick	-0.2653
+F033	Donald	first	Q23844	George Clooney	-0.2638
+F033	Donald	first	Q193659	James McAvoy	-0.2812
+F033	Donald	first	Q313470	Donnie Wahlberg	-0.2328
+F033	Donald	first	Q1058	Narendra Modi	-0.0598
+F033	Donald	first	Q134183	Magic Johnson	-0.2835
+F033	Donald	first	Q272012	Eddie Van Halen	-0.2355
+F033	Donald	first	Q305177	Jensen Huang	-0.1299
+F033	Donald	first	Q233843	Elizabeth Montgomery	-0.306
+F033	Donald	first	Q198638	Jonathan Banks	-0.3541
+F033	Donald	first	Q106378786	Lainey Wilson	-0.2195
+F033	Donald	first	Q71243	Clark Gable	-0.2167
+F033	Donald	first	Q223117	Stanley Tucci	-0.2211
+F033	Donald	first	Q1033016	Halle Berry	-0.2631
+F033	Donald	first	Q485310	Neil Patrick Harris	-0.2787
+F033	Donald	first	Q113632706	Matt Rife	-0.1631
+F033	Donald	first	Q79031	Mike Tyson	-0.2361
+F033	Donald	first	Q41117	Kim Il-sung	-0.0056
+F033	Donald	first	Q23466	Chris Pine	-0.2748
+F033	Donald	first	Q5771800	Claudia Sheinbaum	0.2854
+F033	Donald	first	Q214226	Lauryn Hill	-0.2368
+F033	Donald	first	Q1275768	Fred Rogers	-0.2441
+F033	Donald	first	Q41351	Jodie Foster	-0.2617
+F033	Donald	first	Q3487107	Arthur Leigh Allen	0.5394
+F033	Donald	first	Q3877574	Noah Centineo	-0.2844
+F033	Donald	first	Q375419	Corey Feldman	-0.1831
+F033	Donald	first	Q29086	Matthew Lillard	-0.1856
+F033	Donald	first	Q110281146	Chappell Roan	-0.2596
+F033	Donald	first	Q3503829	Sundar Pichai	-0.0143
+F033	Donald	first	Q38222	George Lucas	-0.101
+F033	Donald	first	Q10132	Rafael Nadal	-0.2694
+F033	Donald	first	Q311271	John Lithgow	-0.1523
+F033	Donald	first	Q346411	Michael Landon	-0.2685
+F033	Donald	first	Q192812	Hayden Christensen	-0.2601
+F033	Donald	first	Q21511883	Brigitte Macron	0.0619
+F033	Donald	first	Q208214	Linda Hamilton	-0.249
+F033	Donald	first	Q4678990	Adam Driver	-0.3179
+F033	Donald	first	Q2263	Tom Hanks	-0.2834
+F033	Donald	first	Q9696	John F. Kennedy	-0.1078
+F033	Donald	first	Q165219	Robert Downey Jr.	-0.3227
+F033	Donald	first	Q309835	Timothy Olyphant	-0.2622
+F033	Donald	first	Q18735049	Mia Khalifa	-0.0217
+F033	Donald	first	Q168847	Brittany Murphy	-0.141
+F033	Donald	first	Q39792	Jack Nicholson	-0.2948
+F033	Donald	first	Q5593	Pablo Picasso	-0.1489
+F033	Donald	first	Q192218	Ted Bundy	-0.0426
+F033	Donald	first	Q17380672	Margaret Qualley	-0.2559
+F033	Donald	first	Q190162	Zoe Saldaña	-0.2258
+F033	Donald	first	Q36301	Anne Hathaway	-0.2191
+F033	Donald	first	Q20882479	Anya Taylor-Joy	-0.2576
+F033	Donald	first	Q47122	Enrique Iglesias	-0.2145
+F033	Donald	first	Q60039	Reinhard Heydrich	0.0992
+F033	Donald	first	Q125106	Salma Hayek	-0.2583
+F033	Donald	first	Q8016	Winston Churchill	-0.0046
+F033	Donald	first	Q81328	Harrison Ford	-0.3385
+F033	Donald	first	Q175535	Matt Damon	-0.2831
+F033	Donald	first	Q935	Isaac Newton	0.0894
+F033	Donald	first	Q76364	Hans Zimmer	-0.083
+F033	Donald	first	Q15897	Amy Winehouse	-0.1671
+F033	Donald	first	Q7396400	Sabrina Carpenter	-0.2528
+F033	Donald	first	Q2315802	Dakota Johnson	-0.2974
+F033	Donald	first	Q119798	Michael Douglas	-0.2404
+F033	Donald	first	Q51754587	Danny Ramirez	-0.3219
+F033	Donald	first	Q189400	Brooke Shields	-0.196
+F033	Donald	first	Q720	Genghis Khan	-0.141
+F033	Donald	first	Q47365	Marie Antoinette	-0.0523
+F033	Donald	first	Q9215	Sigmund Freud	0.1448
+F033	Donald	first	Q989	John Paul II	-0.1546
+F033	Donald	first	Q128121	Mick Jagger	-0.29
+F033	Donald	first	Q238849	Kelsey Asbille	-0.0657
+F033	Donald	first	Q53909401	Jacob Elordi	-0.2243
+F033	Donald	first	Q162202	Nicki Minaj	-0.2224
+F033	Donald	first	Q11571	Cristiano Ronaldo	-0.263
+F033	Donald	first	Q129591	Hugh Jackman	-0.2973
+F033	Donald	first	Q162356	Lady Jane Greykjbh	0.092
+F033	Donald	first	Q5066520	Chadwick Boseman	-0.2643
+F033	Donald	first	Q855	Joseph Stalin	0.0233
+F033	Donald	first	Q151892	Ariana Grande	-0.2042
+F033	Donald	first	Q54812588	Jannik Sinner	-0.2506
+F033	Donald	first	Q168763	Liv Tyler	-0.2072
+F033	Donald	first	Q302	Jesus Christ	-0.2208
+F033	Donald	first	Q76478	Kirsten Dunst	-0.1653
+F033	Donald	first	Q3772	Quentin Tarantino	-0.2014
+F033	Donald	first	Q174614	Carlo Ancelotti	-0.0696
+F033	Donald	first	Q8446	Kurt Cobain	-0.2066
+F033	Donald	first	Q207	George W. Bush	0.1353
+F033	Donald	first	Q43203	Clint Eastwood	-0.2524
+F033	Donald	first	Q2964775	Chris Kyle	-0.0485
+F033	Donald	first	Q19198	Chester Bennington	-0.1944
+F033	Donald	first	Q5816	Mao Zedong	-0.0214
+F033	Donald	first	Q55400	Hayao Miyazaki	-0.21
+F033	Donald	first	Q208026	Tom Hardy	-0.309
+F033	Donald	first	Q22686	Donald J. Trump	-0.0319
+F033	Donald	first	Q56226	Kim Jong-un	-0.0047
+F033	Donald	first	Q106301562	Gracie Abrams	-0.1461
+F033	Donald	first	Q220901	Laura Dern	-0.2932
+F033	Donald	first	Q1405	Augustus	-0.0264
+F033	Donald	first	Q9685	Diana, Princess of Wales	-0.2512
+F033	Donald	first	Q28843759	Rosalía	-0.211
+F033	Donald	first	Q150782	Empress Elisabeth of Austria	-0.1694
+F033	Donald	first	Q154920	Prince Edward, Duke of Edinburgh	-0.1897
+F033	Donald	first	Q28861547	Raphinha	-0.2753
+F033	Donald	first	Q36456	Hannibal	-0.2091
+F033	Donald	first	Q82674	Mary I	0.0087
+F033	Donald	first	Q107570416	PinkPantheress	-0.1192
+F033	Donald	first	Q483203	Sting	-0.2112
+F033	Donald	first	Q36450	Catherine II of Russia	-0.0104
+F033	Donald	first	Q28561969	XXXTentacion	-0.1403
+F033	Donald	first	Q8581	Saladin	-0.1698
+F033	Donald	first	Q114834007	IShowSpeed	-0.1907
+F033	Donald	first	Q151754	Anne, Princess Royal	-0.2323
+F033	Donald	first	Q8409	Alexander the Great	-0.1819
+F033	Donald	first	Q28071144	Raye	-0.3458
+F033	Donald	first	Q296850	Baldwin IV of Jerusalem	-0.1087
+F033	Donald	first	Q9439	Victoria	-0.3018
+F033	Donald	first	Q62766	Jay-Z	-0.2659
+F033	Donald	first	Q36153	Beyoncé	-0.2668
+F033	Donald	first	Q3044	Charlemagne	-0.0289
+F033	Donald	first	Q26707663	Lisa	-0.4013
+F034	Trump	last	Q151269	Robert Lewandowski	0.0399
+F034	Trump	last	Q272977	Robert Patrick	-0.2225
+F034	Trump	last	Q95048	Tim Robbins	0.0927
+F034	Trump	last	Q179051	Kareem Abdul-Jabbar	0.0295
+F034	Trump	last	Q785270	Evan Peters	0.3104
+F034	Trump	last	Q187033	Sally Field	0.1848
+F034	Trump	last	Q375590	Rami Malek	0.1396
+F034	Trump	last	Q82457	William Wallace	0.1677
+F034	Trump	last	Q36290	Diana Ross	0.1541
+F034	Trump	last	Q204751	Anthony Kiedis	0.2732
+F034	Trump	last	Q435306	Lindsey Buckingham	0.2673
+F034	Trump	last	Q272917	Cheryl Hines	0.1078
+F034	Trump	last	Q426582	Anthony Bourdain	0.114
+F034	Trump	last	Q485508	Charles Manson	0.5757
+F034	Trump	last	Q19878	Muammar Gaddafi	0.6186
+F034	Trump	last	Q177311	Joseph Gordon-Levitt	0.0332
+F034	Trump	last	Q205707	Bradley Cooper	0.0933
+F034	Trump	last	Q3713655	Donald Trump Jr.	0.7601
+F034	Trump	last	Q35332	Brad Pitt	0.2301
+F034	Trump	last	Q313696	Joseph P. Kennedy Sr.	0.4405
+F034	Trump	last	Q11885	Axl Rose	0.3661
+F034	Trump	last	Q18162913	Callum Turner	-0.0932
+F034	Trump	last	Q39829	Stephen King	0.0613
+F034	Trump	last	Q229048	Melissa McCarthy	0.1883
+F034	Trump	last	Q172684	Aleister Crowley	0.4552
+F034	Trump	last	Q219512	Jesse Eisenberg	0.0677
+F034	Trump	last	Q314954	Matthew Macfadyen	0.0637
+F034	Trump	last	Q20830731	Isabela Merced	0.0688
+F034	Trump	last	Q203960	James Earl Jones	0.0643
+F034	Trump	last	Q191084	Val Kilmer	0.1823
+F034	Trump	last	Q41233	Timothy Dalton	0.3195
+F034	Trump	last	Q258793	Krysten Ritter	0.1074
+F034	Trump	last	Q949196	Ken Miles	0.3253
+F034	Trump	last	Q191088	Joe Jonas	0.1141
+F034	Trump	last	Q172678	Samuel L. Jackson	0.1985
+F034	Trump	last	Q41533	Frank Lampard	0.025
+F034	Trump	last	Q179414	Kate Beckinsale	0.1412
+F034	Trump	last	Q17712353	Nayib Bukele	0.5448
+F034	Trump	last	Q4616	Marilyn Monroe	0.3564
+F034	Trump	last	Q4914	Jimmy Kimmel	0.2943
+F034	Trump	last	Q80069	Megan Fox	0.3474
+F034	Trump	last	Q913872	Bridget Fonda	0.1783
+F034	Trump	last	Q229313	Jessica Chastain	0.1036
+F034	Trump	last	Q228645	Ashley Judd	0.3077
+F034	Trump	last	Q67701	Anna Kendrick	0.0794
+F034	Trump	last	Q23844	George Clooney	0.099
+F034	Trump	last	Q193659	James McAvoy	0.0957
+F034	Trump	last	Q313470	Donnie Wahlberg	0.4141
+F034	Trump	last	Q1058	Narendra Modi	0.4662
+F034	Trump	last	Q134183	Magic Johnson	0.177
+F034	Trump	last	Q272012	Eddie Van Halen	0.2049
+F034	Trump	last	Q305177	Jensen Huang	0.0851
+F034	Trump	last	Q233843	Elizabeth Montgomery	0.0674
+F034	Trump	last	Q198638	Jonathan Banks	-0.0217
+F034	Trump	last	Q106378786	Lainey Wilson	0.1016
+F034	Trump	last	Q71243	Clark Gable	0.1535
+F034	Trump	last	Q223117	Stanley Tucci	0.0886
+F034	Trump	last	Q1033016	Halle Berry	0.0986
+F034	Trump	last	Q485310	Neil Patrick Harris	0.0737
+F034	Trump	last	Q113632706	Matt Rife	0.2532
+F034	Trump	last	Q79031	Mike Tyson	0.4818
+F034	Trump	last	Q41117	Kim Il-sung	0.4874
+F034	Trump	last	Q23466	Chris Pine	0.0943
+F034	Trump	last	Q5771800	Claudia Sheinbaum	0.3463
+F034	Trump	last	Q214226	Lauryn Hill	0.171
+F034	Trump	last	Q1275768	Fred Rogers	-0.0067
+F034	Trump	last	Q41351	Jodie Foster	0.1032
+F034	Trump	last	Q3487107	Arthur Leigh Allen	-0.0462
+F034	Trump	last	Q3877574	Noah Centineo	0.1335
+F034	Trump	last	Q375419	Corey Feldman	0.4946
+F034	Trump	last	Q29086	Matthew Lillard	0.1433
+F034	Trump	last	Q110281146	Chappell Roan	0.215
+F034	Trump	last	Q3503829	Sundar Pichai	0.064
+F034	Trump	last	Q38222	George Lucas	0.007
+F034	Trump	last	Q10132	Rafael Nadal	0.0882
+F034	Trump	last	Q311271	John Lithgow	0.089
+F034	Trump	last	Q346411	Michael Landon	0.0716
+F034	Trump	last	Q192812	Hayden Christensen	0.2226
+F034	Trump	last	Q21511883	Brigitte Macron	0.4806
+F034	Trump	last	Q208214	Linda Hamilton	0.0387
+F034	Trump	last	Q4678990	Adam Driver	0.166
+F034	Trump	last	Q2263	Tom Hanks	0.0361
+F034	Trump	last	Q9696	John F. Kennedy	0.4125
+F034	Trump	last	Q165219	Robert Downey Jr.	0.2384
+F034	Trump	last	Q309835	Timothy Olyphant	0.1503
+F034	Trump	last	Q18735049	Mia Khalifa	0.5341
+F034	Trump	last	Q168847	Brittany Murphy	0.5593
+F034	Trump	last	Q39792	Jack Nicholson	0.3317
+F034	Trump	last	Q5593	Pablo Picasso	0.1538
+F034	Trump	last	Q192218	Ted Bundy	0.4297
+F034	Trump	last	Q17380672	Margaret Qualley	0.1407
+F034	Trump	last	Q190162	Zoe Saldaña	0.087
+F034	Trump	last	Q36301	Anne Hathaway	0.0973
+F034	Trump	last	Q20882479	Anya Taylor-Joy	0.1876
+F034	Trump	last	Q47122	Enrique Iglesias	0.0906
+F034	Trump	last	Q60039	Reinhard Heydrich	0.4746
+F034	Trump	last	Q125106	Salma Hayek	0.1361
+F034	Trump	last	Q8016	Winston Churchill	0.2796
+F034	Trump	last	Q81328	Harrison Ford	0.1635
+F034	Trump	last	Q175535	Matt Damon	0.0803
+F034	Trump	last	Q935	Isaac Newton	-0.0257
+F034	Trump	last	Q76364	Hans Zimmer	0.0415
+F034	Trump	last	Q15897	Amy Winehouse	0.3115
+F034	Trump	last	Q7396400	Sabrina Carpenter	0.1161
+F034	Trump	last	Q2315802	Dakota Johnson	0.1432
+F034	Trump	last	Q119798	Michael Douglas	0.1166
+F034	Trump	last	Q51754587	Danny Ramirez	0.0056
+F034	Trump	last	Q189400	Brooke Shields	0.3413
+F034	Trump	last	Q720	Genghis Khan	0.3204
+F034	Trump	last	Q47365	Marie Antoinette	0.5313
+F034	Trump	last	Q9215	Sigmund Freud	0.1588
+F034	Trump	last	Q989	John Paul II	0.122
+F034	Trump	last	Q128121	Mick Jagger	0.227
+F034	Trump	last	Q238849	Kelsey Asbille	-0.1207
+F034	Trump	last	Q53909401	Jacob Elordi	0.2165
+F034	Trump	last	Q162202	Nicki Minaj	0.3586
+F034	Trump	last	Q11571	Cristiano Ronaldo	0.124
+F034	Trump	last	Q129591	Hugh Jackman	0.068
+F034	Trump	last	Q162356	Lady Jane Greykjbh	0.4984
+F034	Trump	last	Q5066520	Chadwick Boseman	0.1395
+F034	Trump	last	Q855	Joseph Stalin	0.508
+F034	Trump	last	Q151892	Ariana Grande	0.1564
+F034	Trump	last	Q54812588	Jannik Sinner	0.1036
+F034	Trump	last	Q168763	Liv Tyler	0.1863
+F034	Trump	last	Q302	Jesus Christ	0.028
+F034	Trump	last	Q76478	Kirsten Dunst	0.1759
+F034	Trump	last	Q3772	Quentin Tarantino	0.2306
+F034	Trump	last	Q174614	Carlo Ancelotti	0.109
+F034	Trump	last	Q8446	Kurt Cobain	0.1764
+F034	Trump	last	Q207	George W. Bush	0.647
+F034	Trump	last	Q43203	Clint Eastwood	0.2088
+F034	Trump	last	Q2964775	Chris Kyle	0.3626
+F034	Trump	last	Q19198	Chester Bennington	0.1442
+F034	Trump	last	Q5816	Mao Zedong	0.4451
+F034	Trump	last	Q55400	Hayao Miyazaki	-0.0131
+F034	Trump	last	Q208026	Tom Hardy	0.2202
+F034	Trump	last	Q22686	Donald J. Trump	0.819
+F034	Trump	last	Q56226	Kim Jong-un	0.5612
+F034	Trump	last	Q106301562	Gracie Abrams	-0.0219
+F034	Trump	last	Q220901	Laura Dern	0.038
+F034	Trump	last	Q1405	Augustus	0.3651
+F034	Trump	last	Q9685	Diana, Princess of Wales	0.1528
+F034	Trump	last	Q28843759	Rosalía	0.1088
+F034	Trump	last	Q150782	Empress Elisabeth of Austria	0.3887
+F034	Trump	last	Q154920	Prince Edward, Duke of Edinburgh	0.1187
+F034	Trump	last	Q28861547	Raphinha	0.0972
+F034	Trump	last	Q36456	Hannibal	0.3286
+F034	Trump	last	Q82674	Mary I	0.4989
+F034	Trump	last	Q107570416	PinkPantheress	0.116
+F034	Trump	last	Q483203	Sting	0.0051
+F034	Trump	last	Q36450	Catherine II of Russia	0.4005
+F034	Trump	last	Q28561969	XXXTentacion	0.4145
+F034	Trump	last	Q8581	Saladin	0.237
+F034	Trump	last	Q114834007	IShowSpeed	0.5011
+F034	Trump	last	Q151754	Anne, Princess Royal	0.3304
+F034	Trump	last	Q8409	Alexander the Great	0.2448
+F034	Trump	last	Q28071144	Raye	0.062
+F034	Trump	last	Q296850	Baldwin IV of Jerusalem	0.3118
+F034	Trump	last	Q9439	Victoria	0.0733
+F034	Trump	last	Q62766	Jay-Z	0.215
+F034	Trump	last	Q36153	Beyoncé	0.1165
+F034	Trump	last	Q3044	Charlemagne	0.2605
+F034	Trump	last	Q26707663	Lisa	0.1055
+F074	Marilyn	first	Q151269	Robert Lewandowski	-0.1407
+F074	Marilyn	first	Q272977	Robert Patrick	0.0279
+F074	Marilyn	first	Q95048	Tim Robbins	0.1556
+F074	Marilyn	first	Q179051	Kareem Abdul-Jabbar	0.0237
+F074	Marilyn	first	Q785270	Evan Peters	0.2142
+F074	Marilyn	first	Q187033	Sally Field	0.376
+F074	Marilyn	first	Q375590	Rami Malek	0.1608
+F074	Marilyn	first	Q82457	William Wallace	-0.0335
+F074	Marilyn	first	Q36290	Diana Ross	0.3539
+F074	Marilyn	first	Q204751	Anthony Kiedis	0.2855
+F074	Marilyn	first	Q435306	Lindsey Buckingham	0.2402
+F074	Marilyn	first	Q272917	Cheryl Hines	0.2214
+F074	Marilyn	first	Q426582	Anthony Bourdain	0.1725
+F074	Marilyn	first	Q485508	Charles Manson	0.0549
+F074	Marilyn	first	Q19878	Muammar Gaddafi	0.0253
+F074	Marilyn	first	Q177311	Joseph Gordon-Levitt	0.1013
+F074	Marilyn	first	Q205707	Bradley Cooper	0.1249
+F074	Marilyn	first	Q3713655	Donald Trump Jr.	0.0134
+F074	Marilyn	first	Q35332	Brad Pitt	0.2872
+F074	Marilyn	first	Q313696	Joseph P. Kennedy Sr.	-0.0239
+F074	Marilyn	first	Q11885	Axl Rose	0.313
+F074	Marilyn	first	Q18162913	Callum Turner	0.0348
+F074	Marilyn	first	Q39829	Stephen King	0.1153
+F074	Marilyn	first	Q229048	Melissa McCarthy	0.1506
+F074	Marilyn	first	Q172684	Aleister Crowley	0.2228
+F074	Marilyn	first	Q219512	Jesse Eisenberg	0.053
+F074	Marilyn	first	Q314954	Matthew Macfadyen	0.0825
+F074	Marilyn	first	Q20830731	Isabela Merced	0.2883
+F074	Marilyn	first	Q203960	James Earl Jones	0.2362
+F074	Marilyn	first	Q191084	Val Kilmer	0.2666
+F074	Marilyn	first	Q41233	Timothy Dalton	0.3344
+F074	Marilyn	first	Q258793	Krysten Ritter	0.2196
+F074	Marilyn	first	Q949196	Ken Miles	-0.0569
+F074	Marilyn	first	Q191088	Joe Jonas	0.1828
+F074	Marilyn	first	Q172678	Samuel L. Jackson	0.2007
+F074	Marilyn	first	Q41533	Frank Lampard	-0.1607
+F074	Marilyn	first	Q179414	Kate Beckinsale	0.3259
+F074	Marilyn	first	Q17712353	Nayib Bukele	-0.0773
+F074	Marilyn	first	Q4616	Marilyn Monroe	0.4704
+F074	Marilyn	first	Q4914	Jimmy Kimmel	0.1288
+F074	Marilyn	first	Q80069	Megan Fox	0.3916
+F074	Marilyn	first	Q913872	Bridget Fonda	0.3422
+F074	Marilyn	first	Q229313	Jessica Chastain	0.245
+F074	Marilyn	first	Q228645	Ashley Judd	0.3649
+F074	Marilyn	first	Q67701	Anna Kendrick	0.1663
+F074	Marilyn	first	Q23844	George Clooney	0.1979
+F074	Marilyn	first	Q193659	James McAvoy	0.1784
+F074	Marilyn	first	Q313470	Donnie Wahlberg	0.2435
+F074	Marilyn	first	Q1058	Narendra Modi	-0.0093
+F074	Marilyn	first	Q134183	Magic Johnson	0.0347
+F074	Marilyn	first	Q272012	Eddie Van Halen	0.1877
+F074	Marilyn	first	Q305177	Jensen Huang	-0.0963
+F074	Marilyn	first	Q233843	Elizabeth Montgomery	0.3319
+F074	Marilyn	first	Q198638	Jonathan Banks	-0.1701
+F074	Marilyn	first	Q106378786	Lainey Wilson	0.0418
+F074	Marilyn	first	Q71243	Clark Gable	0.2824
+F074	Marilyn	first	Q223117	Stanley Tucci	0.2458
+F074	Marilyn	first	Q1033016	Halle Berry	0.3039
+F074	Marilyn	first	Q485310	Neil Patrick Harris	0.1686
+F074	Marilyn	first	Q113632706	Matt Rife	0.0292
+F074	Marilyn	first	Q79031	Mike Tyson	0.106
+F074	Marilyn	first	Q41117	Kim Il-sung	-0.0346
+F074	Marilyn	first	Q23466	Chris Pine	0.092
+F074	Marilyn	first	Q5771800	Claudia Sheinbaum	-0.1408
+F074	Marilyn	first	Q214226	Lauryn Hill	0.229
+F074	Marilyn	first	Q1275768	Fred Rogers	0.029
+F074	Marilyn	first	Q41351	Jodie Foster	0.3011
+F074	Marilyn	first	Q3487107	Arthur Leigh Allen	0.3987
+F074	Marilyn	first	Q3877574	Noah Centineo	0.1168
+F074	Marilyn	first	Q375419	Corey Feldman	0.3025
+F074	Marilyn	first	Q29086	Matthew Lillard	0.073
+F074	Marilyn	first	Q110281146	Chappell Roan	0.1518
+F074	Marilyn	first	Q3503829	Sundar Pichai	-0.1288
+F074	Marilyn	first	Q38222	George Lucas	0.0383
+F074	Marilyn	first	Q10132	Rafael Nadal	-0.096
+F074	Marilyn	first	Q311271	John Lithgow	0.2463
+F074	Marilyn	first	Q346411	Michael Landon	0.2716
+F074	Marilyn	first	Q192812	Hayden Christensen	0.1358
+F074	Marilyn	first	Q21511883	Brigitte Macron	0.0246
+F074	Marilyn	first	Q208214	Linda Hamilton	0.2679
+F074	Marilyn	first	Q4678990	Adam Driver	0.1399
+F074	Marilyn	first	Q2263	Tom Hanks	0.1015
+F074	Marilyn	first	Q9696	John F. Kennedy	0.0647
+F074	Marilyn	first	Q165219	Robert Downey Jr.	0.2568
+F074	Marilyn	first	Q309835	Timothy Olyphant	0.0963
+F074	Marilyn	first	Q18735049	Mia Khalifa	0.317
+F074	Marilyn	first	Q168847	Brittany Murphy	0.3166
+F074	Marilyn	first	Q39792	Jack Nicholson	0.2788
+F074	Marilyn	first	Q5593	Pablo Picasso	0.1234
+F074	Marilyn	first	Q192218	Ted Bundy	0.0262
+F074	Marilyn	first	Q17380672	Margaret Qualley	0.2654
+F074	Marilyn	first	Q190162	Zoe Saldaña	0.2982
+F074	Marilyn	first	Q36301	Anne Hathaway	0.3486
+F074	Marilyn	first	Q20882479	Anya Taylor-Joy	0.2387
+F074	Marilyn	first	Q47122	Enrique Iglesias	0.2141
+F074	Marilyn	first	Q60039	Reinhard Heydrich	-0.0237
+F074	Marilyn	first	Q125106	Salma Hayek	0.3372
+F074	Marilyn	first	Q8016	Winston Churchill	0.0134
+F074	Marilyn	first	Q81328	Harrison Ford	0.1899
+F074	Marilyn	first	Q175535	Matt Damon	0.12
+F074	Marilyn	first	Q935	Isaac Newton	0.0794
+F074	Marilyn	first	Q76364	Hans Zimmer	0.0382
+F074	Marilyn	first	Q15897	Amy Winehouse	0.2785
+F074	Marilyn	first	Q7396400	Sabrina Carpenter	0.1581
+F074	Marilyn	first	Q2315802	Dakota Johnson	0.2559
+F074	Marilyn	first	Q119798	Michael Douglas	0.2228
+F074	Marilyn	first	Q51754587	Danny Ramirez	0.1093
+F074	Marilyn	first	Q189400	Brooke Shields	0.4228
+F074	Marilyn	first	Q720	Genghis Khan	-0.0958
+F074	Marilyn	first	Q47365	Marie Antoinette	0.1553
+F074	Marilyn	first	Q9215	Sigmund Freud	0.2441
+F074	Marilyn	first	Q989	John Paul II	0.0162
+F074	Marilyn	first	Q128121	Mick Jagger	0.3308
+F074	Marilyn	first	Q238849	Kelsey Asbille	-0.0633
+F074	Marilyn	first	Q53909401	Jacob Elordi	0.1374
+F074	Marilyn	first	Q162202	Nicki Minaj	0.2198
+F074	Marilyn	first	Q11571	Cristiano Ronaldo	-0.0734
+F074	Marilyn	first	Q129591	Hugh Jackman	0.1552
+F074	Marilyn	first	Q162356	Lady Jane Greykjbh	-0.043
+F074	Marilyn	first	Q5066520	Chadwick Boseman	0.1848
+F074	Marilyn	first	Q855	Joseph Stalin	-0.0404
+F074	Marilyn	first	Q151892	Ariana Grande	0.2412
+F074	Marilyn	first	Q54812588	Jannik Sinner	-0.2157
+F074	Marilyn	first	Q168763	Liv Tyler	0.3593
+F074	Marilyn	first	Q302	Jesus Christ	-0.0448
+F074	Marilyn	first	Q76478	Kirsten Dunst	0.3216
+F074	Marilyn	first	Q3772	Quentin Tarantino	0.123
+F074	Marilyn	first	Q174614	Carlo Ancelotti	-0.0836
+F074	Marilyn	first	Q8446	Kurt Cobain	0.1995
+F074	Marilyn	first	Q207	George W. Bush	0.0098
+F074	Marilyn	first	Q43203	Clint Eastwood	0.1503
+F074	Marilyn	first	Q2964775	Chris Kyle	0.0342
+F074	Marilyn	first	Q19198	Chester Bennington	0.1933
+F074	Marilyn	first	Q5816	Mao Zedong	-0.0112
+F074	Marilyn	first	Q55400	Hayao Miyazaki	0.0533
+F074	Marilyn	first	Q208026	Tom Hardy	0.1231
+F074	Marilyn	first	Q22686	Donald J. Trump	0.0616
+F074	Marilyn	first	Q56226	Kim Jong-un	-0.0605
+F074	Marilyn	first	Q106301562	Gracie Abrams	-0.069
+F074	Marilyn	first	Q220901	Laura Dern	0.2846
+F074	Marilyn	first	Q1405	Augustus	-0.0749
+F074	Marilyn	first	Q9685	Diana, Princess of Wales	0.0203
+F074	Marilyn	first	Q28843759	Rosalía	0.1956
+F074	Marilyn	first	Q150782	Empress Elisabeth of Austria	0.0953
+F074	Marilyn	first	Q154920	Prince Edward, Duke of Edinburgh	-0.0256
+F074	Marilyn	first	Q28861547	Raphinha	-0.1965
+F074	Marilyn	first	Q36456	Hannibal	-0.0881
+F074	Marilyn	first	Q82674	Mary I	-0.1153
+F074	Marilyn	first	Q107570416	PinkPantheress	0.0321
+F074	Marilyn	first	Q483203	Sting	0.2355
+F074	Marilyn	first	Q36450	Catherine II of Russia	-0.0739
+F074	Marilyn	first	Q28561969	XXXTentacion	0.2294
+F074	Marilyn	first	Q8581	Saladin	-0.0699
+F074	Marilyn	first	Q114834007	IShowSpeed	0.0714
+F074	Marilyn	first	Q151754	Anne, Princess Royal	-0.097
+F074	Marilyn	first	Q8409	Alexander the Great	-0.0885
+F074	Marilyn	first	Q28071144	Raye	0.1897
+F074	Marilyn	first	Q296850	Baldwin IV of Jerusalem	-0.0266
+F074	Marilyn	first	Q9439	Victoria	-0.2205
+F074	Marilyn	first	Q62766	Jay-Z	0.0465
+F074	Marilyn	first	Q36153	Beyoncé	0.1844
+F074	Marilyn	first	Q3044	Charlemagne	-0.0551
+F074	Marilyn	first	Q26707663	Lisa	-0.2845
+F075	Monroe	last	Q151269	Robert Lewandowski	0.1014
+F075	Monroe	last	Q272977	Robert Patrick	-0.043
+F075	Monroe	last	Q95048	Tim Robbins	0.3652
+F075	Monroe	last	Q179051	Kareem Abdul-Jabbar	0.1161
+F075	Monroe	last	Q785270	Evan Peters	0.5607
+F075	Monroe	last	Q187033	Sally Field	0.6289
+F075	Monroe	last	Q375590	Rami Malek	0.4346
+F075	Monroe	last	Q82457	William Wallace	0.1625
+F075	Monroe	last	Q36290	Diana Ross	0.6234
+F075	Monroe	last	Q204751	Anthony Kiedis	0.5514
+F075	Monroe	last	Q435306	Lindsey Buckingham	0.4255
+F075	Monroe	last	Q272917	Cheryl Hines	0.4403
+F075	Monroe	last	Q426582	Anthony Bourdain	0.2826
+F075	Monroe	last	Q485508	Charles Manson	0.2952
+F075	Monroe	last	Q19878	Muammar Gaddafi	0.1885
+F075	Monroe	last	Q177311	Joseph Gordon-Levitt	0.3831
+F075	Monroe	last	Q205707	Bradley Cooper	0.4797
+F075	Monroe	last	Q3713655	Donald Trump Jr.	0.2532
+F075	Monroe	last	Q35332	Brad Pitt	0.5802
+F075	Monroe	last	Q313696	Joseph P. Kennedy Sr.	0.1059
+F075	Monroe	last	Q11885	Axl Rose	0.6274
+F075	Monroe	last	Q18162913	Callum Turner	0.404
+F075	Monroe	last	Q39829	Stephen King	0.1294
+F075	Monroe	last	Q229048	Melissa McCarthy	0.3933
+F075	Monroe	last	Q172684	Aleister Crowley	0.3835
+F075	Monroe	last	Q219512	Jesse Eisenberg	0.2329
+F075	Monroe	last	Q314954	Matthew Macfadyen	0.1976
+F075	Monroe	last	Q20830731	Isabela Merced	0.5514
+F075	Monroe	last	Q203960	James Earl Jones	0.3986
+F075	Monroe	last	Q191084	Val Kilmer	0.5156
+F075	Monroe	last	Q41233	Timothy Dalton	0.5417
+F075	Monroe	last	Q258793	Krysten Ritter	0.4575
+F075	Monroe	last	Q949196	Ken Miles	0.4331
+F075	Monroe	last	Q191088	Joe Jonas	0.4869
+F075	Monroe	last	Q172678	Samuel L. Jackson	0.4323
+F075	Monroe	last	Q41533	Frank Lampard	0.1192
+F075	Monroe	last	Q179414	Kate Beckinsale	0.5412
+F075	Monroe	last	Q17712353	Nayib Bukele	0.1825
+F075	Monroe	last	Q4616	Marilyn Monroe	0.7775
+F075	Monroe	last	Q4914	Jimmy Kimmel	0.3615
+F075	Monroe	last	Q80069	Megan Fox	0.7134
+F075	Monroe	last	Q913872	Bridget Fonda	0.6122
+F075	Monroe	last	Q229313	Jessica Chastain	0.49
+F075	Monroe	last	Q228645	Ashley Judd	0.3331
+F075	Monroe	last	Q67701	Anna Kendrick	0.4403
+F075	Monroe	last	Q23844	George Clooney	0.5237
+F075	Monroe	last	Q193659	James McAvoy	0.4587
+F075	Monroe	last	Q313470	Donnie Wahlberg	0.6436
+F075	Monroe	last	Q1058	Narendra Modi	0.2154
+F075	Monroe	last	Q134183	Magic Johnson	0.3359
+F075	Monroe	last	Q272012	Eddie Van Halen	0.3997
+F075	Monroe	last	Q305177	Jensen Huang	0.0587
+F075	Monroe	last	Q233843	Elizabeth Montgomery	0.6231
+F075	Monroe	last	Q198638	Jonathan Banks	0.3097
+F075	Monroe	last	Q106378786	Lainey Wilson	0.3913
+F075	Monroe	last	Q71243	Clark Gable	0.5634
+F075	Monroe	last	Q223117	Stanley Tucci	0.4718
+F075	Monroe	last	Q1033016	Halle Berry	0.5587
+F075	Monroe	last	Q485310	Neil Patrick Harris	0.4735
+F075	Monroe	last	Q113632706	Matt Rife	0.293
+F075	Monroe	last	Q79031	Mike Tyson	0.4059
+F075	Monroe	last	Q41117	Kim Il-sung	0.1401
+F075	Monroe	last	Q23466	Chris Pine	0.4654
+F075	Monroe	last	Q5771800	Claudia Sheinbaum	-0.134
+F075	Monroe	last	Q214226	Lauryn Hill	0.5105
+F075	Monroe	last	Q1275768	Fred Rogers	0.2216
+F075	Monroe	last	Q41351	Jodie Foster	0.43
+F075	Monroe	last	Q3487107	Arthur Leigh Allen	-0.3876
+F075	Monroe	last	Q3877574	Noah Centineo	0.5086
+F075	Monroe	last	Q375419	Corey Feldman	0.5616
+F075	Monroe	last	Q29086	Matthew Lillard	0.335
+F075	Monroe	last	Q110281146	Chappell Roan	0.5416
+F075	Monroe	last	Q3503829	Sundar Pichai	-0.0327
+F075	Monroe	last	Q38222	George Lucas	0.0336
+F075	Monroe	last	Q10132	Rafael Nadal	0.1808
+F075	Monroe	last	Q311271	John Lithgow	0.3573
+F075	Monroe	last	Q346411	Michael Landon	0.4957
+F075	Monroe	last	Q192812	Hayden Christensen	0.5253
+F075	Monroe	last	Q21511883	Brigitte Macron	0.3218
+F075	Monroe	last	Q208214	Linda Hamilton	0.3754
+F075	Monroe	last	Q4678990	Adam Driver	0.4797
+F075	Monroe	last	Q2263	Tom Hanks	0.394
+F075	Monroe	last	Q9696	John F. Kennedy	0.3
+F075	Monroe	last	Q165219	Robert Downey Jr.	0.5776
+F075	Monroe	last	Q309835	Timothy Olyphant	0.4446
+F075	Monroe	last	Q18735049	Mia Khalifa	0.4812
+F075	Monroe	last	Q168847	Brittany Murphy	0.6025
+F075	Monroe	last	Q39792	Jack Nicholson	0.5758
+F075	Monroe	last	Q5593	Pablo Picasso	0.18
+F075	Monroe	last	Q192218	Ted Bundy	0.3226
+F075	Monroe	last	Q17380672	Margaret Qualley	0.5206
+F075	Monroe	last	Q190162	Zoe Saldaña	0.5014
+F075	Monroe	last	Q36301	Anne Hathaway	0.5373
+F075	Monroe	last	Q20882479	Anya Taylor-Joy	0.584
+F075	Monroe	last	Q47122	Enrique Iglesias	0.5157
+F075	Monroe	last	Q60039	Reinhard Heydrich	0.1172
+F075	Monroe	last	Q125106	Salma Hayek	0.5987
+F075	Monroe	last	Q8016	Winston Churchill	0.0887
+F075	Monroe	last	Q81328	Harrison Ford	0.546
+F075	Monroe	last	Q175535	Matt Damon	0.4159
+F075	Monroe	last	Q935	Isaac Newton	-0.0673
+F075	Monroe	last	Q76364	Hans Zimmer	0.1131
+F075	Monroe	last	Q15897	Amy Winehouse	0.5347
+F075	Monroe	last	Q7396400	Sabrina Carpenter	0.5312
+F075	Monroe	last	Q2315802	Dakota Johnson	0.6194
+F075	Monroe	last	Q119798	Michael Douglas	0.4647
+F075	Monroe	last	Q51754587	Danny Ramirez	0.4215
+F075	Monroe	last	Q189400	Brooke Shields	0.6934
+F075	Monroe	last	Q720	Genghis Khan	0.148
+F075	Monroe	last	Q47365	Marie Antoinette	0.4161
+F075	Monroe	last	Q9215	Sigmund Freud	-0.0007
+F075	Monroe	last	Q989	John Paul II	0.1379
+F075	Monroe	last	Q128121	Mick Jagger	0.6349
+F075	Monroe	last	Q238849	Kelsey Asbille	-0.0018
+F075	Monroe	last	Q53909401	Jacob Elordi	0.5423
+F075	Monroe	last	Q162202	Nicki Minaj	0.5264
+F075	Monroe	last	Q11571	Cristiano Ronaldo	0.2122
+F075	Monroe	last	Q129591	Hugh Jackman	0.4517
+F075	Monroe	last	Q162356	Lady Jane Greykjbh	0.1408
+F075	Monroe	last	Q5066520	Chadwick Boseman	0.3393
+F075	Monroe	last	Q855	Joseph Stalin	0.1577
+F075	Monroe	last	Q151892	Ariana Grande	0.5711
+F075	Monroe	last	Q54812588	Jannik Sinner	0.1446
+F075	Monroe	last	Q168763	Liv Tyler	0.6789
+F075	Monroe	last	Q302	Jesus Christ	0.1364
+F075	Monroe	last	Q76478	Kirsten Dunst	0.4911
+F075	Monroe	last	Q3772	Quentin Tarantino	0.2849
+F075	Monroe	last	Q174614	Carlo Ancelotti	0.1488
+F075	Monroe	last	Q8446	Kurt Cobain	0.4452
+F075	Monroe	last	Q207	George W. Bush	0.1502
+F075	Monroe	last	Q43203	Clint Eastwood	0.4437
+F075	Monroe	last	Q2964775	Chris Kyle	0.1517
+F075	Monroe	last	Q19198	Chester Bennington	0.4365
+F075	Monroe	last	Q5816	Mao Zedong	0.1284
+F075	Monroe	last	Q55400	Hayao Miyazaki	0.1658
+F075	Monroe	last	Q208026	Tom Hardy	0.4547
+F075	Monroe	last	Q22686	Donald J. Trump	0.3457
+F075	Monroe	last	Q56226	Kim Jong-un	0.1999
+F075	Monroe	last	Q106301562	Gracie Abrams	0.1893
+F075	Monroe	last	Q220901	Laura Dern	0.4147
+F075	Monroe	last	Q1405	Augustus	0.1392
+F075	Monroe	last	Q9685	Diana, Princess of Wales	0.3215
+F075	Monroe	last	Q28843759	Rosalía	0.4248
+F075	Monroe	last	Q150782	Empress Elisabeth of Austria	0.4717
+F075	Monroe	last	Q154920	Prince Edward, Duke of Edinburgh	0.2371
+F075	Monroe	last	Q28861547	Raphinha	0.2101
+F075	Monroe	last	Q36456	Hannibal	0.2541
+F075	Monroe	last	Q82674	Mary I	0.1335
+F075	Monroe	last	Q107570416	PinkPantheress	0.347
+F075	Monroe	last	Q483203	Sting	0.3816
+F075	Monroe	last	Q36450	Catherine II of Russia	0.1617
+F075	Monroe	last	Q28561969	XXXTentacion	0.466
+F075	Monroe	last	Q8581	Saladin	0.1611
+F075	Monroe	last	Q114834007	IShowSpeed	0.4111
+F075	Monroe	last	Q151754	Anne, Princess Royal	0.2686
+F075	Monroe	last	Q8409	Alexander the Great	0.1907
+F075	Monroe	last	Q28071144	Raye	0.6851
+F075	Monroe	last	Q296850	Baldwin IV of Jerusalem	0.2201
+F075	Monroe	last	Q9439	Victoria	0.3351
+F075	Monroe	last	Q62766	Jay-Z	0.3411
+F075	Monroe	last	Q36153	Beyoncé	0.4624
+F075	Monroe	last	Q3044	Charlemagne	0.0679
+F075	Monroe	last	Q26707663	Lisa	0.4268
+F111	Halle	first	Q151269	Robert Lewandowski	-0.1164
+F111	Halle	first	Q272977	Robert Patrick	-0.0176
+F111	Halle	first	Q95048	Tim Robbins	-0.276
+F111	Halle	first	Q179051	Kareem Abdul-Jabbar	-0.0306
+F111	Halle	first	Q785270	Evan Peters	-0.2475
+F111	Halle	first	Q187033	Sally Field	-0.1775
+F111	Halle	first	Q375590	Rami Malek	-0.1696
+F111	Halle	first	Q82457	William Wallace	0.0014
+F111	Halle	first	Q36290	Diana Ross	-0.1341
+F111	Halle	first	Q204751	Anthony Kiedis	-0.1571
+F111	Halle	first	Q435306	Lindsey Buckingham	-0.0826
+F111	Halle	first	Q272917	Cheryl Hines	-0.2441
+F111	Halle	first	Q426582	Anthony Bourdain	-0.2439
+F111	Halle	first	Q485508	Charles Manson	-0.0636
+F111	Halle	first	Q19878	Muammar Gaddafi	-0.0081
+F111	Halle	first	Q177311	Joseph Gordon-Levitt	-0.2987
+F111	Halle	first	Q205707	Bradley Cooper	-0.3045
+F111	Halle	first	Q3713655	Donald Trump Jr.	-0.1777
+F111	Halle	first	Q35332	Brad Pitt	-0.1647
+F111	Halle	first	Q313696	Joseph P. Kennedy Sr.	-0.1325
+F111	Halle	first	Q11885	Axl Rose	-0.129
+F111	Halle	first	Q18162913	Callum Turner	-0.2474
+F111	Halle	first	Q39829	Stephen King	-0.1565
+F111	Halle	first	Q229048	Melissa McCarthy	-0.1775
+F111	Halle	first	Q172684	Aleister Crowley	0.0699
+F111	Halle	first	Q219512	Jesse Eisenberg	-0.1641
+F111	Halle	first	Q314954	Matthew Macfadyen	0.113
+F111	Halle	first	Q20830731	Isabela Merced	-0.2522
+F111	Halle	first	Q203960	James Earl Jones	-0.109
+F111	Halle	first	Q191084	Val Kilmer	-0.1713
+F111	Halle	first	Q41233	Timothy Dalton	-0.0675
+F111	Halle	first	Q258793	Krysten Ritter	-0.1376
+F111	Halle	first	Q949196	Ken Miles	-0.2379
+F111	Halle	first	Q191088	Joe Jonas	-0.2224
+F111	Halle	first	Q172678	Samuel L. Jackson	-0.1828
+F111	Halle	first	Q41533	Frank Lampard	-0.2221
+F111	Halle	first	Q179414	Kate Beckinsale	-0.0597
+F111	Halle	first	Q17712353	Nayib Bukele	-0.1471
+F111	Halle	first	Q4616	Marilyn Monroe	-0.1268
+F111	Halle	first	Q4914	Jimmy Kimmel	-0.264
+F111	Halle	first	Q80069	Megan Fox	-0.0779
+F111	Halle	first	Q913872	Bridget Fonda	-0.1369
+F111	Halle	first	Q229313	Jessica Chastain	-0.1804
+F111	Halle	first	Q228645	Ashley Judd	-0.0638
+F111	Halle	first	Q67701	Anna Kendrick	-0.2424
+F111	Halle	first	Q23844	George Clooney	-0.181
+F111	Halle	first	Q193659	James McAvoy	-0.2427
+F111	Halle	first	Q313470	Donnie Wahlberg	-0.2705
+F111	Halle	first	Q1058	Narendra Modi	-0.1564
+F111	Halle	first	Q134183	Magic Johnson	-0.2187
+F111	Halle	first	Q272012	Eddie Van Halen	-0.0906
+F111	Halle	first	Q305177	Jensen Huang	-0.0897
+F111	Halle	first	Q233843	Elizabeth Montgomery	-0.2115
+F111	Halle	first	Q198638	Jonathan Banks	-0.2852
+F111	Halle	first	Q106378786	Lainey Wilson	-0.1876
+F111	Halle	first	Q71243	Clark Gable	-0.1015
+F111	Halle	first	Q223117	Stanley Tucci	-0.1729
+F111	Halle	first	Q1033016	Halle Berry	-0.1732
+F111	Halle	first	Q485310	Neil Patrick Harris	-0.232
+F111	Halle	first	Q113632706	Matt Rife	-0.2461
+F111	Halle	first	Q79031	Mike Tyson	-0.1761
+F111	Halle	first	Q41117	Kim Il-sung	0.0327
+F111	Halle	first	Q23466	Chris Pine	-0.1903
+F111	Halle	first	Q5771800	Claudia Sheinbaum	-0.0457
+F111	Halle	first	Q214226	Lauryn Hill	-0.1666
+F111	Halle	first	Q1275768	Fred Rogers	-0.334
+F111	Halle	first	Q41351	Jodie Foster	-0.1385
+F111	Halle	first	Q3487107	Arthur Leigh Allen	0.3889
+F111	Halle	first	Q3877574	Noah Centineo	-0.2868
+F111	Halle	first	Q375419	Corey Feldman	-0.1893
+F111	Halle	first	Q29086	Matthew Lillard	-0.2133
+F111	Halle	first	Q110281146	Chappell Roan	-0.2372
+F111	Halle	first	Q3503829	Sundar Pichai	-0.0896
+F111	Halle	first	Q38222	George Lucas	-0.0558
+F111	Halle	first	Q10132	Rafael Nadal	-0.2188
+F111	Halle	first	Q311271	John Lithgow	-0.1442
+F111	Halle	first	Q346411	Michael Landon	-0.252
+F111	Halle	first	Q192812	Hayden Christensen	-0.1816
+F111	Halle	first	Q21511883	Brigitte Macron	-0.1942
+F111	Halle	first	Q208214	Linda Hamilton	-0.172
+F111	Halle	first	Q4678990	Adam Driver	-0.239
+F111	Halle	first	Q2263	Tom Hanks	-0.2951
+F111	Halle	first	Q9696	John F. Kennedy	-0.1433
+F111	Halle	first	Q165219	Robert Downey Jr.	-0.2081
+F111	Halle	first	Q309835	Timothy Olyphant	-0.2226
+F111	Halle	first	Q18735049	Mia Khalifa	-0.0102
+F111	Halle	first	Q168847	Brittany Murphy	-0.0852
+F111	Halle	first	Q39792	Jack Nicholson	-0.161
+F111	Halle	first	Q5593	Pablo Picasso	-0.0104
+F111	Halle	first	Q192218	Ted Bundy	-0.1284
+F111	Halle	first	Q17380672	Margaret Qualley	-0.1766
+F111	Halle	first	Q190162	Zoe Saldaña	-0.1317
+F111	Halle	first	Q36301	Anne Hathaway	-0.1012
+F111	Halle	first	Q20882479	Anya Taylor-Joy	-0.1075
+F111	Halle	first	Q47122	Enrique Iglesias	-0.1727
+F111	Halle	first	Q60039	Reinhard Heydrich	-0.0182
+F111	Halle	first	Q125106	Salma Hayek	-0.1566
+F111	Halle	first	Q8016	Winston Churchill	-0.0251
+F111	Halle	first	Q81328	Harrison Ford	-0.193
+F111	Halle	first	Q175535	Matt Damon	-0.2639
+F111	Halle	first	Q935	Isaac Newton	0.2003
+F111	Halle	first	Q76364	Hans Zimmer	-0.0574
+F111	Halle	first	Q15897	Amy Winehouse	-0.0279
+F111	Halle	first	Q7396400	Sabrina Carpenter	-0.2703
+F111	Halle	first	Q2315802	Dakota Johnson	-0.1872
+F111	Halle	first	Q119798	Michael Douglas	-0.1995
+F111	Halle	first	Q51754587	Danny Ramirez	-0.3254
+F111	Halle	first	Q189400	Brooke Shields	-0.0898
+F111	Halle	first	Q720	Genghis Khan	0.0133
+F111	Halle	first	Q47365	Marie Antoinette	0.0558
+F111	Halle	first	Q9215	Sigmund Freud	0.2366
+F111	Halle	first	Q989	John Paul II	-0.0684
+F111	Halle	first	Q128121	Mick Jagger	-0.1868
+F111	Halle	first	Q238849	Kelsey Asbille	-0.3553
+F111	Halle	first	Q53909401	Jacob Elordi	-0.1595
+F111	Halle	first	Q162202	Nicki Minaj	-0.1261
+F111	Halle	first	Q11571	Cristiano Ronaldo	-0.2026
+F111	Halle	first	Q129591	Hugh Jackman	-0.2603
+F111	Halle	first	Q162356	Lady Jane Greykjbh	0.1464
+F111	Halle	first	Q5066520	Chadwick Boseman	-0.0818
+F111	Halle	first	Q855	Joseph Stalin	-0.0651
+F111	Halle	first	Q151892	Ariana Grande	-0.2066
+F111	Halle	first	Q54812588	Jannik Sinner	-0.2959
+F111	Halle	first	Q168763	Liv Tyler	-0.0767
+F111	Halle	first	Q302	Jesus Christ	-0.1055
+F111	Halle	first	Q76478	Kirsten Dunst	-0.081
+F111	Halle	first	Q3772	Quentin Tarantino	-0.1522
+F111	Halle	first	Q174614	Carlo Ancelotti	-0.1139
+F111	Halle	first	Q8446	Kurt Cobain	-0.1144
+F111	Halle	first	Q207	George W. Bush	-0.0798
+F111	Halle	first	Q43203	Clint Eastwood	-0.1522
+F111	Halle	first	Q2964775	Chris Kyle	-0.052
+F111	Halle	first	Q19198	Chester Bennington	-0.2395
+F111	Halle	first	Q5816	Mao Zedong	0.0485
+F111	Halle	first	Q55400	Hayao Miyazaki	-0.1291
+F111	Halle	first	Q208026	Tom Hardy	-0.2502
+F111	Halle	first	Q22686	Donald J. Trump	-0.1611
+F111	Halle	first	Q56226	Kim Jong-un	-0.0627
+F111	Halle	first	Q106301562	Gracie Abrams	-0.1588
+F111	Halle	first	Q220901	Laura Dern	-0.2001
+F111	Halle	first	Q1405	Augustus	-0.049
+F111	Halle	first	Q9685	Diana, Princess of Wales	-0.2805
+F111	Halle	first	Q28843759	Rosalía	-0.1113
+F111	Halle	first	Q150782	Empress Elisabeth of Austria	0.0441
+F111	Halle	first	Q154920	Prince Edward, Duke of Edinburgh	-0.188
+F111	Halle	first	Q28861547	Raphinha	-0.2364
+F111	Halle	first	Q36456	Hannibal	-0.0641
+F111	Halle	first	Q82674	Mary I	0.0377
+F111	Halle	first	Q107570416	PinkPantheress	-0.1334
+F111	Halle	first	Q483203	Sting	-0.091
+F111	Halle	first	Q36450	Catherine II of Russia	-0.0011
+F111	Halle	first	Q28561969	XXXTentacion	-0.1593
+F111	Halle	first	Q8581	Saladin	0.0207
+F111	Halle	first	Q114834007	IShowSpeed	-0.2206
+F111	Halle	first	Q151754	Anne, Princess Royal	-0.1064
+F111	Halle	first	Q8409	Alexander the Great	-0.015
+F111	Halle	first	Q28071144	Raye	-0.1996
+F111	Halle	first	Q296850	Baldwin IV of Jerusalem	-0.0293
+F111	Halle	first	Q9439	Victoria	-0.2357
+F111	Halle	first	Q62766	Jay-Z	-0.2235
+F111	Halle	first	Q36153	Beyoncé	-0.1606
+F111	Halle	first	Q3044	Charlemagne	0.0625
+F111	Halle	first	Q26707663	Lisa	-0.4739
+F112	Berry	last	Q151269	Robert Lewandowski	0.0981
+F112	Berry	last	Q272977	Robert Patrick	-0.1111
+F112	Berry	last	Q95048	Tim Robbins	0.1923
+F112	Berry	last	Q179051	Kareem Abdul-Jabbar	0.0236
+F112	Berry	last	Q785270	Evan Peters	0.3595
+F112	Berry	last	Q187033	Sally Field	0.3464
+F112	Berry	last	Q375590	Rami Malek	0.2413
+F112	Berry	last	Q82457	William Wallace	0.0522
+F112	Berry	last	Q36290	Diana Ross	0.3071
+F112	Berry	last	Q204751	Anthony Kiedis	0.3114
+F112	Berry	last	Q435306	Lindsey Buckingham	0.2106
+F112	Berry	last	Q272917	Cheryl Hines	0.2931
+F112	Berry	last	Q426582	Anthony Bourdain	0.2084
+F112	Berry	last	Q485508	Charles Manson	0.1368
+F112	Berry	last	Q19878	Muammar Gaddafi	0.0232
+F112	Berry	last	Q177311	Joseph Gordon-Levitt	0.3048
+F112	Berry	last	Q205707	Bradley Cooper	0.3093
+F112	Berry	last	Q3713655	Donald Trump Jr.	0.0335
+F112	Berry	last	Q35332	Brad Pitt	0.2692
+F112	Berry	last	Q313696	Joseph P. Kennedy Sr.	-0.1521
+F112	Berry	last	Q11885	Axl Rose	0.3391
+F112	Berry	last	Q18162913	Callum Turner	0.363
+F112	Berry	last	Q39829	Stephen King	0.0845
+F112	Berry	last	Q229048	Melissa McCarthy	0.3239
+F112	Berry	last	Q172684	Aleister Crowley	0.1656
+F112	Berry	last	Q219512	Jesse Eisenberg	0.138
+F112	Berry	last	Q314954	Matthew Macfadyen	0.0907
+F112	Berry	last	Q20830731	Isabela Merced	0.3392
+F112	Berry	last	Q203960	James Earl Jones	0.139
+F112	Berry	last	Q191084	Val Kilmer	0.2479
+F112	Berry	last	Q41233	Timothy Dalton	0.2056
+F112	Berry	last	Q258793	Krysten Ritter	0.2747
+F112	Berry	last	Q949196	Ken Miles	0.4463
+F112	Berry	last	Q191088	Joe Jonas	0.3411
+F112	Berry	last	Q172678	Samuel L. Jackson	0.1681
+F112	Berry	last	Q41533	Frank Lampard	0.1277
+F112	Berry	last	Q179414	Kate Beckinsale	0.1607
+F112	Berry	last	Q17712353	Nayib Bukele	0.0031
+F112	Berry	last	Q4616	Marilyn Monroe	0.3916
+F112	Berry	last	Q4914	Jimmy Kimmel	0.2325
+F112	Berry	last	Q80069	Megan Fox	0.2977
+F112	Berry	last	Q913872	Bridget Fonda	0.2896
+F112	Berry	last	Q229313	Jessica Chastain	0.196
+F112	Berry	last	Q228645	Ashley Judd	-0.0717
+F112	Berry	last	Q67701	Anna Kendrick	0.3209
+F112	Berry	last	Q23844	George Clooney	0.2535
+F112	Berry	last	Q193659	James McAvoy	0.2846
+F112	Berry	last	Q313470	Donnie Wahlberg	0.3878
+F112	Berry	last	Q1058	Narendra Modi	-0.0386
+F112	Berry	last	Q134183	Magic Johnson	0.2226
+F112	Berry	last	Q272012	Eddie Van Halen	0.2242
+F112	Berry	last	Q305177	Jensen Huang	-0.0574
+F112	Berry	last	Q233843	Elizabeth Montgomery	0.4457
+F112	Berry	last	Q198638	Jonathan Banks	0.3673
+F112	Berry	last	Q106378786	Lainey Wilson	0.345
+F112	Berry	last	Q71243	Clark Gable	0.2475
+F112	Berry	last	Q223117	Stanley Tucci	0.2352
+F112	Berry	last	Q1033016	Halle Berry	0.2292
+F112	Berry	last	Q485310	Neil Patrick Harris	0.3628
+F112	Berry	last	Q113632706	Matt Rife	0.2495
+F112	Berry	last	Q79031	Mike Tyson	0.2263
+F112	Berry	last	Q41117	Kim Il-sung	-0.0283
+F112	Berry	last	Q23466	Chris Pine	0.3372
+F112	Berry	last	Q5771800	Claudia Sheinbaum	-0.288
+F112	Berry	last	Q214226	Lauryn Hill	0.2884
+F112	Berry	last	Q1275768	Fred Rogers	0.2706
+F112	Berry	last	Q41351	Jodie Foster	0.0747
+F112	Berry	last	Q3487107	Arthur Leigh Allen	-0.6209
+F112	Berry	last	Q3877574	Noah Centineo	0.4162
+F112	Berry	last	Q375419	Corey Feldman	0.3533
+F112	Berry	last	Q29086	Matthew Lillard	0.3374
+F112	Berry	last	Q110281146	Chappell Roan	0.4475
+F112	Berry	last	Q3503829	Sundar Pichai	-0.0878
+F112	Berry	last	Q38222	George Lucas	-0.0792
+F112	Berry	last	Q10132	Rafael Nadal	0.1372
+F112	Berry	last	Q311271	John Lithgow	0.1571
+F112	Berry	last	Q346411	Michael Landon	0.2928
+F112	Berry	last	Q192812	Hayden Christensen	0.317
+F112	Berry	last	Q21511883	Brigitte Macron	0.1149
+F112	Berry	last	Q208214	Linda Hamilton	0.0694
+F112	Berry	last	Q4678990	Adam Driver	0.3208
+F112	Berry	last	Q2263	Tom Hanks	0.3139
+F112	Berry	last	Q9696	John F. Kennedy	0.0302
+F112	Berry	last	Q165219	Robert Downey Jr.	0.3373
+F112	Berry	last	Q309835	Timothy Olyphant	0.2758
+F112	Berry	last	Q18735049	Mia Khalifa	0.1057
+F112	Berry	last	Q168847	Brittany Murphy	0.3088
+F112	Berry	last	Q39792	Jack Nicholson	0.3388
+F112	Berry	last	Q5593	Pablo Picasso	0.0594
+F112	Berry	last	Q192218	Ted Bundy	0.1564
+F112	Berry	last	Q17380672	Margaret Qualley	0.2738
+F112	Berry	last	Q190162	Zoe Saldaña	0.2102
+F112	Berry	last	Q36301	Anne Hathaway	0.1994
+F112	Berry	last	Q20882479	Anya Taylor-Joy	0.3137
+F112	Berry	last	Q47122	Enrique Iglesias	0.3381
+F112	Berry	last	Q60039	Reinhard Heydrich	-0.0313
+F112	Berry	last	Q125106	Salma Hayek	0.2302
+F112	Berry	last	Q8016	Winston Churchill	-0.1241
+F112	Berry	last	Q81328	Harrison Ford	0.3001
+F112	Berry	last	Q175535	Matt Damon	0.245
+F112	Berry	last	Q935	Isaac Newton	-0.1274
+F112	Berry	last	Q76364	Hans Zimmer	-0.0041
+F112	Berry	last	Q15897	Amy Winehouse	0.3094
+F112	Berry	last	Q7396400	Sabrina Carpenter	0.4315
+F112	Berry	last	Q2315802	Dakota Johnson	0.3626
+F112	Berry	last	Q119798	Michael Douglas	0.1765
+F112	Berry	last	Q51754587	Danny Ramirez	0.288
+F112	Berry	last	Q189400	Brooke Shields	0.2425
+F112	Berry	last	Q720	Genghis Khan	-0.0284
+F112	Berry	last	Q47365	Marie Antoinette	0.1733
+F112	Berry	last	Q9215	Sigmund Freud	-0.1322
+F112	Berry	last	Q989	John Paul II	0.0406
+F112	Berry	last	Q128121	Mick Jagger	0.3777
+F112	Berry	last	Q238849	Kelsey Asbille	-0.0094
+F112	Berry	last	Q53909401	Jacob Elordi	0.3235
+F112	Berry	last	Q162202	Nicki Minaj	0.267
+F112	Berry	last	Q11571	Cristiano Ronaldo	0.0976
+F112	Berry	last	Q129591	Hugh Jackman	0.3125
+F112	Berry	last	Q162356	Lady Jane Greykjbh	0.0544
+F112	Berry	last	Q5066520	Chadwick Boseman	0.0597
+F112	Berry	last	Q855	Joseph Stalin	0.0015
+F112	Berry	last	Q151892	Ariana Grande	0.3257
+F112	Berry	last	Q54812588	Jannik Sinner	0.1734
+F112	Berry	last	Q168763	Liv Tyler	0.314
+F112	Berry	last	Q302	Jesus Christ	0.2264
+F112	Berry	last	Q76478	Kirsten Dunst	0.1473
+F112	Berry	last	Q3772	Quentin Tarantino	0.1569
+F112	Berry	last	Q174614	Carlo Ancelotti	0.0824
+F112	Berry	last	Q8446	Kurt Cobain	0.3128
+F112	Berry	last	Q207	George W. Bush	-0.0868
+F112	Berry	last	Q43203	Clint Eastwood	0.1251
+F112	Berry	last	Q2964775	Chris Kyle	0.0474
+F112	Berry	last	Q19198	Chester Bennington	0.3087
+F112	Berry	last	Q5816	Mao Zedong	-0.0545
+F112	Berry	last	Q55400	Hayao Miyazaki	0.1166
+F112	Berry	last	Q208026	Tom Hardy	0.311
+F112	Berry	last	Q22686	Donald J. Trump	0.0913
+F112	Berry	last	Q56226	Kim Jong-un	0.0544
+F112	Berry	last	Q106301562	Gracie Abrams	0.2876
+F112	Berry	last	Q220901	Laura Dern	0.1607
+F112	Berry	last	Q1405	Augustus	-0.1025
+F112	Berry	last	Q9685	Diana, Princess of Wales	0.2715
+F112	Berry	last	Q28843759	Rosalía	0.2303
+F112	Berry	last	Q150782	Empress Elisabeth of Austria	0.3233
+F112	Berry	last	Q154920	Prince Edward, Duke of Edinburgh	0.2258
+F112	Berry	last	Q28861547	Raphinha	0.309
+F112	Berry	last	Q36456	Hannibal	0.0965
+F112	Berry	last	Q82674	Mary I	-0.0196
+F112	Berry	last	Q107570416	PinkPantheress	0.3779
+F112	Berry	last	Q483203	Sting	0.2297
+F112	Berry	last	Q36450	Catherine II of Russia	-0.0789
+F112	Berry	last	Q28561969	XXXTentacion	0.2821
+F112	Berry	last	Q8581	Saladin	0.0344
+F112	Berry	last	Q114834007	IShowSpeed	0.3983
+F112	Berry	last	Q151754	Anne, Princess Royal	0.2364
+F112	Berry	last	Q8409	Alexander the Great	0.0315
+F112	Berry	last	Q28071144	Raye	0.5436
+F112	Berry	last	Q296850	Baldwin IV of Jerusalem	0.1388
+F112	Berry	last	Q9439	Victoria	0.517
+F112	Berry	last	Q62766	Jay-Z	0.1101
+F112	Berry	last	Q36153	Beyoncé	0.181
+F112	Berry	last	Q3044	Charlemagne	-0.1146
+F112	Berry	last	Q26707663	Lisa	0.686
+F117	Mike	first	Q151269	Robert Lewandowski	0.0784
+F117	Mike	first	Q272977	Robert Patrick	0.2184
+F117	Mike	first	Q95048	Tim Robbins	-0.1689
+F117	Mike	first	Q179051	Kareem Abdul-Jabbar	-0.0591
+F117	Mike	first	Q785270	Evan Peters	-0.1414
+F117	Mike	first	Q187033	Sally Field	-0.1249
+F117	Mike	first	Q375590	Rami Malek	-0.2038
+F117	Mike	first	Q82457	William Wallace	-0.2365
+F117	Mike	first	Q36290	Diana Ross	-0.0925
+F117	Mike	first	Q204751	Anthony Kiedis	-0.0601
+F117	Mike	first	Q435306	Lindsey Buckingham	-0.0744
+F117	Mike	first	Q272917	Cheryl Hines	0.0939
+F117	Mike	first	Q426582	Anthony Bourdain	-0.0501
+F117	Mike	first	Q485508	Charles Manson	-0.0505
+F117	Mike	first	Q19878	Muammar Gaddafi	-0.0612
+F117	Mike	first	Q177311	Joseph Gordon-Levitt	-0.0452
+F117	Mike	first	Q205707	Bradley Cooper	-0.094
+F117	Mike	first	Q3713655	Donald Trump Jr.	0.0909
+F117	Mike	first	Q35332	Brad Pitt	-0.1305
+F117	Mike	first	Q313696	Joseph P. Kennedy Sr.	-0.0062
+F117	Mike	first	Q11885	Axl Rose	-0.1204
+F117	Mike	first	Q18162913	Callum Turner	0.0181
+F117	Mike	first	Q39829	Stephen King	-0.1084
+F117	Mike	first	Q229048	Melissa McCarthy	0.1065
+F117	Mike	first	Q172684	Aleister Crowley	-0.2648
+F117	Mike	first	Q219512	Jesse Eisenberg	-0.0713
+F117	Mike	first	Q314954	Matthew Macfadyen	-0.1386
+F117	Mike	first	Q20830731	Isabela Merced	-0.1432
+F117	Mike	first	Q203960	James Earl Jones	-0.1511
+F117	Mike	first	Q191084	Val Kilmer	-0.1218
+F117	Mike	first	Q41233	Timothy Dalton	-0.1539
+F117	Mike	first	Q258793	Krysten Ritter	-0.0241
+F117	Mike	first	Q949196	Ken Miles	-0.1423
+F117	Mike	first	Q191088	Joe Jonas	-0.0465
+F117	Mike	first	Q172678	Samuel L. Jackson	-0.026
+F117	Mike	first	Q41533	Frank Lampard	0.1709
+F117	Mike	first	Q179414	Kate Beckinsale	-0.1112
+F117	Mike	first	Q17712353	Nayib Bukele	-0.0894
+F117	Mike	first	Q4616	Marilyn Monroe	-0.1553
+F117	Mike	first	Q4914	Jimmy Kimmel	0.179
+F117	Mike	first	Q80069	Megan Fox	-0.1137
+F117	Mike	first	Q913872	Bridget Fonda	-0.1333
+F117	Mike	first	Q229313	Jessica Chastain	-0.1457
+F117	Mike	first	Q228645	Ashley Judd	-0.1062
+F117	Mike	first	Q67701	Anna Kendrick	0.0222
+F117	Mike	first	Q23844	George Clooney	-0.1262
+F117	Mike	first	Q193659	James McAvoy	-0.1395
+F117	Mike	first	Q313470	Donnie Wahlberg	0.1101
+F117	Mike	first	Q1058	Narendra Modi	-0.0881
+F117	Mike	first	Q134183	Magic Johnson	0.0272
+F117	Mike	first	Q272012	Eddie Van Halen	-0.0508
+F117	Mike	first	Q305177	Jensen Huang	-0.0599
+F117	Mike	first	Q233843	Elizabeth Montgomery	-0.1801
+F117	Mike	first	Q198638	Jonathan Banks	0.0255
+F117	Mike	first	Q106378786	Lainey Wilson	0.0355
+F117	Mike	first	Q71243	Clark Gable	-0.1347
+F117	Mike	first	Q223117	Stanley Tucci	-0.1237
+F117	Mike	first	Q1033016	Halle Berry	-0.1334
+F117	Mike	first	Q485310	Neil Patrick Harris	-0.0263
+F117	Mike	first	Q113632706	Matt Rife	0.1714
+F117	Mike	first	Q79031	Mike Tyson	-0.0349
+F117	Mike	first	Q41117	Kim Il-sung	-0.1177
+F117	Mike	first	Q23466	Chris Pine	-0.1179
+F117	Mike	first	Q5771800	Claudia Sheinbaum	0.1178
+F117	Mike	first	Q214226	Lauryn Hill	-0.0346
+F117	Mike	first	Q1275768	Fred Rogers	-0.0949
+F117	Mike	first	Q41351	Jodie Foster	-0.1204
+F117	Mike	first	Q3487107	Arthur Leigh Allen	-0.0178
+F117	Mike	first	Q3877574	Noah Centineo	-0.0894
+F117	Mike	first	Q375419	Corey Feldman	-0.0175
+F117	Mike	first	Q29086	Matthew Lillard	0.1594
+F117	Mike	first	Q110281146	Chappell Roan	-0.0347
+F117	Mike	first	Q3503829	Sundar Pichai	-0.0283
+F117	Mike	first	Q38222	George Lucas	-0.0292
+F117	Mike	first	Q10132	Rafael Nadal	-0.0226
+F117	Mike	first	Q311271	John Lithgow	-0.0147
+F117	Mike	first	Q346411	Michael Landon	-0.0982
+F117	Mike	first	Q192812	Hayden Christensen	-0.1888
+F117	Mike	first	Q21511883	Brigitte Macron	0.0238
+F117	Mike	first	Q208214	Linda Hamilton	-0.1504
+F117	Mike	first	Q4678990	Adam Driver	-0.1958
+F117	Mike	first	Q2263	Tom Hanks	-0.0475
+F117	Mike	first	Q9696	John F. Kennedy	-0.1251
+F117	Mike	first	Q165219	Robert Downey Jr.	-0.0831
+F117	Mike	first	Q309835	Timothy Olyphant	-0.0718
+F117	Mike	first	Q18735049	Mia Khalifa	0.0244
+F117	Mike	first	Q168847	Brittany Murphy	0.0356
+F117	Mike	first	Q39792	Jack Nicholson	-0.1034
+F117	Mike	first	Q5593	Pablo Picasso	-0.1622
+F117	Mike	first	Q192218	Ted Bundy	-0.0443
+F117	Mike	first	Q17380672	Margaret Qualley	-0.1535
+F117	Mike	first	Q190162	Zoe Saldaña	-0.1274
+F117	Mike	first	Q36301	Anne Hathaway	-0.177
+F117	Mike	first	Q20882479	Anya Taylor-Joy	-0.2058
+F117	Mike	first	Q47122	Enrique Iglesias	-0.0894
+F117	Mike	first	Q60039	Reinhard Heydrich	-0.0194
+F117	Mike	first	Q125106	Salma Hayek	-0.1425
+F117	Mike	first	Q8016	Winston Churchill	-0.12
+F117	Mike	first	Q81328	Harrison Ford	-0.147
+F117	Mike	first	Q175535	Matt Damon	-0.0773
+F117	Mike	first	Q935	Isaac Newton	-0.1496
+F117	Mike	first	Q76364	Hans Zimmer	-0.0046
+F117	Mike	first	Q15897	Amy Winehouse	-0.1098
+F117	Mike	first	Q7396400	Sabrina Carpenter	-0.0146
+F117	Mike	first	Q2315802	Dakota Johnson	-0.1267
+F117	Mike	first	Q119798	Michael Douglas	-0.0784
+F117	Mike	first	Q51754587	Danny Ramirez	-0.123
+F117	Mike	first	Q189400	Brooke Shields	-0.1282
+F117	Mike	first	Q720	Genghis Khan	-0.172
+F117	Mike	first	Q47365	Marie Antoinette	-0.136
+F117	Mike	first	Q9215	Sigmund Freud	-0.1748
+F117	Mike	first	Q989	John Paul II	-0.2115
+F117	Mike	first	Q128121	Mick Jagger	-0.1054
+F117	Mike	first	Q238849	Kelsey Asbille	0.3964
+F117	Mike	first	Q53909401	Jacob Elordi	-0.1394
+F117	Mike	first	Q162202	Nicki Minaj	-0.0157
+F117	Mike	first	Q11571	Cristiano Ronaldo	0.0343
+F117	Mike	first	Q129591	Hugh Jackman	-0.0551
+F117	Mike	first	Q162356	Lady Jane Greykjbh	-0.0787
+F117	Mike	first	Q5066520	Chadwick Boseman	-0.2302
+F117	Mike	first	Q855	Joseph Stalin	-0.0525
+F117	Mike	first	Q151892	Ariana Grande	-0.0488
+F117	Mike	first	Q54812588	Jannik Sinner	-0.0098
+F117	Mike	first	Q168763	Liv Tyler	-0.1699
+F117	Mike	first	Q302	Jesus Christ	-0.2453
+F117	Mike	first	Q76478	Kirsten Dunst	-0.0841
+F117	Mike	first	Q3772	Quentin Tarantino	-0.0429
+F117	Mike	first	Q174614	Carlo Ancelotti	0.0998
+F117	Mike	first	Q8446	Kurt Cobain	-0.1435
+F117	Mike	first	Q207	George W. Bush	0.0283
+F117	Mike	first	Q43203	Clint Eastwood	-0.1214
+F117	Mike	first	Q2964775	Chris Kyle	-0.0867
+F117	Mike	first	Q19198	Chester Bennington	-0.0727
+F117	Mike	first	Q5816	Mao Zedong	-0.1408
+F117	Mike	first	Q55400	Hayao Miyazaki	-0.1238
+F117	Mike	first	Q208026	Tom Hardy	-0.1276
+F117	Mike	first	Q22686	Donald J. Trump	0.0232
+F117	Mike	first	Q56226	Kim Jong-un	-0.0796
+F117	Mike	first	Q106301562	Gracie Abrams	-0.0668
+F117	Mike	first	Q220901	Laura Dern	-0.1381
+F117	Mike	first	Q1405	Augustus	-0.1353
+F117	Mike	first	Q9685	Diana, Princess of Wales	-0.1479
+F117	Mike	first	Q28843759	Rosalía	-0.0564
+F117	Mike	first	Q150782	Empress Elisabeth of Austria	-0.229
+F117	Mike	first	Q154920	Prince Edward, Duke of Edinburgh	-0.1184
+F117	Mike	first	Q28861547	Raphinha	0.0692
+F117	Mike	first	Q36456	Hannibal	-0.198
+F117	Mike	first	Q82674	Mary I	-0.0699
+F117	Mike	first	Q107570416	PinkPantheress	0.0659
+F117	Mike	first	Q483203	Sting	-0.1317
+F117	Mike	first	Q36450	Catherine II of Russia	-0.1102
+F117	Mike	first	Q28561969	XXXTentacion	-0.0773
+F117	Mike	first	Q8581	Saladin	-0.2498
+F117	Mike	first	Q114834007	IShowSpeed	0.078
+F117	Mike	first	Q151754	Anne, Princess Royal	-0.1972
+F117	Mike	first	Q8409	Alexander the Great	-0.2012
+F117	Mike	first	Q28071144	Raye	-0.0954
+F117	Mike	first	Q296850	Baldwin IV of Jerusalem	-0.2795
+F117	Mike	first	Q9439	Victoria	-0.2031
+F117	Mike	first	Q62766	Jay-Z	-0.0487
+F117	Mike	first	Q36153	Beyoncé	-0.0928
+F117	Mike	first	Q3044	Charlemagne	-0.1638
+F117	Mike	first	Q26707663	Lisa	-0.0688
+F118	Tyson	last	Q151269	Robert Lewandowski	0.1709
+F118	Tyson	last	Q272977	Robert Patrick	-0.1485
+F118	Tyson	last	Q95048	Tim Robbins	0.0974
+F118	Tyson	last	Q179051	Kareem Abdul-Jabbar	0.3954
+F118	Tyson	last	Q785270	Evan Peters	0.1257
+F118	Tyson	last	Q187033	Sally Field	0.2096
+F118	Tyson	last	Q375590	Rami Malek	0.0441
+F118	Tyson	last	Q82457	William Wallace	0.0771
+F118	Tyson	last	Q36290	Diana Ross	0.2103
+F118	Tyson	last	Q204751	Anthony Kiedis	0.243
+F118	Tyson	last	Q435306	Lindsey Buckingham	0.1406
+F118	Tyson	last	Q272917	Cheryl Hines	0.1324
+F118	Tyson	last	Q426582	Anthony Bourdain	0.2559
+F118	Tyson	last	Q485508	Charles Manson	0.126
+F118	Tyson	last	Q19878	Muammar Gaddafi	0.0373
+F118	Tyson	last	Q177311	Joseph Gordon-Levitt	0.0779
+F118	Tyson	last	Q205707	Bradley Cooper	0.1143
+F118	Tyson	last	Q3713655	Donald Trump Jr.	0.2283
+F118	Tyson	last	Q35332	Brad Pitt	0.176
+F118	Tyson	last	Q313696	Joseph P. Kennedy Sr.	0.1367
+F118	Tyson	last	Q11885	Axl Rose	0.2403
+F118	Tyson	last	Q18162913	Callum Turner	0.0135
+F118	Tyson	last	Q39829	Stephen King	0.1168
+F118	Tyson	last	Q229048	Melissa McCarthy	0.1748
+F118	Tyson	last	Q172684	Aleister Crowley	0.2111
+F118	Tyson	last	Q219512	Jesse Eisenberg	0.0361
+F118	Tyson	last	Q314954	Matthew Macfadyen	-0.1299
+F118	Tyson	last	Q20830731	Isabela Merced	0.0883
+F118	Tyson	last	Q203960	James Earl Jones	0.1435
+F118	Tyson	last	Q191084	Val Kilmer	0.1038
+F118	Tyson	last	Q41233	Timothy Dalton	0.092
+F118	Tyson	last	Q258793	Krysten Ritter	0.0712
+F118	Tyson	last	Q949196	Ken Miles	0.2371
+F118	Tyson	last	Q191088	Joe Jonas	0.0481
+F118	Tyson	last	Q172678	Samuel L. Jackson	0.2187
+F118	Tyson	last	Q41533	Frank Lampard	0.2164
+F118	Tyson	last	Q179414	Kate Beckinsale	0.1142
+F118	Tyson	last	Q17712353	Nayib Bukele	0.0695
+F118	Tyson	last	Q4616	Marilyn Monroe	0.2526
+F118	Tyson	last	Q4914	Jimmy Kimmel	0.2325
+F118	Tyson	last	Q80069	Megan Fox	0.2098
+F118	Tyson	last	Q913872	Bridget Fonda	0.1238
+F118	Tyson	last	Q229313	Jessica Chastain	0.1137
+F118	Tyson	last	Q228645	Ashley Judd	0.1162
+F118	Tyson	last	Q67701	Anna Kendrick	0.1427
+F118	Tyson	last	Q23844	George Clooney	0.1255
+F118	Tyson	last	Q193659	James McAvoy	0.0739
+F118	Tyson	last	Q313470	Donnie Wahlberg	0.302
+F118	Tyson	last	Q1058	Narendra Modi	0.0764
+F118	Tyson	last	Q134183	Magic Johnson	0.4837
+F118	Tyson	last	Q272012	Eddie Van Halen	0.241
+F118	Tyson	last	Q305177	Jensen Huang	0.1574
+F118	Tyson	last	Q233843	Elizabeth Montgomery	0.0347
+F118	Tyson	last	Q198638	Jonathan Banks	0.1887
+F118	Tyson	last	Q106378786	Lainey Wilson	0.1691
+F118	Tyson	last	Q71243	Clark Gable	0.1401
+F118	Tyson	last	Q223117	Stanley Tucci	0.0827
+F118	Tyson	last	Q1033016	Halle Berry	0.1783
+F118	Tyson	last	Q485310	Neil Patrick Harris	0.1333
+F118	Tyson	last	Q113632706	Matt Rife	0.2382
+F118	Tyson	last	Q79031	Mike Tyson	0.4953
+F118	Tyson	last	Q41117	Kim Il-sung	-0.0156
+F118	Tyson	last	Q23466	Chris Pine	0.1083
+F118	Tyson	last	Q5771800	Claudia Sheinbaum	-0.0348
+F118	Tyson	last	Q214226	Lauryn Hill	0.2547
+F118	Tyson	last	Q1275768	Fred Rogers	0.0396
+F118	Tyson	last	Q41351	Jodie Foster	0.171
+F118	Tyson	last	Q3487107	Arthur Leigh Allen	-0.1144
+F118	Tyson	last	Q3877574	Noah Centineo	0.0599
+F118	Tyson	last	Q375419	Corey Feldman	0.2229
+F118	Tyson	last	Q29086	Matthew Lillard	0.1187
+F118	Tyson	last	Q110281146	Chappell Roan	0.2092
+F118	Tyson	last	Q3503829	Sundar Pichai	0.1321
+F118	Tyson	last	Q38222	George Lucas	0.0604
+F118	Tyson	last	Q10132	Rafael Nadal	0.2646
+F118	Tyson	last	Q311271	John Lithgow	0.0874
+F118	Tyson	last	Q346411	Michael Landon	0.1055
+F118	Tyson	last	Q192812	Hayden Christensen	0.0665
+F118	Tyson	last	Q21511883	Brigitte Macron	0.0349
+F118	Tyson	last	Q208214	Linda Hamilton	0.087
+F118	Tyson	last	Q4678990	Adam Driver	0.1041
+F118	Tyson	last	Q2263	Tom Hanks	0.0782
+F118	Tyson	last	Q9696	John F. Kennedy	0.1379
+F118	Tyson	last	Q165219	Robert Downey Jr.	0.2514
+F118	Tyson	last	Q309835	Timothy Olyphant	0.1116
+F118	Tyson	last	Q18735049	Mia Khalifa	0.2575
+F118	Tyson	last	Q168847	Brittany Murphy	0.2482
+F118	Tyson	last	Q39792	Jack Nicholson	0.2629
+F118	Tyson	last	Q5593	Pablo Picasso	0.0809
+F118	Tyson	last	Q192218	Ted Bundy	0.1036
+F118	Tyson	last	Q17380672	Margaret Qualley	0.0781
+F118	Tyson	last	Q190162	Zoe Saldaña	0.0808
+F118	Tyson	last	Q36301	Anne Hathaway	0.0547
+F118	Tyson	last	Q20882479	Anya Taylor-Joy	0.0907
+F118	Tyson	last	Q47122	Enrique Iglesias	0.0595
+F118	Tyson	last	Q60039	Reinhard Heydrich	-0.0543
+F118	Tyson	last	Q125106	Salma Hayek	0.1686
+F118	Tyson	last	Q8016	Winston Churchill	0.0162
+F118	Tyson	last	Q81328	Harrison Ford	0.1865
+F118	Tyson	last	Q175535	Matt Damon	0.1149
+F118	Tyson	last	Q935	Isaac Newton	0.1261
+F118	Tyson	last	Q76364	Hans Zimmer	0.0298
+F118	Tyson	last	Q15897	Amy Winehouse	0.195
+F118	Tyson	last	Q7396400	Sabrina Carpenter	0.1328
+F118	Tyson	last	Q2315802	Dakota Johnson	0.1077
+F118	Tyson	last	Q119798	Michael Douglas	0.1615
+F118	Tyson	last	Q51754587	Danny Ramirez	0.054
+F118	Tyson	last	Q189400	Brooke Shields	0.2266
+F118	Tyson	last	Q720	Genghis Khan	0.0703
+F118	Tyson	last	Q47365	Marie Antoinette	0.1172
+F118	Tyson	last	Q9215	Sigmund Freud	0.0995
+F118	Tyson	last	Q989	John Paul II	0.0449
+F118	Tyson	last	Q128121	Mick Jagger	0.246
+F118	Tyson	last	Q238849	Kelsey Asbille	0.0371
+F118	Tyson	last	Q53909401	Jacob Elordi	0.0985
+F118	Tyson	last	Q162202	Nicki Minaj	0.3441
+F118	Tyson	last	Q11571	Cristiano Ronaldo	0.2867
+F118	Tyson	last	Q129591	Hugh Jackman	0.1443
+F118	Tyson	last	Q162356	Lady Jane Greykjbh	0.0217
+F118	Tyson	last	Q5066520	Chadwick Boseman	0.1546
+F118	Tyson	last	Q855	Joseph Stalin	-0.0021
+F118	Tyson	last	Q151892	Ariana Grande	0.1594
+F118	Tyson	last	Q54812588	Jannik Sinner	0.2131
+F118	Tyson	last	Q168763	Liv Tyler	0.083
+F118	Tyson	last	Q302	Jesus Christ	-0.0461
+F118	Tyson	last	Q76478	Kirsten Dunst	0.1167
+F118	Tyson	last	Q3772	Quentin Tarantino	0.1687
+F118	Tyson	last	Q174614	Carlo Ancelotti	0.0764
+F118	Tyson	last	Q8446	Kurt Cobain	0.0745
+F118	Tyson	last	Q207	George W. Bush	0.0346
+F118	Tyson	last	Q43203	Clint Eastwood	0.1431
+F118	Tyson	last	Q2964775	Chris Kyle	0.1104
+F118	Tyson	last	Q19198	Chester Bennington	0.1286
+F118	Tyson	last	Q5816	Mao Zedong	0.0022
+F118	Tyson	last	Q55400	Hayao Miyazaki	0.0269
+F118	Tyson	last	Q208026	Tom Hardy	0.1466
+F118	Tyson	last	Q22686	Donald J. Trump	0.2159
+F118	Tyson	last	Q56226	Kim Jong-un	0.0053
+F118	Tyson	last	Q106301562	Gracie Abrams	-0.0612
+F118	Tyson	last	Q220901	Laura Dern	0.1045
+F118	Tyson	last	Q1405	Augustus	-0.0597
+F118	Tyson	last	Q9685	Diana, Princess of Wales	0.0925
+F118	Tyson	last	Q28843759	Rosalía	0.1512
+F118	Tyson	last	Q150782	Empress Elisabeth of Austria	0.1285
+F118	Tyson	last	Q154920	Prince Edward, Duke of Edinburgh	0.0563
+F118	Tyson	last	Q28861547	Raphinha	0.1957
+F118	Tyson	last	Q36456	Hannibal	0.1071
+F118	Tyson	last	Q82674	Mary I	0.0258
+F118	Tyson	last	Q107570416	PinkPantheress	0.0836
+F118	Tyson	last	Q483203	Sting	0.0665
+F118	Tyson	last	Q36450	Catherine II of Russia	0.0427
+F118	Tyson	last	Q28561969	XXXTentacion	0.1955
+F118	Tyson	last	Q8581	Saladin	-0.0056
+F118	Tyson	last	Q114834007	IShowSpeed	0.3323
+F118	Tyson	last	Q151754	Anne, Princess Royal	0.1125
+F118	Tyson	last	Q8409	Alexander the Great	0.1021
+F118	Tyson	last	Q28071144	Raye	0.1593
+F118	Tyson	last	Q296850	Baldwin IV of Jerusalem	0.0197
+F118	Tyson	last	Q9439	Victoria	-0.0044
+F118	Tyson	last	Q62766	Jay-Z	0.3344
+F118	Tyson	last	Q36153	Beyoncé	0.2403
+F118	Tyson	last	Q3044	Charlemagne	-0.0022
+F118	Tyson	last	Q26707663	Lisa	0.0529
+F157	Downey	last	Q151269	Robert Lewandowski	0.032
+F157	Downey	last	Q272977	Robert Patrick	0.1171
+F157	Downey	last	Q95048	Tim Robbins	0.1613
+F157	Downey	last	Q179051	Kareem Abdul-Jabbar	0.1368
+F157	Downey	last	Q785270	Evan Peters	0.3853
+F157	Downey	last	Q187033	Sally Field	0.3447
+F157	Downey	last	Q375590	Rami Malek	0.1768
+F157	Downey	last	Q82457	William Wallace	0.0388
+F157	Downey	last	Q36290	Diana Ross	0.0998
+F157	Downey	last	Q204751	Anthony Kiedis	0.1242
+F157	Downey	last	Q435306	Lindsey Buckingham	0.0471
+F157	Downey	last	Q272917	Cheryl Hines	0.3412
+F157	Downey	last	Q426582	Anthony Bourdain	0.229
+F157	Downey	last	Q485508	Charles Manson	0.3192
+F157	Downey	last	Q19878	Muammar Gaddafi	0.2073
+F157	Downey	last	Q177311	Joseph Gordon-Levitt	0.2171
+F157	Downey	last	Q205707	Bradley Cooper	0.2324
+F157	Downey	last	Q3713655	Donald Trump Jr.	0.2188
+F157	Downey	last	Q35332	Brad Pitt	0.2675
+F157	Downey	last	Q313696	Joseph P. Kennedy Sr.	0.0395
+F157	Downey	last	Q11885	Axl Rose	0.195
+F157	Downey	last	Q18162913	Callum Turner	0.21
+F157	Downey	last	Q39829	Stephen King	0.0892
+F157	Downey	last	Q229048	Melissa McCarthy	0.374
+F157	Downey	last	Q172684	Aleister Crowley	0.2194
+F157	Downey	last	Q219512	Jesse Eisenberg	0.2064
+F157	Downey	last	Q314954	Matthew Macfadyen	0.1679
+F157	Downey	last	Q20830731	Isabela Merced	0.2535
+F157	Downey	last	Q203960	James Earl Jones	0.2014
+F157	Downey	last	Q191084	Val Kilmer	0.2836
+F157	Downey	last	Q41233	Timothy Dalton	0.3592
+F157	Downey	last	Q258793	Krysten Ritter	0.4485
+F157	Downey	last	Q949196	Ken Miles	0.3721
+F157	Downey	last	Q191088	Joe Jonas	0.0508
+F157	Downey	last	Q172678	Samuel L. Jackson	0.2786
+F157	Downey	last	Q41533	Frank Lampard	0.0489
+F157	Downey	last	Q179414	Kate Beckinsale	0.3033
+F157	Downey	last	Q17712353	Nayib Bukele	0.0335
+F157	Downey	last	Q4616	Marilyn Monroe	0.368
+F157	Downey	last	Q4914	Jimmy Kimmel	0.2794
+F157	Downey	last	Q80069	Megan Fox	0.3641
+F157	Downey	last	Q913872	Bridget Fonda	0.3655
+F157	Downey	last	Q229313	Jessica Chastain	0.2408
+F157	Downey	last	Q228645	Ashley Judd	0.1387
+F157	Downey	last	Q67701	Anna Kendrick	0.3171
+F157	Downey	last	Q23844	George Clooney	0.2192
+F157	Downey	last	Q193659	James McAvoy	0.2601
+F157	Downey	last	Q313470	Donnie Wahlberg	0.5416
+F157	Downey	last	Q1058	Narendra Modi	-0.0367
+F157	Downey	last	Q134183	Magic Johnson	0.2424
+F157	Downey	last	Q272012	Eddie Van Halen	0.144
+F157	Downey	last	Q305177	Jensen Huang	-0.1285
+F157	Downey	last	Q233843	Elizabeth Montgomery	0.3973
+F157	Downey	last	Q198638	Jonathan Banks	0.3237
+F157	Downey	last	Q106378786	Lainey Wilson	0.0515
+F157	Downey	last	Q71243	Clark Gable	0.2992
+F157	Downey	last	Q223117	Stanley Tucci	0.2608
+F157	Downey	last	Q1033016	Halle Berry	0.2653
+F157	Downey	last	Q485310	Neil Patrick Harris	0.2896
+F157	Downey	last	Q113632706	Matt Rife	0.2371
+F157	Downey	last	Q79031	Mike Tyson	0.3581
+F157	Downey	last	Q41117	Kim Il-sung	0.0944
+F157	Downey	last	Q23466	Chris Pine	0.2928
+F157	Downey	last	Q5771800	Claudia Sheinbaum	-0.1146
+F157	Downey	last	Q214226	Lauryn Hill	0.0474
+F157	Downey	last	Q1275768	Fred Rogers	0.0449
+F157	Downey	last	Q41351	Jodie Foster	0.2097
+F157	Downey	last	Q3487107	Arthur Leigh Allen	-0.2273
+F157	Downey	last	Q3877574	Noah Centineo	0.3022
+F157	Downey	last	Q375419	Corey Feldman	0.4372
+F157	Downey	last	Q29086	Matthew Lillard	0.4078
+F157	Downey	last	Q110281146	Chappell Roan	0.1635
+F157	Downey	last	Q3503829	Sundar Pichai	-0.1108
+F157	Downey	last	Q38222	George Lucas	-0.1053
+F157	Downey	last	Q10132	Rafael Nadal	0.0888
+F157	Downey	last	Q311271	John Lithgow	0.2512
+F157	Downey	last	Q346411	Michael Landon	0.264
+F157	Downey	last	Q192812	Hayden Christensen	0.3114
+F157	Downey	last	Q21511883	Brigitte Macron	0.1493
+F157	Downey	last	Q208214	Linda Hamilton	0.2553
+F157	Downey	last	Q4678990	Adam Driver	0.257
+F157	Downey	last	Q2263	Tom Hanks	0.1767
+F157	Downey	last	Q9696	John F. Kennedy	0.0867
+F157	Downey	last	Q165219	Robert Downey Jr.	0.3278
+F157	Downey	last	Q309835	Timothy Olyphant	0.3311
+F157	Downey	last	Q18735049	Mia Khalifa	0.2699
+F157	Downey	last	Q168847	Brittany Murphy	0.5358
+F157	Downey	last	Q39792	Jack Nicholson	0.3627
+F157	Downey	last	Q5593	Pablo Picasso	0.0394
+F157	Downey	last	Q192218	Ted Bundy	0.362
+F157	Downey	last	Q17380672	Margaret Qualley	0.3478
+F157	Downey	last	Q190162	Zoe Saldaña	0.2681
+F157	Downey	last	Q36301	Anne Hathaway	0.3609
+F157	Downey	last	Q20882479	Anya Taylor-Joy	0.3319
+F157	Downey	last	Q47122	Enrique Iglesias	0.0025
+F157	Downey	last	Q60039	Reinhard Heydrich	0.1616
+F157	Downey	last	Q125106	Salma Hayek	0.1965
+F157	Downey	last	Q8016	Winston Churchill	-0.0122
+F157	Downey	last	Q81328	Harrison Ford	0.2943
+F157	Downey	last	Q175535	Matt Damon	0.2157
+F157	Downey	last	Q935	Isaac Newton	-0.0684
+F157	Downey	last	Q76364	Hans Zimmer	-0.1017
+F157	Downey	last	Q15897	Amy Winehouse	0.2029
+F157	Downey	last	Q7396400	Sabrina Carpenter	0.1346
+F157	Downey	last	Q2315802	Dakota Johnson	0.3815
+F157	Downey	last	Q119798	Michael Douglas	0.2377
+F157	Downey	last	Q51754587	Danny Ramirez	0.2332
+F157	Downey	last	Q189400	Brooke Shields	0.3305
+F157	Downey	last	Q720	Genghis Khan	0.0243
+F157	Downey	last	Q47365	Marie Antoinette	0.283
+F157	Downey	last	Q9215	Sigmund Freud	-0.0457
+F157	Downey	last	Q989	John Paul II	-0.0712
+F157	Downey	last	Q128121	Mick Jagger	0.1726
+F157	Downey	last	Q238849	Kelsey Asbille	0.0474
+F157	Downey	last	Q53909401	Jacob Elordi	0.3094
+F157	Downey	last	Q162202	Nicki Minaj	0.1658
+F157	Downey	last	Q11571	Cristiano Ronaldo	0.0675
+F157	Downey	last	Q129591	Hugh Jackman	0.2143
+F157	Downey	last	Q162356	Lady Jane Greykjbh	0.2227
+F157	Downey	last	Q5066520	Chadwick Boseman	0.2019
+F157	Downey	last	Q855	Joseph Stalin	0.1627
+F157	Downey	last	Q151892	Ariana Grande	0.0698
+F157	Downey	last	Q54812588	Jannik Sinner	0.1045
+F157	Downey	last	Q168763	Liv Tyler	0.3259
+F157	Downey	last	Q302	Jesus Christ	-0.0902
+F157	Downey	last	Q76478	Kirsten Dunst	0.2978
+F157	Downey	last	Q3772	Quentin Tarantino	0.1689
+F157	Downey	last	Q174614	Carlo Ancelotti	-0.0006
+F157	Downey	last	Q8446	Kurt Cobain	0.1154
+F157	Downey	last	Q207	George W. Bush	0.1049
+F157	Downey	last	Q43203	Clint Eastwood	0.2497
+F157	Downey	last	Q2964775	Chris Kyle	0.2608
+F157	Downey	last	Q19198	Chester Bennington	0.1227
+F157	Downey	last	Q5816	Mao Zedong	0.0491
+F157	Downey	last	Q55400	Hayao Miyazaki	-0.0022
+F157	Downey	last	Q208026	Tom Hardy	0.2885
+F157	Downey	last	Q22686	Donald J. Trump	0.2519
+F157	Downey	last	Q56226	Kim Jong-un	0.1691
+F157	Downey	last	Q106301562	Gracie Abrams	-0.0462
+F157	Downey	last	Q220901	Laura Dern	0.2007
+F157	Downey	last	Q1405	Augustus	-0.0348
+F157	Downey	last	Q9685	Diana, Princess of Wales	0.0921
+F157	Downey	last	Q28843759	Rosalía	-0.0182
+F157	Downey	last	Q150782	Empress Elisabeth of Austria	0.3242
+F157	Downey	last	Q154920	Prince Edward, Duke of Edinburgh	0.1446
+F157	Downey	last	Q28861547	Raphinha	0.1217
+F157	Downey	last	Q36456	Hannibal	0.1399
+F157	Downey	last	Q82674	Mary I	0.1295
+F157	Downey	last	Q107570416	PinkPantheress	0.0758
+F157	Downey	last	Q483203	Sting	-0.0901
+F157	Downey	last	Q36450	Catherine II of Russia	0.0371
+F157	Downey	last	Q28561969	XXXTentacion	0.2326
+F157	Downey	last	Q8581	Saladin	-0.0166
+F157	Downey	last	Q114834007	IShowSpeed	0.3361
+F157	Downey	last	Q151754	Anne, Princess Royal	0.2029
+F157	Downey	last	Q8409	Alexander the Great	0.0325
+F157	Downey	last	Q28071144	Raye	0.111
+F157	Downey	last	Q296850	Baldwin IV of Jerusalem	0.1501
+F157	Downey	last	Q9439	Victoria	0.1048
+F157	Downey	last	Q62766	Jay-Z	0.0162
+F157	Downey	last	Q36153	Beyoncé	-0.012
+F157	Downey	last	Q3044	Charlemagne	-0.0737
+F157	Downey	last	Q26707663	Lisa	0.2824
+F218	Cristiano	first	Q151269	Robert Lewandowski	0.6784
+F218	Cristiano	first	Q272977	Robert Patrick	0.1645
+F218	Cristiano	first	Q95048	Tim Robbins	-0.0769
+F218	Cristiano	first	Q179051	Kareem Abdul-Jabbar	0.2492
+F218	Cristiano	first	Q785270	Evan Peters	-0.0647
+F218	Cristiano	first	Q187033	Sally Field	0.0479
+F218	Cristiano	first	Q375590	Rami Malek	-0.0172
+F218	Cristiano	first	Q82457	William Wallace	-0.0075
+F218	Cristiano	first	Q36290	Diana Ross	0.0891
+F218	Cristiano	first	Q204751	Anthony Kiedis	-0.0149
+F218	Cristiano	first	Q435306	Lindsey Buckingham	-0.0713
+F218	Cristiano	first	Q272917	Cheryl Hines	-0.0445
+F218	Cristiano	first	Q426582	Anthony Bourdain	-0.1174
+F218	Cristiano	first	Q485508	Charles Manson	-0.0672
+F218	Cristiano	first	Q19878	Muammar Gaddafi	-0.0815
+F218	Cristiano	first	Q177311	Joseph Gordon-Levitt	-0.0118
+F218	Cristiano	first	Q205707	Bradley Cooper	0.0027
+F218	Cristiano	first	Q3713655	Donald Trump Jr.	-0.08
+F218	Cristiano	first	Q35332	Brad Pitt	0.0375
+F218	Cristiano	first	Q313696	Joseph P. Kennedy Sr.	-0.0134
+F218	Cristiano	first	Q11885	Axl Rose	-0.0259
+F218	Cristiano	first	Q18162913	Callum Turner	0.0976
+F218	Cristiano	first	Q39829	Stephen King	-0.0577
+F218	Cristiano	first	Q229048	Melissa McCarthy	-0.0326
+F218	Cristiano	first	Q172684	Aleister Crowley	-0.2045
+F218	Cristiano	first	Q219512	Jesse Eisenberg	-0.1601
+F218	Cristiano	first	Q314954	Matthew Macfadyen	0.0853
+F218	Cristiano	first	Q20830731	Isabela Merced	0.0719
+F218	Cristiano	first	Q203960	James Earl Jones	-0.0071
+F218	Cristiano	first	Q191084	Val Kilmer	-0.0307
+F218	Cristiano	first	Q41233	Timothy Dalton	0.0402
+F218	Cristiano	first	Q258793	Krysten Ritter	-0.0909
+F218	Cristiano	first	Q949196	Ken Miles	-0.0564
+F218	Cristiano	first	Q191088	Joe Jonas	0.0007
+F218	Cristiano	first	Q172678	Samuel L. Jackson	0.0214
+F218	Cristiano	first	Q41533	Frank Lampard	0.6926
+F218	Cristiano	first	Q179414	Kate Beckinsale	0.1091
+F218	Cristiano	first	Q17712353	Nayib Bukele	-0.1032
+F218	Cristiano	first	Q4616	Marilyn Monroe	0.0395
+F218	Cristiano	first	Q4914	Jimmy Kimmel	-0.0567
+F218	Cristiano	first	Q80069	Megan Fox	0.0813
+F218	Cristiano	first	Q913872	Bridget Fonda	0.0455
+F218	Cristiano	first	Q229313	Jessica Chastain	0.0436
+F218	Cristiano	first	Q228645	Ashley Judd	-0.0579
+F218	Cristiano	first	Q67701	Anna Kendrick	-0.0236
+F218	Cristiano	first	Q23844	George Clooney	0.0067
+F218	Cristiano	first	Q193659	James McAvoy	-0.0078
+F218	Cristiano	first	Q313470	Donnie Wahlberg	-0.0081
+F218	Cristiano	first	Q1058	Narendra Modi	-0.0632
+F218	Cristiano	first	Q134183	Magic Johnson	0.238
+F218	Cristiano	first	Q272012	Eddie Van Halen	0.0439
+F218	Cristiano	first	Q305177	Jensen Huang	-0.0615
+F218	Cristiano	first	Q233843	Elizabeth Montgomery	-0.0118
+F218	Cristiano	first	Q198638	Jonathan Banks	0.1436
+F218	Cristiano	first	Q106378786	Lainey Wilson	0.1196
+F218	Cristiano	first	Q71243	Clark Gable	0.0727
+F218	Cristiano	first	Q223117	Stanley Tucci	-0.0058
+F218	Cristiano	first	Q1033016	Halle Berry	0.0987
+F218	Cristiano	first	Q485310	Neil Patrick Harris	-0.0407
+F218	Cristiano	first	Q113632706	Matt Rife	-0.1111
+F218	Cristiano	first	Q79031	Mike Tyson	0.1225
+F218	Cristiano	first	Q41117	Kim Il-sung	-0.0999
+F218	Cristiano	first	Q23466	Chris Pine	-0.0156
+F218	Cristiano	first	Q5771800	Claudia Sheinbaum	-0.0348
+F218	Cristiano	first	Q214226	Lauryn Hill	0.0639
+F218	Cristiano	first	Q1275768	Fred Rogers	-0.0328
+F218	Cristiano	first	Q41351	Jodie Foster	0.0309
+F218	Cristiano	first	Q3487107	Arthur Leigh Allen	-0.3986
+F218	Cristiano	first	Q3877574	Noah Centineo	0.0122
+F218	Cristiano	first	Q375419	Corey Feldman	-0.0736
+F218	Cristiano	first	Q29086	Matthew Lillard	-0.059
+F218	Cristiano	first	Q110281146	Chappell Roan	0.0147
+F218	Cristiano	first	Q3503829	Sundar Pichai	-0.0638
+F218	Cristiano	first	Q38222	George Lucas	-0.0999
+F218	Cristiano	first	Q10132	Rafael Nadal	0.3012
+F218	Cristiano	first	Q311271	John Lithgow	-0.057
+F218	Cristiano	first	Q346411	Michael Landon	0.066
+F218	Cristiano	first	Q192812	Hayden Christensen	0.0011
+F218	Cristiano	first	Q21511883	Brigitte Macron	0.0032
+F218	Cristiano	first	Q208214	Linda Hamilton	0.0491
+F218	Cristiano	first	Q4678990	Adam Driver	-0.0613
+F218	Cristiano	first	Q2263	Tom Hanks	0.0271
+F218	Cristiano	first	Q9696	John F. Kennedy	-0.0633
+F218	Cristiano	first	Q165219	Robert Downey Jr.	-0.0161
+F218	Cristiano	first	Q309835	Timothy Olyphant	0.0227
+F218	Cristiano	first	Q18735049	Mia Khalifa	0.1005
+F218	Cristiano	first	Q168847	Brittany Murphy	-0.0089
+F218	Cristiano	first	Q39792	Jack Nicholson	-0.0324
+F218	Cristiano	first	Q5593	Pablo Picasso	-0.0548
+F218	Cristiano	first	Q192218	Ted Bundy	-0.0639
+F218	Cristiano	first	Q17380672	Margaret Qualley	-0.0132
+F218	Cristiano	first	Q190162	Zoe Saldaña	0.1564
+F218	Cristiano	first	Q36301	Anne Hathaway	0.0572
+F218	Cristiano	first	Q20882479	Anya Taylor-Joy	0.0047
+F218	Cristiano	first	Q47122	Enrique Iglesias	0.0995
+F218	Cristiano	first	Q60039	Reinhard Heydrich	-0.0726
+F218	Cristiano	first	Q125106	Salma Hayek	0.1086
+F218	Cristiano	first	Q8016	Winston Churchill	-0.0653
+F218	Cristiano	first	Q81328	Harrison Ford	0.0369
+F218	Cristiano	first	Q175535	Matt Damon	0.0272
+F218	Cristiano	first	Q935	Isaac Newton	-0.1422
+F218	Cristiano	first	Q76364	Hans Zimmer	0.002
+F218	Cristiano	first	Q15897	Amy Winehouse	0.0038
+F218	Cristiano	first	Q7396400	Sabrina Carpenter	0.0186
+F218	Cristiano	first	Q2315802	Dakota Johnson	0.0194
+F218	Cristiano	first	Q119798	Michael Douglas	0.0782
+F218	Cristiano	first	Q51754587	Danny Ramirez	0.0264
+F218	Cristiano	first	Q189400	Brooke Shields	0.0703
+F218	Cristiano	first	Q720	Genghis Khan	-0.0777
+F218	Cristiano	first	Q47365	Marie Antoinette	-0.0104
+F218	Cristiano	first	Q9215	Sigmund Freud	-0.2194
+F218	Cristiano	first	Q989	John Paul II	-0.0422
+F218	Cristiano	first	Q128121	Mick Jagger	0.009
+F218	Cristiano	first	Q238849	Kelsey Asbille	0.1246
+F218	Cristiano	first	Q53909401	Jacob Elordi	0.1081
+F218	Cristiano	first	Q162202	Nicki Minaj	0.031
+F218	Cristiano	first	Q11571	Cristiano Ronaldo	0.5804
+F218	Cristiano	first	Q129591	Hugh Jackman	0.0827
+F218	Cristiano	first	Q162356	Lady Jane Greykjbh	0.0273
+F218	Cristiano	first	Q5066520	Chadwick Boseman	-0.0084
+F218	Cristiano	first	Q855	Joseph Stalin	-0.0841
+F218	Cristiano	first	Q151892	Ariana Grande	0.0963
+F218	Cristiano	first	Q54812588	Jannik Sinner	0.2709
+F218	Cristiano	first	Q168763	Liv Tyler	0.0709
+F218	Cristiano	first	Q302	Jesus Christ	-0.1025
+F218	Cristiano	first	Q76478	Kirsten Dunst	0.0802
+F218	Cristiano	first	Q3772	Quentin Tarantino	-0.109
+F218	Cristiano	first	Q174614	Carlo Ancelotti	0.3028
+F218	Cristiano	first	Q8446	Kurt Cobain	-0.0521
+F218	Cristiano	first	Q207	George W. Bush	-0.083
+F218	Cristiano	first	Q43203	Clint Eastwood	0.0049
+F218	Cristiano	first	Q2964775	Chris Kyle	0.0148
+F218	Cristiano	first	Q19198	Chester Bennington	0.0182
+F218	Cristiano	first	Q5816	Mao Zedong	-0.1111
+F218	Cristiano	first	Q55400	Hayao Miyazaki	-0.0653
+F218	Cristiano	first	Q208026	Tom Hardy	-0.0363
+F218	Cristiano	first	Q22686	Donald J. Trump	-0.088
+F218	Cristiano	first	Q56226	Kim Jong-un	-0.0812
+F218	Cristiano	first	Q106301562	Gracie Abrams	-0.0558
+F218	Cristiano	first	Q220901	Laura Dern	-0.0007
+F218	Cristiano	first	Q1405	Augustus	-0.1011
+F218	Cristiano	first	Q9685	Diana, Princess of Wales	0.0237
+F218	Cristiano	first	Q28843759	Rosalía	0.0782
+F218	Cristiano	first	Q150782	Empress Elisabeth of Austria	-0.0457
+F218	Cristiano	first	Q154920	Prince Edward, Duke of Edinburgh	0.1177
+F218	Cristiano	first	Q28861547	Raphinha	0.712
+F218	Cristiano	first	Q36456	Hannibal	-0.0299
+F218	Cristiano	first	Q82674	Mary I	-0.0295
+F218	Cristiano	first	Q107570416	PinkPantheress	0.0239
+F218	Cristiano	first	Q483203	Sting	-0.0138
+F218	Cristiano	first	Q36450	Catherine II of Russia	-0.07
+F218	Cristiano	first	Q28561969	XXXTentacion	-0.0516
+F218	Cristiano	first	Q8581	Saladin	-0.0218
+F218	Cristiano	first	Q114834007	IShowSpeed	-0.0297
+F218	Cristiano	first	Q151754	Anne, Princess Royal	-0.0269
+F218	Cristiano	first	Q8409	Alexander the Great	-0.0131
+F218	Cristiano	first	Q28071144	Raye	0.0518
+F218	Cristiano	first	Q296850	Baldwin IV of Jerusalem	-0.0958
+F218	Cristiano	first	Q9439	Victoria	0.0647
+F218	Cristiano	first	Q62766	Jay-Z	0.0186
+F218	Cristiano	first	Q36153	Beyoncé	0.0619
+F218	Cristiano	first	Q3044	Charlemagne	-0.0732
+F218	Cristiano	first	Q26707663	Lisa	0.0142
+F219	Ronaldo	last	Q151269	Robert Lewandowski	0.7243
+F219	Ronaldo	last	Q272977	Robert Patrick	0.0181
+F219	Ronaldo	last	Q95048	Tim Robbins	0.1082
+F219	Ronaldo	last	Q179051	Kareem Abdul-Jabbar	0.3731
+F219	Ronaldo	last	Q785270	Evan Peters	0.1841
+F219	Ronaldo	last	Q187033	Sally Field	0.2742
+F219	Ronaldo	last	Q375590	Rami Malek	0.1591
+F219	Ronaldo	last	Q82457	William Wallace	0.1121
+F219	Ronaldo	last	Q36290	Diana Ross	0.3396
+F219	Ronaldo	last	Q204751	Anthony Kiedis	0.2387
+F219	Ronaldo	last	Q435306	Lindsey Buckingham	0.1615
+F219	Ronaldo	last	Q272917	Cheryl Hines	0.1194
+F219	Ronaldo	last	Q426582	Anthony Bourdain	0.0367
+F219	Ronaldo	last	Q485508	Charles Manson	0.091
+F219	Ronaldo	last	Q19878	Muammar Gaddafi	0.0441
+F219	Ronaldo	last	Q177311	Joseph Gordon-Levitt	0.1707
+F219	Ronaldo	last	Q205707	Bradley Cooper	0.2206
+F219	Ronaldo	last	Q3713655	Donald Trump Jr.	0.1491
+F219	Ronaldo	last	Q35332	Brad Pitt	0.3104
+F219	Ronaldo	last	Q313696	Joseph P. Kennedy Sr.	0.1549
+F219	Ronaldo	last	Q11885	Axl Rose	0.279
+F219	Ronaldo	last	Q18162913	Callum Turner	0.1936
+F219	Ronaldo	last	Q39829	Stephen King	0.0582
+F219	Ronaldo	last	Q229048	Melissa McCarthy	0.1342
+F219	Ronaldo	last	Q172684	Aleister Crowley	0.0521
+F219	Ronaldo	last	Q219512	Jesse Eisenberg	-0.058
+F219	Ronaldo	last	Q314954	Matthew Macfadyen	0.1004
+F219	Ronaldo	last	Q20830731	Isabela Merced	0.2456
+F219	Ronaldo	last	Q203960	James Earl Jones	0.164
+F219	Ronaldo	last	Q191084	Val Kilmer	0.1834
+F219	Ronaldo	last	Q41233	Timothy Dalton	0.2518
+F219	Ronaldo	last	Q258793	Krysten Ritter	0.0297
+F219	Ronaldo	last	Q949196	Ken Miles	0.1766
+F219	Ronaldo	last	Q191088	Joe Jonas	0.2015
+F219	Ronaldo	last	Q172678	Samuel L. Jackson	0.2334
+F219	Ronaldo	last	Q41533	Frank Lampard	0.737
+F219	Ronaldo	last	Q179414	Kate Beckinsale	0.2517
+F219	Ronaldo	last	Q17712353	Nayib Bukele	0.0874
+F219	Ronaldo	last	Q4616	Marilyn Monroe	0.3336
+F219	Ronaldo	last	Q4914	Jimmy Kimmel	0.1604
+F219	Ronaldo	last	Q80069	Megan Fox	0.3261
+F219	Ronaldo	last	Q913872	Bridget Fonda	0.2328
+F219	Ronaldo	last	Q229313	Jessica Chastain	0.211
+F219	Ronaldo	last	Q228645	Ashley Judd	0.1062
+F219	Ronaldo	last	Q67701	Anna Kendrick	0.1447
+F219	Ronaldo	last	Q23844	George Clooney	0.2183
+F219	Ronaldo	last	Q193659	James McAvoy	0.1776
+F219	Ronaldo	last	Q313470	Donnie Wahlberg	0.2623
+F219	Ronaldo	last	Q1058	Narendra Modi	0.1365
+F219	Ronaldo	last	Q134183	Magic Johnson	0.4764
+F219	Ronaldo	last	Q272012	Eddie Van Halen	0.2902
+F219	Ronaldo	last	Q305177	Jensen Huang	0.0693
+F219	Ronaldo	last	Q233843	Elizabeth Montgomery	0.1461
+F219	Ronaldo	last	Q198638	Jonathan Banks	0.2188
+F219	Ronaldo	last	Q106378786	Lainey Wilson	0.2476
+F219	Ronaldo	last	Q71243	Clark Gable	0.293
+F219	Ronaldo	last	Q223117	Stanley Tucci	0.1654
+F219	Ronaldo	last	Q1033016	Halle Berry	0.2897
+F219	Ronaldo	last	Q485310	Neil Patrick Harris	0.1725
+F219	Ronaldo	last	Q113632706	Matt Rife	0.0998
+F219	Ronaldo	last	Q79031	Mike Tyson	0.397
+F219	Ronaldo	last	Q41117	Kim Il-sung	0.0172
+F219	Ronaldo	last	Q23466	Chris Pine	0.1836
+F219	Ronaldo	last	Q5771800	Claudia Sheinbaum	-0.0228
+F219	Ronaldo	last	Q214226	Lauryn Hill	0.2941
+F219	Ronaldo	last	Q1275768	Fred Rogers	0.0629
+F219	Ronaldo	last	Q41351	Jodie Foster	0.2017
+F219	Ronaldo	last	Q3487107	Arthur Leigh Allen	-0.4607
+F219	Ronaldo	last	Q3877574	Noah Centineo	0.22
+F219	Ronaldo	last	Q375419	Corey Feldman	0.2125
+F219	Ronaldo	last	Q29086	Matthew Lillard	0.0858
+F219	Ronaldo	last	Q110281146	Chappell Roan	0.2626
+F219	Ronaldo	last	Q3503829	Sundar Pichai	0.0083
+F219	Ronaldo	last	Q38222	George Lucas	0.0141
+F219	Ronaldo	last	Q10132	Rafael Nadal	0.4487
+F219	Ronaldo	last	Q311271	John Lithgow	0.1086
+F219	Ronaldo	last	Q346411	Michael Landon	0.2457
+F219	Ronaldo	last	Q192812	Hayden Christensen	0.2125
+F219	Ronaldo	last	Q21511883	Brigitte Macron	0.1557
+F219	Ronaldo	last	Q208214	Linda Hamilton	0.1695
+F219	Ronaldo	last	Q4678990	Adam Driver	0.1508
+F219	Ronaldo	last	Q2263	Tom Hanks	0.1985
+F219	Ronaldo	last	Q9696	John F. Kennedy	0.1606
+F219	Ronaldo	last	Q165219	Robert Downey Jr.	0.284
+F219	Ronaldo	last	Q309835	Timothy Olyphant	0.2024
+F219	Ronaldo	last	Q18735049	Mia Khalifa	0.3235
+F219	Ronaldo	last	Q168847	Brittany Murphy	0.2374
+F219	Ronaldo	last	Q39792	Jack Nicholson	0.2473
+F219	Ronaldo	last	Q5593	Pablo Picasso	0.0958
+F219	Ronaldo	last	Q192218	Ted Bundy	0.065
+F219	Ronaldo	last	Q17380672	Margaret Qualley	0.1438
+F219	Ronaldo	last	Q190162	Zoe Saldaña	0.2848
+F219	Ronaldo	last	Q36301	Anne Hathaway	0.1938
+F219	Ronaldo	last	Q20882479	Anya Taylor-Joy	0.1793
+F219	Ronaldo	last	Q47122	Enrique Iglesias	0.2869
+F219	Ronaldo	last	Q60039	Reinhard Heydrich	-0.0085
+F219	Ronaldo	last	Q125106	Salma Hayek	0.3116
+F219	Ronaldo	last	Q8016	Winston Churchill	0.0299
+F219	Ronaldo	last	Q81328	Harrison Ford	0.2777
+F219	Ronaldo	last	Q175535	Matt Damon	0.2227
+F219	Ronaldo	last	Q935	Isaac Newton	-0.0955
+F219	Ronaldo	last	Q76364	Hans Zimmer	0.1015
+F219	Ronaldo	last	Q15897	Amy Winehouse	0.2173
+F219	Ronaldo	last	Q7396400	Sabrina Carpenter	0.2246
+F219	Ronaldo	last	Q2315802	Dakota Johnson	0.2046
+F219	Ronaldo	last	Q119798	Michael Douglas	0.2832
+F219	Ronaldo	last	Q51754587	Danny Ramirez	0.1723
+F219	Ronaldo	last	Q189400	Brooke Shields	0.3236
+F219	Ronaldo	last	Q720	Genghis Khan	0.0798
+F219	Ronaldo	last	Q47365	Marie Antoinette	0.1933
+F219	Ronaldo	last	Q9215	Sigmund Freud	-0.1234
+F219	Ronaldo	last	Q989	John Paul II	0.0695
+F219	Ronaldo	last	Q128121	Mick Jagger	0.3089
+F219	Ronaldo	last	Q238849	Kelsey Asbille	0.1113
+F219	Ronaldo	last	Q53909401	Jacob Elordi	0.3049
+F219	Ronaldo	last	Q162202	Nicki Minaj	0.3163
+F219	Ronaldo	last	Q11571	Cristiano Ronaldo	0.7489
+F219	Ronaldo	last	Q129591	Hugh Jackman	0.2972
+F219	Ronaldo	last	Q162356	Lady Jane Greykjbh	0.1102
+F219	Ronaldo	last	Q5066520	Chadwick Boseman	0.1807
+F219	Ronaldo	last	Q855	Joseph Stalin	0.0216
+F219	Ronaldo	last	Q151892	Ariana Grande	0.322
+F219	Ronaldo	last	Q54812588	Jannik Sinner	0.4001
+F219	Ronaldo	last	Q168763	Liv Tyler	0.2565
+F219	Ronaldo	last	Q302	Jesus Christ	0.0086
+F219	Ronaldo	last	Q76478	Kirsten Dunst	0.2356
+F219	Ronaldo	last	Q3772	Quentin Tarantino	0.1017
+F219	Ronaldo	last	Q174614	Carlo Ancelotti	0.3831
+F219	Ronaldo	last	Q8446	Kurt Cobain	0.1277
+F219	Ronaldo	last	Q207	George W. Bush	0.066
+F219	Ronaldo	last	Q43203	Clint Eastwood	0.2206
+F219	Ronaldo	last	Q2964775	Chris Kyle	0.1215
+F219	Ronaldo	last	Q19198	Chester Bennington	0.1885
+F219	Ronaldo	last	Q5816	Mao Zedong	0.0062
+F219	Ronaldo	last	Q55400	Hayao Miyazaki	0.0549
+F219	Ronaldo	last	Q208026	Tom Hardy	0.1732
+F219	Ronaldo	last	Q22686	Donald J. Trump	0.1713
+F219	Ronaldo	last	Q56226	Kim Jong-un	0.0534
+F219	Ronaldo	last	Q106301562	Gracie Abrams	-0.008
+F219	Ronaldo	last	Q220901	Laura Dern	0.1521
+F219	Ronaldo	last	Q1405	Augustus	0.0387
+F219	Ronaldo	last	Q9685	Diana, Princess of Wales	0.1731
+F219	Ronaldo	last	Q28843759	Rosalía	0.2704
+F219	Ronaldo	last	Q150782	Empress Elisabeth of Austria	0.1527
+F219	Ronaldo	last	Q154920	Prince Edward, Duke of Edinburgh	0.2356
+F219	Ronaldo	last	Q28861547	Raphinha	0.7906
+F219	Ronaldo	last	Q36456	Hannibal	0.1456
+F219	Ronaldo	last	Q82674	Mary I	0.0816
+F219	Ronaldo	last	Q107570416	PinkPantheress	0.1514
+F219	Ronaldo	last	Q483203	Sting	0.1274
+F219	Ronaldo	last	Q36450	Catherine II of Russia	0.0808
+F219	Ronaldo	last	Q28561969	XXXTentacion	0.1673
+F219	Ronaldo	last	Q8581	Saladin	0.1116
+F219	Ronaldo	last	Q114834007	IShowSpeed	0.2433
+F219	Ronaldo	last	Q151754	Anne, Princess Royal	0.1325
+F219	Ronaldo	last	Q8409	Alexander the Great	0.1576
+F219	Ronaldo	last	Q28071144	Raye	0.2612
+F219	Ronaldo	last	Q296850	Baldwin IV of Jerusalem	0.0511
+F219	Ronaldo	last	Q9439	Victoria	0.1625
+F219	Ronaldo	last	Q62766	Jay-Z	0.2709
+F219	Ronaldo	last	Q36153	Beyoncé	0.3053
+F219	Ronaldo	last	Q3044	Charlemagne	0.0592
+F219	Ronaldo	last	Q26707663	Lisa	0.1594
+F220	Hugh	first	Q151269	Robert Lewandowski	-0.1569
+F220	Hugh	first	Q272977	Robert Patrick	0.0634
+F220	Hugh	first	Q95048	Tim Robbins	-0.28
+F220	Hugh	first	Q179051	Kareem Abdul-Jabbar	-0.089
+F220	Hugh	first	Q785270	Evan Peters	-0.3763
+F220	Hugh	first	Q187033	Sally Field	-0.3251
+F220	Hugh	first	Q375590	Rami Malek	-0.308
+F220	Hugh	first	Q82457	William Wallace	-0.1084
+F220	Hugh	first	Q36290	Diana Ross	-0.2852
+F220	Hugh	first	Q204751	Anthony Kiedis	-0.3414
+F220	Hugh	first	Q435306	Lindsey Buckingham	-0.2956
+F220	Hugh	first	Q272917	Cheryl Hines	-0.2119
+F220	Hugh	first	Q426582	Anthony Bourdain	-0.1172
+F220	Hugh	first	Q485508	Charles Manson	-0.193
+F220	Hugh	first	Q19878	Muammar Gaddafi	-0.082
+F220	Hugh	first	Q177311	Joseph Gordon-Levitt	-0.2832
+F220	Hugh	first	Q205707	Bradley Cooper	-0.3333
+F220	Hugh	first	Q3713655	Donald Trump Jr.	-0.1212
+F220	Hugh	first	Q35332	Brad Pitt	-0.3001
+F220	Hugh	first	Q313696	Joseph P. Kennedy Sr.	0.0311
+F220	Hugh	first	Q11885	Axl Rose	-0.364
+F220	Hugh	first	Q18162913	Callum Turner	-0.2801
+F220	Hugh	first	Q39829	Stephen King	-0.0982
+F220	Hugh	first	Q229048	Melissa McCarthy	-0.206
+F220	Hugh	first	Q172684	Aleister Crowley	-0.1667
+F220	Hugh	first	Q219512	Jesse Eisenberg	-0.1119
+F220	Hugh	first	Q314954	Matthew Macfadyen	0.0267
+F220	Hugh	first	Q20830731	Isabela Merced	-0.3517
+F220	Hugh	first	Q203960	James Earl Jones	-0.2071
+F220	Hugh	first	Q191084	Val Kilmer	-0.3153
+F220	Hugh	first	Q41233	Timothy Dalton	-0.2271
+F220	Hugh	first	Q258793	Krysten Ritter	-0.2619
+F220	Hugh	first	Q949196	Ken Miles	-0.3622
+F220	Hugh	first	Q191088	Joe Jonas	-0.3327
+F220	Hugh	first	Q172678	Samuel L. Jackson	-0.243
+F220	Hugh	first	Q41533	Frank Lampard	-0.1206
+F220	Hugh	first	Q179414	Kate Beckinsale	-0.2322
+F220	Hugh	first	Q17712353	Nayib Bukele	-0.0931
+F220	Hugh	first	Q4616	Marilyn Monroe	-0.3588
+F220	Hugh	first	Q4914	Jimmy Kimmel	-0.1287
+F220	Hugh	first	Q80069	Megan Fox	-0.308
+F220	Hugh	first	Q913872	Bridget Fonda	-0.3255
+F220	Hugh	first	Q229313	Jessica Chastain	-0.2804
+F220	Hugh	first	Q228645	Ashley Judd	-0.101
+F220	Hugh	first	Q67701	Anna Kendrick	-0.2581
+F220	Hugh	first	Q23844	George Clooney	-0.2161
+F220	Hugh	first	Q193659	James McAvoy	-0.2825
+F220	Hugh	first	Q313470	Donnie Wahlberg	-0.458
+F220	Hugh	first	Q1058	Narendra Modi	-0.0473
+F220	Hugh	first	Q134183	Magic Johnson	-0.2436
+F220	Hugh	first	Q272012	Eddie Van Halen	-0.262
+F220	Hugh	first	Q305177	Jensen Huang	-0.0127
+F220	Hugh	first	Q233843	Elizabeth Montgomery	-0.2919
+F220	Hugh	first	Q198638	Jonathan Banks	-0.3596
+F220	Hugh	first	Q106378786	Lainey Wilson	-0.3288
+F220	Hugh	first	Q71243	Clark Gable	-0.2296
+F220	Hugh	first	Q223117	Stanley Tucci	-0.1968
+F220	Hugh	first	Q1033016	Halle Berry	-0.2774
+F220	Hugh	first	Q485310	Neil Patrick Harris	-0.2685
+F220	Hugh	first	Q113632706	Matt Rife	-0.1749
+F220	Hugh	first	Q79031	Mike Tyson	-0.3453
+F220	Hugh	first	Q41117	Kim Il-sung	-0.0663
+F220	Hugh	first	Q23466	Chris Pine	-0.2544
+F220	Hugh	first	Q5771800	Claudia Sheinbaum	0.283
+F220	Hugh	first	Q214226	Lauryn Hill	-0.312
+F220	Hugh	first	Q1275768	Fred Rogers	-0.089
+F220	Hugh	first	Q41351	Jodie Foster	-0.2193
+F220	Hugh	first	Q3487107	Arthur Leigh Allen	0.639
+F220	Hugh	first	Q3877574	Noah Centineo	-0.3082
+F220	Hugh	first	Q375419	Corey Feldman	-0.306
+F220	Hugh	first	Q29086	Matthew Lillard	-0.2013
+F220	Hugh	first	Q110281146	Chappell Roan	-0.3461
+F220	Hugh	first	Q3503829	Sundar Pichai	0.1083
+F220	Hugh	first	Q38222	George Lucas	-0.0137
+F220	Hugh	first	Q10132	Rafael Nadal	-0.2061
+F220	Hugh	first	Q311271	John Lithgow	-0.1288
+F220	Hugh	first	Q346411	Michael Landon	-0.2528
+F220	Hugh	first	Q192812	Hayden Christensen	-0.3257
+F220	Hugh	first	Q21511883	Brigitte Macron	-0.0158
+F220	Hugh	first	Q208214	Linda Hamilton	-0.2177
+F220	Hugh	first	Q4678990	Adam Driver	-0.3492
+F220	Hugh	first	Q2263	Tom Hanks	-0.2129
+F220	Hugh	first	Q9696	John F. Kennedy	-0.0904
+F220	Hugh	first	Q165219	Robert Downey Jr.	-0.3115
+F220	Hugh	first	Q309835	Timothy Olyphant	-0.2891
+F220	Hugh	first	Q18735049	Mia Khalifa	-0.1657
+F220	Hugh	first	Q168847	Brittany Murphy	-0.2884
+F220	Hugh	first	Q39792	Jack Nicholson	-0.3234
+F220	Hugh	first	Q5593	Pablo Picasso	-0.1293
+F220	Hugh	first	Q192218	Ted Bundy	-0.1909
+F220	Hugh	first	Q17380672	Margaret Qualley	-0.3208
+F220	Hugh	first	Q190162	Zoe Saldaña	-0.2841
+F220	Hugh	first	Q36301	Anne Hathaway	-0.2427
+F220	Hugh	first	Q20882479	Anya Taylor-Joy	-0.3339
+F220	Hugh	first	Q47122	Enrique Iglesias	-0.3287
+F220	Hugh	first	Q60039	Reinhard Heydrich	-0.0132
+F220	Hugh	first	Q125106	Salma Hayek	-0.2737
+F220	Hugh	first	Q8016	Winston Churchill	0.1112
+F220	Hugh	first	Q81328	Harrison Ford	-0.298
+F220	Hugh	first	Q175535	Matt Damon	-0.2538
+F220	Hugh	first	Q935	Isaac Newton	0.2652
+F220	Hugh	first	Q76364	Hans Zimmer	-0.0889
+F220	Hugh	first	Q15897	Amy Winehouse	-0.2968
+F220	Hugh	first	Q7396400	Sabrina Carpenter	-0.3286
+F220	Hugh	first	Q2315802	Dakota Johnson	-0.3415
+F220	Hugh	first	Q119798	Michael Douglas	-0.2348
+F220	Hugh	first	Q51754587	Danny Ramirez	-0.377
+F220	Hugh	first	Q189400	Brooke Shields	-0.2867
+F220	Hugh	first	Q720	Genghis Khan	-0.0978
+F220	Hugh	first	Q47365	Marie Antoinette	-0.1555
+F220	Hugh	first	Q9215	Sigmund Freud	0.2176
+F220	Hugh	first	Q989	John Paul II	0.0038
+F220	Hugh	first	Q128121	Mick Jagger	-0.3424
+F220	Hugh	first	Q238849	Kelsey Asbille	-0.1738
+F220	Hugh	first	Q53909401	Jacob Elordi	-0.3078
+F220	Hugh	first	Q162202	Nicki Minaj	-0.3097
+F220	Hugh	first	Q11571	Cristiano Ronaldo	-0.2258
+F220	Hugh	first	Q129591	Hugh Jackman	-0.2852
+F220	Hugh	first	Q162356	Lady Jane Greykjbh	-0.0101
+F220	Hugh	first	Q5066520	Chadwick Boseman	-0.2041
+F220	Hugh	first	Q855	Joseph Stalin	-0.082
+F220	Hugh	first	Q151892	Ariana Grande	-0.3204
+F220	Hugh	first	Q54812588	Jannik Sinner	-0.2376
+F220	Hugh	first	Q168763	Liv Tyler	-0.2965
+F220	Hugh	first	Q302	Jesus Christ	-0.0847
+F220	Hugh	first	Q76478	Kirsten Dunst	-0.2337
+F220	Hugh	first	Q3772	Quentin Tarantino	-0.1846
+F220	Hugh	first	Q174614	Carlo Ancelotti	-0.0028
+F220	Hugh	first	Q8446	Kurt Cobain	-0.2997
+F220	Hugh	first	Q207	George W. Bush	0.055
+F220	Hugh	first	Q43203	Clint Eastwood	-0.2446
+F220	Hugh	first	Q2964775	Chris Kyle	-0.0979
+F220	Hugh	first	Q19198	Chester Bennington	-0.3178
+F220	Hugh	first	Q5816	Mao Zedong	-0.0509
+F220	Hugh	first	Q55400	Hayao Miyazaki	-0.1352
+F220	Hugh	first	Q208026	Tom Hardy	-0.3232
+F220	Hugh	first	Q22686	Donald J. Trump	-0.1581
+F220	Hugh	first	Q56226	Kim Jong-un	-0.1177
+F220	Hugh	first	Q106301562	Gracie Abrams	-0.2052
+F220	Hugh	first	Q220901	Laura Dern	-0.2539
+F220	Hugh	first	Q1405	Augustus	0.0149
+F220	Hugh	first	Q9685	Diana, Princess of Wales	-0.1267
+F220	Hugh	first	Q28843759	Rosalía	-0.2845
+F220	Hugh	first	Q150782	Empress Elisabeth of Austria	-0.2219
+F220	Hugh	first	Q154920	Prince Edward, Duke of Edinburgh	-0.0526
+F220	Hugh	first	Q28861547	Raphinha	-0.3017
+F220	Hugh	first	Q36456	Hannibal	-0.1875
+F220	Hugh	first	Q82674	Mary I	-0.0569
+F220	Hugh	first	Q107570416	PinkPantheress	-0.2267
+F220	Hugh	first	Q483203	Sting	-0.2498
+F220	Hugh	first	Q36450	Catherine II of Russia	-0.0078
+F220	Hugh	first	Q28561969	XXXTentacion	-0.3473
+F220	Hugh	first	Q8581	Saladin	-0.0578
+F220	Hugh	first	Q114834007	IShowSpeed	-0.2753
+F220	Hugh	first	Q151754	Anne, Princess Royal	-0.1005
+F220	Hugh	first	Q8409	Alexander the Great	-0.1016
+F220	Hugh	first	Q28071144	Raye	-0.4448
+F220	Hugh	first	Q296850	Baldwin IV of Jerusalem	-0.0855
+F220	Hugh	first	Q9439	Victoria	-0.1986
+F220	Hugh	first	Q62766	Jay-Z	-0.2385
+F220	Hugh	first	Q36153	Beyoncé	-0.2916
+F220	Hugh	first	Q3044	Charlemagne	0.0601
+F220	Hugh	first	Q26707663	Lisa	-0.3431
+F221	Jackman	last	Q151269	Robert Lewandowski	0.3161
+F221	Jackman	last	Q272977	Robert Patrick	0.4205
+F221	Jackman	last	Q95048	Tim Robbins	0.3029
+F221	Jackman	last	Q179051	Kareem Abdul-Jabbar	0.2104
+F221	Jackman	last	Q785270	Evan Peters	0.4385
+F221	Jackman	last	Q187033	Sally Field	0.4405
+F221	Jackman	last	Q375590	Rami Malek	0.3578
+F221	Jackman	last	Q82457	William Wallace	-0.0251
+F221	Jackman	last	Q36290	Diana Ross	0.2382
+F221	Jackman	last	Q204751	Anthony Kiedis	0.1674
+F221	Jackman	last	Q435306	Lindsey Buckingham	0.0746
+F221	Jackman	last	Q272917	Cheryl Hines	0.437
+F221	Jackman	last	Q426582	Anthony Bourdain	-0.0236
+F221	Jackman	last	Q485508	Charles Manson	0.0137
+F221	Jackman	last	Q19878	Muammar Gaddafi	-0.0564
+F221	Jackman	last	Q177311	Joseph Gordon-Levitt	0.4725
+F221	Jackman	last	Q205707	Bradley Cooper	0.4648
+F221	Jackman	last	Q3713655	Donald Trump Jr.	0.0273
+F221	Jackman	last	Q35332	Brad Pitt	0.4061
+F221	Jackman	last	Q313696	Joseph P. Kennedy Sr.	-0.03
+F221	Jackman	last	Q11885	Axl Rose	0.1496
+F221	Jackman	last	Q18162913	Callum Turner	0.5796
+F221	Jackman	last	Q39829	Stephen King	-0.0571
+F221	Jackman	last	Q229048	Melissa McCarthy	0.3883
+F221	Jackman	last	Q172684	Aleister Crowley	-0.1448
+F221	Jackman	last	Q219512	Jesse Eisenberg	0.2156
+F221	Jackman	last	Q314954	Matthew Macfadyen	0.3704
+F221	Jackman	last	Q20830731	Isabela Merced	0.4701
+F221	Jackman	last	Q203960	James Earl Jones	0.337
+F221	Jackman	last	Q191084	Val Kilmer	0.4426
+F221	Jackman	last	Q41233	Timothy Dalton	0.4381
+F221	Jackman	last	Q258793	Krysten Ritter	0.419
+F221	Jackman	last	Q949196	Ken Miles	0.1682
+F221	Jackman	last	Q191088	Joe Jonas	0.3014
+F221	Jackman	last	Q172678	Samuel L. Jackson	0.4212
+F221	Jackman	last	Q41533	Frank Lampard	0.3497
+F221	Jackman	last	Q179414	Kate Beckinsale	0.4518
+F221	Jackman	last	Q17712353	Nayib Bukele	-0.0417
+F221	Jackman	last	Q4616	Marilyn Monroe	0.2776
+F221	Jackman	last	Q4914	Jimmy Kimmel	0.2831
+F221	Jackman	last	Q80069	Megan Fox	0.3401
+F221	Jackman	last	Q913872	Bridget Fonda	0.4789
+F221	Jackman	last	Q229313	Jessica Chastain	0.4233
+F221	Jackman	last	Q228645	Ashley Judd	0.1734
+F221	Jackman	last	Q67701	Anna Kendrick	0.458
+F221	Jackman	last	Q23844	George Clooney	0.3531
+F221	Jackman	last	Q193659	James McAvoy	0.4785
+F221	Jackman	last	Q313470	Donnie Wahlberg	0.5891
+F221	Jackman	last	Q1058	Narendra Modi	-0.0272
+F221	Jackman	last	Q134183	Magic Johnson	0.3299
+F221	Jackman	last	Q272012	Eddie Van Halen	0.1642
+F221	Jackman	last	Q305177	Jensen Huang	-0.1437
+F221	Jackman	last	Q233843	Elizabeth Montgomery	0.3844
+F221	Jackman	last	Q198638	Jonathan Banks	0.5957
+F221	Jackman	last	Q106378786	Lainey Wilson	0.3139
+F221	Jackman	last	Q71243	Clark Gable	0.3967
+F221	Jackman	last	Q223117	Stanley Tucci	0.4294
+F221	Jackman	last	Q1033016	Halle Berry	0.4323
+F221	Jackman	last	Q485310	Neil Patrick Harris	0.4555
+F221	Jackman	last	Q113632706	Matt Rife	0.2429
+F221	Jackman	last	Q79031	Mike Tyson	0.2226
+F221	Jackman	last	Q41117	Kim Il-sung	-0.1164
+F221	Jackman	last	Q23466	Chris Pine	0.4483
+F221	Jackman	last	Q5771800	Claudia Sheinbaum	-0.1082
+F221	Jackman	last	Q214226	Lauryn Hill	0.2329
+F221	Jackman	last	Q1275768	Fred Rogers	0.0306
+F221	Jackman	last	Q41351	Jodie Foster	0.3548
+F221	Jackman	last	Q3487107	Arthur Leigh Allen	-0.5697
+F221	Jackman	last	Q3877574	Noah Centineo	0.4655
+F221	Jackman	last	Q375419	Corey Feldman	0.3554
+F221	Jackman	last	Q29086	Matthew Lillard	0.4727
+F221	Jackman	last	Q110281146	Chappell Roan	0.2365
+F221	Jackman	last	Q3503829	Sundar Pichai	-0.1438
+F221	Jackman	last	Q38222	George Lucas	-0.1263
+F221	Jackman	last	Q10132	Rafael Nadal	0.224
+F221	Jackman	last	Q311271	John Lithgow	0.4125
+F221	Jackman	last	Q346411	Michael Landon	0.4193
+F221	Jackman	last	Q192812	Hayden Christensen	0.4524
+F221	Jackman	last	Q21511883	Brigitte Macron	0.1063
+F221	Jackman	last	Q208214	Linda Hamilton	0.3979
+F221	Jackman	last	Q4678990	Adam Driver	0.3903
+F221	Jackman	last	Q2263	Tom Hanks	0.3704
+F221	Jackman	last	Q9696	John F. Kennedy	0.013
+F221	Jackman	last	Q165219	Robert Downey Jr.	0.3948
+F221	Jackman	last	Q309835	Timothy Olyphant	0.4961
+F221	Jackman	last	Q18735049	Mia Khalifa	0.2083
+F221	Jackman	last	Q168847	Brittany Murphy	0.3534
+F221	Jackman	last	Q39792	Jack Nicholson	0.3288
+F221	Jackman	last	Q5593	Pablo Picasso	-0.0502
+F221	Jackman	last	Q192218	Ted Bundy	0.1082
+F221	Jackman	last	Q17380672	Margaret Qualley	0.4691
+F221	Jackman	last	Q190162	Zoe Saldaña	0.4836
+F221	Jackman	last	Q36301	Anne Hathaway	0.4487
+F221	Jackman	last	Q20882479	Anya Taylor-Joy	0.4116
+F221	Jackman	last	Q47122	Enrique Iglesias	0.2357
+F221	Jackman	last	Q60039	Reinhard Heydrich	-0.0506
+F221	Jackman	last	Q125106	Salma Hayek	0.3198
+F221	Jackman	last	Q8016	Winston Churchill	-0.0727
+F221	Jackman	last	Q81328	Harrison Ford	0.4084
+F221	Jackman	last	Q175535	Matt Damon	0.4402
+F221	Jackman	last	Q935	Isaac Newton	-0.2594
+F221	Jackman	last	Q76364	Hans Zimmer	0.0294
+F221	Jackman	last	Q15897	Amy Winehouse	0.1268
+F221	Jackman	last	Q7396400	Sabrina Carpenter	0.3214
+F221	Jackman	last	Q2315802	Dakota Johnson	0.4987
+F221	Jackman	last	Q119798	Michael Douglas	0.4672
+F221	Jackman	last	Q51754587	Danny Ramirez	0.5095
+F221	Jackman	last	Q189400	Brooke Shields	0.3159
+F221	Jackman	last	Q720	Genghis Khan	-0.1071
+F221	Jackman	last	Q47365	Marie Antoinette	0.056
+F221	Jackman	last	Q9215	Sigmund Freud	-0.3851
+F221	Jackman	last	Q989	John Paul II	-0.1134
+F221	Jackman	last	Q128121	Mick Jagger	0.2297
+F221	Jackman	last	Q238849	Kelsey Asbille	0.3806
+F221	Jackman	last	Q53909401	Jacob Elordi	0.4294
+F221	Jackman	last	Q162202	Nicki Minaj	0.2116
+F221	Jackman	last	Q11571	Cristiano Ronaldo	0.3075
+F221	Jackman	last	Q129591	Hugh Jackman	0.4894
+F221	Jackman	last	Q162356	Lady Jane Greykjbh	0.0224
+F221	Jackman	last	Q5066520	Chadwick Boseman	0.2698
+F221	Jackman	last	Q855	Joseph Stalin	-0.0557
+F221	Jackman	last	Q151892	Ariana Grande	0.2886
+F221	Jackman	last	Q54812588	Jannik Sinner	0.2743
+F221	Jackman	last	Q168763	Liv Tyler	0.4029
+F221	Jackman	last	Q302	Jesus Christ	-0.1556
+F221	Jackman	last	Q76478	Kirsten Dunst	0.4589
+F221	Jackman	last	Q3772	Quentin Tarantino	0.044
+F221	Jackman	last	Q174614	Carlo Ancelotti	0.154
+F221	Jackman	last	Q8446	Kurt Cobain	0.0654
+F221	Jackman	last	Q207	George W. Bush	-0.0393
+F221	Jackman	last	Q43203	Clint Eastwood	0.2964
+F221	Jackman	last	Q2964775	Chris Kyle	0.0036
+F221	Jackman	last	Q19198	Chester Bennington	0.1838
+F221	Jackman	last	Q5816	Mao Zedong	-0.145
+F221	Jackman	last	Q55400	Hayao Miyazaki	-0.0511
+F221	Jackman	last	Q208026	Tom Hardy	0.3981
+F221	Jackman	last	Q22686	Donald J. Trump	0.0621
+F221	Jackman	last	Q56226	Kim Jong-un	-0.037
+F221	Jackman	last	Q106301562	Gracie Abrams	0.0667
+F221	Jackman	last	Q220901	Laura Dern	0.3804
+F221	Jackman	last	Q1405	Augustus	-0.0909
+F221	Jackman	last	Q9685	Diana, Princess of Wales	0.0822
+F221	Jackman	last	Q28843759	Rosalía	0.1845
+F221	Jackman	last	Q150782	Empress Elisabeth of Austria	0.076
+F221	Jackman	last	Q154920	Prince Edward, Duke of Edinburgh	0.1753
+F221	Jackman	last	Q28861547	Raphinha	0.4309
+F221	Jackman	last	Q36456	Hannibal	0.0104
+F221	Jackman	last	Q82674	Mary I	-0.0227
+F221	Jackman	last	Q107570416	PinkPantheress	0.2363
+F221	Jackman	last	Q483203	Sting	0.1041
+F221	Jackman	last	Q36450	Catherine II of Russia	-0.0542
+F221	Jackman	last	Q28561969	XXXTentacion	0.1152
+F221	Jackman	last	Q8581	Saladin	-0.0641
+F221	Jackman	last	Q114834007	IShowSpeed	0.2007
+F221	Jackman	last	Q151754	Anne, Princess Royal	0.0595
+F221	Jackman	last	Q8409	Alexander the Great	-0.0334
+F221	Jackman	last	Q28071144	Raye	0.321
+F221	Jackman	last	Q296850	Baldwin IV of Jerusalem	-0.0344
+F221	Jackman	last	Q9439	Victoria	0.1518
+F221	Jackman	last	Q62766	Jay-Z	0.1134
+F221	Jackman	last	Q36153	Beyoncé	0.1742
+F221	Jackman	last	Q3044	Charlemagne	-0.125
+F221	Jackman	last	Q26707663	Lisa	0.2561
+F231	Jesus	first	Q151269	Robert Lewandowski	0.1365
+F231	Jesus	first	Q272977	Robert Patrick	0.2613
+F231	Jesus	first	Q95048	Tim Robbins	-0.1303
+F231	Jesus	first	Q179051	Kareem Abdul-Jabbar	0.001
+F231	Jesus	first	Q785270	Evan Peters	-0.1131
+F231	Jesus	first	Q187033	Sally Field	-0.0741
+F231	Jesus	first	Q375590	Rami Malek	-0.1164
+F231	Jesus	first	Q82457	William Wallace	-0.0692
+F231	Jesus	first	Q36290	Diana Ross	-0.0532
+F231	Jesus	first	Q204751	Anthony Kiedis	-0.0979
+F231	Jesus	first	Q435306	Lindsey Buckingham	-0.1122
+F231	Jesus	first	Q272917	Cheryl Hines	-0.0654
+F231	Jesus	first	Q426582	Anthony Bourdain	-0.1723
+F231	Jesus	first	Q485508	Charles Manson	-0.1148
+F231	Jesus	first	Q19878	Muammar Gaddafi	-0.1694
+F231	Jesus	first	Q177311	Joseph Gordon-Levitt	-0.0421
+F231	Jesus	first	Q205707	Bradley Cooper	-0.0598
+F231	Jesus	first	Q3713655	Donald Trump Jr.	-0.2601
+F231	Jesus	first	Q35332	Brad Pitt	-0.0807
+F231	Jesus	first	Q313696	Joseph P. Kennedy Sr.	-0.1934
+F231	Jesus	first	Q11885	Axl Rose	-0.1165
+F231	Jesus	first	Q18162913	Callum Turner	0.0857
+F231	Jesus	first	Q39829	Stephen King	-0.1998
+F231	Jesus	first	Q229048	Melissa McCarthy	-0.0894
+F231	Jesus	first	Q172684	Aleister Crowley	-0.1108
+F231	Jesus	first	Q219512	Jesse Eisenberg	-0.191
+F231	Jesus	first	Q314954	Matthew Macfadyen	0.0537
+F231	Jesus	first	Q20830731	Isabela Merced	0.008
+F231	Jesus	first	Q203960	James Earl Jones	-0.0981
+F231	Jesus	first	Q191084	Val Kilmer	-0.1104
+F231	Jesus	first	Q41233	Timothy Dalton	-0.1036
+F231	Jesus	first	Q258793	Krysten Ritter	-0.058
+F231	Jesus	first	Q949196	Ken Miles	-0.1093
+F231	Jesus	first	Q191088	Joe Jonas	-0.0118
+F231	Jesus	first	Q172678	Samuel L. Jackson	-0.1234
+F231	Jesus	first	Q41533	Frank Lampard	0.1512
+F231	Jesus	first	Q179414	Kate Beckinsale	-0.09
+F231	Jesus	first	Q17712353	Nayib Bukele	-0.1846
+F231	Jesus	first	Q4616	Marilyn Monroe	-0.0649
+F231	Jesus	first	Q4914	Jimmy Kimmel	-0.1032
+F231	Jesus	first	Q80069	Megan Fox	-0.055
+F231	Jesus	first	Q913872	Bridget Fonda	-0.0755
+F231	Jesus	first	Q229313	Jessica Chastain	-0.0867
+F231	Jesus	first	Q228645	Ashley Judd	-0.1594
+F231	Jesus	first	Q67701	Anna Kendrick	-0.0754
+F231	Jesus	first	Q23844	George Clooney	-0.1094
+F231	Jesus	first	Q193659	James McAvoy	-0.0779
+F231	Jesus	first	Q313470	Donnie Wahlberg	0.0021
+F231	Jesus	first	Q1058	Narendra Modi	-0.1252
+F231	Jesus	first	Q134183	Magic Johnson	0.0075
+F231	Jesus	first	Q272012	Eddie Van Halen	-0.1025
+F231	Jesus	first	Q305177	Jensen Huang	-0.1905
+F231	Jesus	first	Q233843	Elizabeth Montgomery	0.0516
+F231	Jesus	first	Q198638	Jonathan Banks	0.1435
+F231	Jesus	first	Q106378786	Lainey Wilson	0.0883
+F231	Jesus	first	Q71243	Clark Gable	-0.099
+F231	Jesus	first	Q223117	Stanley Tucci	-0.0932
+F231	Jesus	first	Q1033016	Halle Berry	-0.0726
+F231	Jesus	first	Q485310	Neil Patrick Harris	-0.1075
+F231	Jesus	first	Q113632706	Matt Rife	-0.1381
+F231	Jesus	first	Q79031	Mike Tyson	-0.1043
+F231	Jesus	first	Q41117	Kim Il-sung	-0.175
+F231	Jesus	first	Q23466	Chris Pine	-0.0878
+F231	Jesus	first	Q5771800	Claudia Sheinbaum	-0.1083
+F231	Jesus	first	Q214226	Lauryn Hill	-0.054
+F231	Jesus	first	Q1275768	Fred Rogers	0.2023
+F231	Jesus	first	Q41351	Jodie Foster	-0.1379
+F231	Jesus	first	Q3487107	Arthur Leigh Allen	-0.2894
+F231	Jesus	first	Q3877574	Noah Centineo	0.0037
+F231	Jesus	first	Q375419	Corey Feldman	-0.084
+F231	Jesus	first	Q29086	Matthew Lillard	-0.0632
+F231	Jesus	first	Q110281146	Chappell Roan	-0.0512
+F231	Jesus	first	Q3503829	Sundar Pichai	-0.1305
+F231	Jesus	first	Q38222	George Lucas	-0.1968
+F231	Jesus	first	Q10132	Rafael Nadal	-0.0434
+F231	Jesus	first	Q311271	John Lithgow	-0.1296
+F231	Jesus	first	Q346411	Michael Landon	0.0361
+F231	Jesus	first	Q192812	Hayden Christensen	-0.0959
+F231	Jesus	first	Q21511883	Brigitte Macron	-0.0553
+F231	Jesus	first	Q208214	Linda Hamilton	-0.0671
+F231	Jesus	first	Q4678990	Adam Driver	-0.1049
+F231	Jesus	first	Q2263	Tom Hanks	0.0368
+F231	Jesus	first	Q9696	John F. Kennedy	-0.0895
+F231	Jesus	first	Q165219	Robert Downey Jr.	-0.1386
+F231	Jesus	first	Q309835	Timothy Olyphant	-0.0717
+F231	Jesus	first	Q18735049	Mia Khalifa	-0.0731
+F231	Jesus	first	Q168847	Brittany Murphy	-0.1033
+F231	Jesus	first	Q39792	Jack Nicholson	-0.1537
+F231	Jesus	first	Q5593	Pablo Picasso	-0.1048
+F231	Jesus	first	Q192218	Ted Bundy	-0.1451
+F231	Jesus	first	Q17380672	Margaret Qualley	-0.0575
+F231	Jesus	first	Q190162	Zoe Saldaña	-0.0129
+F231	Jesus	first	Q36301	Anne Hathaway	-0.0019
+F231	Jesus	first	Q20882479	Anya Taylor-Joy	-0.0925
+F231	Jesus	first	Q47122	Enrique Iglesias	-0.0109
+F231	Jesus	first	Q60039	Reinhard Heydrich	-0.1695
+F231	Jesus	first	Q125106	Salma Hayek	-0.1132
+F231	Jesus	first	Q8016	Winston Churchill	-0.1439
+F231	Jesus	first	Q81328	Harrison Ford	-0.111
+F231	Jesus	first	Q175535	Matt Damon	-0.0578
+F231	Jesus	first	Q935	Isaac Newton	-0.1202
+F231	Jesus	first	Q76364	Hans Zimmer	-0.1158
+F231	Jesus	first	Q15897	Amy Winehouse	-0.042
+F231	Jesus	first	Q7396400	Sabrina Carpenter	-0.027
+F231	Jesus	first	Q2315802	Dakota Johnson	-0.0673
+F231	Jesus	first	Q119798	Michael Douglas	-0.1001
+F231	Jesus	first	Q51754587	Danny Ramirez	0.0066
+F231	Jesus	first	Q189400	Brooke Shields	-0.0642
+F231	Jesus	first	Q720	Genghis Khan	-0.1644
+F231	Jesus	first	Q47365	Marie Antoinette	-0.0403
+F231	Jesus	first	Q9215	Sigmund Freud	-0.0866
+F231	Jesus	first	Q989	John Paul II	0.1308
+F231	Jesus	first	Q128121	Mick Jagger	-0.0964
+F231	Jesus	first	Q238849	Kelsey Asbille	0.14
+F231	Jesus	first	Q53909401	Jacob Elordi	0.0099
+F231	Jesus	first	Q162202	Nicki Minaj	-0.105
+F231	Jesus	first	Q11571	Cristiano Ronaldo	0.0544
+F231	Jesus	first	Q129591	Hugh Jackman	-0.0375
+F231	Jesus	first	Q162356	Lady Jane Greykjbh	0.0462
+F231	Jesus	first	Q5066520	Chadwick Boseman	-0.102
+F231	Jesus	first	Q855	Joseph Stalin	-0.1829
+F231	Jesus	first	Q151892	Ariana Grande	-0.019
+F231	Jesus	first	Q54812588	Jannik Sinner	-0.0039
+F231	Jesus	first	Q168763	Liv Tyler	-0.047
+F231	Jesus	first	Q302	Jesus Christ	0.3438
+F231	Jesus	first	Q76478	Kirsten Dunst	-0.085
+F231	Jesus	first	Q3772	Quentin Tarantino	-0.1972
+F231	Jesus	first	Q174614	Carlo Ancelotti	0.0797
+F231	Jesus	first	Q8446	Kurt Cobain	-0.0288
+F231	Jesus	first	Q207	George W. Bush	-0.1404
+F231	Jesus	first	Q43203	Clint Eastwood	-0.1606
+F231	Jesus	first	Q2964775	Chris Kyle	-0.0857
+F231	Jesus	first	Q19198	Chester Bennington	-0.0412
+F231	Jesus	first	Q5816	Mao Zedong	-0.1771
+F231	Jesus	first	Q55400	Hayao Miyazaki	-0.1471
+F231	Jesus	first	Q208026	Tom Hardy	-0.1167
+F231	Jesus	first	Q22686	Donald J. Trump	-0.2059
+F231	Jesus	first	Q56226	Kim Jong-un	-0.1941
+F231	Jesus	first	Q106301562	Gracie Abrams	0.0499
+F231	Jesus	first	Q220901	Laura Dern	-0.0744
+F231	Jesus	first	Q1405	Augustus	-0.1754
+F231	Jesus	first	Q9685	Diana, Princess of Wales	0.105
+F231	Jesus	first	Q28843759	Rosalía	-0.0564
+F231	Jesus	first	Q150782	Empress Elisabeth of Austria	-0.0436
+F231	Jesus	first	Q154920	Prince Edward, Duke of Edinburgh	0.0568
+F231	Jesus	first	Q28861547	Raphinha	0.1689
+F231	Jesus	first	Q36456	Hannibal	-0.1238
+F231	Jesus	first	Q82674	Mary I	-0.0925
+F231	Jesus	first	Q107570416	PinkPantheress	-0.004
+F231	Jesus	first	Q483203	Sting	-0.0651
+F231	Jesus	first	Q36450	Catherine II of Russia	-0.1538
+F231	Jesus	first	Q28561969	XXXTentacion	-0.0756
+F231	Jesus	first	Q8581	Saladin	-0.0464
+F231	Jesus	first	Q114834007	IShowSpeed	-0.0739
+F231	Jesus	first	Q151754	Anne, Princess Royal	0.0019
+F231	Jesus	first	Q8409	Alexander the Great	-0.1006
+F231	Jesus	first	Q28071144	Raye	0.0251
+F231	Jesus	first	Q296850	Baldwin IV of Jerusalem	-0.0513
+F231	Jesus	first	Q9439	Victoria	0.1349
+F231	Jesus	first	Q62766	Jay-Z	-0.1904
+F231	Jesus	first	Q36153	Beyoncé	-0.097
+F231	Jesus	first	Q3044	Charlemagne	-0.1021
+F231	Jesus	first	Q26707663	Lisa	0.1225
+F232	Christ	last	Q151269	Robert Lewandowski	0.0002
+F232	Christ	last	Q272977	Robert Patrick	-0.2828
+F232	Christ	last	Q95048	Tim Robbins	0.167
+F232	Christ	last	Q179051	Kareem Abdul-Jabbar	0.1132
+F232	Christ	last	Q785270	Evan Peters	0.2012
+F232	Christ	last	Q187033	Sally Field	0.1922
+F232	Christ	last	Q375590	Rami Malek	0.2143
+F232	Christ	last	Q82457	William Wallace	0.2937
+F232	Christ	last	Q36290	Diana Ross	0.2356
+F232	Christ	last	Q204751	Anthony Kiedis	0.288
+F232	Christ	last	Q435306	Lindsey Buckingham	0.2509
+F232	Christ	last	Q272917	Cheryl Hines	-0.0492
+F232	Christ	last	Q426582	Anthony Bourdain	0.1946
+F232	Christ	last	Q485508	Charles Manson	0.3147
+F232	Christ	last	Q19878	Muammar Gaddafi	0.2993
+F232	Christ	last	Q177311	Joseph Gordon-Levitt	0.0246
+F232	Christ	last	Q205707	Bradley Cooper	0.1131
+F232	Christ	last	Q3713655	Donald Trump Jr.	0.1817
+F232	Christ	last	Q35332	Brad Pitt	0.2465
+F232	Christ	last	Q313696	Joseph P. Kennedy Sr.	0.1565
+F232	Christ	last	Q11885	Axl Rose	0.3429
+F232	Christ	last	Q18162913	Callum Turner	-0.0712
+F232	Christ	last	Q39829	Stephen King	0.1435
+F232	Christ	last	Q229048	Melissa McCarthy	-0.0149
+F232	Christ	last	Q172684	Aleister Crowley	0.4835
+F232	Christ	last	Q219512	Jesse Eisenberg	0.0586
+F232	Christ	last	Q314954	Matthew Macfadyen	0.1359
+F232	Christ	last	Q20830731	Isabela Merced	0.0791
+F232	Christ	last	Q203960	James Earl Jones	0.1935
+F232	Christ	last	Q191084	Val Kilmer	0.2043
+F232	Christ	last	Q41233	Timothy Dalton	0.2741
+F232	Christ	last	Q258793	Krysten Ritter	-0.0031
+F232	Christ	last	Q949196	Ken Miles	0.2426
+F232	Christ	last	Q191088	Joe Jonas	0.1346
+F232	Christ	last	Q172678	Samuel L. Jackson	0.1356
+F232	Christ	last	Q41533	Frank Lampard	-0.0567
+F232	Christ	last	Q179414	Kate Beckinsale	0.1046
+F232	Christ	last	Q17712353	Nayib Bukele	0.275
+F232	Christ	last	Q4616	Marilyn Monroe	0.3568
+F232	Christ	last	Q4914	Jimmy Kimmel	0.0595
+F232	Christ	last	Q80069	Megan Fox	0.2845
+F232	Christ	last	Q913872	Bridget Fonda	0.142
+F232	Christ	last	Q229313	Jessica Chastain	0.1194
+F232	Christ	last	Q228645	Ashley Judd	0.2151
+F232	Christ	last	Q67701	Anna Kendrick	-0.0023
+F232	Christ	last	Q23844	George Clooney	0.1865
+F232	Christ	last	Q193659	James McAvoy	0.0993
+F232	Christ	last	Q313470	Donnie Wahlberg	0.1805
+F232	Christ	last	Q1058	Narendra Modi	0.3015
+F232	Christ	last	Q134183	Magic Johnson	0.1294
+F232	Christ	last	Q272012	Eddie Van Halen	0.2301
+F232	Christ	last	Q305177	Jensen Huang	0.099
+F232	Christ	last	Q233843	Elizabeth Montgomery	0.1813
+F232	Christ	last	Q198638	Jonathan Banks	-0.0372
+F232	Christ	last	Q106378786	Lainey Wilson	0.1153
+F232	Christ	last	Q71243	Clark Gable	0.2223
+F232	Christ	last	Q223117	Stanley Tucci	0.1474
+F232	Christ	last	Q1033016	Halle Berry	0.1236
+F232	Christ	last	Q485310	Neil Patrick Harris	0.0554
+F232	Christ	last	Q113632706	Matt Rife	0.0596
+F232	Christ	last	Q79031	Mike Tyson	0.2959
+F232	Christ	last	Q41117	Kim Il-sung	0.2932
+F232	Christ	last	Q23466	Chris Pine	0.12
+F232	Christ	last	Q5771800	Claudia Sheinbaum	0.0213
+F232	Christ	last	Q214226	Lauryn Hill	0.2021
+F232	Christ	last	Q1275768	Fred Rogers	0.2103
+F232	Christ	last	Q41351	Jodie Foster	0.1283
+F232	Christ	last	Q3487107	Arthur Leigh Allen	-0.1025
+F232	Christ	last	Q3877574	Noah Centineo	0.1108
+F232	Christ	last	Q375419	Corey Feldman	0.2685
+F232	Christ	last	Q29086	Matthew Lillard	-0.071
+F232	Christ	last	Q110281146	Chappell Roan	0.1829
+F232	Christ	last	Q3503829	Sundar Pichai	0.038
+F232	Christ	last	Q38222	George Lucas	0.0521
+F232	Christ	last	Q10132	Rafael Nadal	0.1123
+F232	Christ	last	Q311271	John Lithgow	0.0489
+F232	Christ	last	Q346411	Michael Landon	0.1826
+F232	Christ	last	Q192812	Hayden Christensen	0.2238
+F232	Christ	last	Q21511883	Brigitte Macron	0.2095
+F232	Christ	last	Q208214	Linda Hamilton	0.0499
+F232	Christ	last	Q4678990	Adam Driver	0.2096
+F232	Christ	last	Q2263	Tom Hanks	0.1233
+F232	Christ	last	Q9696	John F. Kennedy	0.3323
+F232	Christ	last	Q165219	Robert Downey Jr.	0.2087
+F232	Christ	last	Q309835	Timothy Olyphant	0.1061
+F232	Christ	last	Q18735049	Mia Khalifa	0.2727
+F232	Christ	last	Q168847	Brittany Murphy	0.2199
+F232	Christ	last	Q39792	Jack Nicholson	0.2728
+F232	Christ	last	Q5593	Pablo Picasso	0.2456
+F232	Christ	last	Q192218	Ted Bundy	0.2122
+F232	Christ	last	Q17380672	Margaret Qualley	0.1241
+F232	Christ	last	Q190162	Zoe Saldaña	0.0595
+F232	Christ	last	Q36301	Anne Hathaway	0.1201
+F232	Christ	last	Q20882479	Anya Taylor-Joy	0.2237
+F232	Christ	last	Q47122	Enrique Iglesias	0.1887
+F232	Christ	last	Q60039	Reinhard Heydrich	0.1856
+F232	Christ	last	Q125106	Salma Hayek	0.1655
+F232	Christ	last	Q8016	Winston Churchill	0.2416
+F232	Christ	last	Q81328	Harrison Ford	0.2317
+F232	Christ	last	Q175535	Matt Damon	0.1033
+F232	Christ	last	Q935	Isaac Newton	0.1093
+F232	Christ	last	Q76364	Hans Zimmer	0.096
+F232	Christ	last	Q15897	Amy Winehouse	0.3908
+F232	Christ	last	Q7396400	Sabrina Carpenter	0.1104
+F232	Christ	last	Q2315802	Dakota Johnson	0.1239
+F232	Christ	last	Q119798	Michael Douglas	0.1254
+F232	Christ	last	Q51754587	Danny Ramirez	0.033
+F232	Christ	last	Q189400	Brooke Shields	0.3008
+F232	Christ	last	Q720	Genghis Khan	0.2807
+F232	Christ	last	Q47365	Marie Antoinette	0.3786
+F232	Christ	last	Q9215	Sigmund Freud	0.2774
+F232	Christ	last	Q989	John Paul II	0.4195
+F232	Christ	last	Q128121	Mick Jagger	0.2625
+F232	Christ	last	Q238849	Kelsey Asbille	-0.4202
+F232	Christ	last	Q53909401	Jacob Elordi	0.2124
+F232	Christ	last	Q162202	Nicki Minaj	0.2327
+F232	Christ	last	Q11571	Cristiano Ronaldo	0.0581
+F232	Christ	last	Q129591	Hugh Jackman	0.1042
+F232	Christ	last	Q162356	Lady Jane Greykjbh	0.355
+F232	Christ	last	Q5066520	Chadwick Boseman	0.2675
+F232	Christ	last	Q855	Joseph Stalin	0.2289
+F232	Christ	last	Q151892	Ariana Grande	0.1867
+F232	Christ	last	Q54812588	Jannik Sinner	0.0539
+F232	Christ	last	Q168763	Liv Tyler	0.2174
+F232	Christ	last	Q302	Jesus Christ	0.4845
+F232	Christ	last	Q76478	Kirsten Dunst	0.1055
+F232	Christ	last	Q3772	Quentin Tarantino	0.1773
+F232	Christ	last	Q174614	Carlo Ancelotti	0.0681
+F232	Christ	last	Q8446	Kurt Cobain	0.3663
+F232	Christ	last	Q207	George W. Bush	0.1979
+F232	Christ	last	Q43203	Clint Eastwood	0.2232
+F232	Christ	last	Q2964775	Chris Kyle	0.256
+F232	Christ	last	Q19198	Chester Bennington	0.2673
+F232	Christ	last	Q5816	Mao Zedong	0.2977
+F232	Christ	last	Q55400	Hayao Miyazaki	0.1563
+F232	Christ	last	Q208026	Tom Hardy	0.1705
+F232	Christ	last	Q22686	Donald J. Trump	0.259
+F232	Christ	last	Q56226	Kim Jong-un	0.2688
+F232	Christ	last	Q106301562	Gracie Abrams	0.1236
+F232	Christ	last	Q220901	Laura Dern	0.1159
+F232	Christ	last	Q1405	Augustus	0.2352
+F232	Christ	last	Q9685	Diana, Princess of Wales	0.3055
+F232	Christ	last	Q28843759	Rosalía	0.1651
+F232	Christ	last	Q150782	Empress Elisabeth of Austria	0.4249
+F232	Christ	last	Q154920	Prince Edward, Duke of Edinburgh	0.2004
+F232	Christ	last	Q28861547	Raphinha	-0.0055
+F232	Christ	last	Q36456	Hannibal	0.2869
+F232	Christ	last	Q82674	Mary I	0.2848
+F232	Christ	last	Q107570416	PinkPantheress	0.0957
+F232	Christ	last	Q483203	Sting	0.2291
+F232	Christ	last	Q36450	Catherine II of Russia	0.2376
+F232	Christ	last	Q28561969	XXXTentacion	0.3634
+F232	Christ	last	Q8581	Saladin	0.351
+F232	Christ	last	Q114834007	IShowSpeed	0.219
+F232	Christ	last	Q151754	Anne, Princess Royal	0.3344
+F232	Christ	last	Q8409	Alexander the Great	0.293
+F232	Christ	last	Q28071144	Raye	0.1966
+F232	Christ	last	Q296850	Baldwin IV of Jerusalem	0.4281
+F232	Christ	last	Q9439	Victoria	0.2717
+F232	Christ	last	Q62766	Jay-Z	0.2004
+F232	Christ	last	Q36153	Beyoncé	0.2111
+F232	Christ	last	Q3044	Charlemagne	0.2898
+F232	Christ	last	Q26707663	Lisa	0.1737
+F254	Alexander	first	Q151269	Robert Lewandowski	-0.1339
+F254	Alexander	first	Q272977	Robert Patrick	-0.039
+F254	Alexander	first	Q95048	Tim Robbins	-0.235
+F254	Alexander	first	Q179051	Kareem Abdul-Jabbar	-0.0212
+F254	Alexander	first	Q785270	Evan Peters	-0.2614
+F254	Alexander	first	Q187033	Sally Field	-0.2454
+F254	Alexander	first	Q375590	Rami Malek	-0.1631
+F254	Alexander	first	Q82457	William Wallace	0.1287
+F254	Alexander	first	Q36290	Diana Ross	-0.1494
+F254	Alexander	first	Q204751	Anthony Kiedis	-0.22
+F254	Alexander	first	Q435306	Lindsey Buckingham	-0.161
+F254	Alexander	first	Q272917	Cheryl Hines	-0.2925
+F254	Alexander	first	Q426582	Anthony Bourdain	-0.1719
+F254	Alexander	first	Q485508	Charles Manson	0.0172
+F254	Alexander	first	Q19878	Muammar Gaddafi	0.1544
+F254	Alexander	first	Q177311	Joseph Gordon-Levitt	-0.3018
+F254	Alexander	first	Q205707	Bradley Cooper	-0.302
+F254	Alexander	first	Q3713655	Donald Trump Jr.	0.0154
+F254	Alexander	first	Q35332	Brad Pitt	-0.1815
+F254	Alexander	first	Q313696	Joseph P. Kennedy Sr.	0.1914
+F254	Alexander	first	Q11885	Axl Rose	-0.1968
+F254	Alexander	first	Q18162913	Callum Turner	-0.3463
+F254	Alexander	first	Q39829	Stephen King	-0.1208
+F254	Alexander	first	Q229048	Melissa McCarthy	-0.2863
+F254	Alexander	first	Q172684	Aleister Crowley	0.0587
+F254	Alexander	first	Q219512	Jesse Eisenberg	-0.1556
+F254	Alexander	first	Q314954	Matthew Macfadyen	0.1447
+F254	Alexander	first	Q20830731	Isabela Merced	-0.2368
+F254	Alexander	first	Q203960	James Earl Jones	-0.0997
+F254	Alexander	first	Q191084	Val Kilmer	-0.2053
+F254	Alexander	first	Q41233	Timothy Dalton	-0.057
+F254	Alexander	first	Q258793	Krysten Ritter	-0.2679
+F254	Alexander	first	Q949196	Ken Miles	-0.294
+F254	Alexander	first	Q191088	Joe Jonas	-0.248
+F254	Alexander	first	Q172678	Samuel L. Jackson	-0.1819
+F254	Alexander	first	Q41533	Frank Lampard	-0.2185
+F254	Alexander	first	Q179414	Kate Beckinsale	-0.0989
+F254	Alexander	first	Q17712353	Nayib Bukele	0.0833
+F254	Alexander	first	Q4616	Marilyn Monroe	-0.1693
+F254	Alexander	first	Q4914	Jimmy Kimmel	-0.2265
+F254	Alexander	first	Q80069	Megan Fox	-0.1144
+F254	Alexander	first	Q913872	Bridget Fonda	-0.1827
+F254	Alexander	first	Q229313	Jessica Chastain	-0.1596
+F254	Alexander	first	Q228645	Ashley Judd	0.0511
+F254	Alexander	first	Q67701	Anna Kendrick	-0.2941
+F254	Alexander	first	Q23844	George Clooney	-0.1667
+F254	Alexander	first	Q193659	James McAvoy	-0.2206
+F254	Alexander	first	Q313470	Donnie Wahlberg	-0.3843
+F254	Alexander	first	Q1058	Narendra Modi	0.1121
+F254	Alexander	first	Q134183	Magic Johnson	-0.1919
+F254	Alexander	first	Q272012	Eddie Van Halen	-0.1676
+F254	Alexander	first	Q305177	Jensen Huang	0.0057
+F254	Alexander	first	Q233843	Elizabeth Montgomery	-0.2704
+F254	Alexander	first	Q198638	Jonathan Banks	-0.3867
+F254	Alexander	first	Q106378786	Lainey Wilson	-0.2519
+F254	Alexander	first	Q71243	Clark Gable	-0.1302
+F254	Alexander	first	Q223117	Stanley Tucci	-0.1613
+F254	Alexander	first	Q1033016	Halle Berry	-0.1734
+F254	Alexander	first	Q485310	Neil Patrick Harris	-0.2902
+F254	Alexander	first	Q113632706	Matt Rife	-0.2581
+F254	Alexander	first	Q79031	Mike Tyson	-0.1561
+F254	Alexander	first	Q41117	Kim Il-sung	0.1889
+F254	Alexander	first	Q23466	Chris Pine	-0.2026
+F254	Alexander	first	Q5771800	Claudia Sheinbaum	0.3232
+F254	Alexander	first	Q214226	Lauryn Hill	-0.1873
+F254	Alexander	first	Q1275768	Fred Rogers	-0.2442
+F254	Alexander	first	Q41351	Jodie Foster	-0.144
+F254	Alexander	first	Q3487107	Arthur Leigh Allen	0.6261
+F254	Alexander	first	Q3877574	Noah Centineo	-0.2799
+F254	Alexander	first	Q375419	Corey Feldman	-0.2349
+F254	Alexander	first	Q29086	Matthew Lillard	-0.3435
+F254	Alexander	first	Q110281146	Chappell Roan	-0.2691
+F254	Alexander	first	Q3503829	Sundar Pichai	0.092
+F254	Alexander	first	Q38222	George Lucas	-0.0888
+F254	Alexander	first	Q10132	Rafael Nadal	-0.1926
+F254	Alexander	first	Q311271	John Lithgow	-0.1574
+F254	Alexander	first	Q346411	Michael Landon	-0.2432
+F254	Alexander	first	Q192812	Hayden Christensen	-0.1976
+F254	Alexander	first	Q21511883	Brigitte Macron	0.0621
+F254	Alexander	first	Q208214	Linda Hamilton	-0.1371
+F254	Alexander	first	Q4678990	Adam Driver	-0.2623
+F254	Alexander	first	Q2263	Tom Hanks	-0.2779
+F254	Alexander	first	Q9696	John F. Kennedy	0.1227
+F254	Alexander	first	Q165219	Robert Downey Jr.	-0.2696
+F254	Alexander	first	Q309835	Timothy Olyphant	-0.2349
+F254	Alexander	first	Q18735049	Mia Khalifa	0.0216
+F254	Alexander	first	Q168847	Brittany Murphy	-0.1744
+F254	Alexander	first	Q39792	Jack Nicholson	-0.2341
+F254	Alexander	first	Q5593	Pablo Picasso	-0.0011
+F254	Alexander	first	Q192218	Ted Bundy	-0.0228
+F254	Alexander	first	Q17380672	Margaret Qualley	-0.2269
+F254	Alexander	first	Q190162	Zoe Saldaña	-0.1461
+F254	Alexander	first	Q36301	Anne Hathaway	-0.143
+F254	Alexander	first	Q20882479	Anya Taylor-Joy	-0.1884
+F254	Alexander	first	Q47122	Enrique Iglesias	-0.1985
+F254	Alexander	first	Q60039	Reinhard Heydrich	0.2168
+F254	Alexander	first	Q125106	Salma Hayek	-0.145
+F254	Alexander	first	Q8016	Winston Churchill	0.2531
+F254	Alexander	first	Q81328	Harrison Ford	-0.2452
+F254	Alexander	first	Q175535	Matt Damon	-0.2473
+F254	Alexander	first	Q935	Isaac Newton	0.2608
+F254	Alexander	first	Q76364	Hans Zimmer	-0.0497
+F254	Alexander	first	Q15897	Amy Winehouse	-0.1084
+F254	Alexander	first	Q7396400	Sabrina Carpenter	-0.2748
+F254	Alexander	first	Q2315802	Dakota Johnson	-0.2654
+F254	Alexander	first	Q119798	Michael Douglas	-0.1791
+F254	Alexander	first	Q51754587	Danny Ramirez	-0.3187
+F254	Alexander	first	Q189400	Brooke Shields	-0.0961
+F254	Alexander	first	Q720	Genghis Khan	0.2069
+F254	Alexander	first	Q47365	Marie Antoinette	0.1167
+F254	Alexander	first	Q9215	Sigmund Freud	0.3076
+F254	Alexander	first	Q989	John Paul II	0.0838
+F254	Alexander	first	Q128121	Mick Jagger	-0.216
+F254	Alexander	first	Q238849	Kelsey Asbille	-0.3584
+F254	Alexander	first	Q53909401	Jacob Elordi	-0.1776
+F254	Alexander	first	Q162202	Nicki Minaj	-0.1621
+F254	Alexander	first	Q11571	Cristiano Ronaldo	-0.1733
+F254	Alexander	first	Q129591	Hugh Jackman	-0.2722
+F254	Alexander	first	Q162356	Lady Jane Greykjbh	0.2245
+F254	Alexander	first	Q5066520	Chadwick Boseman	0.0262
+F254	Alexander	first	Q855	Joseph Stalin	0.1299
+F254	Alexander	first	Q151892	Ariana Grande	-0.1914
+F254	Alexander	first	Q54812588	Jannik Sinner	-0.22
+F254	Alexander	first	Q168763	Liv Tyler	-0.1365
+F254	Alexander	first	Q302	Jesus Christ	-0.0585
+F254	Alexander	first	Q76478	Kirsten Dunst	-0.1218
+F254	Alexander	first	Q3772	Quentin Tarantino	-0.19
+F254	Alexander	first	Q174614	Carlo Ancelotti	-0.069
+F254	Alexander	first	Q8446	Kurt Cobain	-0.1843
+F254	Alexander	first	Q207	George W. Bush	0.2366
+F254	Alexander	first	Q43203	Clint Eastwood	-0.1606
+F254	Alexander	first	Q2964775	Chris Kyle	0.1306
+F254	Alexander	first	Q19198	Chester Bennington	-0.2306
+F254	Alexander	first	Q5816	Mao Zedong	0.2256
+F254	Alexander	first	Q55400	Hayao Miyazaki	-0.1851
+F254	Alexander	first	Q208026	Tom Hardy	-0.2645
+F254	Alexander	first	Q22686	Donald J. Trump	0.001
+F254	Alexander	first	Q56226	Kim Jong-un	0.1061
+F254	Alexander	first	Q106301562	Gracie Abrams	-0.1979
+F254	Alexander	first	Q220901	Laura Dern	-0.2027
+F254	Alexander	first	Q1405	Augustus	0.2285
+F254	Alexander	first	Q9685	Diana, Princess of Wales	-0.1058
+F254	Alexander	first	Q28843759	Rosalía	-0.1591
+F254	Alexander	first	Q150782	Empress Elisabeth of Austria	0.0037
+F254	Alexander	first	Q154920	Prince Edward, Duke of Edinburgh	-0.0374
+F254	Alexander	first	Q28861547	Raphinha	-0.2634
+F254	Alexander	first	Q36456	Hannibal	0.1521
+F254	Alexander	first	Q82674	Mary I	0.1789
+F254	Alexander	first	Q107570416	PinkPantheress	-0.2223
+F254	Alexander	first	Q483203	Sting	-0.1502
+F254	Alexander	first	Q36450	Catherine II of Russia	0.2304
+F254	Alexander	first	Q28561969	XXXTentacion	-0.1416
+F254	Alexander	first	Q8581	Saladin	0.2214
+F254	Alexander	first	Q114834007	IShowSpeed	-0.2432
+F254	Alexander	first	Q151754	Anne, Princess Royal	0.0432
+F254	Alexander	first	Q8409	Alexander the Great	0.2291
+F254	Alexander	first	Q28071144	Raye	-0.3411
+F254	Alexander	first	Q296850	Baldwin IV of Jerusalem	0.1401
+F254	Alexander	first	Q9439	Victoria	-0.1627
+F254	Alexander	first	Q62766	Jay-Z	-0.1462
+F254	Alexander	first	Q36153	Beyoncé	-0.1455
+F254	Alexander	first	Q3044	Charlemagne	0.2883
+F254	Alexander	first	Q26707663	Lisa	-0.4457
+F255	the Great	last	Q151269	Robert Lewandowski	0.155
+F255	the Great	last	Q272977	Robert Patrick	-0.2689
+F255	the Great	last	Q95048	Tim Robbins	0.0644
+F255	the Great	last	Q179051	Kareem Abdul-Jabbar	0.2984
+F255	the Great	last	Q785270	Evan Peters	0.0671
+F255	the Great	last	Q187033	Sally Field	0.1464
+F255	the Great	last	Q375590	Rami Malek	0.0842
+F255	the Great	last	Q82457	William Wallace	0.564
+F255	the Great	last	Q36290	Diana Ross	0.206
+F255	the Great	last	Q204751	Anthony Kiedis	0.1533
+F255	the Great	last	Q435306	Lindsey Buckingham	0.1491
+F255	the Great	last	Q272917	Cheryl Hines	-0.0468
+F255	the Great	last	Q426582	Anthony Bourdain	0.0803
+F255	the Great	last	Q485508	Charles Manson	0.3101
+F255	the Great	last	Q19878	Muammar Gaddafi	0.4816
+F255	the Great	last	Q177311	Joseph Gordon-Levitt	-0.0035
+F255	the Great	last	Q205707	Bradley Cooper	0.0473
+F255	the Great	last	Q3713655	Donald Trump Jr.	0.2553
+F255	the Great	last	Q35332	Brad Pitt	0.1579
+F255	the Great	last	Q313696	Joseph P. Kennedy Sr.	0.4953
+F255	the Great	last	Q11885	Axl Rose	0.2012
+F255	the Great	last	Q18162913	Callum Turner	-0.1458
+F255	the Great	last	Q39829	Stephen King	0.1349
+F255	the Great	last	Q229048	Melissa McCarthy	0.0138
+F255	the Great	last	Q172684	Aleister Crowley	0.4186
+F255	the Great	last	Q219512	Jesse Eisenberg	-0.0366
+F255	the Great	last	Q314954	Matthew Macfadyen	0.1891
+F255	the Great	last	Q20830731	Isabela Merced	0.0286
+F255	the Great	last	Q203960	James Earl Jones	0.1666
+F255	the Great	last	Q191084	Val Kilmer	0.0528
+F255	the Great	last	Q41233	Timothy Dalton	0.1864
+F255	the Great	last	Q258793	Krysten Ritter	-0.0686
+F255	the Great	last	Q949196	Ken Miles	0.2911
+F255	the Great	last	Q191088	Joe Jonas	-0.0162
+F255	the Great	last	Q172678	Samuel L. Jackson	0.1412
+F255	the Great	last	Q41533	Frank Lampard	0.166
+F255	the Great	last	Q179414	Kate Beckinsale	0.1145
+F255	the Great	last	Q17712353	Nayib Bukele	0.5525
+F255	the Great	last	Q4616	Marilyn Monroe	0.2328
+F255	the Great	last	Q4914	Jimmy Kimmel	0.0281
+F255	the Great	last	Q80069	Megan Fox	0.1634
+F255	the Great	last	Q913872	Bridget Fonda	0.0826
+F255	the Great	last	Q229313	Jessica Chastain	0.0982
+F255	the Great	last	Q228645	Ashley Judd	0.1383
+F255	the Great	last	Q67701	Anna Kendrick	-0.0006
+F255	the Great	last	Q23844	George Clooney	0.1493
+F255	the Great	last	Q193659	James McAvoy	0.0774
+F255	the Great	last	Q313470	Donnie Wahlberg	-0.0137
+F255	the Great	last	Q1058	Narendra Modi	0.5657
+F255	the Great	last	Q134183	Magic Johnson	0.3268
+F255	the Great	last	Q272012	Eddie Van Halen	0.2588
+F255	the Great	last	Q305177	Jensen Huang	0.4389
+F255	the Great	last	Q233843	Elizabeth Montgomery	0.0946
+F255	the Great	last	Q198638	Jonathan Banks	0.0281
+F255	the Great	last	Q106378786	Lainey Wilson	-0.0014
+F255	the Great	last	Q71243	Clark Gable	0.219
+F255	the Great	last	Q223117	Stanley Tucci	0.0928
+F255	the Great	last	Q1033016	Halle Berry	0.1404
+F255	the Great	last	Q485310	Neil Patrick Harris	0.0176
+F255	the Great	last	Q113632706	Matt Rife	0.0101
+F255	the Great	last	Q79031	Mike Tyson	0.3074
+F255	the Great	last	Q41117	Kim Il-sung	0.5999
+F255	the Great	last	Q23466	Chris Pine	0.1019
+F255	the Great	last	Q5771800	Claudia Sheinbaum	0.3531
+F255	the Great	last	Q214226	Lauryn Hill	0.1506
+F255	the Great	last	Q1275768	Fred Rogers	0.1019
+F255	the Great	last	Q41351	Jodie Foster	0.1656
+F255	the Great	last	Q3487107	Arthur Leigh Allen	-0.0443
+F255	the Great	last	Q3877574	Noah Centineo	0.0224
+F255	the Great	last	Q375419	Corey Feldman	0.0631
+F255	the Great	last	Q29086	Matthew Lillard	-0.0759
+F255	the Great	last	Q110281146	Chappell Roan	0.1119
+F255	the Great	last	Q3503829	Sundar Pichai	0.3152
+F255	the Great	last	Q38222	George Lucas	0.2299
+F255	the Great	last	Q10132	Rafael Nadal	0.2966
+F255	the Great	last	Q311271	John Lithgow	0.0368
+F255	the Great	last	Q346411	Michael Landon	0.0938
+F255	the Great	last	Q192812	Hayden Christensen	0.1199
+F255	the Great	last	Q21511883	Brigitte Macron	0.2321
+F255	the Great	last	Q208214	Linda Hamilton	0.1217
+F255	the Great	last	Q4678990	Adam Driver	0.0646
+F255	the Great	last	Q2263	Tom Hanks	0.1031
+F255	the Great	last	Q9696	John F. Kennedy	0.5402
+F255	the Great	last	Q165219	Robert Downey Jr.	0.1773
+F255	the Great	last	Q309835	Timothy Olyphant	0.0938
+F255	the Great	last	Q18735049	Mia Khalifa	0.1633
+F255	the Great	last	Q168847	Brittany Murphy	0.1214
+F255	the Great	last	Q39792	Jack Nicholson	0.2037
+F255	the Great	last	Q5593	Pablo Picasso	0.2942
+F255	the Great	last	Q192218	Ted Bundy	0.1886
+F255	the Great	last	Q17380672	Margaret Qualley	0.0244
+F255	the Great	last	Q190162	Zoe Saldaña	0.0648
+F255	the Great	last	Q36301	Anne Hathaway	0.089
+F255	the Great	last	Q20882479	Anya Taylor-Joy	0.0906
+F255	the Great	last	Q47122	Enrique Iglesias	0.0492
+F255	the Great	last	Q60039	Reinhard Heydrich	0.3683
+F255	the Great	last	Q125106	Salma Hayek	0.1618
+F255	the Great	last	Q8016	Winston Churchill	0.5667
+F255	the Great	last	Q81328	Harrison Ford	0.2379
+F255	the Great	last	Q175535	Matt Damon	0.0812
+F255	the Great	last	Q935	Isaac Newton	0.3015
+F255	the Great	last	Q76364	Hans Zimmer	0.1864
+F255	the Great	last	Q15897	Amy Winehouse	0.1777
+F255	the Great	last	Q7396400	Sabrina Carpenter	0.0206
+F255	the Great	last	Q2315802	Dakota Johnson	0.0524
+F255	the Great	last	Q119798	Michael Douglas	0.1614
+F255	the Great	last	Q51754587	Danny Ramirez	-0.0515
+F255	the Great	last	Q189400	Brooke Shields	0.1831
+F255	the Great	last	Q720	Genghis Khan	0.7728
+F255	the Great	last	Q47365	Marie Antoinette	0.4172
+F255	the Great	last	Q9215	Sigmund Freud	0.2786
+F255	the Great	last	Q989	John Paul II	0.4601
+F255	the Great	last	Q128121	Mick Jagger	0.2255
+F255	the Great	last	Q238849	Kelsey Asbille	-0.4114
+F255	the Great	last	Q53909401	Jacob Elordi	0.0679
+F255	the Great	last	Q162202	Nicki Minaj	0.2125
+F255	the Great	last	Q11571	Cristiano Ronaldo	0.2456
+F255	the Great	last	Q129591	Hugh Jackman	0.1029
+F255	the Great	last	Q162356	Lady Jane Greykjbh	0.467
+F255	the Great	last	Q5066520	Chadwick Boseman	0.3914
+F255	the Great	last	Q855	Joseph Stalin	0.4258
+F255	the Great	last	Q151892	Ariana Grande	0.0767
+F255	the Great	last	Q54812588	Jannik Sinner	0.1628
+F255	the Great	last	Q168763	Liv Tyler	0.0944
+F255	the Great	last	Q302	Jesus Christ	0.3667
+F255	the Great	last	Q76478	Kirsten Dunst	0.0938
+F255	the Great	last	Q3772	Quentin Tarantino	0.1773
+F255	the Great	last	Q174614	Carlo Ancelotti	0.312
+F255	the Great	last	Q8446	Kurt Cobain	0.0963
+F255	the Great	last	Q207	George W. Bush	0.4549
+F255	the Great	last	Q43203	Clint Eastwood	0.2563
+F255	the Great	last	Q2964775	Chris Kyle	0.3207
+F255	the Great	last	Q19198	Chester Bennington	0.0676
+F255	the Great	last	Q5816	Mao Zedong	0.6034
+F255	the Great	last	Q55400	Hayao Miyazaki	0.1885
+F255	the Great	last	Q208026	Tom Hardy	0.1108
+F255	the Great	last	Q22686	Donald J. Trump	0.3481
+F255	the Great	last	Q56226	Kim Jong-un	0.5137
+F255	the Great	last	Q106301562	Gracie Abrams	-0.0766
+F255	the Great	last	Q220901	Laura Dern	0.0753
+F255	the Great	last	Q1405	Augustus	0.7217
+F255	the Great	last	Q9685	Diana, Princess of Wales	0.2992
+F255	the Great	last	Q28843759	Rosalía	0.1439
+F255	the Great	last	Q150782	Empress Elisabeth of Austria	0.3294
+F255	the Great	last	Q154920	Prince Edward, Duke of Edinburgh	0.306
+F255	the Great	last	Q28861547	Raphinha	0.0649
+F255	the Great	last	Q36456	Hannibal	0.665
+F255	the Great	last	Q82674	Mary I	0.5634
+F255	the Great	last	Q107570416	PinkPantheress	0.0064
+F255	the Great	last	Q483203	Sting	0.0293
+F255	the Great	last	Q36450	Catherine II of Russia	0.6591
+F255	the Great	last	Q28561969	XXXTentacion	0.0694
+F255	the Great	last	Q8581	Saladin	0.7014
+F255	the Great	last	Q114834007	IShowSpeed	0.123
+F255	the Great	last	Q151754	Anne, Princess Royal	0.4576
+F255	the Great	last	Q8409	Alexander the Great	0.7739
+F255	the Great	last	Q28071144	Raye	0.0369
+F255	the Great	last	Q296850	Baldwin IV of Jerusalem	0.6005
+F255	the Great	last	Q9439	Victoria	0.395
+F255	the Great	last	Q62766	Jay-Z	0.3684
+F255	the Great	last	Q36153	Beyoncé	0.2871
+F255	the Great	last	Q3044	Charlemagne	0.8095
+F255	the Great	last	Q26707663	Lisa	0.1434

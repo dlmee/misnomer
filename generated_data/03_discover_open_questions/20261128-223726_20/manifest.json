@@ -1,0 +1,29 @@
+{
+  "args": {
+    "sample_run": "None",
+    "model": "google/gemma-4-e4b",
+    "mine": "10000",
+    "per_response": "3",
+    "shots": "5",
+    "text_merge": "0.9",
+    "pool": "474",
+    "people": "158",
+    "keep": "35",
+    "calib_calls": "300",
+    "m": "0",
+    "id_calls": "12000",
+    "boot": "20",
+    "redundancy": "1.0",
+    "min_reliability": "0.15",
+    "versions": "5",
+    "final": "20",
+    "threads": "4",
+    "seed": "273",
+    "scale": "10.0"
+  },
+  "sample_run": "20261127-232456_10265",
+  "new_llm_calls": 24888,
+  "m": 8,
+  "suggested_minimum": 6,
+  "questions": 20
+}

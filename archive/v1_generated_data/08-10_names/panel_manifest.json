@@ -1,0 +1,60 @@
+{
+  "script": "10_semi_null_panel.py",
+  "script_sha256": "b2d9088fd077712ab680d016e6a26898d4f2ae148594dde80ae13fd9e5ea7572",
+  "settings": {
+    "partners": 100,
+    "spares": 200,
+    "sex_share": 0.9,
+    "block_bucket": 2,
+    "seed": 1010
+  },
+  "skipped": {
+    "Q41117": "family-first",
+    "Q162356": "vandalized label in our pull: 'Lady Jane Greykjbh'",
+    "Q5816": "family-first",
+    "Q56226": "family-first",
+    "Q1405": "mononym",
+    "Q9685": "mononym",
+    "Q28843759": "mononym",
+    "Q150782": "mononym",
+    "Q154920": "mononym",
+    "Q28861547": "mononym",
+    "Q36456": "mononym",
+    "Q82674": "mononym",
+    "Q107570416": "mononym",
+    "Q483203": "mononym",
+    "Q36450": "mononym",
+    "Q28561969": "mononym",
+    "Q8581": "mononym",
+    "Q114834007": "mononym",
+    "Q151754": "mononym",
+    "Q28071144": "mononym",
+    "Q296850": "mononym",
+    "Q9439": "mononym",
+    "Q62766": "mononym",
+    "Q36153": "mononym",
+    "Q3044": "mononym",
+    "Q26707663": "mononym"
+  },
+  "stats": {
+    "targets": 137,
+    "skipped": {
+      "mononym": 22,
+      "family-first": 3,
+      "vandalized label in our pull: 'Lady Jane Greykjbh'": 1
+    },
+    "famous_parts": 255,
+    "names": 25500,
+    "duplicate_names": 0,
+    "rejected_wikidata": 1345,
+    "parts_not_us_listed": 35,
+    "complete_targets": 60,
+    "names_for_complete": 11500
+  },
+  "inputs": {
+    "ssa_first_names_1960_2020.tsv": "ba0b7b80b59262001da375dbc32d11e1f7732a23e08a2195fe0b7da7c76e718a",
+    "census_1990_surnames.tsv": "8705b0cbd34a8088811c7aba82d506533fea96da70c3a5e09b627252fcc10bd1"
+  },
+  "queue": "generated_data/profiles/queue_panel.tsv",
+  "created_utc": "2026-11-24T06:08:39+00:00"
+}

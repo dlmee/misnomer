@@ -1,0 +1,84 @@
+[   0.6s] STEP 3 SWAP from 20261128-223726_20 with /home/ocelot/code/misnomer/source_data/infobox/question_overrides.tsv; cache 442,209 calls
+[   0.8s]   dropped: The book written by {x} is _.; {x} looks _.; {x} was educated in _.
+[   0.8s]   added:   A skill that {x} possesses is _.; {x}'s primary career was in _.; {x} is criticized for _.
+[   0.8s]   versions to (re)write: 4: {x} is most associated with _.; {x} is criticized for _.; A skill that {x} possesses is _.; {x}'s primary career was in _.
+
+[   0.8s] VERSIONS: 4 rewrites of each of the 4 kept questions
+[   0.8s]   rewriting: 4 calls (0 cached)
+[   2.3s]     1/4  (0.7/s)
+[   2.3s]     2/4  (1.4/s)
+[   2.3s]     3/4  (2.1/s)
+[   2.3s]     4/4  (2.7/s)
+[   2.3s]   20 versions; questions with fewer than 5: 0 []
+
+[   2.3s] ANSWER VERSIONS for the rewritten questions x 158 dev targets
+[   2.4s]   answering versions: 3,160 calls (632 cached)
+[   6.6s]     316/3,160  (74.7/s)
+[  14.6s]     632/3,160  (51.7/s)
+[  18.8s]     948/3,160  (57.6/s)
+[  27.7s]     1,264/3,160  (49.9/s)
+[  34.7s]     1,580/3,160  (48.8/s)
+[  38.9s]     1,896/3,160  (51.9/s)
+[  46.5s]     2,212/3,160  (50.2/s)
+[  50.0s]     2,528/3,160  (53.1/s)
+[  58.6s]     2,844/3,160  (50.6/s)
+[  66.3s]     3,160/3,160  (49.4/s)
+[  66.3s]   empty answers: 0.0%; leaked reasoning: 0.1%; over 12 words: 3.0%
+
+[  75.5s] FINAL (swap): 20 questions
+[  75.5s]    1. auto   impact +2.56  rel 0.54  max overlap 0.00  redundancy 0.00  A major professional accomplishment for {x} was _.
+[  75.5s]    2. auto   impact +1.78  rel 0.54  max overlap 0.42  redundancy 0.38  {x} is most associated with _.
+[  75.5s]    3. auto   impact +0.87  rel 0.71  max overlap 0.01  redundancy 0.00  {x} was born in the year _.
+[  75.5s]    4. auto   impact +0.83  rel 0.56  max overlap 0.08  redundancy 0.01  {x}'s birthplace is _.
+[  75.5s]    5. auto   impact +0.88  rel 0.35  max overlap 0.12  redundancy 0.09  {x}'s best friend is _.
+[  75.5s]    6. auto   impact +1.19  rel 0.36  max overlap 0.25  redundancy 0.34  The biggest challenge for {x} was _.
+[  75.5s]    7. auto   impact +0.93  rel 0.24  max overlap 0.22  redundancy 0.33  A memorable object associated with {x} is _.
+[  75.5s]    8. auto   impact +0.78  rel 0.18  max overlap 0.20  redundancy 0.32  {x}'s position in society is _.
+[  75.5s]    9. auto   impact +0.59  rel 0.64  max overlap 0.20  redundancy 0.16  {x}'s ethnic background is _.
+[  75.5s]   10. auto   impact +1.04  rel 0.20  max overlap 0.30  redundancy 0.57  A memorable experience for {x} was _.
+[  75.5s]   11. auto   impact +0.53  rel 0.25  max overlap 0.15  redundancy 0.33  A key element of {x}'s personal life is _.
+[  75.5s]   12. auto   impact +0.40  rel 0.17  max overlap 0.14  redundancy 0.14  {x}'s greatest flaw is _.
+[  75.5s]   13. auto   impact +0.33  rel 0.20  max overlap 0.05  redundancy 0.00  When solving a problem, {x} tends to be highly _.
+[  75.5s]   14. auto   impact +0.32  rel 0.22  max overlap 0.10  redundancy 0.10  When faced with a challenge, {x} tends to _.
+[  75.5s]   15. auto   impact +0.31  rel 0.20  max overlap 0.11  redundancy 0.08  The best place for {x} to relax is in the _.
+[  75.5s]   16. auto   impact +0.57  rel 0.30  max overlap 0.22  redundancy 0.53  {x} has a reputation of being _.
+[  75.5s]   17. auto   impact +0.55  rel 0.38  max overlap 0.22  redundancy 0.47  A favorite place for {x} is _.
+[  75.5s]   18. manual impact +0.24  rel 0.36  max overlap 0.27  redundancy 0.67  A skill that {x} possesses is _.
+[  75.5s]   19. manual impact +0.24  rel 0.58  max overlap 0.40  redundancy 0.82  {x}'s primary career was in _.
+[  75.5s]   20. manual impact +0.76  rel 0.30  max overlap 0.25  redundancy 0.79  {x} is criticized for _.
+
+[  75.5s] CURVE: identification with the first k final questions, k = 1..20, 158 dev targets and 158 dev null names
+[  76.0s]   curve: 6,320 calls (3,476 cached)
+[  76.0s]     632/6,320  (8840.5/s)
+[  76.0s]     1,264/6,320  (17148.7/s)
+[  76.0s]     1,896/6,320  (25607.3/s)
+[  76.0s]     2,528/6,320  (33987.2/s)
+[  76.0s]     3,160/6,320  (41971.3/s)
+[  89.0s]     3,792/6,320  (291.7/s)
+[ 113.1s]     4,424/6,320  (119.1/s)
+[ 141.1s]     5,056/6,320  (77.5/s)
+[ 164.7s]     5,688/6,320  (64.1/s)
+[ 190.1s]     6,320/6,320  (55.4/s)
+[ 190.6s]   k= 1  targets correct 39%, named 66%   nulls named 16% (a B1 person 6%)
+[ 190.6s]   k= 2  targets correct 44%, named 88%   nulls named 77% (a B1 person 11%)
+[ 190.6s]   k= 3  targets correct 52%, named 87%   nulls named 82% (a B1 person 18%)
+[ 190.6s]   k= 4  targets correct 51%, named 85%   nulls named 74% (a B1 person 10%)
+[ 190.6s]   k= 5  targets correct 52%, named 82%   nulls named 57% (a B1 person 8%)
+[ 190.6s]   k= 6  targets correct 56%, named 86%   nulls named 55% (a B1 person 9%)
+[ 190.6s]   k= 7  targets correct 56%, named 85%   nulls named 48% (a B1 person 8%)
+[ 190.6s]   k= 8  targets correct 58%, named 87%   nulls named 38% (a B1 person 8%)
+[ 190.6s]   k= 9  targets correct 59%, named 87%   nulls named 42% (a B1 person 6%)
+[ 190.6s]   k=10  targets correct 59%, named 85%   nulls named 38% (a B1 person 3%)
+[ 190.6s]   k=11  targets correct 59%, named 89%   nulls named 39% (a B1 person 5%)
+[ 190.6s]   k=12  targets correct 59%, named 87%   nulls named 34% (a B1 person 5%)
+[ 190.6s]   k=13  targets correct 58%, named 88%   nulls named 37% (a B1 person 4%)
+[ 190.6s]   k=14  targets correct 58%, named 89%   nulls named 40% (a B1 person 6%)
+[ 190.6s]   k=15  targets correct 60%, named 87%   nulls named 37% (a B1 person 4%)
+[ 190.6s]   k=16  targets correct 60%, named 89%   nulls named 40% (a B1 person 6%)
+[ 190.6s]   k=17  targets correct 57%, named 86%   nulls named 35% (a B1 person 5%)
+[ 190.6s]   k=18  targets correct 58%, named 87%   nulls named 33% (a B1 person 4%)
+[ 190.6s]   k=19  targets correct 58%, named 85%   nulls named 32% (a B1 person 8%)
+[ 190.6s]   k=20  targets correct 60%, named 85%   nulls named 20% (a B1 person 6%)
+[ 190.6s]   suggested minimum: k = 8 reaches 95% of the best target accuracy (60%)
+[ 191.2s] wrote /home/ocelot/code/misnomer/generated_data/03_discover_open_questions/20261128-233006_20  (5,376 new LLM calls)
+[ 191.5s] wrote /home/ocelot/code/misnomer/generated_data/03_discover_open_questions/20261128-233006_20/question_browser.html

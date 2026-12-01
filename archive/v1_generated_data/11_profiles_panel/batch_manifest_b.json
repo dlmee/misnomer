@@ -1,0 +1,29 @@
+{
+  "script": "11_profile_people.py",
+  "settings": {
+    "out": "generated_data/profiles_panel",
+    "passes": "10",
+    "seed": "1",
+    "workers": "16",
+    "select_mode": "nota",
+    "retries": "2",
+    "queue": "generated_data/profiles/queue_panel.tsv",
+    "model": "google/gemma-4-e4b:2",
+    "worker_id": "b",
+    "invented": "False",
+    "step1_only": "True",
+    "max_wait": "12",
+    "limit": "0"
+  },
+  "test6_script_sha256": "feada6c2f2a50c129148e66b17adcbbd364b5273cc524652f4ed7f8d76fbe76b",
+  "attributes_final_sha256": "5318da171890e4b6563abefb01800c1cd69f32489a0e0be35cf77eab36ad3383",
+  "started_utc": "2026-11-24T06:10:22+00:00",
+  "queue": 25500,
+  "model": "google/gemma-4-e4b:2",
+  "worker_id": "b",
+  "pid": 3726756,
+  "done": 1182,
+  "ran_this_session": 1136,
+  "hours_this_session": 9.97,
+  "last_utc": "2026-11-24T16:08:28+00:00"
+}

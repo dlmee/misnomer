@@ -1,0 +1,33 @@
+{
+  "args": {
+    "sample_run": "None",
+    "model": "google/gemma-4-e4b",
+    "mine": "10000",
+    "per_response": "3",
+    "shots": "5",
+    "text_merge": "0.9",
+    "pool": "474",
+    "people": "158",
+    "keep": "35",
+    "calib_calls": "300",
+    "m": "0",
+    "id_calls": "12000",
+    "boot": "20",
+    "redundancy": "1.0",
+    "min_reliability": "0.15",
+    "versions": "5",
+    "final": "20",
+    "threads": "4",
+    "seed": "273",
+    "scale": "10.0"
+  },
+  "sample_run": "20261127-232456_10265",
+  "new_llm_calls": 5376,
+  "m": 8,
+  "suggested_minimum": 8,
+  "questions": 20,
+  "swap_from": "20261128-223726_20",
+  "overrides": "/home/ocelot/code/misnomer/source_data/infobox/question_overrides.tsv",
+  "overrides_sha256": "5a742c108ca4fd91fb450e12eafb02eb3b92d9a5c20c5c0df5e8bad312201054",
+  "score_cutoff_vs_final": 0.0367
+}

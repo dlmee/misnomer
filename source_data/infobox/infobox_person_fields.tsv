@@ -1,0 +1,60 @@
+field	group	description	wikidata
+name	identity	common name	
+birth_name	identity	name at birth, if different	P1477
+native_name	identity	name in own language	P1559
+pronunciation	identity	how the native name is pronounced	P898
+other_names	identity	other names, nicknames	P1449
+honorific_prefix	identity	title before the name	P511
+honorific_suffix	identity	letters after the name	P1035
+siglum	identity	monogram or shortcut	
+callsign	identity	amateur radio call sign	P2317
+citizenship	identity	country of citizenship	P27
+birth_date	life	date of birth	P569
+birth_place	life	place of birth	P19
+baptised	life	baptism date, when birth date unknown	P1636
+height	life	height	P2048
+death_date	life	date of death	P570
+death_place	life	place of death	P20
+death_cause	life	cause of death, when notable	P509
+body_discovered	life	where the body was found, if not place of death	
+resting_place	life	place of burial	P119
+burial_place	life	alternative label for resting_place	P119
+disappeared_date	life	date of disappearance	P746
+disappeared_place	life	place of disappearance	
+disappeared_status	life	status, if missing	
+education	background	degrees and schooling	P69
+occupation	work	occupations	P106
+years_active	work	years active in main occupation	P2031
+era	work	era lived or active in	P2348
+employer	work	employers	P108
+organization	work	non-employing organizations	P463
+agent	work	agent	P1875
+known_for	work	what the person is notable for	
+notable_works	work	notable works	P800
+style	work	artistic style	
+movement	work	social, political or artistic movement	P135
+television	work	programmes presented or closely associated	
+title	work	formal or awarded title, office	P39
+term	work	years the title was held	
+predecessor	work	previous holder of the title	P1365
+successor	work	next holder of the title	P1366
+opponents	work	notable opponents	
+boards	work	board memberships	P3320
+political_party	affiliation	political party	P102
+other_party	affiliation	other political affiliations	
+spouse	family	spouses	P26
+partner	family	unmarried life partners	P451
+children	family	number of children	P1971
+parents	family	parents	
+father	family	father, if notable	P22
+mother	family	mother, if notable	P25
+relatives	family	siblings and other relatives	P1038
+family	family	family or house, if notable	P53
+awards	recognition	notable awards	P166
+honours	recognition	honours received	
+monuments	recognition	things built or named in their honour	
+criminal_charges	crime	charges (convicted only)	P1399
+criminal_penalty	crime	penalty (convicted only)	P1596
+criminal_status	crime	current status (convicted only)	
+website	other	official website	P856
+footnotes	other	notes about the data	

@@ -1,0 +1,103 @@
+[   0.0s] ARGS {'per_field': 25, 'fields': 'crime,sport,politics,music,film_tv,science,business,arts_letters', 'entourage_per_slot': 1, 'semi_null_per_part': 5, 'null': 1000, 'competition_per_target': 2, 'sex_share': 0.9, 'seed': 7, 'out_dir': PosixPath('/home/ocelot/code/misnomer/generated_data/02_sample_names')}
+[   0.0s] INPUTS
+[   1.5s]   people_en.parquet 2,039,671 people
+[   2.4s]   two-part names with a plain first name: 1,947,038
+[   4.1s]   known names of people with English articles: 1,679,553
+[   5.4s]   labels_en    2,479,356 labels (set now 2,567,088)
+[   5.8s]   labels_mul     725,891 labels (set now 2,605,117)
+[   7.2s]   labels_es    2,198,910 labels (set now 2,728,620)
+[   7.9s]   labels_pt    1,108,592 labels (set now 2,796,968)
+[   8.2s]   labels_id      274,071 labels (set now 2,817,199)
+[   8.3s]   labels_af      135,159 labels (set now 2,822,077)
+[  10.1s]   sitelinks_en  2,157,864 titles, without '(...)' (set now 2,923,164)
+[  10.2s]   SSA first names used for one sex (>= 90% of births): 56,016 female, 32,061 male; Census surnames 88,799
+
+[  10.2s] TARGETS: the 25 + 25 most famous per field (test + dev), fields: crime, sport, politics, music, film_tv, science, business, arts_letters
+[  10.3s]                   test  dev  best_rank  worst_rank  worst_views  worst_bucket  female %  skipped
+[  10.3s]     field                                                                                       
+[  10.3s]     arts_letters    25   25          5        2566      92393.5             2        40       24
+[  10.3s]     business        25   25          7        4344      64958.0             2        16       50
+[  10.3s]     crime           25   25         52        5698      53357.5             2        14       44
+[  10.3s]     film_tv         25   25         12         183     318947.5             1        36       10
+[  10.3s]     music           25   25          4         469     224181.0             1        44       14
+[  10.3s]     politics        25   25          3         718     185884.0             1        22       20
+[  10.3s]     science         25   25         79        5364      55981.0             2        12       36
+[  10.3s]     sport           25   25          6         639     194973.5             1         4       13
+[  10.3s]   fame matched across splits? mean log10 views, test vs dev, per field:
+[  10.4s]     split           dev   test
+[  10.4s]     field                     
+[  10.4s]     arts_letters  5.175  5.156
+[  10.4s]     business      5.107  5.130
+[  10.4s]     crime         5.000  5.009
+[  10.4s]     film_tv       5.613  5.615
+[  10.4s]     music         5.559  5.564
+[  10.4s]     politics      5.513  5.521
+[  10.4s]     science       4.992  4.988
+[  10.4s]     sport         5.468  5.477
+[  10.4s]   skipped because a name part was already taken by a more famous target (first 3 per field):
+[  10.4s]     crime: Jeffrey Epstein (jeffrey); John Wayne Gacy (john); Richard Ramirez (richard) ...
+[  10.4s]     sport: Michael Jordan (michael); Tom Brady (tom); Serena Williams (williams) ...
+[  10.4s]     politics: John F. Kennedy (kennedy); Melania Trump (trump); George Washington (george) ...
+[  10.4s]     music: Bob Dylan (bob); Lisa Marie Presley (presley); David Bowie (david) ...
+[  10.4s]     film_tv: Dakota Johnson (johnson); Robert Downey Jr. (robert); Ryan Gosling (ryan) ...
+[  10.4s]     science: Stephen Hawking (stephen); Leonardo da Vinci (leonardo); Marie Curie (marie) ...
+[  10.4s]     business: Bill Gates (bill); Mark Zuckerberg (mark); George Soros (george) ...
+[  10.4s]     arts_letters: James Chau (james); Stephen King (stephen); Jeremy Clarkson (jeremy) ...
+[  10.4s]   most and least famous target per field:
+[  10.4s]     crime         #1 Jeffrey Dahmer (rank 52)   #50 Carlos Lehder (rank 5,698, 53,358 views/month)
+[  10.4s]     sport         #1 Cristiano Ronaldo (rank 6)   #50 Cody Rhodes (rank 639, 194,974 views/month)
+[  10.4s]     politics      #1 Donald J. Trump (rank 3)   #50 Jawaharlal Nehru (rank 718, 185,884 views/month)
+[  10.4s]     music         #1 Sabrina Carpenter (rank 4)   #50 Billy Joel (rank 469, 224,181 views/month)
+[  10.4s]     film_tv       #1 Alia Bhatt (rank 12)   #50 Kevin Costner (rank 183, 318,948 views/month)
+[  10.4s]     science       #1 Albert Einstein (rank 79)   #50 Leonhard Euler (rank 5,364, 55,981 views/month)
+[  10.4s]     business      #1 Elon Musk (rank 7)   #50 Reid Hoffman (rank 4,344, 64,958 views/month)
+[  10.4s]     arts_letters  #1 Ansel Adams (rank 5)   #50 Katharine McPhee (rank 2,566, 92,394 views/month)
+
+[  10.4s] ENTOURAGE: 1 real namesake(s) per (axis, bucket) below each target's bucket, down to B6
+[  15.3s]   share of slots filled (gaps = no such person exists):
+[  15.3s]     axis        first  last
+[  15.3s]     bucket_en              
+[  15.3s]     B2 99-99.9   72.8  62.5
+[  15.3s]     B3 95-99     87.5  71.8
+[  15.3s]     B4 80-95     94.5  79.0
+[  15.3s]     B5 50-80     95.0  80.0
+[  15.3s]     B6 <50       95.2  77.2
+[  15.3s]   3,128 entourage names; 671 have their other part taken by another target (flagged, kept)
+
+[  16.4s] SEMI-NULL: 5 invented surnames after each target's first name, 5 invented first names (target's sex) before each target's surname; the same partners for every target
+[  16.4s]   surnames: Baker [1-100], Odonnell [101-1k], Curley [1k-10k], Nirenberg [10k+], Wilson [1-100]
+[  16.4s]   first names, F: Wendy [1-100], Cathy [101-1k], Kaetlyn [1k-10k], Akaiyah [10k+], Alicia [1-100]
+[  16.4s]   first names, M: Luke [1-100], Wesley [101-1k], Vartan [1k-10k], Jiaire [10k+], Keith [1-100]
+[  16.4s]   4,000 semi-null names; 461 partner(s) replaced because the name is a real person's
+
+[  16.4s] NULL: 1000 per split, both parts invented, cycling through the 4 x 4 (first bin x surname bin) pairings
+[  16.4s]   2,000 null names; 160 surname(s) redrawn because the name is a real person's; 1-100 parts reused so far: {'S': 627, 'M': 219, 'F': 182}
+[  16.4s]     last_bin   1-100  101-1k  1k-10k  10k+
+[  16.4s]     first_bin                             
+[  16.4s]     1-100        124     124     126   126
+[  16.4s]     101-1k       125     125     124   124
+[  16.4s]     1k-10k       126     125     125   124
+[  16.4s]     10k+         126     126     125   125
+
+[  16.4s] COMPETITION: 2 round(s); each round gives every target's first name to the nearest-ranked target of another field in the same split, which gives its surname
+[  16.5s]   737 competition names; 62 dropped because they are a real person's name (Jennifer Johnson, Nicolas Hamilton, Thomas Woods, Howard Grant, Donald Carpenter)
+[  16.5s]   rank gap: median 14, 90th pct 183, max 4,650; examples: Mia Reagan, Teddy Nixon, Norman Lansky, Truman Saverin, Robin Roosevelt, Rupert Assange
+
+[  16.5s] FAME COLLISION: invented part(s) whose most famous real holder is B1
+[  16.5s]   fame_collision  both  first  last  none
+  group                                  
+  null_name         88    356   378  1178
+  semi_null          0    649   375  2976
+
+[  16.5s] SIZES
+[  16.6s]     split         dev  test  total
+[  16.6s]     group                         
+[  16.6s]     target        200   200    400
+[  16.6s]     entourage    1556  1572   3128
+[  16.6s]     semi_null    2000  2000   4000
+[  16.6s]     null_name    1000  1000   2000
+[  16.6s]     competition   360   377    737
+[  16.6s]     total        5116  5149  10265
+[  16.6s]   distinct names 10,263 of 10,265 rows; repeated (one name in two roles): Brian Gonzales, Bryan Butler
+
+[  16.7s] WROTE /home/ocelot/code/misnomer/generated_data/02_sample_names/20261127-232456_10265: names.tsv (10,265 rows), entourage_slots.tsv (3,802 rows), sample_browser.html, report.txt, manifest.json

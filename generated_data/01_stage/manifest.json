@@ -1,0 +1,226 @@
+{
+ "script": "pipeline/01_stage_fame_buckets.py",
+ "args": {
+  "describe_buckets": "1",
+  "describe_top": 1000,
+  "offline": true
+ },
+ "run_at": "2026-11-27T23:26:15+00:00",
+ "seconds": 166.5,
+ "window": [
+  "202401",
+  "202412"
+ ],
+ "months": [
+  "202401",
+  "202402",
+  "202403",
+  "202404",
+  "202405",
+  "202406",
+  "202407",
+  "202408",
+  "202409",
+  "202410",
+  "202411",
+  "202412"
+ ],
+ "inputs": {
+  "wikidata_manifest": {
+   "sitelinks_en": {
+    "rows": 2157864,
+    "count_query": 2157864,
+    "seconds": 70.7,
+    "fetched": "2026-11-18 12:17:43"
+   },
+   "sitelinks_es": {
+    "rows": 573778,
+    "count_query": 573778,
+    "seconds": 16.5,
+    "fetched": "2026-11-18 12:18:00"
+   },
+   "sitelinks_pt": {
+    "rows": 288909,
+    "count_query": 288909,
+    "seconds": 6.6,
+    "fetched": "2026-11-18 12:18:06"
+   },
+   "sitelinks_ar": {
+    "rows": 562822,
+    "count_query": null,
+    "seconds": 50.4,
+    "fetched": "2026-11-18 12:18:57"
+   },
+   "sitelinks_af": {
+    "rows": 47793,
+    "count_query": 47793,
+    "seconds": 3.2,
+    "fetched": "2026-11-18 12:19:00"
+   },
+   "sitelinks_id": {
+    "rows": 147756,
+    "count_query": 147756,
+    "seconds": 3.8,
+    "fetched": "2026-11-18 12:19:04"
+   },
+   "sitelinks_zh": {
+    "rows": 352357,
+    "count_query": 352357,
+    "seconds": 10.4,
+    "fetched": "2026-11-18 12:19:14"
+   },
+   "labels_en": {
+    "rows": 2479356,
+    "count_query": 2479355,
+    "seconds": 136.2,
+    "fetched": "2026-11-18 12:21:30"
+   },
+   "labels_es": {
+    "rows": 2198910,
+    "count_query": 2198910,
+    "seconds": 150.8,
+    "fetched": "2026-11-18 12:24:01"
+   },
+   "labels_pt": {
+    "rows": 1108592,
+    "count_query": 1108592,
+    "seconds": 56.6,
+    "fetched": "2026-11-18 12:24:58"
+   },
+   "labels_ar": {
+    "rows": 621582,
+    "count_query": 621582,
+    "seconds": 24.1,
+    "fetched": "2026-11-18 12:25:22"
+   },
+   "labels_af": {
+    "rows": 135159,
+    "count_query": 135159,
+    "seconds": 15.6,
+    "fetched": "2026-11-18 12:25:38"
+   },
+   "labels_id": {
+    "rows": 274071,
+    "count_query": 274071,
+    "seconds": 9.2,
+    "fetched": "2026-11-18 12:25:47"
+   },
+   "labels_zh": {
+    "rows": 574992,
+    "count_query": 574992,
+    "seconds": 18.2,
+    "fetched": "2026-11-18 12:26:05"
+   },
+   "labels_mul": {
+    "rows": 725891,
+    "count_query": 725891,
+    "seconds": 26.1,
+    "fetched": "2026-11-18 12:26:31"
+   },
+   "given": {
+    "rows": 2187090,
+    "count_query": 2187181,
+    "seconds": 92.3,
+    "fetched": "2026-11-18 12:28:03"
+   },
+   "family": {
+    "rows": 1645872,
+    "count_query": 1645990,
+    "seconds": 58.0,
+    "fetched": "2026-11-18 12:29:01"
+   },
+   "occupation": {
+    "rows": 4217417,
+    "count_query": 4217417,
+    "seconds": 181.9,
+    "fetched": "2026-11-18 12:32:03"
+   },
+   "citizenship": {
+    "rows": 2311443,
+    "count_query": 2311443,
+    "seconds": 117.8,
+    "fetched": "2026-11-18 12:34:01"
+   },
+   "gender": {
+    "rows": 2592513,
+    "count_query": 2592513,
+    "seconds": 69.9,
+    "fetched": "2026-11-18 12:35:11"
+   },
+   "birth": {
+    "rows": 2298059,
+    "count_query": 2298059,
+    "seconds": 146.2,
+    "fetched": "2026-11-18 12:37:37"
+   },
+   "name_labels_en": {
+    "rows": 605990,
+    "count_query": 605990,
+    "seconds": 30.4,
+    "fetched": "2026-11-18 12:38:08"
+   },
+   "name_labels_es": {
+    "rows": 420367,
+    "count_query": 420367,
+    "seconds": 9.1,
+    "fetched": "2026-11-18 12:38:17"
+   },
+   "name_labels_pt": {
+    "rows": 402665,
+    "count_query": 402665,
+    "seconds": 12.1,
+    "fetched": "2026-11-18 12:38:29"
+   },
+   "name_labels_ar": {
+    "rows": 22894,
+    "count_query": 22894,
+    "seconds": 7.2,
+    "fetched": "2026-11-18 12:38:36"
+   },
+   "name_labels_af": {
+    "rows": 388182,
+    "count_query": 388182,
+    "seconds": 20.3,
+    "fetched": "2026-11-18 12:38:56"
+   },
+   "name_labels_id": {
+    "rows": 397705,
+    "count_query": 397705,
+    "seconds": 25.5,
+    "fetched": "2026-11-18 12:39:22"
+   },
+   "name_labels_zh": {
+    "rows": 74363,
+    "count_query": null,
+    "seconds": 43.4,
+    "fetched": "2026-11-18 12:40:05"
+   },
+   "name_labels_mul": {
+    "rows": 415329,
+    "count_query": null,
+    "seconds": 86.5,
+    "fetched": "2026-11-18 12:41:32"
+   },
+   "entity_labels": {
+    "rows": 23847,
+    "count_query": 23847,
+    "seconds": 21.8,
+    "fetched": "2026-11-18 12:41:54"
+   }
+  },
+  "description_cache_rows": 10501
+ },
+ "counts": {
+  "people": 2039671,
+  "B1 >=99.9": 2040,
+  "B2 99-99.9": 18357,
+  "B3 95-99": 81585,
+  "B4 80-95": 306057,
+  "B5 50-80": 613414,
+  "B6 <50": 1018218
+ },
+ "outputs": {
+  "people_en.parquet": "867526c73fa1dc77c0fba5ffb8115f253f3b5b910d16bbcce799e3def562c681",
+  "b1_en.tsv": "3d8f045075cc0210e1f82bb6d56e5499f19d14d25bd125c885e23ad09ee28d02"
+ }
+}

@@ -1,0 +1,138 @@
+order	qid	target	complete	entourage_profiled	entourage_total	given	surname
+1	Q22686	Donald J. Trump	True	8	8	100	100
+2	Q8409	Alexander the Great	True	6	6	100	100
+3	Q11571	Cristiano Ronaldo	True	6	6	100	100
+4	Q4616	Marilyn Monroe	True	11	11	100	100
+5	Q302	Jesus Christ	True	6	6	100	100
+6	Q1033016	Halle Berry	True	9	9	100	100
+7	Q151269	Robert Lewandowski	True	9	9	100	100
+8	Q129591	Hugh Jackman	True	6	6	100	100
+9	Q79031	Mike Tyson	True	12	12	100	100
+10	Q3713655	Donald Trump Jr.	True	12	12	0	0
+11	Q165219	Robert Downey Jr.	True	11	11	0	100
+12	Q375590	Rami Malek	True	7	7	100	100
+13	Q855	Joseph Stalin	True	5	5	100	100
+14	Q76478	Kirsten Dunst	True	3	3	100	100
+15	Q41351	Jodie Foster	True	12	12	100	100
+16	Q39792	Jack Nicholson	True	9	9	100	100
+17	Q223117	Stanley Tucci	True	10	10	100	100
+18	Q207	George W. Bush	True	10	10	100	100
+19	Q179414	Kate Beckinsale	True	8	8	100	100
+20	Q119798	Michael Douglas	True	11	11	100	100
+21	Q151892	Ariana Grande	True	7	7	100	100
+22	Q2315802	Dakota Johnson	True	11	11	100	100
+23	Q19878	Muammar Gaddafi	True	2	2	100	100
+24	Q175535	Matt Damon	True	8	8	100	100
+25	Q187033	Sally Field	True	10	10	100	100
+26	Q305177	Jensen Huang	True	10	10	100	100
+27	Q8016	Winston Churchill	True	8	8	100	100
+28	Q2263	Tom Hanks	True	12	12	100	100
+29	Q191084	Val Kilmer	True	9	9	100	100
+30	Q9696	John F. Kennedy	True	12	12	100	100
+31	Q208026	Tom Hardy	True	8	8	0	100
+32	Q7396400	Sabrina Carpenter	True	10	10	100	100
+33	Q35332	Brad Pitt	True	10	10	100	100
+34	Q81328	Harrison Ford	True	8	8	100	100
+35	Q23844	George Clooney	True	8	8	0	100
+36	Q720	Genghis Khan	True	4	4	100	100
+37	Q43203	Clint Eastwood	True	7	7	100	100
+38	Q205707	Bradley Cooper	True	12	12	100	100
+39	Q19198	Chester Bennington	True	3	3	100	100
+40	Q1058	Narendra Modi	True	9	9	100	100
+41	Q20882479	Anya Taylor-Joy	True	3	3	100	100
+42	Q190162	Zoe Saldaña	True	8	8	100	100
+43	Q80069	Megan Fox	True	12	12	100	100
+44	Q47365	Marie Antoinette	True	7	7	100	100
+45	Q17380672	Margaret Qualley	True	7	7	100	100
+46	Q3772	Quentin Tarantino	True	4	4	100	100
+47	Q39829	Stephen King	True	12	12	100	100
+48	Q54812588	Jannik Sinner	True	5	5	100	100
+49	Q18735049	Mia Khalifa	True	11	11	100	100
+50	Q192218	Ted Bundy	True	8	8	100	100
+51	Q15897	Amy Winehouse	True	5	5	100	100
+52	Q8446	Kurt Cobain	True	4	4	100	100
+53	Q189400	Brooke Shields	True	7	7	100	100
+54	Q53909401	Jacob Elordi	True	4	4	100	100
+55	Q106301562	Gracie Abrams	True	5	5	100	100
+56	Q485508	Charles Manson	True	12	12	100	100
+57	Q36301	Anne Hathaway	True	10	10	100	100
+58	Q168847	Brittany Murphy	True	10	10	100	100
+59	Q426582	Anthony Bourdain	True	6	6	100	100
+60	Q18162913	Callum Turner	True	11	11	100	100
+61	Q272012	Eddie Van Halen	False	0	9	100	100
+62	Q76364	Hans Zimmer	False	0	8	100	100
+63	Q172678	Samuel L. Jackson	False	0	11	100	100
+64	Q17712353	Nayib Bukele	False	0	3	100	100
+65	Q113632706	Matt Rife	False	0	8	0	100
+66	Q229048	Melissa McCarthy	False	0	12	100	100
+67	Q36290	Diana Ross	False	0	11	100	100
+68	Q435306	Lindsey Buckingham	False	0	9	100	100
+69	Q203960	James Earl Jones	False	0	12	100	100
+70	Q220901	Laura Dern	False	0	6	100	100
+71	Q128121	Mick Jagger	False	0	8	100	100
+72	Q229313	Jessica Chastain	False	0	10	100	100
+73	Q193659	James McAvoy	False	0	10	0	100
+74	Q485310	Neil Patrick Harris	False	0	12	100	100
+75	Q47122	Enrique Iglesias	False	0	10	100	100
+76	Q174614	Carlo Ancelotti	False	0	5	100	100
+77	Q41533	Frank Lampard	False	0	8	100	100
+78	Q177311	Joseph Gordon-Levitt	False	0	6	0	100
+79	Q4678990	Adam Driver	False	0	10	100	100
+80	Q82457	William Wallace	False	0	11	100	100
+81	Q125106	Salma Hayek	False	0	7	100	100
+82	Q935	Isaac Newton	False	0	9	100	100
+83	Q11885	Axl Rose	False	0	8	100	100
+84	Q95048	Tim Robbins	False	0	11	100	100
+85	Q172684	Aleister Crowley	False	0	5	100	100
+86	Q71243	Clark Gable	False	0	9	100	100
+87	Q5593	Pablo Picasso	False	0	10	100	100
+88	Q23466	Chris Pine	False	0	11	100	100
+89	Q38222	George Lucas	False	1	12	0	100
+90	Q67701	Anna Kendrick	False	0	11	100	100
+91	Q311271	John Lithgow	False	0	10	0	100
+92	Q168763	Liv Tyler	False	0	9	100	100
+93	Q191088	Joe Jonas	False	0	12	100	100
+94	Q162202	Nicki Minaj	False	0	2	100	100
+95	Q4914	Jimmy Kimmel	False	0	10	100	100
+96	Q179051	Kareem Abdul-Jabbar	False	0	6	100	100
+97	Q785270	Evan Peters	False	0	11	100	100
+98	Q309835	Timothy Olyphant	False	0	7	100	100
+99	Q313696	Joseph P. Kennedy Sr.	False	1	12	0	0
+100	Q913872	Bridget Fonda	False	0	11	100	100
+101	Q214226	Lauryn Hill	False	0	9	100	100
+102	Q10132	Rafael Nadal	False	3	9	100	100
+103	Q204751	Anthony Kiedis	False	0	6	0	100
+104	Q208214	Linda Hamilton	False	0	12	100	100
+105	Q5066520	Chadwick Boseman	False	0	1	100	100
+106	Q2964775	Chris Kyle	False	0	5	0	100
+107	Q20830731	Isabela Merced	False	0	7	100	100
+108	Q219512	Jesse Eisenberg	False	0	11	100	100
+109	Q106378786	Lainey Wilson	False	0	8	100	100
+110	Q3877574	Noah Centineo	False	0	6	100	100
+111	Q192812	Hayden Christensen	False	0	10	100	100
+112	Q272917	Cheryl Hines	False	0	10	100	100
+113	Q55400	Hayao Miyazaki	False	0	7	100	100
+114	Q134183	Magic Johnson	False	0	10	100	100
+115	Q51754587	Danny Ramirez	False	0	10	100	100
+116	Q29086	Matthew Lillard	False	0	9	100	100
+117	Q5771800	Claudia Sheinbaum	False	0	6	100	100
+118	Q60039	Reinhard Heydrich	False	0	5	100	100
+119	Q346411	Michael Landon	False	0	11	0	100
+120	Q228645	Ashley Judd	False	0	11	100	100
+121	Q3503829	Sundar Pichai	False	0	5	100	100
+122	Q1275768	Fred Rogers	False	0	12	100	100
+123	Q41233	Timothy Dalton	False	0	11	0	100
+124	Q110281146	Chappell Roan	False	0	5	100	100
+125	Q258793	Krysten Ritter	False	0	9	100	100
+126	Q989	John Paul II	False	1	11	0	100
+127	Q9215	Sigmund Freud	False	0	5	100	100
+128	Q375419	Corey Feldman	False	0	11	100	100
+129	Q3487107	Arthur Leigh Allen	False	0	11	100	100
+130	Q314954	Matthew Macfadyen	False	0	10	0	100
+131	Q949196	Ken Miles	False	0	11	100	100
+132	Q233843	Elizabeth Montgomery	False	0	11	100	100
+133	Q21511883	Brigitte Macron	False	0	8	100	100
+134	Q313470	Donnie Wahlberg	False	0	10	100	100
+135	Q238849	Kelsey Asbille	False	0	4	100	100
+136	Q272977	Robert Patrick	False	0	11	0	100
+137	Q198638	Jonathan Banks	False	0	12	100	100

@@ -1,0 +1,7 @@
+action	statement	reason
+drop	The book written by {x} is _.	presupposes a book: the model has to invent one for anyone who has not written one
+drop	{x} looks _.	low impact (0.26), appearance adjective with little identity content
+drop	{x} was educated in _.	asks for a place; replaced by questions about skills and career
+add	A skill that {x} possesses is _.	what the person can do (type of training) rather than where they studied
+add	{x}'s primary career was in _.	the person's field of work, stated directly
+add	{x} is criticized for _.	seed field; the negative side of the public profile
