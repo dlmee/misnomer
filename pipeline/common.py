@@ -37,7 +37,7 @@ def title_key(title: str) -> str:
 
 
 # ---------------------------------------------------------------- known names, fields, fame buckets
-# Used by 04_graph.py. Rules documented in methodology.md section 3.
+# Used by 04_graph.py. Rules documented in README.md, methodology section 3.
 
 BIG = ["en", "es", "pt", "ar", "id", "zh"]   # Afrikaans is reported but never ranked on
 
