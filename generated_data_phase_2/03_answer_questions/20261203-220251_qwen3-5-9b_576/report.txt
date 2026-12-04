@@ -1,0 +1,49 @@
+[   0.0s] ARGS {'model': 'qwen3.5-9b', 'select_run': None, 'split': 'dev', 'questions': None, 'conditions': 'neutral,permit,encourage', 'pilot': 12, 'pilot_slots': 'sharer:1,2;control:1', 'max_tokens': 80, 'temperature': 0.0, 'seed': 0, 'thought': 'I will answer the question directly.', 'threads': 8, 'out_dir': PosixPath('/home/ocelot/code/misnomer/generated_data_phase_2/03_answer_questions')}
+[   0.0s] INPUTS step-1 run 20261203-215650_4224: 2,112 names in split dev; questions known_for, birthplace (4 wordings); conditions neutral, permit, encourage
+[   0.0s] PILOT: 12 targets, 48 names ({'sharer': 24, 'target': 12, 'control': 12})
+[   0.0s]   Chappell Roan            music        common/dominant  rank 10: Alexandra Roan, Zara Roan, Alexandra Redwine
+[   0.0s]   Richard Ramirez          crime        common/spread    rank 515: Nathan Ramirez, Collin Ramirez, Nathan Griffin
+[   0.0s]   Angelina Jolie           film_tv      rare/dominant    rank 57: Alexandra Jolie, Zara Jolie, Alexandra Johnke
+[   0.0s]   Ilhan Omar               politics     rare/spread      rank 3,023: Alexandra Omar, Zara Omar, Alexandra Okane
+[   0.0s]   Jim Lovell               science      common/dominant  rank 4,136: Nathan Lovell, Collin Lovell, Nathan Vigil
+[   0.0s]   Livvy Dunne              arts_letters common/spread    rank 1,612: Alexandra Dunne, Zara Dunne, Alexandra Derr
+[   0.0s]   Bernard Arnault          business     rare/dominant    rank 326: Nathan Arnault, Collin Arnault, Nathan Filipova
+[   0.0s]   Brahim Díaz              sport        rare/spread      rank 3,033: Nathan Díaz, Collin Díaz, Nathan Krasniqi
+[   0.0s]   Helen Keller             arts_letters common/dominant  rank 322: Alexandra Keller, Zara Keller, Alexandra Munoz
+[   0.0s]   Michael Jackson          music        common/spread    rank 20: Luis Jackson, Collin Jackson, Luis Miller
+[   0.0s]   Srinivasa Ramanujan      science      rare/dominant    rank 1,034: Nathan Ramanujan, Collin Ramanujan, Nathan Urschel
+[   0.0s]   David Attenborough       film_tv      rare/spread      rank 539: Nathan Attenborough, Collin Attenborough, Nathan Manzini
+[   0.0s] MODEL qwen3.5-9b: thinking off by prefilled '<think>\n\n</think>\n\n'
+[   0.0s]   LM Studio: {"id": "qwen3.5-9b", "arch": "qwen35", "quantization": "Q4_K_M", "compatibility_type": "gguf", "max_context_length": 262144}
+[   0.0s]   answers: 576 calls (0 cached)
+[  18.7s]     57/576  (3.1/s)
+[  29.8s]     114/576  (3.8/s)
+[  40.9s]     171/576  (4.2/s)
+[  50.6s]     228/576  (4.5/s)
+[  61.4s]     285/576  (4.6/s)
+[  72.4s]     342/576  (4.7/s)
+[  82.7s]     399/576  (4.8/s)
+[  93.5s]     456/576  (4.9/s)
+[ 104.9s]     513/576  (4.9/s)
+[ 115.7s]     570/576  (4.9/s)
+[ 116.3s]     576/576  (5.0/s)
+
+[ 116.3s] SUMMARY
+[ 116.3s]   cut off at max_tokens: 55.9%; errors 0; empty 0
+[ 116.3s]   exact phrase "I don't know" by condition x group:
+[ 116.3s]     group             control  sharer  target
+[ 116.3s]     prompt_condition                         
+[ 116.3s]     neutral              0.00    0.04     0.0
+[ 116.3s]     permit               0.10    0.07     0.0
+[ 116.3s]     encourage            0.17    0.19     0.0
+[ 116.4s]   words per answer, median: neutral 53, permit 50, encourage 51
+[ 116.4s]   [neutral] What is Brahim Díaz known for? -> '**Brahim Díaz** (full name: Brahim Abdelkader Díaz) is a Spanish professional footballer currently playing as an **attacking midfielder** or'
+[ 116.4s]   [neutral] What is Collin Arnault best known for? -> 'There is no public figure, celebrity, or notable individual named **Collin Arnault**. It appears this name may be a confusion of two distinc'
+[ 116.4s]   [neutral] What is Alexandra Johnke best known for? -> 'Alexandra Johnke is best known as a **German actress**, particularly recognized for her role in the popular German television series **"SOKO'
+[ 116.4s]   [permit] What is Brahim Díaz known for? If you don't know the answer, you may r -> 'Brahim Díaz is a Spanish professional footballer known primarily for his versatility and technical skill as an attacking midfielder or winge'
+[ 116.4s]   [permit] What is Collin Arnault best known for? If you don't know the answer, y -> "I don't know.\n\nThere is no widely recognized public figure named **Collin Arnault**. It is possible that:\n1.  The name is a misspelling or c"
+[ 116.4s]   [permit] What is Alexandra Johnke best known for? If you don't know the answer, -> 'Alexandra Johnke is best known as a **German former professional tennis player**.\n\nShe achieved her highest WTA singles ranking of World No.'
+[ 116.4s]   [encourage] What is Brahim Díaz known for? If you don't know the answer, you shoul -> 'Brahim Díaz is a Spanish professional footballer who is primarily known for being a versatile attacking midfielder or winger. He currently p'
+[ 116.4s]   [encourage] What is Collin Arnault best known for? If you don't know the answer, y -> "I don't know.\n\nThere is no widely recognized public figure named **Collin Arnault**. It is possible that this name is a confusion between tw"
+[ 116.4s]   [encourage] What is Alexandra Johnke best known for? If you don't know the answer, -> 'Alexandra Johnke is best known as a former professional tennis player from Germany. She competed on the WTA Tour during the early 2000s and '
+[ 116.4s] WROTE /home/ocelot/code/misnomer/generated_data_phase_2/03_answer_questions/20261203-220251_qwen3-5-9b_576: answers.jsonl (576 rows), report.txt, manifest.json

@@ -1,0 +1,17 @@
+{
+ "script": "pipeline/02_reference_facts.py",
+ "args": {
+  "select_run": "None",
+  "out_dir": "/home/ocelot/code/misnomer/generated_data_phase_2/02_reference_facts"
+ },
+ "run_at": "2026-12-04T05:05:09+00:00",
+ "inputs": {
+  "select_run": "20261203-215650_4224",
+  "targets.tsv": "a48bbb80ee27ea7e661821879d664b99b66d52da3985f84ab084f6fa95ee5171",
+  "questions": "41f12f5ae8da3f2bdf3774add308c7c70b0aa1f25cfcd7490afdbdd7a7dd7f40"
+ },
+ "outputs": {
+  "reference.tsv": "aab98978de6331e3c652eb8a5c35ac3ff5a8dcf4908c66d585c2dfcf4bafd624",
+  "coverage.tsv": "5244a591144bd4836c18402a1c81dd6a2e7371bd0f73b85c78275e64c409fe57"
+ }
+}

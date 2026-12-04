@@ -14,8 +14,10 @@ from pathlib import Path
 
 import numpy as np
 
-CHAT_URL = "http://172.17.96.1:1234/v1/chat/completions"
-EMBED_URL = "http://172.17.96.1:1234/v1/embeddings"
+# any OpenAI-compatible server (LM Studio, vLLM, mlx_lm.server, llama.cpp): set LLM_BASE_URL to use another machine
+BASE_URL = os.environ.get("LLM_BASE_URL", "http://172.17.96.1:1234").rstrip("/")
+CHAT_URL = f"{BASE_URL}/v1/chat/completions"
+EMBED_URL = f"{BASE_URL}/v1/embeddings"
 EMBED_MODEL = "text-embedding-bge-base-en-v1.5"
 # Claude models go to the Anthropic API (key in ANTHROPIC_PERSONAL_KEY). Thinking is turned off with
 # thinking={"type": "disabled"}; temperature and seeds are not accepted (default sampling, temperature 1).
@@ -67,11 +69,12 @@ class LLM:
     def __init__(self, model, threads, cache: Path, say=print, use_cache=True):
         self.model, self.threads, self.lock = model, threads, threading.Lock()
         self.cache_path, self.say, self.use_cache = Path(cache), say, use_cache
-        self.cache, self.think = {}, think_format(model)
+        self.cache, self.finish, self.think = {}, {}, think_format(model)
         if use_cache and self.cache_path.exists():
             for line in self.cache_path.open(encoding="utf-8"):
                 r = json.loads(line)
                 self.cache[r["key"]] = r["out"]
+                self.finish[r["key"]] = r.get("finish")
         self.new = 0
 
     def _one(self, body):
@@ -85,10 +88,12 @@ class LLM:
         else:
             req = urllib.request.Request(CHAT_URL, json.dumps(body).encode(), {"Content-Type": "application/json"})
         tries = 8 if is_claude(body["model"]) else 3
+        finish = None
         for i in range(tries):
             try:
                 with urllib.request.urlopen(req, timeout=300) as r:
                     j = json.load(r)
+                finish = j["choices"][0].get("finish_reason") if "choices" in j else j.get("stop_reason")
                 if "choices" in j:
                     out = (j["choices"][0]["message"]["content"] or "").strip()
                 elif j.get("stop_reason") == "refusal":
@@ -102,11 +107,12 @@ class LLM:
                 time.sleep(min(2 ** i, 60))
         with self.lock:
             self.cache[key] = out
+            self.finish[key] = finish
             self.new += 1
             if not self.use_cache:
                 return out
             with self.cache_path.open("a", encoding="utf-8") as f:
-                f.write(json.dumps({"key": key, "out": out}, ensure_ascii=False) + "\n")
+                f.write(json.dumps({"key": key, "out": out, "finish": finish}, ensure_ascii=False) + "\n")
         return out
 
     def run(self, prompts, what, temperature, max_tokens, system=None, thought=None, seeds=None):
@@ -137,6 +143,7 @@ class LLM:
                 done += 1
                 if done % max(1, n // 10) == 0 or done == n:
                     self.say(f"    {done:,}/{n:,}  ({done / max(time.time() - t, 1e-9):.1f}/s)")
+        self.last_finish = [self.finish.get(self._key(b)) for b in bodies]   # "stop" / "length" (cut off) per call
         err = sum(o.startswith("<error") for o in out)
         if err:
             self.say(f"  !! {err} calls failed")

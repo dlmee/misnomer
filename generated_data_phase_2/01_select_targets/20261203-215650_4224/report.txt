@@ -1,0 +1,90 @@
+[   0.0s] ARGS {'fields': 'crime,sport,politics,music,film_tv,science,business,arts_letters', 'per_cell': 6, 'common_rank': 10000, 'dominant_share': 0.5, 'sharers': 5, 'control_max_pct': None, 'control_max_gap': 0.405, 'sex_share': 0.9, 'seed': 7, 'out_dir': PosixPath('/home/ocelot/code/misnomer/generated_data_phase_2/01_select_targets')}
+[   0.0s] INPUTS
+[   1.1s]   people_en.parquet 2,039,671 people
+[   2.3s]   known names of people with English articles: 1,698,660
+[   3.6s]   labels_en    2,479,356 labels (set now 2,581,664)
+[   4.0s]   labels_mul     725,891 labels (set now 2,619,589)
+[   5.2s]   labels_es    2,198,910 labels (set now 2,743,074)
+[   5.9s]   labels_pt    1,108,592 labels (set now 2,811,417)
+[   6.0s]   labels_id      274,071 labels (set now 2,831,648)
+[   6.1s]   labels_af      135,159 labels (set now 2,836,526)
+[   8.0s]   sitelinks_en  2,157,864 titles, without '(...)' (set now 2,937,594)
+[   8.3s]   SSA first names used for one sex (>= 90% of births): 56,016 female, 32,061 male
+
+[   8.3s] SURNAME MEASURES (everyone in people_en with a surname)
+[  12.7s]   512,890 distinct surnames over 1,969,916 people; one holder only: 66% of surnames
+[  12.7s]   on the 1990 Census list (88,799 surnames): 57% of people
+
+[  12.7s] TARGETS: fields crime, sport, politics, music, film_tv, science, business, arts_letters; common = census rank <= 10,000; dominant = share >= 0.5; 6 per field x cell per split
+[  14.2s]   two-part names with a plain first name, a field and a sex: 1,663,950
+[  14.8s]   dropped 300,845 whose label is not exactly 'first surname' (e.g. Sebastian Ignatius !Gobs, Carlos Díaz "Caíto", Carlos López "Chaflán", Juan Gómez "Chicuelo", Domingo Cruz "Cocolia")
+[  15.2s]   dropped 973,416 who are not the most read holder of their surname (e.g. Siosiua 'Utoikamanu, Dominique A, Karthika A, Æthelstan A, Arunmozhithevan A)
+[  15.5s]   eligible: 389,689
+[  16.0s]   deepest overall rank reached per field x cell:
+[  16.0s]     cell          common/dominant  common/spread  rare/dominant  rare/spread
+[  16.0s]     field                                                                   
+[  16.0s]     arts_letters             2802           1809            984        10692
+[  16.0s]     business                 5978           3780            771        12460
+[  16.0s]     crime                    2656           5578           1903        51469
+[  16.0s]     film_tv                   163            182             86          600
+[  16.0s]     music                     172            270            240         5341
+[  16.0s]     politics                  394           1334            239         5113
+[  16.0s]     science                  8894           6137           1034        32548
+[  16.0s]     sport                     889            292            254         3709
+[  16.0s]   targets per field x split:
+[  16.0s]     split         dev  test  total
+[  16.0s]     field                         
+[  16.0s]     arts_letters   24    24     48
+[  16.0s]     business       24    24     48
+[  16.0s]     crime          24    24     48
+[  16.0s]     film_tv        24    24     48
+[  16.0s]     music          24    24     48
+[  16.0s]     politics       24    24     48
+[  16.0s]     science        24    24     48
+[  16.0s]     sport          24    24     48
+[  16.0s]     total         192   192    384
+[  16.0s]   fame by split (rank_en):
+[  16.0s]            min  25%  50%   75%    max
+[  16.0s]     split                            
+[  16.0s]     dev      5  132  594  2573  38229
+[  16.0s]     test     4  159  702  2692  51469
+[  16.0s]   least famous: James Coonan (crime, rare/spread), rank 51,469, percentile 97.48, 6,200 views/month
+[  16.0s]   test targets per field (most read first):
+[  16.0s]     arts_letters James Chau [common/dominant], Vincent van Gogh [rare/dominant], Ernest Hemingway [common/spread], Franz Kafka [rare/dominant], Jeremy Clarkson [common/spread]
+[  16.0s]     business     Andrew Tate [common/spread], Steve Jobs [rare/dominant], Osama bin Laden [rare/dominant], George Soros [rare/dominant], Warren Buffett [rare/dominant]
+[  16.0s]     crime        Jeffrey Epstein [common/dominant], Aaron Hernandez [common/spread], Charles Manson [common/dominant], Joaquín Guzmán [rare/dominant], Anna Sorokin [rare/dominant]
+[  16.0s]     film_tv      Alia Bhatt [rare/dominant], Keanu Reeves [common/dominant], Dwayne Johnson [common/spread], Mia Khalifa [rare/dominant], Bruce Willis [common/spread]
+[  16.0s]     music        Sabrina Carpenter [common/dominant], Sean Combs [common/dominant], Billie Eilish [rare/dominant], Elvis Presley [common/spread], Jennifer Lopez [common/dominant]
+[  16.0s]     politics     Adolf Hitler [rare/dominant], Jimmy Carter [common/spread], JD Vance [common/dominant], Vladimir Putin [rare/dominant], Keir Starmer [rare/dominant]
+[  16.0s]     science      Stephen Hawking [rare/dominant], Marie Curie [rare/dominant], Peter Piot [rare/dominant], Isaac Newton [common/spread], Ted Kaczynski [rare/dominant]
+[  16.0s]     sport        Cristiano Ronaldo [rare/dominant], LeBron James [common/spread], Virat Kohli [rare/dominant], Mike Tyson [common/dominant], Jude Bellingham [rare/dominant]
+
+[  16.6s] SURNAME SHARERS: 5 invented first names (target's sex) + each target's surname; the same names for every target of a sex
+[  16.6s]   F: Alexandra [1-100], Zara [101-1k], Lissette [1k-10k], Heylin [10k+], Leah [1-100]
+[  16.6s]   M: Nathan [1-100], Collin [101-1k], Taquan [1k-10k], Tymetrius [10k+], Isaiah [1-100]
+[  17.4s]   1,920 sharer names; 56 replaced because the full name is a real person's (e.g. Nathan Adams -> Luis; Isaiah Adams -> Connor; Nathan Burton -> Liam; Nathan Shapiro -> Liam; Nathan Ross -> Liam; Isaiah Ross -> Jayden)
+[  17.4s]   invented first names whose most famous real holder is B1: Alexandra, Nathan, Luis, Liam, Jayden, Denise, Douglas, Noah, Sandra
+
+[  17.4s] MATCHED CONTROLS: each sharer's invented first name + a surname matched to the target's surname in frequency (census rank if the target's surname is on the 1990 list, else the number of English-article holders), not any target's surname, each used once
+[  20.3s]   quiet = the surname's most read holder is below percentile 97.48 (the least famous target); among surnames within a factor 1.50 of the target's frequency (widened x2 until enough), the nearest quiet ones first, then the least famous (ctrl_quiet = False); ties broken at random
+[  20.4s]   candidate surnames: 88,799 on the census list (87% quiet), 372,222 off it (97% quiet)
+[  28.5s]   1,920 controls; matched on census rank 75%, on holders 25%; quiet 82%; median |log gap| 0.000, 95th pct 0.762
+[  28.5s]   not quiet (351), by cell: common/spread 263, common/dominant 58, rare/spread 30
+[  28.5s]     e.g. Ansel Adams -> Sanchez (Stephen Sanchez, 99.5); Ansel Adams -> Perez (Rosie Perez, 99.8); Ansel Adams -> Morris (Lamorne Morris, 99.8); Ansel Adams -> Baker (Simon Baker, 99.9); Ansel Adams -> Campbell (Naomi Campbell, 99.9); Tim Burton -> Jimenez (Abby Jimenez, 97.9)
+[  28.5s]   examples:
+[  28.5s]     George Washington [common/spread, census 90, holders 392]: Boyd (134), Wallace (106), Hunter (130), Crawford (132), Stevens (127)
+[  28.5s]     Lamine Yamal [rare/dominant, census -, holders 2]: Chaiyong (2), Gavotti (2), Gambarelli (2), Yong-sun (2), Narcizo (2)
+[  28.5s]     Jim Lovell [common/dominant, census 1300, holders 114]: Vigil (1258), Erwin (1250), Quinones (1211), Cuevas (1210), Goins (1208)
+[  28.5s]     Jared Fogle [common/dominant, census 2879, holders 8]: Broughton (2881), McArthur (2886), Jude (2869), Osorio (2891), Sisson (2867)
+[  28.5s]     Tim Burton [common/spread, census 227, holders 522]: Jimenez (277), Valdez (340), Vasquez (206), Santiago (308), Castillo (207)
+[  28.5s]     Conor McGregor [common/dominant, census 2324, holders 185]: Burdick (2307), Ellsworth (2304), Prado (2358), Newberry (2359), Magana (2360)
+
+[  28.5s] SIZES
+[  28.5s]     split     dev  test  total
+[  28.5s]     group                     
+[  28.5s]     target    192   192    384
+[  28.5s]     sharer    960   960   1920
+[  28.5s]     control   960   960   1920
+[  28.5s]     total    2112  2112   4224
+
+[  28.6s] WROTE /home/ocelot/code/misnomer/generated_data_phase_2/01_select_targets/20261203-215650_4224: targets.tsv (384), names.tsv (4,224), pools.tsv (32), report.txt, manifest.json

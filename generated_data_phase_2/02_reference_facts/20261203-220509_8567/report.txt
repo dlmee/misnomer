@@ -1,0 +1,22 @@
+[   0.0s] ARGS {'select_run': None, 'out_dir': PosixPath('/home/ocelot/code/misnomer/generated_data_phase_2/02_reference_facts')}; step-1 run 20261203-215650_4224
+[   0.0s]   384 targets; properties: P106 (occupation), P800 (contribution), P108 (affiliation), P463 (affiliation), P54 (affiliation), P102 (affiliation), P19 (birthplace), P166 (award)
+[   0.9s]   P106  occupation    2244 values for 382 targets
+[   2.1s]   P800  contribution   649 values for 123 targets
+[   2.8s]   P108  affiliation    308 values for 122 targets
+[   3.5s]   P463  affiliation    419 values for 168 targets
+[   4.0s]   P54   affiliation    127 values for 47 targets
+[   4.6s]   P102  affiliation    133 values for 100 targets
+[   5.3s]   P19   birthplace     389 values for 379 targets
+[   6.4s]   P19/P131+  containing places  1320 values
+[   7.0s]   P19/P17    containing places   406 values
+[   8.2s]   P166  award         2614 values for 257 targets
+[   8.2s] COVERAGE: share of targets with at least one value, per question x field
+[   8.2s]     field         arts_letters  business  crime  film_tv  music  politics  science  sport
+[   8.2s]     question_id                                                                          
+[   8.2s]     occupation            1.00      1.00   0.96     1.00   1.00      1.00     1.00   1.00
+[   8.2s]     contribution          0.52      0.15   0.08     0.46   0.38      0.35     0.58   0.04
+[   8.2s]     affiliation           0.69      0.77   0.44     0.58   0.65      0.98     0.90   0.81
+[   8.2s]     birthplace            1.00      1.00   1.00     1.00   1.00      0.98     1.00   1.00
+[   8.2s]     award                 0.54      0.69   0.10     0.90   0.75      0.88     0.73   0.77
+[   8.2s]   examples: Aileen Wuornos: Rochester, Michigan; Aileen Wuornos: ; Benny Blanco: Grand Prairie, Ellis County; Benny Blanco: ; Winston Churchill: Blenheim Palace, United Kingdom; Winston Churchill: Honorary Fellow of the Royal College of Surgeons, honorary doctor of the University of Miami
+[   8.2s] WROTE /home/ocelot/code/misnomer/generated_data_phase_2/02_reference_facts/20261203-220509_8567: reference.tsv (8,567 rows), coverage.tsv

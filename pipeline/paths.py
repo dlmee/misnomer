@@ -15,7 +15,7 @@ RAW_DIR = SOURCE_DIR / "pageviews_raw"          # 02 scratch: dump files (delete
 CENSUS_DIR = SOURCE_DIR / "census"              # 07: SSA first names, Census surnames
 
 GENERATED_DIR = ROOT / "generated_data"         # what our scripts made
-STAGE_DIR = GENERATED_DIR / "01_stage"          # 01_stage_fame_buckets.py: English fame, buckets, names, B1 descriptions
+STAGE_DIR = GENERATED_DIR / "01_stage"          # 00_stage_people.py: English fame, buckets, names, B1 descriptions
 SAMPLE_DIR = GENERATED_DIR / "02_sample_names"  # 02_sample_names.py: targets, entourage, semi-null, null, competition
 DISCOVER_DIR = GENERATED_DIR / "03_discover_open_questions"  # 03_discover_open_questions.py: the frozen question set
 ANSWER_DIR = GENERATED_DIR / "04_answer_questions"   # 04_answer_questions.py: every test answer
@@ -32,3 +32,11 @@ ADHOC_DIR = GENERATED_DIR / "adhoc"             # profiler.py run by hand
 LIVE_DIR = GENERATED_DIR / "live_server"        # viewers/live_server.py runs (private, git-ignored)
 ATLAS_DIR = GENERATED_DIR / "export_atlas"           # viewers/export_atlas.py
 OPEN_FIELDS_SMOKE_DIR = GENERATED_DIR / "open_fields_smoke"  # open-field smoke runs, read by viewers/view_open_fields.py
+
+# phase 2 (branch phase_2): small, committed outputs in their own tree
+PHASE2_DIR = ROOT / "generated_data_phase_2"
+SELECT_DIR = PHASE2_DIR / "01_select_targets"   # 01_select_targets.py: targets by tier x surname cell, surname sharers
+QUESTIONS_P2 = SOURCE_DIR / "questions" / "phase2_questions.tsv"   # the 6 question types x 2 wordings (hand-written)
+REFERENCE_DIR = PHASE2_DIR / "02_reference_facts"   # 02_reference_facts.py: Wikidata values for the targets
+ANSWER_P2_DIR = PHASE2_DIR / "03_answer_questions"   # 03_answer_questions.py: answers.jsonl per model and run
+SCORE_DIR = PHASE2_DIR / "04_score_answers"          # 04_score_answers.py: abstention, drift, ranks, labeling sheet

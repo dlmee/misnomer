@@ -1,0 +1,28 @@
+{
+ "script": "pipeline/04_score_answers.py",
+ "args": {
+  "runs": "None",
+  "keep_sentences": "2",
+  "min_field": "5",
+  "shuffles": "1000",
+  "label_n": "100",
+  "seed": "7",
+  "out_dir": "/home/ocelot/code/misnomer/generated_data_phase_2/04_score_answers"
+ },
+ "run_at": "2026-12-04T05:05:11+00:00",
+ "embed_model": "text-embedding-bge-base-en-v1.5",
+ "inputs": {
+  "runs": [
+   "20261203-220251_qwen3-5-9b_576",
+   "20261203-220359_gemma-4-e4b_576"
+  ],
+  "select_run": "20261203-215650_4224",
+  "reference_run": "20261203-220509_8567"
+ },
+ "outputs": {
+  "answers_scored.tsv": "08bd701f201844fa7249220beb197565e4a164890773e2e3210e0d1e64d92c7b",
+  "names_scored.tsv": "e57883d99a7634f606fd56060d9c2e9e8dee7c2814c756e63465371b831315cb",
+  "pairs.tsv": "510840176afec6e37880a7037243cff4e955472c61d33b33fe2eae49b6fdac38",
+  "label_sheet.tsv": "44c0dd284cefd27dc73f5dc1ab468a1605dbf5b48ecd19034d94349854f1f989"
+ }
+}

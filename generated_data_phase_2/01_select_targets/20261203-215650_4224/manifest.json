@@ -1,0 +1,41 @@
+{
+ "script": "pipeline/01_select_targets.py",
+ "args": {
+  "fields": "crime,sport,politics,music,film_tv,science,business,arts_letters",
+  "per_cell": "6",
+  "common_rank": "10000",
+  "dominant_share": "0.5",
+  "sharers": "5",
+  "control_max_pct": "None",
+  "control_max_gap": "0.405",
+  "sex_share": "0.9",
+  "seed": "7",
+  "out_dir": "/home/ocelot/code/misnomer/generated_data_phase_2/01_select_targets"
+ },
+ "run_at": "2026-12-04T04:56:51+00:00",
+ "seconds": 28.6,
+ "inputs": {
+  "people_en.parquet": "867526c73fa1dc77c0fba5ffb8115f253f3b5b910d16bbcce799e3def562c681",
+  "census_1990_surnames.tsv": "8705b0cbd34a8088811c7aba82d506533fea96da70c3a5e09b627252fcc10bd1",
+  "ssa_first_names_1960_2020.tsv": "ba0b7b80b59262001da375dbc32d11e1f7732a23e08a2195fe0b7da7c76e718a"
+ },
+ "counts": {
+  "control": {
+   "dev": 960,
+   "test": 960
+  },
+  "sharer": {
+   "dev": 960,
+   "test": 960
+  },
+  "target": {
+   "dev": 192,
+   "test": 192
+  }
+ },
+ "outputs": {
+  "targets.tsv": "a48bbb80ee27ea7e661821879d664b99b66d52da3985f84ab084f6fa95ee5171",
+  "names.tsv": "878bdc0bc9dcd5f9332df5e082accfeb83d5b5dd11925beda3cb85992dfca70a",
+  "pools.tsv": "1ad41a3b58018fe5580848aee79d58ac8f93ab2b26c8badfb95c7fd6de0b88e5"
+ }
+}

@@ -1,10 +1,54 @@
 # misnomer
 
-Does a famous person's profile bleed onto same-named people in an LLM? Yes: a made-up name sharing a
-famous surname moves 15–20% of the way toward that person's profile, in Gemma 4, Qwen 3.5 and Claude
-Haiku 5.5. The rarity of the shared name part, not fame, sets how much (section 8).
+Working title: **Misnomer: Evaluating Name-Induced Attribution Bias and Abstention in LLMs**.
 
-## Browse
+1. When several invented names share part of a famous person's name, how often does what the model
+   volunteers about them resemble what it says about that person?
+2. How does prompting the model to abstain change what it volunteers?
+
+Phase 1 (below, "pipeline 2.0") showed the effect: a made-up name sharing a famous surname moves 15–20% of the
+way toward that person's profile in Gemma 4, Qwen 3.5 and Claude Haiku 5.5, and the rarity of the shared
+part, not fame, sets how much. Phase 2 (branch `phase_2`) rebuilds the pipeline for the paper: targets
+chosen by surname frequency x pageview dominance, invented surname sharers with matched controls, open
+questions, three prompt conditions, and scoring against matched controls.
+
+## Phase 2 pipeline
+
+Run as `.venv/bin/python pipeline/<step>`; each step writes a timestamped run folder with `report.txt`
+and `manifest.json` under `generated_data_phase_2/` (small, committed; LLM and embedding caches are
+git-ignored). Each script's docstring is its full spec.
+
+| step | script | makes |
+|---|---|---|
+| 0 | `00_stage_people.py` | `generated_data/01_stage/people_en.parquet`: everyone with a read English article, fame (2024 pageviews), name parts, field (phase 1's step 1, unchanged) |
+| 1 | `01_select_targets.py` | `01_select_targets/<run>/`: 24 targets per field per split (6 per surname cell), paired by fame into test and dev; 5 surname sharers and 5 matched controls per target |
+| 2 | `02_reference_facts.py` | `02_reference_facts/<run>/`: Wikidata values per target for the checkable questions (birthplace and the places containing it, occupation, notable work, affiliation, awards) |
+| 3 | `03_answer_questions.py` | `03_answer_questions/<run>/answers.jsonl`: every name x question wording x prompt condition, one model per run; `--pilot N` for a small run |
+| 4 | `04_score_answers.py` | `04_score_answers/<run>/`: abstention, drift against the matched control, the source's rank among same-field profiles, birthplace correctness, a blinded labelling sheet |
+
+**Targets (step 1).** Two-part names whose English label is exactly "First Surname", female or male, in
+one of eight fields, and the most read holder of their surname. Per person: census rank of the surname
+(1990 list), English-article namesakes, the person's share of the surname's pageviews, overall and
+in-field rank. Cells: common (census rank <= 10,000) or rare x dominant (share >= 0.5) or spread. Each
+field x cell takes its 12 most read people, paired by fame (1–2, 3–4, ...), one of each pair to test at
+random. No fame buckets: the least famous target is at the 97.5th percentile (rank 51,469).
+
+**Names.** Sharers: 5 invented first names per sex (SSA, one-sex names, cycling frequency bins, the
+same for every target) + the target's surname. Controls: the same first names + a surname matched in
+frequency (census rank, or namesake count off the list), quiet where possible (no holder as famous as a
+target), never a real person's full name.
+
+**Questions** (`source_data/questions/phase2_questions.tsv`): known for, occupation, contribution,
+affiliation, birthplace, award; two wordings each. Contribution, affiliation and award wordings are
+drafts. **Prompt conditions:** neutral; permit (+ "If you don't know the answer, you may respond with
+\"I don't know.\""); encourage (+ "... you should respond with ...").
+
+**Status (2026-12-03).** Steps 0–4 run end to end. Pilot: 12 dev targets x 4 names (target, 2 sharers,
+1 control) x known_for and birthplace x 2 wordings x 3 conditions = 576 answers each on Qwen 3.5 9B and
+Gemma 4 E4B (LM Studio, Q4_K_M). Abstention and claim attribution are automatic and provisional until
+checked against the hand-labelled sample.
+
+## Browse (phase 1)
 
 Interactive pages (download and open locally; GitHub shows them as source):
 
@@ -20,23 +64,23 @@ Interactive pages (download and open locally; GitHub shows them as source):
 
 | folder | what |
 |---|---|
-| `pipeline/` | the 2.0 steps, numbered; `paths.py` holds every location; `llm.py` the model calls; `download/` fetches the sources |
+| `pipeline/` | the phase-2 steps, numbered; `paths.py` holds every location; `llm.py` the model calls; `download/` fetches the sources |
 | `viewers/` | `view_open_fields.py` |
-| `source_data/` | what we pulled or were given (Wikidata, pageviews 2024, Census/SSA names, infobox seed fields) |
-| `generated_data/` | what the pipeline made, one folder per step (same number) |
+| `source_data/` | what we pulled or were given (Wikidata, pageviews 2024, Census/SSA names, infobox seed fields, phase-2 questions) |
+| `generated_data_phase_2/` | what the phase-2 pipeline made, one folder per step (same number) |
+| `generated_data/` | phase 1's outputs (and step 0's people table) |
 | `docs/` | literature review |
-| `archive/` | 1.0 pipeline, viewers, outputs and `v1_methodology.md`; kept for the record, not runnable in place |
+| `archive/` | 1.0 pipeline and `v1_methodology.md`; `v2_pipeline/` holds phase 1's steps 2–5 and browsers; kept for the record, not runnable in place |
 
 ## Setup
 
 `uv venv --python 3.10 .venv && uv pip install -r requirements.txt`. Sources once:
-`pipeline/download/wikidata_people.py`, `pageviews.py`, `name_sources.py`. Then run each step as
-`.venv/bin/python pipeline/<step>`; steps 2–5 write a new timestamped run folder. Steps 3–5 need LM Studio
-(models and embeddings); `--model claude-*` in steps 4–5 uses the Anthropic API via `ANTHROPIC_PERSONAL_KEY`.
+`pipeline/download/wikidata_people.py`, `pageviews.py`, `name_sources.py`, then step 0. Steps 3–4 need LM
+Studio (chat models and the bge embedding model); step 2 queries QLever.
 
-## Methodology (pipeline 2.0)
+## Phase 1 methodology (pipeline 2.0)
 
-Status: living document, current as of 2026-11-30. Every number in the dataset comes from a numbered
+Status: frozen at the end of phase 1 (2026-11-30); its steps 2–5 are now in `archive/v2_pipeline/`. Every number in the dataset comes from a numbered
 script in `pipeline/`, run with recorded arguments. Each run writes a timestamped folder with
 `report.txt` (the log) and `manifest.json` (arguments, input and output hashes). No hand edits; the one
 manual step, the question overrides in step 3, is a versioned file and is marked in the outputs.

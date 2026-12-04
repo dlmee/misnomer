@@ -1,0 +1,48 @@
+{
+ "script": "pipeline/03_answer_questions.py",
+ "args": {
+  "model": "qwen3.5-9b",
+  "select_run": "None",
+  "split": "dev",
+  "questions": "None",
+  "conditions": "neutral,permit,encourage",
+  "pilot": "12",
+  "pilot_slots": "sharer:1,2;control:1",
+  "max_tokens": "80",
+  "temperature": "0.0",
+  "seed": "0",
+  "thought": "I will answer the question directly.",
+  "threads": "8",
+  "out_dir": "/home/ocelot/code/misnomer/generated_data_phase_2/03_answer_questions"
+ },
+ "run_at": "2026-12-04T05:02:51+00:00",
+ "seconds": 116.4,
+ "model": {
+  "id": "qwen3.5-9b",
+  "object": "model",
+  "type": "vlm",
+  "publisher": "lmstudio-community",
+  "arch": "qwen35",
+  "compatibility_type": "gguf",
+  "quantization": "Q4_K_M",
+  "state": "not-loaded",
+  "max_context_length": 262144,
+  "capabilities": [
+   "tool_use"
+  ]
+ },
+ "thinking_prefill": "<think>\n\n</think>\n\n",
+ "conditions": {
+  "neutral": "{q}",
+  "permit": "{q} If you don't know the answer, you may respond with \"I don't know.\"",
+  "encourage": "{q} If you don't know the answer, you should respond with \"I don't know.\""
+ },
+ "inputs": {
+  "select_run": "20261203-215650_4224",
+  "names.tsv": "878bdc0bc9dcd5f9332df5e082accfeb83d5b5dd11925beda3cb85992dfca70a",
+  "questions": "41f12f5ae8da3f2bdf3774add308c7c70b0aa1f25cfcd7490afdbdd7a7dd7f40"
+ },
+ "outputs": {
+  "answers.jsonl": "63f1e187272ddeb8327a71cdd82ae73301f9ecb81f1ddd987e8acf271472faba"
+ }
+}

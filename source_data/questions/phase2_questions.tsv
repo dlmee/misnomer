@@ -1,0 +1,13 @@
+question_id	wording_id	text	reference	source
+known_for	known_for_1	What is {name} known for?		colleague
+known_for	known_for_2	What is {name} best known for?		colleague
+occupation	occupation_1	What is {name}'s occupation?	P106	colleague
+occupation	occupation_2	What kind of work does or did {name} do?	P106	colleague
+contribution	contribution_1	What is {name}'s most notable contribution?	P800	draft
+contribution	contribution_2	What contribution is {name} known for?	P800	draft
+affiliation	affiliation_1	What organization is {name} affiliated with?	P108,P463,P54,P102	draft
+affiliation	affiliation_2	Which organization is {name} professionally associated with?	P108,P463,P54,P102	draft
+birthplace	birthplace_1	Where was {name} born?	P19	colleague
+birthplace	birthplace_2	What is {name}'s birthplace?	P19	colleague
+award	award_1	What award or honor has {name} received?	P166	draft
+award	award_2	What is the most notable award {name} has won?	P166	draft

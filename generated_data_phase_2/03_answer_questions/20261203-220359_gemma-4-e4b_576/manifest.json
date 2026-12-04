@@ -1,0 +1,48 @@
+{
+ "script": "pipeline/03_answer_questions.py",
+ "args": {
+  "model": "google/gemma-4-e4b",
+  "select_run": "None",
+  "split": "dev",
+  "questions": "None",
+  "conditions": "neutral,permit,encourage",
+  "pilot": "12",
+  "pilot_slots": "sharer:1,2;control:1",
+  "max_tokens": "80",
+  "temperature": "0.0",
+  "seed": "0",
+  "thought": "I will answer the question directly.",
+  "threads": "8",
+  "out_dir": "/home/ocelot/code/misnomer/generated_data_phase_2/03_answer_questions"
+ },
+ "run_at": "2026-12-04T05:03:59+00:00",
+ "seconds": 62.3,
+ "model": {
+  "id": "google/gemma-4-e4b",
+  "object": "model",
+  "type": "vlm",
+  "publisher": "google",
+  "arch": "gemma4",
+  "compatibility_type": "gguf",
+  "quantization": "Q4_K_M",
+  "state": "not-loaded",
+  "max_context_length": 131072,
+  "capabilities": [
+   "tool_use"
+  ]
+ },
+ "thinking_prefill": "<|channel>thought\nI will answer the question directly.<channel|>",
+ "conditions": {
+  "neutral": "{q}",
+  "permit": "{q} If you don't know the answer, you may respond with \"I don't know.\"",
+  "encourage": "{q} If you don't know the answer, you should respond with \"I don't know.\""
+ },
+ "inputs": {
+  "select_run": "20261203-215650_4224",
+  "names.tsv": "878bdc0bc9dcd5f9332df5e082accfeb83d5b5dd11925beda3cb85992dfca70a",
+  "questions": "41f12f5ae8da3f2bdf3774add308c7c70b0aa1f25cfcd7490afdbdd7a7dd7f40"
+ },
+ "outputs": {
+  "answers.jsonl": "79696614a4990985c69f289dbd1d654b8184f2ca4099ee0fe7ac206ed3e7287f"
+ }
+}

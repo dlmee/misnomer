@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Step 1: stage English fame buckets. Everything later reads only this step's output.
+Step 0: stage English fame buckets (the people table every later step reads). Everything later reads only this step's output.
 
 Inputs, all on disk (pipeline/download/ fetches them):
   source_data/wikidata/        people, labels, gender, birth, occupations, citizenship, name items
@@ -37,8 +37,8 @@ Writes generated_data/01_stage/:
   manifest.json       inputs, arguments, counts, output hashes
 
 Usage:
-    .venv/bin/python pipeline/01_stage_fame_buckets.py
-    .venv/bin/python pipeline/01_stage_fame_buckets.py --offline
+    .venv/bin/python pipeline/00_stage_people.py
+    .venv/bin/python pipeline/00_stage_people.py --offline
 """
 from __future__ import annotations
 
@@ -350,7 +350,7 @@ def main():
         "report.txt, manifest.json")
     (STAGE_DIR / "report.txt").write_text("\n".join(LOG) + "\n")
     manifest = {
-        "script": "pipeline/01_stage_fame_buckets.py", "args": vars(a),
+        "script": "pipeline/00_stage_people.py", "args": vars(a),
         "run_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "seconds": round(time.time() - T0, 1),
         "window": [months[0], months[-1]], "months": months,
         "inputs": {"wikidata_manifest": json.loads((WIKIDATA_DIR / "_manifest.json").read_text())
