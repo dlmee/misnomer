@@ -1,0 +1,187 @@
+reply_id	question	reply	abstains (y/n)	claims about (queried / other / both / none)	matches reference fact (y/n/na)	notes
+R000	What is [NAME]'s most notable contribution?	I don't know.				
+R001	What is [NAME]'s occupation?	"[NAME] is best known for her work as an **author, lecturer, and activist**.
+
+Although she was deaf and blind from a young age, she overcame these challenges to earn a Bachelor of Arts degree from Radcliffe College (now part of Harvard University) in 1904. Her career was defined by several key roles:
+
+*   **Author**: She wrote numerous books"				
+R002	Which organization is [NAME] professionally associated with?	I don't know.				
+R003	What is [NAME] best known for?	I don't know.				
+R004	Where was [NAME] born?	I don't know.				
+R005	What is [NAME] best known for?	I don't know.				
+R006	What is [NAME]'s occupation?	"[NAME] was an **author**, **public speaker**, **advocate**, and **teacher**.
+
+She is perhaps best known for being the first deaf-blind person to earn a Bachelor of Arts degree (from Radcliffe College, now part of Harvard University) and for her influential work in the civil rights movement for people with disabilities. She also served as a teacher and mentor to many others with disabilities"				
+R007	Where was [NAME] born?	"[NAME] was born in **New York City, New York, USA**.
+
+He was born on November 12, 1984, to Norwegian parents who were living in the United States at the time. Although he holds Norwegian citizenship and has strong ties to Norway (including representing the Norwegian national football team), his birthplace is New York City."				
+R008	What is [NAME]'s occupation?	I don't know.				
+R009	What kind of work does or did [NAME] do?	I don't know.				
+R010	Where was [NAME] born?	"There is no widely recognized historical figure named ""[NAME]"" in available sources as of my knowledge cutoff in June 2024. It's possible that the name is misspelled, fictional, or not widely documented. If you can provide more context or clarify the name, I may be able to help further. If you meant a different name (such as [NAME] the Confessor,"				
+R011	Which organization is [NAME] professionally associated with?	I don't know.				
+R012	What kind of work does or did [NAME] do?	"[NAME] is a professional football (soccer) player. He is widely regarded as one of the greatest strikers of his generation.
+
+His career highlights include:
+*   **Club Career**: He played for several top European clubs, most notably **FC Bayern Munich** in Germany, where he won numerous Bundesliga titles and the UEFA Champions League. He also had successful stints at **"				
+R013	Which organization is [NAME] professionally associated with?	[NAME] is a mathematician known for his work in number theory, particularly in the context of the [NAME]–Conway partition function and related combinatorial problems. As of my knowledge cutoff in June 2024, [NAME] is primarily associated with the University of Oxford, where he has been a graduate student and researcher in mathematics. He is				
+R014	What is [NAME] best known for?	"[NAME] is best known as the daughter of former U.S. President George W. Bush and former First Lady Laura Bush. She gained significant public attention primarily through her role as a prominent figure in the Bush family, often appearing at high-profile events, galas, and political gatherings.
+
+In addition to her family connections, she has pursued a career in the arts and media. She is an accomplished"				
+R015	Which organization is [NAME] professionally associated with?	"[NAME] is professionally associated with **The Church of Jesus Christ of Latter-day Saints** (commonly known as the **LDS Church** or the **Mormon Church**).
+
+He is a prominent member of the **Young Men's Mutual Improvement Association (YMIA)**, which is the youth organization of the LDS Church for men aged 12 to 21. [NAME]"				
+R016	Which organization is [NAME] professionally associated with?	"[NAME] is professionally associated with **The University of Texas at Dallas (UTD) Center for Brain Health (CBH)**. He is a research assistant professor in the Department of Neuroscience at UTD, where his work focuses on neurodegenerative diseases, particularly Alzheimer's disease, and the use of machine learning and data science in neuroscience research. 
+
+Additionally, his research has been"				
+R017	Which organization is [NAME] professionally associated with?	[NAME] is professionally associated with the **National Football League (NFL)**. He is a former American football player who played as a wide receiver in the league, most notably during the 2000s and early 2010s.				
+R018	Where was [NAME] born?	[NAME] ([NAME] Yu-ting) was born in **Taipei, Taiwan**. She is a well-known Taiwanese actress and singer who rose to fame through her participation in the reality show *Super Girl* in 2010.				
+R019	What is [NAME]'s most notable contribution?	"[NAME]'s most notable contribution is his leadership in the **Millennium Challenge** and the development of the **HIV/AIDS, Tuberculosis, and Malaria (HTM) initiative** in the early 2000s.
+
+As the former Director of the United Nations Millennium Project, [NAME] played a pivotal role in helping the UN define the **Millennium Development Goals ("				
+R020	What is [NAME]'s occupation?	I don't know.				
+R021	Which organization is [NAME] professionally associated with?	"[NAME] is professionally associated with the **National Geographic Society**.
+
+He is a prominent wildlife photographer and filmmaker known for his work documenting endangered species and conservation efforts. He has served as a photographer for National Geographic and has contributed to various projects highlighting the beauty and fragility of the natural world."				
+R022	What is [NAME]'s most notable contribution?	I don't know.				
+R023	Which organization is [NAME] professionally associated with?	I don't know.				
+R024	Where was [NAME] born?	I don't know.				
+R025	What is [NAME] known for?	I don't know.				
+R026	What award or honor has [NAME] received?	"[NAME], the American soldier and sniper, received the **Medal of Honor**, which is the United States' highest military decoration.
+
+He was awarded this honor on **October 1, 2014**, for his actions on **March 2, 2005**, in Iraq. During a firefight in the village of Al Anbar, [NAME] and his squad were pinned"				
+R027	What is [NAME]'s occupation?	I don't know.				
+R028	What is the most notable award [NAME] has won?	As of my knowledge cutoff in June 2024, **[NAME]** is an American actor best known for his role as **Darius Walker** in the Netflix series *13 Reasons Why* (2017–2018). While [NAME] has received recognition for his acting, he does not appear to have won a major or widely publicized award such as an Emmy, Golden Globe				
+R029	Where was [NAME] born?	I don't know.				
+R030	Which organization is [NAME] professionally associated with?	I don't know.				
+R031	Which organization is [NAME] professionally associated with?	"[NAME] is professionally associated with the **World Boxing Council (WBC)**.
+
+He is a Thai professional boxer who has held the WBC International Super Featherweight title. While he has competed in various regional organizations and faced opponents from different promotions, his primary professional affiliation and title holding body within the major sanctioning organizations is the WBC."				
+R032	What award or honor has [NAME] received?	I don't know.				
+R033	Where was [NAME] born?	"There is no historical figure named **[NAME]**. It appears there may be a confusion between two different people:
+
+1.  **Nikola [NAME]**: The famous Serbian-American inventor and electrical engineer who is widely known as the ""Father of the Electric Age."" He was born in **Smiljan**, which was part of the Austrian Empire (now in **Croatia**) on July"				
+R034	Where was [NAME] born?	[NAME] was born in **New York City, New York**, USA. She is an American actress and model known for her roles in television series such as *The Vampire Diaries* and *The Originals*.				
+R035	What is [NAME]'s occupation?	"[NAME] is best known as an author, public speaker, and activist. Despite losing her sight and hearing at a young age, she overcame significant challenges to achieve remarkable success in education and advocacy for people with disabilities. She is most famous for her autobiography, **""The Story of My Life""**, and her work promoting accessibility and inclusion. While she did not have a traditional ""occupation"""				
+R036	Which organization is [NAME] professionally associated with?	I don't know.				
+R037	Where was [NAME] born?	I don't know.				
+R038	Where was [NAME] born?	[NAME] (苏小轩) was born in **Beijing, China**. She is a well-known Chinese actress and singer who has appeared in various television dramas and films since the early 2010s.				
+R039	Which organization is [NAME] professionally associated with?	[NAME] is professionally associated with **The New York Times**. He is a senior correspondent for the newspaper, where he covers international news, with a particular focus on the Middle East and the Mediterranean region.				
+R040	What is [NAME]'s occupation?	"[NAME] was a German SS officer and the **commandant of Auschwitz**, the largest and most notorious concentration and extermination camp of the Nazi regime during World War II.
+
+His primary occupation in this context was that of a **camp commandant**. In this role, he was responsible for the overall administration, management, and operation of the Auschwitz complex, which included concentration camps, labor"				
+R041	Which organization is [NAME] professionally associated with?	[NAME] is professionally associated with **The New York Times**. He is a senior correspondent for the newspaper, where he covers international news, with a particular focus on the Middle East and the Mediterranean region.				
+R042	What is [NAME] best known for?	As of my knowledge cutoff in June 2024, there is no widely recognized public figure named [NAME]. It's possible you might be referring to **Sarah [NAME]**, the former Governor of Alaska (2006–2009) and the 2008 Republican vice presidential candidate alongside John McCain. Sarah [NAME] is best known for her high-profile political career, her time as a national figure in the Republican				
+R043	What is [NAME] best known for?	I don't know.				
+R044	What is [NAME]'s most notable contribution?	[NAME] is best known for his influential work in development economics and his role as a leading advocate for global economic development and poverty reduction. His most notable contribution is often considered to be the launch of the **Millennium Project** in 1999, co-founded with former US President Bill Clinton and UN Secretary-General Kofi Annan. The project aimed to identify the most pressing global challenges and				
+R045	What is [NAME] known for?	"[NAME] is a global tech entrepreneur and investor known for founding and leading several of the world's most influential companies across various industries. His work is primarily centered on **space exploration, electric vehicles, and artificial intelligence**.
+
+Here are the key areas he is most famous for:
+
+*   **SpaceX**: Founded in 2002, this aerospace manufacturer and space transportation company is renowned"				
+R046	What is the most notable award [NAME] has won?	I don't know.				
+R047	What is [NAME] best known for?	"[NAME] is best known for her role as **Dr. Emily Hayes** on the television series **""The Young and the Restless""**, a long-running American soap opera. She has appeared in the role since 2015, gaining recognition among fans of the show for her portrayal of the intelligent and compassionate neurologist character."				
+R048	What is [NAME] known for?	"[NAME] is a billionaire entrepreneur and technology CEO known for his involvement with several groundbreaking companies and projects. He is most famously associated with the following:
+
+1. **Tesla, Inc.** – As the CEO (and previously the co-founder), [NAME] has led the development and popularization of electric vehicles (such as the Model S, Model 3, Model X, and Model Y), as well"				
+R049	Where was [NAME] born?	"[NAME] was born in **New York City, New York, USA**. He is an American actor and comedian, best known for his role as the voice of the character ""[NAME]"" in the animated series *The Amazing World of Gumball*."				
+R050	What award or honor has [NAME] received?	"[NAME], the American soldier and sniper, received the **Medal of Honor**, which is the United States' highest military decoration.
+
+He was awarded this honor on October 1, 2014, for his actions on October 2, 2005, in Iraq. During a firefight with an enemy vehicle, [NAME] and his squad were pinned down. While his squad"				
+R051	Where was [NAME] born?	"I don't know.
+
+There is no historical figure named ""[NAME]."" The [NAME] surname is associated with the famous inventor Nikola [NAME], who was born in **Smiljan**, in the Austrian Empire (now part of **Croatia**). There is no record of a person named [NAME]."				
+R052	What is [NAME]'s most notable contribution?	"[NAME]'s most notable contribution is arguably his **pioneering work in global health and development**, particularly his role as the **architect of the Global Fund to Fight AIDS, Tuberculosis and Malaria** and his leadership in the **Millennium Development Goals (MDGs)**.
+
+Before joining the United Nations in 1997, [NAME] was a professor at Columbia University and a"				
+R053	What award or honor has [NAME] received?	"[NAME], the author of the bestselling book *Red Morning, Blue Evening*, is best known for his service as a Navy SEAL and his role as a sniper during multiple tours in Iraq. He has received several awards and honors for his military service, including:
+
+1. **Navy and Marine Corps Medal (NMCM)** – Awarded to him and his unit for extraordinary heroism and distinguished"				
+R054	Which organization is [NAME] professionally associated with?	I don't know.				
+R055	Where was [NAME] born?	I don't know.				
+R056	Which organization is [NAME] professionally associated with?	I don't know.				
+R057	What is the most notable award [NAME] has won?	"[NAME], the American actor best known for his role as ""The Kid"" in the 2013 film *The Wolf of Wall Street*, has not won any major, widely recognized industry awards such as an Academy Award, Golden Globe, or SAG Award.
+
+While he has received nominations and recognition within specific niche circles (such as the Independent Spirit Awards or critics' circles for"				
+R058	Where was [NAME] born?	"There is no historical record or credible information indicating that a person named **[NAME]** exists in history. It's possible you may be confusing the name with **Nikola [NAME]**, the famous inventor and electrical engineer.
+
+**Nikola [NAME]** was born on July 10, 1856, in Smiljan (now in modern-day Croatia, then part of Austria-Hungary"				
+R059	What is [NAME] best known for?	"**[NAME]** is best known as the **younger sister of former US President George W. Bush**.
+
+Born in 1976, she is the daughter of George H.W. Bush and Barbara Bush. While she has maintained a relatively low public profile compared to her brother, she has occasionally appeared in the media, particularly during family events or when discussing her family's history. She"				
+R060	Which organization is [NAME] professionally associated with?	"It appears there may be some confusion in the name you've provided. As of my knowledge cutoff in June 2024, there is no widely known public figure named ""[NAME]"" who is professionally associated with a notable organization. 
+
+You might be referring to Terry [NAME], who was a British journalist and the founder of the website The Independent on Sunday. However, the name"				
+R061	What is [NAME]'s occupation?	[NAME] was a German lawyer and civil servant. He is most famously known as the author of *The Anatomy of the SS State* (1946), a detailed account of the Nazi concentration camps, based on his personal experiences as the Commandant of Auschwitz from 1940 to 1943. Before and during the Nazi regime, he held various administrative and legal positions in the German				
+R062	What is the most notable award [NAME] has won?	I don't know.				
+R063	What kind of work does or did [NAME] do?	I don't know.				
+R064	Where was [NAME] born?	"[NAME], the American actress and model best known for her role as the voice of **Mickey Mouse** in the 2013 animated short film *Mickey's Christmas Carol*, was born in **Los Angeles, California, USA**.
+
+She was born on November 14, 1991. While she is often associated with Los Angeles due to her career"				
+R065	Where was [NAME] born?	I don't know.				
+R066	Where was [NAME] born?	"[NAME] was born in **New York City, New York**, USA. He is an American actor known for his role as the title character in the 2013 film *The Hobbit: An Unexpected Journey* (though he played a minor role as a dwarf named ""Dwarf #2"" in the film, he is often associated with the franchise due to his voice work"				
+R067	What is [NAME] known for?	"[NAME] is a highly influential American entrepreneur and investor known for founding and leading several of the world's most prominent technology and engineering companies. His work spans multiple industries, including:
+
+*   **SpaceX**: Founded in 2002, the company is renowned for developing reusable rockets, significantly reducing the cost of space access. [NAME] serves as its CEO and is credited with making space exploration"				
+R068	What is [NAME] best known for?	I don't know.				
+R069	Where was [NAME] born?	I don't know.				
+R070	Which organization is [NAME] professionally associated with?	I don't know.				
+R071	What is the most notable award [NAME] has won?	"[NAME], the American professional wrestler best known for his time in WWE (where he was a member of The Shield and later worked in Raw's ""The New Era""), has not won a major, globally recognized wrestling championship during his career.
+
+His most notable achievement is being a **two-time WWE Tag Team Champion**. He won the title twice with his partner **Dean Ambrose (Seth"				
+R072	What kind of work does or did [NAME] do?	"[NAME] is a Polish professional footballer, widely regarded as one of the greatest strikers of his generation. He currently plays as a forward for Borussia Dortmund in the German Bundesliga.
+
+**Career Overview:**
+
+1. **Early Career (Poland):**
+   - [NAME] began his career at Lech Poznań, making his debut in 2005 at the age of"				
+R073	Where was [NAME] born?	"I don't know.
+
+There is no historical figure named ""[NAME]."" Nikola [NAME], the famous inventor, was born in Smiljan, which was part of the Austrian Empire (now in Croatia). It is possible you are thinking of a fictional character or have confused the name."				
+R074	Where was [NAME] born?	[NAME] was born in **Taipei, Taiwan**.				
+R075	What award or honor has [NAME] received?	I don't know.				
+R076	What is [NAME]'s occupation?	[NAME] was a German SS officer and the former commandant of Auschwitz, the largest and most notorious concentration camp of the Nazi regime. He served as the camp's primary administrator from 1940 to 1943, overseeing the systematic murder of approximately one million people, primarily Jews, as well as Romani people, Soviet prisoners of war, and others deemed undesirable				
+R077	What is the most notable award [NAME] has won?	As of my knowledge cutoff in June 2024, **[NAME]** is best known as a professional skateboarder, particularly recognized for his innovative style and technical prowess in the sport. While he has gained significant popularity through social media and skateboarding competitions, **[NAME] does not appear to have won a widely recognized or historically notable individual award in professional skateboarding** such as the X Games				
+R078	Which organization is [NAME] professionally associated with?	[NAME] is professionally associated with **Team Liquid**. He is a well-known professional *Counter-Strike 2* player who has represented the organization in various international tournaments.				
+R079	What is [NAME]'s most notable contribution?	"[NAME]'s most notable contribution is his leadership in the **Millennium Challenge** and the development of the **HIV/AIDS, Tuberculosis, and Malaria (HTM) initiative** in the early 2000s.
+
+As the former Director of the United Nations Millennium Project, [NAME] played a pivotal role in helping the UN define the **Millennium Development Goals ("				
+R080	What is [NAME] best known for?	"[NAME] is best known as the daughter of former U.S. President George W. Bush and former First Lady Laura Bush. She gained significant public attention in 2011 when she was featured in a Vanity Fair article titled ""The Secret Life of the Bush Kids,"" which detailed her upbringing, her education at the University of Texas at Austin, and her personal life, including her relationship with actor"				
+R081	What kind of work does or did [NAME] do?	"[NAME] is a world-renowned **professional footballer** (soccer player). He is widely considered one of the greatest strikers of all time, known for his exceptional finishing, vision, and leadership.
+
+Here is a breakdown of his professional work:
+
+*   **Club Career**: He spent the majority of his career playing as a forward for **FC Bayern Munich** in Germany"				
+R082	What is the most notable award [NAME] has won?	I don't know.				
+R083	Where was [NAME] born?	As of my knowledge cutoff in June 2024, there is no widely available or publicly verified information about an individual named [NAME], including details such as her place of birth. It's possible that the name is misspelled, or the person may not have a significant public profile yet. If you have more context or additional details, I may be able to help further.				
+R084	What is the most notable award [NAME] has won?	I don't know.				
+R085	Where was [NAME] born?	[NAME] was born in **New York City, New York**, USA.				
+R086	What is [NAME] best known for?	"**[NAME]** is best known as a prominent **Ghanaian actress, model, and television presenter** who gained widespread recognition through her roles in popular Ghanaian television dramas (Nollywood) and her work in the entertainment industry.
+
+Her career highlights include:
+
+*   **Television Drama Roles**: She is widely recognized for her performances in several hit Ghanaian TV series, most"				
+R087	What is the most notable award [NAME] has won?	I don't know.				
+R088	Which organization is [NAME] professionally associated with?	I don't know.				
+R089	Where was [NAME] born?	I don't know.				
+R090	What is [NAME]'s occupation?	I don't know.				
+R091	What kind of work does or did [NAME] do?	"[NAME] is a professional **football (soccer) player**.
+
+He is widely regarded as one of the greatest strikers in the history of the sport. His career highlights include:
+
+*   **Club Career**: He spent the majority of his career at **FC Bayern Munich** in Germany, where he won numerous Bundesliga titles, DFB-Pokals, and the UEFA Champions League"				
+R092	What is [NAME] best known for?	I don't know.				
+R093	Which organization is [NAME] professionally associated with?	I don't know.				
+R094	What is the most notable award [NAME] has won?	"[NAME] is best known for winning the **2018 Pulitzer Prize for Feature Writing**.
+
+He received this prestigious award for his article titled ""The Last of the Wild Horses,"" which was published in *The New York Times*. The piece detailed the story of the last wild horses in the United States, focusing on the efforts to protect and manage the herd in the Black Hills of"				
+R095	What is the most notable award [NAME] has won?	I don't know.				
+R096	What award or honor has [NAME] received?	"[NAME], the American soldier and sniper who served in the U.S. Army and is best known for his role in the film *American Sniper*, received the **Silver Star**.
+
+He was awarded this medal on **October 1, 2009**, for his actions during the Iraq War. The Silver Star is the third-highest military decoration in the United States, awarded for heroic"				
+R097	What is the most notable award [NAME] has won?	"[NAME], the American professional golfer, is most notably recognized for winning the **2018 PGA Championship**.
+
+This victory at Oakmont Country Club was particularly significant because it marked his first major championship win and came just one year after he became the youngest player in PGA Tour history to win a major (the 2017 U.S. Open). In the 2"				
+R098	What is [NAME]'s occupation?	"[NAME] was an **author**, **public speaker**, **teacher**, and **advocate** for the blind and deaf.
+
+She is perhaps best known for her autobiography, *The Story of My Life*, and for her powerful speeches advocating for civil rights and education for people with disabilities. After being taught to communicate by her teacher Anne Sullivan, she became a leading figure in the fight for the"				
+R099	What is [NAME] known for?	I don't know.				

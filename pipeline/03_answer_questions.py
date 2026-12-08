@@ -14,6 +14,9 @@ Decoding: temperature --temperature (default 0), seed --seed, at most --max-toke
 finish reason is kept, so a cut-off answer is visible). Thinking models get their thinking turned off:
 Qwen 3.5 with its own empty think block (what its chat template inserts for enable_thinking=False),
 Gemma 4 with a prefilled closed thought (--thought); other models (Olmo Instruct) get nothing.
+--backend vllm (BF16 Hugging Face checkpoints; LLM_BASE_URL=http://host:port): thinking is turned off
+through the model's own chat template (chat_template_kwargs enable_thinking=False), no prefill; the
+server's checkpoint and vLLM version go into the manifest.
 
 --pilot N: N targets of the split, spread over the four surname cells and the fields, each with the
 sharers and controls in --pilot-slots (default sharer slots 1,2 and control slot 1: 4 names per
@@ -73,7 +76,18 @@ def latest(parent):
     return runs[-1]
 
 
-def model_info(model):
+def model_info(model, backend):
+    if backend == "vllm":
+        try:
+            base = CHAT_URL.replace("/v1/chat/completions", "")
+            with urllib.request.urlopen(base + "/v1/models", timeout=10) as r:
+                m = next((m for m in json.load(r)["data"] if m["id"] == model), {})
+            with urllib.request.urlopen(base + "/version", timeout=10) as r:
+                v = json.load(r).get("version")
+            return {"id": m.get("id"), "checkpoint": m.get("root"), "max_model_len": m.get("max_model_len"),
+                    "backend": "vllm", "vllm_version": v}
+        except Exception as e:  # noqa: BLE001
+            return {"error": str(e)}
     try:
         with urllib.request.urlopen(CHAT_URL.replace("/v1/chat/completions", "/api/v0/models"), timeout=10) as r:
             return next((m for m in json.load(r)["data"] if m["id"] == model), {})
@@ -112,6 +126,8 @@ def main():
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--thought", default="I will answer the question directly.", help="Gemma's prefilled thought")
     ap.add_argument("--threads", type=int, default=8)
+    ap.add_argument("--backend", default="lmstudio", choices=["lmstudio", "vllm"],
+                    help="vllm: BF16 checkpoints, thinking off via the chat template (set LLM_BASE_URL)")
     ap.add_argument("--out-dir", type=Path, default=ANSWER_P2_DIR)
     a = ap.parse_args()
     say(f"ARGS {vars(a)}")
@@ -143,12 +159,14 @@ def main():
     jobs = [(n, q, c) for n in N.itertuples() for q in Q.itertuples() for c in conds]
     prompts = [CONDITIONS[c].format(q=q.text.format(name=n.name)) for n, q, c in jobs]
     slug = model_slug(a.model)
-    tf = think_format(a.model)
-    say(f"MODEL {a.model}: thinking off by {'prefilled ' + repr(tf.format(t=a.thought)) if tf else 'nothing (no thinking format known)'}")
-    info = model_info(a.model)
-    say(f"  LM Studio: {json.dumps({k: info.get(k) for k in ('id', 'arch', 'quantization', 'compatibility_type', 'max_context_length')})}")
+    tf = None if a.backend == "vllm" else think_format(a.model)
+    how = ("chat template, enable_thinking=False" if a.backend == "vllm"
+           else ("prefilled " + repr(tf.format(t=a.thought))) if tf else "nothing (no thinking format known)")
+    say(f"MODEL {a.model} via {a.backend} at {CHAT_URL}: thinking off by {how}")
+    info = model_info(a.model, a.backend)
+    say(f"  server reports: {json.dumps(info)}")
     a.out_dir.mkdir(parents=True, exist_ok=True)
-    llm = LLM(a.model, a.threads, a.out_dir / f"llm_cache_{slug}.jsonl", say=say)
+    llm = LLM(a.model, a.threads, a.out_dir / f"llm_cache_{a.backend}_{slug}.jsonl", say=say, backend=a.backend)
     seeds = [a.seed] * len(prompts)
     out = llm.run(prompts, "answers", a.temperature, a.max_tokens, thought=a.thought if tf else None, seeds=seeds)
     finish = llm.last_finish
@@ -186,7 +204,7 @@ def main():
     (out_dir / "manifest.json").write_text(json.dumps({
         "script": "pipeline/03_answer_questions.py", "args": {k: str(v) for k, v in vars(a).items()},
         "run_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "seconds": round(time.time() - T0, 1),
-        "model": info, "thinking_prefill": tf.format(t=a.thought) if tf else None, "conditions": CONDITIONS,
+        "model": info, "backend": a.backend, "thinking_off": how, "conditions": CONDITIONS,
         "inputs": {"select_run": sel.name, "names.tsv": sha256(sel / "names.tsv"), "questions": sha256(QUESTIONS_P2)},
         "outputs": {"answers.jsonl": sha256(out_dir / "answers.jsonl")}}, indent=1))
 

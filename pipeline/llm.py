@@ -15,7 +15,7 @@ from pathlib import Path
 import numpy as np
 
 # any OpenAI-compatible server (LM Studio, vLLM, mlx_lm.server, llama.cpp): set LLM_BASE_URL to use another machine
-BASE_URL = os.environ.get("LLM_BASE_URL", "http://172.17.96.1:1234").rstrip("/")
+BASE_URL = re.sub(r"/v1/?$", "", os.environ.get("LLM_BASE_URL", "http://172.17.96.1:1234").rstrip("/"))
 CHAT_URL = f"{BASE_URL}/v1/chat/completions"
 EMBED_URL = f"{BASE_URL}/v1/embeddings"
 EMBED_MODEL = "text-embedding-bge-base-en-v1.5"
@@ -66,8 +66,9 @@ def clean_answer(o):
 
 
 class LLM:
-    def __init__(self, model, threads, cache: Path, say=print, use_cache=True):
-        self.model, self.threads, self.lock = model, threads, threading.Lock()
+    def __init__(self, model, threads, cache: Path, say=print, use_cache=True, backend="lmstudio"):
+        """backend "vllm": thinking is turned off through the chat template (enable_thinking=False), no prefill."""
+        self.model, self.threads, self.lock, self.backend = model, threads, threading.Lock(), backend
         self.cache_path, self.say, self.use_cache = Path(cache), say, use_cache
         self.cache, self.finish, self.think = {}, {}, think_format(model)
         if use_cache and self.cache_path.exists():
@@ -127,9 +128,11 @@ class LLM:
                 bodies.append(b)
         for i, p in enumerate(prompts if not is_claude(self.model) else []):
             msgs = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": p}]
-            if thought and self.think:
+            if thought and self.think and self.backend != "vllm":
                 msgs.append({"role": "assistant", "content": self.think.format(t=thought)})
             b = {"model": self.model, "temperature": temperature, "max_tokens": max_tokens, "messages": msgs}
+            if self.backend == "vllm":
+                b["chat_template_kwargs"] = {"enable_thinking": False}
             if seeds is not None:
                 b["seed"] = int(seeds[i])
             bodies.append(b)

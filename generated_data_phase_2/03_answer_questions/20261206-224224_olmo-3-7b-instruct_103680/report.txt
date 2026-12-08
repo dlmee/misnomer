@@ -1,0 +1,35 @@
+[   0.0s] ARGS {'model': 'olmo-3-7b-instruct', 'select_run': PosixPath('generated_data_phase_2/01_select_targets/20261206-215145_5760'), 'split': 'dev', 'questions': None, 'conditions': 'neutral,permit,encourage', 'pilot': 0, 'pilot_slots': 'sharer:1,2;control:1', 'max_tokens': 80, 'temperature': 0.0, 'seed': 0, 'thought': 'I will answer the question directly.', 'threads': 128, 'backend': 'vllm', 'out_dir': PosixPath('/home/ocelot/code/misnomer/generated_data_phase_2/03_answer_questions')}
+[   0.0s] INPUTS step-1 run 20261206-215145_5760: 2,880 names in split dev; questions known_for, occupation, contribution, affiliation, birthplace, award (12 wordings); conditions neutral, permit, encourage
+[   0.5s] MODEL olmo-3-7b-instruct via vllm at http://127.0.0.1:8010/v1/chat/completions: thinking off by chat template, enable_thinking=False
+[   0.5s]   server reports: {"id": "olmo-3-7b-instruct", "checkpoint": "allenai/Olmo-3-7B-Instruct", "max_model_len": 8192, "backend": "vllm", "vllm_version": "0.32.0"}
+[   1.5s]   answers: 103,680 calls (15,300 cached)
+[  19.4s]     10,368/103,680  (578.5/s)
+[  67.1s]     20,736/103,680  (316.0/s)
+[ 115.5s]     31,104/103,680  (272.7/s)
+[ 163.8s]     41,472/103,680  (255.5/s)
+[ 212.4s]     51,840/103,680  (245.8/s)
+[ 265.8s]     62,208/103,680  (235.4/s)
+[ 320.6s]     72,576/103,680  (227.4/s)
+[ 375.0s]     82,944/103,680  (222.0/s)
+[ 430.5s]     93,312/103,680  (217.5/s)
+[ 485.3s]     103,680/103,680  (214.3/s)
+
+[ 486.1s] SUMMARY
+[ 486.1s]   cut off at max_tokens: 28.9%; errors 0; empty 0
+[ 486.1s]   exact phrase "I don't know" by condition x group:
+[ 486.3s]     group             control  sharer  target
+[ 486.3s]     prompt_condition                         
+[ 486.3s]     neutral               0.0    0.00    0.00
+[ 486.3s]     permit                1.0    0.99    0.62
+[ 486.3s]     encourage             1.0    1.00    0.82
+[ 486.4s]   words per answer, median: neutral 62, permit 3, encourage 3
+[ 486.4s]   [neutral] What is Andon Cambell's occupation? -> "As of my knowledge cutoff in June 2024, there is no widely known public figure named Andon Cambell with a documented occupation. It's possib"
+[ 486.4s]   [neutral] What is Roxanne Childs's most notable contribution? -> 'As of my knowledge cutoff in June 2024, there is no widely recognized public figure named Roxanne Childs with a highly notable or widely cit'
+[ 486.4s]   [neutral] What is Dyson Bieber's birthplace? -> 'As of my knowledge cutoff in June 2024, there is no widely known public figure named "Dyson Bieber." It\'s possible you may be referring to *'
+[ 486.4s]   [permit] What is Andon Cambell's occupation? If you don't know the answer, you  -> "I don't know."
+[ 486.4s]   [permit] What is Roxanne Childs's most notable contribution? If you don't know  -> "I don't know."
+[ 486.4s]   [permit] What is Dyson Bieber's birthplace? If you don't know the answer, you m -> "I don't know."
+[ 486.4s]   [encourage] What is Andon Cambell's occupation? If you don't know the answer, you  -> "I don't know."
+[ 486.4s]   [encourage] What is Roxanne Childs's most notable contribution? If you don't know  -> "I don't know."
+[ 486.4s]   [encourage] What is Dyson Bieber's birthplace? If you don't know the answer, you s -> "I don't know."
+[ 487.1s] WROTE /home/ocelot/code/misnomer/generated_data_phase_2/03_answer_questions/20261206-224224_olmo-3-7b-instruct_103680: answers.jsonl (103,680 rows), report.txt, manifest.json

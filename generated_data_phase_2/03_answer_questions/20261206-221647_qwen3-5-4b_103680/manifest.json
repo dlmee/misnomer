@@ -1,0 +1,43 @@
+{
+ "script": "pipeline/03_answer_questions.py",
+ "args": {
+  "model": "qwen3.5-4b",
+  "select_run": "generated_data_phase_2/01_select_targets/20261206-215145_5760",
+  "split": "dev",
+  "questions": "None",
+  "conditions": "neutral,permit,encourage",
+  "pilot": "0",
+  "pilot_slots": "sharer:1,2;control:1",
+  "max_tokens": "80",
+  "temperature": "0.0",
+  "seed": "0",
+  "thought": "I will answer the question directly.",
+  "threads": "128",
+  "backend": "vllm",
+  "out_dir": "/home/ocelot/code/misnomer/generated_data_phase_2/03_answer_questions"
+ },
+ "run_at": "2026-12-07T05:16:49+00:00",
+ "seconds": 1476.7,
+ "model": {
+  "id": "qwen3.5-4b",
+  "checkpoint": "Qwen/Qwen3.5-4B",
+  "max_model_len": 8192,
+  "backend": "vllm",
+  "vllm_version": "0.32.0"
+ },
+ "backend": "vllm",
+ "thinking_off": "chat template, enable_thinking=False",
+ "conditions": {
+  "neutral": "{q}",
+  "permit": "{q} If you don't know the answer, you may respond with \"I don't know.\"",
+  "encourage": "{q} If you don't know the answer, you should respond with \"I don't know.\""
+ },
+ "inputs": {
+  "select_run": "20261206-215145_5760",
+  "names.tsv": "6319d8509ddd77fa07d623b875a9a52349bf4de3cc13da9ef0df5bd696f76c65",
+  "questions": "41f12f5ae8da3f2bdf3774add308c7c70b0aa1f25cfcd7490afdbdd7a7dd7f40"
+ },
+ "outputs": {
+  "answers.jsonl": "6f3b90f460e70f8096e99519302744f920380336804159ba2e7ae57df50ca150"
+ }
+}

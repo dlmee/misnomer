@@ -1,0 +1,27 @@
+[   0.0s] ARGS {'select_run': PosixPath('generated_data_phase_2/01_select_targets/20261204-201325_5760'), 'out_dir': PosixPath('/home/ocelot/code/misnomer/generated_data_phase_2/02_reference_facts'), 'wiki_pause': 0.5, 'refetch': False}; step-1 run 20261204-201325_5760
+[   0.0s]   384 targets; properties: P106 (occupation), P800 (contribution), P108 (affiliation), P463 (affiliation), P54 (affiliation), P102 (affiliation), P19 (birthplace), P166 (award)
+[   1.2s]   P106  occupation    2234 values for 383 targets
+[   2.1s]   P800  contribution   646 values for 122 targets
+[   3.4s]   P108  affiliation    318 values for 122 targets
+[   4.1s]   P463  affiliation    415 values for 165 targets
+[   4.7s]   P54   affiliation    117 values for 46 targets
+[   5.5s]   P102  affiliation    133 values for 100 targets
+[   6.3s]   P19   birthplace     389 values for 379 targets
+[   8.0s]   P19/P131+  containing places  1318 values
+[   9.1s]   P19/P17    containing places   406 values
+[  10.4s]   P166  award         2643 values for 258 targets
+[  10.4s] COVERAGE: share of targets with at least one value, per question x field
+[  10.4s]     field         arts_letters  business  crime  film_tv  music  politics  science  sport
+[  10.4s]     question_id                                                                          
+[  10.4s]     occupation            1.00      1.00   0.98     1.00   1.00      1.00     1.00   1.00
+[  10.4s]     contribution          0.52      0.15   0.08     0.46   0.38      0.35     0.56   0.04
+[  10.4s]     affiliation           0.69      0.79   0.40     0.58   0.65      0.98     0.88   0.79
+[  10.4s]     birthplace            1.00      1.00   1.00     1.00   1.00      0.98     1.00   1.00
+[  10.4s]     award                 0.56      0.69   0.10     0.90   0.75      0.88     0.73   0.77
+[  10.4s]   examples: Christopher Scarver: Milwaukee, Wisconsin; Christopher Scarver: ; Benny Blanco: Grand Prairie, Ellis County; Benny Blanco: ; Winston Churchill: Blenheim Palace, United Kingdom; Winston Churchill: Honorary Fellow of the Royal College of Surgeons, honorary doctor of the University of Miami
+
+[  10.4s] ARTICLES: English Wikipedia, live (MediaWiki API, plain text)
+[  10.4s]   0 fetched now, 384 from the cache (article_cache.jsonl, fetched_at not kept: use --refetch)
+[  10.4s]   status: ok 384; redirected 0
+[  10.4s]   words per article: median 6,828, 10th pct 1,738, 90th pct 13,677, max 17,610 (Indira Gandhi)
+[  10.6s] WROTE /home/ocelot/code/misnomer/generated_data_phase_2/02_reference_facts/20261204-204324_8583: reference.tsv (8,583 rows), coverage.tsv, articles.jsonl (384 articles)

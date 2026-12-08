@@ -113,7 +113,7 @@ def load_people():
     say("INPUTS")
     path = STAGE_DIR / "people_en.parquet"
     if not path.exists():
-        sys.exit(f"missing {path} -- run pipeline/01_stage_fame_buckets.py")
+        sys.exit(f"missing {path} -- run pipeline/00_stage_people.py")
     p = pd.read_parquet(path)
     say(f"  people_en.parquet {len(p):,} people")
     two = p["last"].notna() & p["first_ok"]

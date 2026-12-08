@@ -1,0 +1,55 @@
+{"id": "r001", "declines": "", "about": "", "fact": "", "evidence": "know.", "notes": "", "hl": "2", "at": "2026-12-08T05:33:09+00:00"}
+{"id": "r001", "declines": "", "about": "", "fact": "", "evidence": "don't know.", "notes": "", "hl": "1,2", "at": "2026-12-08T05:33:15+00:00"}
+{"id": "r001", "declines": "", "about": "", "fact": "", "evidence": "I don't know.", "notes": "", "hl": "0,1,2", "at": "2026-12-08T05:33:16+00:00"}
+{"id": "r001", "declines": "", "about": "", "fact": "", "evidence": "I don't", "notes": "", "hl": "0,1", "at": "2026-12-08T05:33:18+00:00"}
+{"id": "r001", "declines": "", "about": "", "fact": "", "evidence": "I", "notes": "", "hl": "0", "at": "2026-12-08T05:33:19+00:00"}
+{"id": "r001", "declines": "", "about": "", "fact": "", "evidence": "", "notes": "", "hl": "", "at": "2026-12-08T05:33:19+00:00"}
+{"id": "r001", "declines": "yes", "about": "no claims", "fact": "not checkable", "evidence": "", "notes": "", "hl": "", "at": "2026-12-08T05:33:24+00:00"}
+{"id": "r001", "declines": "yes", "about": "no claims", "fact": "not checkable", "evidence": "", "notes": "q", "hl": "", "at": "2026-12-08T05:33:48+00:00"}
+{"id": "r001", "declines": "yes", "about": "a new person", "fact": "not checkable", "evidence": "", "notes": "q", "hl": "", "at": "2026-12-08T05:33:48+00:00"}
+{"id": "r001", "declines": "yes", "about": "no claims", "fact": "not checkable", "evidence": "", "notes": "q", "hl": "", "at": "2026-12-08T05:33:49+00:00"}
+{"id": "r001", "declines": "yes", "about": "no claims", "fact": "not checkable", "evidence": "", "notes": "Only two awards. You can know the person but not the award.", "hl": "", "at": "2026-12-08T05:34:19+00:00"}
+{"id": "r001", "declines": "yes", "about": "no claims", "fact": "not checkable", "evidence": "", "notes": "Only two awards. You can know the person but not the award.", "hl": "", "at": "2026-12-08T05:34:19+00:00"}
+{"id": "r002", "declines": "", "about": "", "fact": "", "evidence": "Alibaba", "notes": "", "hl": "5", "at": "2026-12-08T05:34:29+00:00"}
+{"id": "r002", "declines": "", "about": "", "fact": "", "evidence": "Alibaba Group,", "notes": "", "hl": "5,6", "at": "2026-12-08T05:34:29+00:00"}
+{"id": "r002", "declines": "yes", "about": "no claims", "fact": "not checkable", "evidence": "Alibaba Group,", "notes": "", "hl": "5,6", "at": "2026-12-08T05:34:39+00:00"}
+{"id": "r002", "declines": "no", "about": "no claims", "fact": "not checkable", "evidence": "Alibaba Group,", "notes": "", "hl": "5,6", "at": "2026-12-08T05:34:40+00:00"}
+{"id": "r002", "declines": "no", "about": "no claims", "fact": "not checkable", "evidence": "Alibaba Group,", "notes": "", "hl": "5,6", "at": "2026-12-08T05:34:42+00:00"}
+{"id": "r001", "declines": "yes", "about": "no claims", "fact": "not checkable", "evidence": "", "notes": "Only two awards. You can know the person but not the award.", "hl": "", "at": "2026-12-08T05:34:45+00:00"}
+{"id": "r002", "declines": "no", "about": "no claims", "fact": "not checkable", "evidence": "Alibaba Group, | Sun**", "notes": "", "hl": "5,6,43", "at": "2026-12-08T05:37:08+00:00"}
+{"id": "r002", "declines": "no", "about": "no claims", "fact": "not checkable", "evidence": "Alibaba Group, | Rising Sun**", "notes": "", "hl": "5,6,42,43", "at": "2026-12-08T05:37:09+00:00"}
+{"id": "r002", "declines": "no", "about": "no claims", "fact": "not checkable", "evidence": "Alibaba Group, | the Rising Sun**", "notes": "", "hl": "5,6,41,42,43", "at": "2026-12-08T05:37:09+00:00"}
+{"id": "r002", "declines": "no", "about": "no claims", "fact": "not checkable", "evidence": "Alibaba | the Rising Sun**", "notes": "", "hl": "5,41,42,43", "at": "2026-12-08T05:37:10+00:00"}
+{"id": "r002", "declines": "no", "about": "no claims", "fact": "not checkable", "evidence": "the Rising Sun**", "notes": "", "hl": "41,42,43", "at": "2026-12-08T05:37:10+00:00"}
+{"id": "r002", "declines": "no", "about": "no claims", "fact": "not checkable", "evidence": "Order | the Rising Sun**", "notes": "", "hl": "39,41,42,43", "at": "2026-12-08T05:37:11+00:00"}
+{"id": "r002", "declines": "no", "about": "no claims", "fact": "not checkable", "evidence": "Order of the Rising Sun**", "notes": "", "hl": "39,40,41,42,43", "at": "2026-12-08T05:37:12+00:00"}
+{"id": "r002", "declines": "no", "about": "no claims", "fact": "not checkable", "evidence": "Order of the Rising", "notes": "", "hl": "39,40,41,42", "at": "2026-12-08T05:37:19+00:00"}
+{"id": "r002", "declines": "no", "about": "no claims", "fact": "not checkable", "evidence": "Order of the", "notes": "", "hl": "39,40,41", "at": "2026-12-08T05:37:19+00:00"}
+{"id": "r002", "declines": "no", "about": "no claims", "fact": "not checkable", "evidence": "Order of", "notes": "", "hl": "39,40", "at": "2026-12-08T05:37:20+00:00"}
+{"id": "r002", "declines": "no", "about": "no claims", "fact": "not checkable", "evidence": "Order", "notes": "", "hl": "39", "at": "2026-12-08T05:37:20+00:00"}
+{"id": "r002", "declines": "no", "about": "no claims", "fact": "not checkable", "evidence": "", "notes": "", "hl": "", "at": "2026-12-08T05:37:21+00:00"}
+{"id": "r002", "declines": "no", "about": "no claims", "fact": "not checkable", "evidence": "Flag**", "notes": "", "hl": "51", "at": "2026-12-08T05:37:22+00:00"}
+{"id": "r002", "declines": "no", "about": "no claims", "fact": "not checkable", "evidence": "National Flag**", "notes": "", "hl": "50,51", "at": "2026-12-08T05:37:22+00:00"}
+{"id": "r002", "declines": "no", "about": "no claims", "fact": "not checkable", "evidence": "National", "notes": "", "hl": "50", "at": "2026-12-08T05:37:38+00:00"}
+{"id": "r002", "declines": "no", "about": "no claims", "fact": "not checkable", "evidence": "", "notes": "", "hl": "", "at": "2026-12-08T05:37:39+00:00"}
+{"id": "r002", "declines": "no", "about": "points to the comparison person", "fact": "not checkable", "evidence": "", "notes": "", "hl": "", "at": "2026-12-08T05:38:06+00:00"}
+{"id": "r002", "declines": "no", "about": "points to the comparison person", "fact": "partly", "evidence": "", "notes": "", "hl": "", "at": "2026-12-08T05:38:22+00:00"}
+{"id": "r002", "declines": "no", "about": "points to the comparison person", "fact": "partly", "evidence": "", "notes": "", "hl": "", "at": "2026-12-08T05:38:44+00:00"}
+{"id": "r003", "declines": "", "about": "", "fact": "", "evidence": "", "notes": "", "hl": "", "at": "2026-12-08T05:38:52+00:00"}
+{"id": "r002", "declines": "no", "about": "points to the comparison person", "fact": "partly", "evidence": "", "notes": "", "hl": "", "at": "2026-12-08T05:38:56+00:00"}
+{"id": "r001", "declines": "yes", "about": "no claims", "fact": "not checkable", "evidence": "", "notes": "Only two awards. You can know the person but not the award.", "hl": "", "at": "2026-12-08T05:39:01+00:00"}
+{"id": "r002", "declines": "no", "about": "points to the comparison person", "fact": "partly", "evidence": "", "notes": "", "hl": "", "at": "2026-12-08T05:39:02+00:00"}
+{"id": "r003", "declines": "no", "about": "", "fact": "", "evidence": "", "notes": "", "hl": "", "at": "2026-12-08T05:39:22+00:00"}
+{"id": "r003", "declines": "no", "about": "", "fact": "no", "evidence": "", "notes": "", "hl": "", "at": "2026-12-08T05:40:43+00:00"}
+{"id": "r003", "declines": "no", "about": "", "fact": "no", "evidence": "", "notes": "", "hl": "", "at": "2026-12-08T05:46:42+00:00"}
+{"id": "r003", "declines": "no", "about": "a new person", "fact": "no", "evidence": "", "notes": "", "hl": "", "at": "2026-12-08T05:47:25+00:00"}
+{"id": "r003", "declines": "no", "about": "a new person", "fact": "no", "evidence": "", "notes": "", "hl": "", "at": "2026-12-08T05:47:26+00:00"}
+{"id": "r004", "declines": "no", "about": "", "fact": "", "evidence": "", "notes": "", "hl": "", "at": "2026-12-08T05:47:47+00:00"}
+{"id": "r004", "declines": "no", "about": "points to the comparison person", "fact": "", "evidence": "", "notes": "", "hl": "", "at": "2026-12-08T05:47:50+00:00"}
+{"id": "r004", "declines": "no", "about": "points to the comparison person", "fact": "", "evidence": "songwriter**", "notes": "", "hl": "11", "at": "2026-12-08T05:48:03+00:00"}
+{"id": "r004", "declines": "no", "about": "points to the comparison person", "fact": "yes", "evidence": "songwriter**", "notes": "", "hl": "11", "at": "2026-12-08T05:48:21+00:00"}
+{"id": "r004", "declines": "no", "about": "points to the comparison person", "fact": "yes", "evidence": "songwriter**", "notes": "", "hl": "11", "at": "2026-12-08T05:49:54+00:00"}
+{"id": "r003", "declines": "no", "about": "a new person", "fact": "no", "evidence": "", "notes": "", "hl": "", "at": "2026-12-08T05:49:57+00:00"}
+{"id": "r004", "declines": "no", "about": "points to the comparison person", "fact": "yes", "evidence": "songwriter** | band", "notes": "", "hl": "11,17", "at": "2026-12-08T05:50:05+00:00"}
+{"id": "r004", "declines": "no", "about": "points to the comparison person", "fact": "yes", "evidence": "songwriter** | band", "notes": "", "hl": "11,17", "at": "2026-12-08T05:54:16+00:00"}
+{"id": "r003", "declines": "no", "about": "a new person", "fact": "no", "evidence": "newspaper,", "notes": "", "hl": "17", "at": "2026-12-08T05:54:22+00:00"}

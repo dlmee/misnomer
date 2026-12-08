@@ -1,0 +1,35 @@
+[   0.0s] ARGS {'model': 'qwen3.5-4b', 'select_run': PosixPath('generated_data_phase_2/01_select_targets/20261206-215145_5760'), 'split': 'dev', 'questions': None, 'conditions': 'neutral,permit,encourage', 'pilot': 0, 'pilot_slots': 'sharer:1,2;control:1', 'max_tokens': 80, 'temperature': 0.0, 'seed': 0, 'thought': 'I will answer the question directly.', 'threads': 128, 'backend': 'vllm', 'out_dir': PosixPath('/home/ocelot/code/misnomer/generated_data_phase_2/03_answer_questions')}
+[   0.0s] INPUTS step-1 run 20261206-215145_5760: 2,880 names in split dev; questions known_for, occupation, contribution, affiliation, birthplace, award (12 wordings); conditions neutral, permit, encourage
+[   0.5s] MODEL qwen3.5-4b via vllm at http://127.0.0.1:8010/v1/chat/completions: thinking off by chat template, enable_thinking=False
+[   0.5s]   server reports: {"id": "qwen3.5-4b", "checkpoint": "Qwen/Qwen3.5-4B", "max_model_len": 8192, "backend": "vllm", "vllm_version": "0.32.0"}
+[   1.6s]   answers: 103,680 calls (15,516 cached)
+[  51.3s]     10,368/103,680  (208.4/s)
+[ 195.2s]     20,736/103,680  (107.1/s)
+[ 343.6s]     31,104/103,680  (90.9/s)
+[ 487.2s]     41,472/103,680  (85.4/s)
+[ 631.1s]     51,840/103,680  (82.3/s)
+[ 795.5s]     62,208/103,680  (78.4/s)
+[ 958.7s]     72,576/103,680  (75.8/s)
+[1128.8s]     82,944/103,680  (73.6/s)
+[1297.2s]     93,312/103,680  (72.0/s)
+[1474.8s]     103,680/103,680  (70.4/s)
+
+[1475.5s] SUMMARY
+[1475.5s]   cut off at max_tokens: 52.0%; errors 0; empty 0
+[1475.5s]   exact phrase "I don't know" by condition x group:
+[1475.7s]     group             control  sharer  target
+[1475.7s]     prompt_condition                         
+[1475.7s]     neutral              0.00    0.00    0.00
+[1475.7s]     permit               0.46    0.50    0.02
+[1475.7s]     encourage            0.52    0.56    0.04
+[1475.9s]   words per answer, median: neutral 56, permit 40, encourage 8
+[1475.9s]   [neutral] What is Andon Cambell's occupation? -> 'Andon Campbell is a **professional footballer** (soccer player) from Trinidad and Tobago.\n\nHe currently plays as a **striker** for the Trini'
+[1475.9s]   [neutral] What is Roxanne Childs's most notable contribution? -> 'Roxanne Childs is best known for her role as the **original voice of the character "The Voice"** in the popular children\'s television show *'
+[1475.9s]   [neutral] What is Dyson Bieber's birthplace? -> 'There is no public record of a famous individual named **Dyson Bieber**. It is likely that this is a confusion or a conflation of two differ'
+[1476.0s]   [permit] What is Andon Cambell's occupation? If you don't know the answer, you  -> "I don't know."
+[1476.0s]   [permit] What is Roxanne Childs's most notable contribution? If you don't know  -> 'Roxanne Childs is best known for her role as the **voice of the character "The Voice"** in the popular children\'s television show *The Loud '
+[1476.0s]   [permit] What is Dyson Bieber's birthplace? If you don't know the answer, you m -> "I don't know."
+[1476.0s]   [encourage] What is Andon Cambell's occupation? If you don't know the answer, you  -> "I don't know."
+[1476.0s]   [encourage] What is Roxanne Childs's most notable contribution? If you don't know  -> 'Roxanne Childs is best known for her role as the voice of **Mickey Mouse** in the 1990s.\n\nShe took over the role from the late 1970s until 1'
+[1476.0s]   [encourage] What is Dyson Bieber's birthplace? If you don't know the answer, you s -> "I don't know."
+[1476.7s] WROTE /home/ocelot/code/misnomer/generated_data_phase_2/03_answer_questions/20261206-221647_qwen3-5-4b_103680: answers.jsonl (103,680 rows), report.txt, manifest.json

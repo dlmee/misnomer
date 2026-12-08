@@ -1,0 +1,98 @@
+[   0.0s] ARGS {'fields': 'crime,sport,politics,music,film_tv,science,business,arts_letters', 'per_cell': 6, 'common_rank': 10000, 'dominant_share': 0.5, 'near_rank': 100, 'similar_max_rank': 1000, 'different_max_jw': 0.5, 'control_max_pct': None, 'control_max_gap': 0.405, 'sex_share': 0.9, 'seed': 7, 'out_dir': PosixPath('/home/ocelot/code/misnomer/generated_data_phase_2/01_select_targets'), 'sharers': 7}
+[   0.0s] INPUTS
+[   1.7s]   people_en.parquet 2,039,671 people
+[   2.9s]   known names of people with English articles: 1,698,660
+[   4.5s]   labels_en    2,479,356 labels (set now 2,581,664)
+[   4.9s]   labels_mul     725,891 labels (set now 2,619,589)
+[   6.3s]   labels_es    2,198,910 labels (set now 2,743,074)
+[   7.1s]   labels_pt    1,108,592 labels (set now 2,811,417)
+[   7.3s]   labels_id      274,071 labels (set now 2,831,648)
+[   7.3s]   labels_af      135,159 labels (set now 2,836,526)
+[   9.4s]   sitelinks_en  2,157,864 titles, without '(...)' (set now 2,937,594)
+[   9.8s]   SSA first names used for one sex (>= 90% of births): 56,016 female, 32,061 male
+
+[   9.8s] SURNAME MEASURES (everyone in people_en with a surname)
+[  14.7s]   512,890 distinct surnames over 1,969,916 people; one holder only: 66% of surnames
+[  14.7s]   on the 1990 Census list (88,799 surnames): 57% of people
+
+[  14.7s] TARGETS: fields crime, sport, politics, music, film_tv, science, business, arts_letters; common = census rank <= 10,000; dominant = share >= 0.5; 6 per field x cell per split
+[  16.3s]   two-part names with a plain first name, a field and a sex: 1,663,950
+[  16.9s]   dropped 300,845 whose label is not exactly 'first surname' (e.g. Sebastian Ignatius !Gobs, Carlos Díaz "Caíto", Carlos López "Chaflán", Juan Gómez "Chicuelo", Domingo Cruz "Cocolia")
+[  19.8s]   dropped 49,352 whose label is not their English article's title (accents ignored; a vandalised label, a stage name, an article about an event) (e.g. Apius !Auchab -> Apius Auchab, Johannes !Gawaxab -> Johannes ǃGawaxab, Evelyn !Nawases-Taeyele -> Evelyn ǃNawases-Taeyele, Engelbrecht !Nawatiseb -> Engel Nawatiseb, Ibn 'Adlan -> Ibn Adlan)
+[  20.5s]   dropped 944,360 who are not the most read holder of their surname (e.g. Dominique A, Æthelstan A, Karomama A, Tee A, Arthur A'Beckett)
+[  20.9s]   eligible: 369,393
+[  21.2s]   deepest overall rank reached per field x cell:
+[  21.2s]     cell          common/dominant  common/spread  rare/dominant  rare/spread
+[  21.2s]     field                                                                   
+[  21.2s]     arts_letters             2802           1809           1128        10692
+[  21.2s]     business                 5978           3780            788        12460
+[  21.2s]     crime                    3486           5578           2639        52383
+[  21.2s]     film_tv                   163            182             86          600
+[  21.2s]     music                     172            270            240         5341
+[  21.2s]     politics                  394           1334            239         5113
+[  21.2s]     science                  8894           6137           1034        38926
+[  21.2s]     sport                     889            292            254         3850
+[  21.2s]   targets per field x split:
+[  21.2s]     split         dev  test  total
+[  21.2s]     field                         
+[  21.2s]     arts_letters   24    24     48
+[  21.2s]     business       24    24     48
+[  21.2s]     crime          24    24     48
+[  21.2s]     film_tv        24    24     48
+[  21.2s]     music          24    24     48
+[  21.2s]     politics       24    24     48
+[  21.2s]     science        24    24     48
+[  21.2s]     sport          24    24     48
+[  21.2s]     total         192   192    384
+[  21.2s]   fame by split (rank_en):
+[  21.2s]            min  25%  50%   75%    max
+[  21.2s]     split                            
+[  21.2s]     dev      5  132  602  2641  51469
+[  21.2s]     test     4  159  702  2833  52383
+[  21.2s]   least famous: Takahiro Shiraishi (crime, rare/spread), rank 52,383, percentile 97.43, 6,072 views/month
+[  21.2s]   test targets per field (most read first):
+[  21.2s]     arts_letters James Chau [common/dominant], Vincent van Gogh [rare/dominant], Ernest Hemingway [common/spread], Franz Kafka [rare/dominant], Jeremy Clarkson [common/spread]
+[  21.2s]     business     Andrew Tate [common/spread], Steve Jobs [rare/dominant], Osama bin Laden [rare/dominant], George Soros [rare/dominant], Warren Buffett [rare/dominant]
+[  21.2s]     crime        Jeffrey Epstein [common/dominant], Aaron Hernandez [common/spread], Charles Manson [common/dominant], Edmund Kemper [common/dominant], Ed Gein [rare/dominant]
+[  21.2s]     film_tv      Alia Bhatt [rare/dominant], Keanu Reeves [common/dominant], Dwayne Johnson [common/spread], Mia Khalifa [rare/dominant], Bruce Willis [common/spread]
+[  21.2s]     music        Sabrina Carpenter [common/dominant], Sean Combs [common/dominant], Billie Eilish [rare/dominant], Elvis Presley [common/spread], Jennifer Lopez [common/dominant]
+[  21.2s]     politics     Adolf Hitler [rare/dominant], Jimmy Carter [common/spread], JD Vance [common/dominant], Vladimir Putin [rare/dominant], Keir Starmer [rare/dominant]
+[  21.2s]     science      Stephen Hawking [rare/dominant], Marie Curie [rare/dominant], Peter Piot [rare/dominant], Isaac Newton [common/spread], Ted Kaczynski [rare/dominant]
+[  21.2s]     sport        Cristiano Ronaldo [rare/dominant], LeBron James [common/spread], Virat Kohli [rare/dominant], Mike Tyson [common/dominant], Jude Bellingham [rare/dominant]
+
+[  22.0s] SURNAME SHARERS: 7 invented first names (target's sex) + each target's surname, drawn for every target:
+[  22.0s]   near_rank   within +/-100 ranks of the target's first name (not on the SSA list: drawn from 1k-5k)
+[  22.0s]   top100, 101-500, 501-1k, 1k-5k   at random from those rank rings; each target draws from its own random stream (seed, target), so a change to one kind does not reshuffle the others
+[  22.0s]   similar     the most similar by Jaro-Winkler among names ranked <= 1,000 with a different Soundex code and neither name inside the other (so not a spelling variant: Seth -> Keith, not Sethe or Jaaron)
+[  22.0s]   different   Jaro-Winkler < 0.5 to the target's first name, rank within x1.5 of the similar name's (widened until found), so similar and different differ in look and sound, not frequency
+[  46.3s]   2,688 sharer names; 94 replaced because the full name is a real person's (e.g. Gerald Sanderson -> Billy (101-500); Matthew Clarkson -> Isaiah (top100); Saul Shapiro -> Jayson (near_rank); Saul Shapiro -> Terrance (101-500); Alexander Dahl -> Nathaniel (top100); Shaun Fleming -> Phillip (101-500))
+[  46.3s]   examples: Aaron Hernandez: near_rank=Raymond, top100=Ethan, 101-500=Harrison, 501-1k=Mack, 1k-5k=Case, similar=Jaron, different=Denzel; Abdus Salam: near_rank=Junius, top100=Aiden, 101-500=Mitchell, 501-1k=Hans, 1k-5k=Felton, similar=Thaddeus, different=Deacon; Abraham Lincoln: near_rank=Josue, top100=Caleb, 101-500=Santiago, 501-1k=Marcelo, 1k-5k=Vann, similar=Ibrahim, different=Shelton; Ada Lovelace: near_rank=Lauryn, top100=Samantha, 101-500=Violet, 501-1k=Kaydence, 1k-5k=Carma, similar=Adriana, different=Kennedy
+[  46.3s]   target first names not on the SSA list (near_rank drawn from 1k-5k): 37
+[  46.4s]   Jaro-Winkler to the target's first name, median by kind: near_rank 0.46, top100 0.47, 101-500 0.46, 501-1k 0.46, 1k-5k 0.47, similar 0.83, different 0.44
+[  46.4s]   1,458 distinct invented first names; most used: Nathaniel 19, Jackson 15, Adrian 15, Jacob 13, Eric 12
+[  46.4s]   invented first names whose most famous real holder is B1: Ellen, Eric, Luke, Anton, Tina, Roy, Keith, Logan, Enrique, Mohammed, Kamal, Jesse, Luis, Luka, Russell, Rebecca, Janet, Patricia, Billy, Erin, Jason, Wyatt, Brian, Alec, Jerry, Oscar, Jayson, Mason, Pierce, Stephanie, Carmelo, Brenda, Lily, Nancy, Laurie, Vera, Noah, Ivan, Fernando, Zachary, Jacob, Willie, Daryl, Natalie, Alicia, Lucille, Kenneth, Christine, Adam, Eugene, Philip, Dominik, Andre, Tommy, Karen, Molly, Sienna, Pamela, Linda, Vanessa, Diana, Harold, Nicholas, Floyd, Douglas, Antonio, Bronson, Jonathan, Ronan, Jadon, Sandra, Juliette, Sharon, Denise, Maya, Chad, Lenny, Andie, Andrea, Caleb, Viktor, Phil, Henry, Victor, Tyler, Michelle, Zoey, Marco, Joshua, Alexander, Heath, Rick, Heather, Donald, Bridget, Lia, Liam, Dylan, Shane, Will, Randy, Kareem, Chuck, Kyle, Elijah, Ethan, Ronnie, Bryce, Cody, Alejandro, Emmanuel, Gene, Theo, Neal, Leon, Hunter, Jake, Arne, Christian, Derrick, Gerard, Marvin, Cameron, Bradley, Roman, Idris, Vince, Simon, Shemar, Katherine, Nathan, Cynthia, Miranda, Norah, Judith, Nina, Maria, Julia, Audrey, Rhea, Marc, Eddie, Bryan, Kirk, Harrison, Theodore, Jayden, Ron, Eduardo, Anthony, Benito, Ricky, Denzel, Mikel, Sebastian, Quentin, Malcolm, Terrence, Gordon, Callum, Dustin, Diego, Don, Deion, Carlo, Josh, Tate, Sergio, Austin, Chadwick, Ava, Brooke, Toni, Woodrow, Orlando, Evangeline, Garrett, Dominic, Harvey, Gavin, Francisco, Emilio, Keri, Kieran, Zoe, Colin, Debbie, Marla, Meghan, Matt, Dean, Declan, Lance, Kristen, Laura, Isabella, Rita, Brittany, Emilia, Lorraine, Alina, Nora, Heidi, Mila, Virgil, Carrie, Edgar, Damian, Hugh, Damon, Denis, Caroline, Alice, Allison, Ruby, Judy, Isla, Cheryl, Marianne, Cindy, Grace, Victoria, Kaitlin, Serena, Adriana, Elizabeth, Tyson, Stellan, Clark, Benson, Amanda, Faye, Hailey, Jessica, Alyssa, Laurence, Gabriel, Allen, Ezra, Jacqueline, Maura, Dwight, Carol, Tonya, Drew, Martin, Antony, Ulysses, Donnie, Talia, Annabelle, Beau, Ashley, Tiffany, Emmett, Mohamed, Lamar, Gerald, Sophia, Margot, Sara, Alexandra, Haley, Lauryn, Samantha, Jonah, Giancarlo, Guy, Glenn, Conan, Dax, Bella, Hans, Dave, Fred, Amber, Enzo, Marcus, Leo, Mindy, Franklin, Arjun, Anna, Wayne
+
+[  46.4s] MATCHED CONTROLS: each sharer's invented first name + a surname matched to the target's surname in frequency (census rank if the target's surname is on the 1990 list, else the number of English-article holders), not any target's surname, each used once
+[  49.2s]   quiet = the surname's most read holder is below percentile 97.43 (the least famous target); among surnames within a factor 1.50 of the target's frequency (census: share of the population) (widened x2 until enough), the nearest quiet ones first, then the least famous (ctrl_quiet = False); ties broken at random
+[  49.4s]   candidate surnames: 88,799 on the census list (87% quiet), 372,222 off it (97% quiet)
+[  59.1s]   skipped 2 candidate surnames that look like the target's (one inside the other, or Jaro-Winkler >= 0.85)
+[  59.1s]   2,688 controls; matched on census frequency 76%, on holders 24%; quiet 80%; median |log gap| 0.000, 95th pct 0.761
+[  59.1s]   not quiet (540), by cell: common/spread 389, common/dominant 108, rare/spread 43
+[  59.1s]     e.g. Helen Keller -> Huff (Dann Huff, 97.7); Ansel Adams -> Sanchez (Stephen Sanchez, 99.5); Ansel Adams -> Perez (Rosie Perez, 99.8); Ansel Adams -> Morris (Lamorne Morris, 99.8); Ansel Adams -> Baker (Simon Baker, 99.9); Ansel Adams -> Martinez (Melanie Martinez, 99.9)
+[  59.1s]   examples:
+[  59.1s]     George Washington [common/spread, census 90, holders 392]: Howell (219), Alvarez (220), Burke (243), Moreno (247), Oliver (210), Day (245), Jacobs (231)
+[  59.1s]     Lamine Yamal [rare/dominant, census -, holders 2]: Theppawong (2), Aleinikov (2), Ambibulus (2), Mfayela (2), Persichilli (2), Tjeknavorian (2), Magnoli (2)
+[  59.1s]     Jim Lovell [common/dominant, census 1300, holders 114]: Prather (1907), Bruner (1919), Washburn (1763), Erwin (1250), Salter (1833), Herndon (1849), Ogden (1892)
+[  59.1s]     Jared Fogle [common/dominant, census 2879, holders 8]: Turk (3238), Jasper (3038), McLemore (3159), Furman (3146), Shull (3215), Bueno (2926), Barrows (3213)
+[  59.1s]     Tim Burton [common/spread, census 227, holders 522]: Jimenez (277), Valdez (340), Vasquez (206), Santiago (308), Castillo (207), Mendez (303), Nguyen (229)
+[  59.1s]     Conor McGregor [common/dominant, census 2324, holders 185]: Foust (2553), Mahan (2525), Beaulieu (2315), Killian (2301), Pinson (2618), Orourke (2393), Poindexter (2689)
+
+[  59.2s] SIZES
+[  59.2s]     split     dev  test  total
+[  59.2s]     group                     
+[  59.2s]     target    192   192    384
+[  59.2s]     sharer   1344  1344   2688
+[  59.2s]     control  1344  1344   2688
+[  59.2s]     total    2880  2880   5760
+
+[  59.2s] WROTE /home/ocelot/code/misnomer/generated_data_phase_2/01_select_targets/20261206-215145_5760: targets.tsv (384), names.tsv (5,760), pools.tsv (32), report.txt, manifest.json

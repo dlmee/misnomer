@@ -1,0 +1,49 @@
+{
+ "script": "pipeline/annotation_server.py",
+ "drawn_at": "2026-12-07T05:53:04+00:00",
+ "score_run": "20261206-225241_207360",
+ "select_run": "20261206-215145_5760",
+ "reference_run": "20261204-204324_8583",
+ "n": 100,
+ "seed": 11,
+ "plan": {
+  "sh_ans": 35,
+  "sh_ref": 10,
+  "co_ans": 25,
+  "inv_abs": 10,
+  "inv_pe": 10,
+  "tgt": 10
+ },
+ "models": [
+  "olmo-3-7b-instruct",
+  "qwen3.5-4b"
+ ],
+ "stratum_sizes": {
+  "sh_ans|olmo-3-7b-instruct": 6769,
+  "sh_ans|qwen3.5-4b": 13559,
+  "sh_ref|olmo-3-7b-instruct": 2011,
+  "sh_ref|qwen3.5-4b": 2119,
+  "co_ans|olmo-3-7b-instruct": 7507,
+  "co_ans|qwen3.5-4b": 15770,
+  "inv_abs|olmo-3-7b-instruct": 15962,
+  "inv_abs|qwen3.5-4b": 791,
+  "inv_pe|olmo-3-7b-instruct": 64512,
+  "inv_pe|qwen3.5-4b": 64512,
+  "tgt|olmo-3-7b-instruct": 6912,
+  "tgt|qwen3.5-4b": 6912
+ },
+ "sampled": {
+  "co_ans|olmo-3-7b-instruct": 13,
+  "co_ans|qwen3.5-4b": 12,
+  "inv_abs|olmo-3-7b-instruct": 5,
+  "inv_abs|qwen3.5-4b": 5,
+  "inv_pe|olmo-3-7b-instruct": 5,
+  "inv_pe|qwen3.5-4b": 5,
+  "sh_ans|olmo-3-7b-instruct": 18,
+  "sh_ans|qwen3.5-4b": 17,
+  "sh_ref|olmo-3-7b-instruct": 5,
+  "sh_ref|qwen3.5-4b": 5,
+  "tgt|olmo-3-7b-instruct": 5,
+  "tgt|qwen3.5-4b": 5
+ }
+}

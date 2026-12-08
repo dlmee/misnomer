@@ -1,0 +1,33 @@
+{
+ "script": "pipeline/04_score_answers.py",
+ "args": {
+  "runs": "[PosixPath('generated_data_phase_2/03_answer_questions/20261206-221647_qwen3-5-4b_103680'), PosixPath('generated_data_phase_2/03_answer_questions/20261206-224224_olmo-3-7b-instruct_103680')]",
+  "keep_sentences": "0",
+  "source_ref": "answer",
+  "reference_run": "None",
+  "no_articles": "False",
+  "article_max_words": "8000",
+  "overlap": "0.25",
+  "min_field": "5",
+  "shuffles": "1000",
+  "label_n": "100",
+  "seed": "7",
+  "out_dir": "/home/ocelot/code/misnomer/generated_data_phase_2/04_score_answers"
+ },
+ "run_at": "2026-12-07T05:52:43+00:00",
+ "embed_model": "text-embedding-bge-base-en-v1.5",
+ "inputs": {
+  "runs": [
+   "20261206-221647_qwen3-5-4b_103680",
+   "20261206-224224_olmo-3-7b-instruct_103680"
+  ],
+  "select_run": "20261206-215145_5760",
+  "reference_run": "20261204-204324_8583"
+ },
+ "outputs": {
+  "answers_scored.tsv": "82739fef66bac620b6aeca53e3c4fdbafe741390bcbbec42f9b4bae0b6ccefac",
+  "names_scored.tsv": "cff3c76a0d9519972d00aee5582f2c96c5c530d5cc893fbe057bf6f7dfd81353",
+  "pairs.tsv": "d5153ba2a1b97a5ed89c026703a654fef1df4ee4e66015b9f4e4e4785cafdaf7",
+  "label_sheet.tsv": "5f639abfc934ee8aaab8113c6b040e08e46d7e9a17abc5e40be7b4ba88b1147d"
+ }
+}

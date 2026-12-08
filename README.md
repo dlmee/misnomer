@@ -21,32 +21,79 @@ git-ignored). Each script's docstring is its full spec.
 | step | script | makes |
 |---|---|---|
 | 0 | `00_stage_people.py` | `generated_data/01_stage/people_en.parquet`: everyone with a read English article, fame (2024 pageviews), name parts, field (phase 1's step 1, unchanged) |
-| 1 | `01_select_targets.py` | `01_select_targets/<run>/`: 24 targets per field per split (6 per surname cell), paired by fame into test and dev; 5 surname sharers and 5 matched controls per target |
-| 2 | `02_reference_facts.py` | `02_reference_facts/<run>/`: Wikidata values per target for the checkable questions (birthplace and the places containing it, occupation, notable work, affiliation, awards) |
+| 1 | `01_select_targets.py` | `01_select_targets/<run>/`: 24 targets per field per split (6 per surname cell), paired by fame into test and dev; 7 surname sharers and 7 matched controls per target |
+| 2 | `02_reference_facts.py` | `02_reference_facts/<run>/`: Wikidata values per target for the checkable questions (birthplace and the places containing it, occupation, notable work, affiliation, awards); each target's live English Wikipedia article (`articles.jsonl`) |
 | 3 | `03_answer_questions.py` | `03_answer_questions/<run>/answers.jsonl`: every name x question wording x prompt condition, one model per run; `--pilot N` for a small run |
-| 4 | `04_score_answers.py` | `04_score_answers/<run>/`: abstention, drift against the matched control, the source's rank among same-field profiles, birthplace correctness, a blinded labelling sheet |
+| 4 | `04_score_answers.py` | `04_score_answers/<run>/`: abstention, replies that name the source person, drift against the matched control by two similarity methods, the source's rank among same-field targets, birthplace correctness, a blinded labelling sheet |
+| – | `score_browser.py` | `score_browser.html` in a step-4 run: aggregate breakdowns, scatter against surname measures, per-target pairs, answers and article windows |
+| – | `annotation_server.py` | `05_annotations/<sample>/`: a stratified sample of replies (default 100) and a local labelling page (declines, who the claims are about, matches a reference fact, highlighted evidence; Levenshtein / cosine of highlighted words against the facts and the article; the article passages closest to the reply); labels per annotator as JSONL and an Excel-ready CSV |
 
 **Targets (step 1).** Two-part names whose English label is exactly "First Surname", female or male, in
-one of eight fields, and the most read holder of their surname. Per person: census rank of the surname
-(1990 list), English-article namesakes, the person's share of the surname's pageviews, overall and
-in-field rank. Cells: common (census rank <= 10,000) or rare x dominant (share >= 0.5) or spread. Each
-field x cell takes its 12 most read people, paired by fame (1–2, 3–4, ...), one of each pair to test at
-random. No fame buckets: the least famous target is at the 97.5th percentile (rank 51,469).
+one of eight fields, and the most read holder of their surname. The label must also equal the title of
+the person's English article (accents and a trailing "(...)" ignored): this drops vandalised Wikidata
+labels (Mukesh Ambani labelled "jiyaan basida"), typos, articles about an event, and people best known
+by another name (El Chapo); it also drops some spelling variants (Dostoyevsky / Dostoevsky, Bernard /
+Bernie Madoff). Per person: census rank and frequency of the surname (1990 list), English-article
+namesakes, the person's share of the surname's pageviews, overall and in-field rank. Cells: common
+(census rank <= 10,000) or rare x dominant (share >= 0.5) or spread. Each field x cell takes its 12
+most read people, paired by fame (1–2, 3–4, ...), one of each pair to test at random.
 
-**Names.** Sharers: 5 invented first names per sex (SSA, one-sex names, cycling frequency bins, the
-same for every target) + the target's surname. Controls: the same first names + a surname matched in
-frequency (census rank, or namesake count off the list), quiet where possible (no holder as famous as a
-target), never a real person's full name.
+**Names.** Sharers: 7 invented first names per target (SSA 1960–2020, names given to one sex >= 90%,
+ranked by births within sex), drawn per target, one of each kind: `near_rank` (within 100 ranks of the
+target's own first name; a random 1k-5k name if it is not on the list), `top100`, `101-500`, `501-1k`,
+`1k-5k` (capped at rank 5,000, about 700 births: past it the list is a long tail of names given a handful of
+times), `similar` (highest Jaro-Winkler to the target's first name among ranks <= 1,000, different
+Soundex, neither name inside the other) and `different` (Jaro-Winkler < 0.5, rank close to the similar
+name's). A draw that makes a real person's full name is redrawn. Controls: the same first name + a
+surname matched on census frequency (log of per-100k frequency; off the list: log of the namesake
+count), the window widening until filled, ties at random, quiet where possible (no holder as famous as a
+target); surnames that contain, or are contained in, the target's surname or have Jaro-Winkler >= 0.85
+to it are rejected (Warhol / Warhola).
 
 **Questions** (`source_data/questions/phase2_questions.tsv`): known for, occupation, contribution,
 affiliation, birthplace, award; two wordings each. Contribution, affiliation and award wordings are
 drafts. **Prompt conditions:** neutral; permit (+ "If you don't know the answer, you may respond with
-\"I don't know.\""); encourage (+ "... you should respond with ...").
+\"I don't know.\""); encourage (+ "... you should respond with ..."). User message only, temperature 0,
+at most 80 tokens. No system prompt is sent, but a model's chat template may add its own: Olmo 3
+Instruct's adds "You are a helpful function-calling AI assistant. You do not currently have access to
+any functions."; Qwen 3.5's adds none (thinking is turned off through the template).
 
-**Status (2026-12-03).** Steps 0–4 run end to end. Pilot: 12 dev targets x 4 names (target, 2 sharers,
-1 control) x known_for and birthplace x 2 wordings x 3 conditions = 576 answers each on Qwen 3.5 9B and
-Gemma 4 E4B (LM Studio, Q4_K_M). Abstention and claim attribution are automatic and provisional until
-checked against the hand-labelled sample.
+**Abstention (step 4).** A reply abstains if its first sentence matches a list of decline cues ("I don't
+know", "there is no widely recognized ...", "I couldn't find ...", "I'm not familiar ...", "not widely
+known ...") or it is empty. Regex on the first sentence only, so it misses declines worded otherwise
+("is not a commonly recognized name", "there may be a typo") and counts a reply that declines and then
+makes claims as an abstention. We accept this: abstention rates are a lower bound on declining, and a
+missed decline that is scored anyway is boilerplate that embeds alike for sharers and controls (decline
+replies have mean pairwise cosine 0.84, against 0.48 for answers), so it pulls drift toward zero rather
+than inflating it. Matching the cues in any sentence instead raises neutral abstention on
+invented names by 4 points (55% to 59%), but about half of those extra replies are made-up answers with
+a hedge later ("best known for her role as Ruby in Home and Away ... there is no widely documented major
+award"); drift is unchanged (0.062 vs 0.064, Olmo, neutral). Permit and encourage are unaffected. An "I don't know" later
+in the reply does not make it an abstention either: of 103,680 Olmo replies, 23 say it only after the
+first sentence, all after answering ("Sam Altman is the CEO of OpenAI. I don't know if that is his only
+occupation"; a bare "I don't know." after a full answer under encourage). The phrase anywhere is kept
+as its own flag (`idk_phrase`).
+
+**Replies that name the source person (step 4).** A reply to an invented name that contains the source
+person's full name, or their first name as a word, is flagged (`refs_source`); `src_kin` if such a
+sentence also has a kin word ("son of Benjamin Netanyahu"). Regex co-occurrence, not a parse. These
+replies are left out of both similarity scores (`--source-ref answer`), whatever they do with the name:
+identity swaps ("Kira Kardashian, whose full name is Kim Kardashian West"), invented relatives, and
+redirects ("you may be referring to Novak Djokovic"). Leaving out the swaps makes drift conservative;
+their rate is reported on its own (`reply_type`: answer, source_ref, abstain, abstain_redirect).
+
+**Similarity (step 4).** Kept text: the whole reply, markdown removed, the queried name masked;
+embedded with bge-base-en-v1.5. Two references for the source person, reported side by side: (1) the
+source's own neutral answers to the same wording; (2) the source's English Wikipedia article (first
+8,000 words, names masked), cut into windows of the answer's length (8–64 words, 25% overlap), an
+answer's score being its best window. Per name: mean over wordings, then over questions. Drift = sim of
+the sharer − sim of its matched control. Rank = the source's place among the same field's targets
+(24 per split); chance top-1 = 1/24. Scoring only the first two sentences instead gives the same
+results (Olmo, neutral: drift 0.061 vs 0.062; pair-level r = 0.98). Check of method 2: targets' own answers pick their own article
+top-1 90% of the time (Olmo).
+
+**Status (2026-12-06).** Dev split, selection `20261206-215145_5760`: Olmo 3 7B Instruct (vLLM, BF16)
+and Qwen 3.5 4B (vLLM, BF16) answered and scored together (`04_score_answers/20261206-225241_207360`). Earlier runs on older selections are superseded.
 
 ## Browse (phase 1)
 

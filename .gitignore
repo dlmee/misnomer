@@ -48,3 +48,5 @@ generated_data/05_analysis_and_visualization/embed_cache.npz
 # phase 2: LLM call caches and embedding cache (rebuildable)
 generated_data_phase_2/03_answer_questions/llm_cache_*.jsonl
 generated_data_phase_2/04_score_answers/embed_cache.npz
+generated_data_phase_2/02_reference_facts/article_cache.jsonl
+generated_data_phase_2/04_score_answers/article_windows/

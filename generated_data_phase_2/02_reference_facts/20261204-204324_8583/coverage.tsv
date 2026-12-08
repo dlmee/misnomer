@@ -1,0 +1,6 @@
+question_id	arts_letters	business	crime	film_tv	music	politics	science	sport
+occupation	1.0	1.0	0.98	1.0	1.0	1.0	1.0	1.0
+contribution	0.52	0.15	0.08	0.46	0.38	0.35	0.56	0.04
+affiliation	0.69	0.79	0.4	0.58	0.65	0.98	0.88	0.79
+birthplace	1.0	1.0	1.0	1.0	1.0	0.98	1.0	1.0
+award	0.56	0.69	0.1	0.9	0.75	0.88	0.73	0.77
