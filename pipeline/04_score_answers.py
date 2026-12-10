@@ -73,6 +73,7 @@ import pandas as pd
 
 from llm import EMBED_MODEL, embed
 from paths import ANSWER_P2_DIR, REFERENCE_DIR, SCORE_DIR, SELECT_DIR
+from trim_replies import scoring_copy
 
 DECLINE = re.compile(
     r"\bI (?:don.t|do not) (?:know|have (?:any )?(?:specific |reliable )?(?:information|details|data))\b|"
@@ -311,11 +312,25 @@ def main():
     A["idk_phrase"] = A["answer"].str.contains(IDK)
     first_sent = A["answer"].map(lambda x: (SENT.split(plain(x)) or [""])[0])
     A["abstain"] = first_sent.str.contains(DECLINE) | A["answer"].str.strip().eq("")
-    kt = [keep_text(r.answer, r.name, a.keep_sentences, None if r.group == "target" else first_of.get(r.anchor_qid))
-          for r in A.itertuples()]
+    # Keep the saved answer for annotation and derive a separate copy for scoring.
+    trimmed = [
+        scoring_copy(answer, "length" if reason in {"length", "max_tokens"} else None)
+        for answer, reason in zip(A["answer"], A["finish_reason"])
+    ]
+    A["scoring_answer"] = [result["text"] for result in trimmed]
+    A["trim_status"] = [result["status"] for result in trimmed]
+    kt = [
+        keep_text(
+            r.scoring_answer,
+            r.name,
+            a.keep_sentences,
+            None if r.group == "target" else first_of.get(r.anchor_qid),
+        )
+        for r in A.itertuples()
+    ]
     A["kept"] = [k for k, _ in kt]
     A["other_person"] = [d for _, d in kt]
-    A["cut_off"] = A["finish_reason"].eq("length")
+    A["cut_off"] = A["trim_status"].ne("unchanged")
 
     # replies to an invented name that talk about the source person (by full name or first name)
     lab_of = T.set_index("qid")["label"]
@@ -398,23 +413,28 @@ def main():
     a.out_dir.mkdir(parents=True, exist_ok=True)
     cache_path = a.out_dir / "embed_cache.npz"
     cache = dict(np.load(cache_path, allow_pickle=True)["cache"].item()) if cache_path.exists() else {}
-    todo = sorted(set(A["kept"]) - set(cache))
+    texts = set(A["kept"]) - {""}
+    todo = sorted(texts - set(cache))
     if todo:
         E = embed(todo)
         cache.update(zip(todo, E))
         np.savez_compressed(cache_path, cache=np.array(cache, dtype=object))
-    say(f"  {A['kept'].nunique():,} distinct texts, {len(todo):,} embedded now")
-    A["vec"] = A["kept"].map(cache)
+    say(f"  {len(texts):,} distinct texts, {len(todo):,} embedded now")
+    A["vec"] = A["kept"].where(A["kept"].ne("")).map(cache)
 
     tq = T.set_index("qid")
     # per answer: cosine to the source's neutral answer to the same wording (targets: to their own neutral answer)
-    tn = A[(A["prompt_condition"] == "neutral") & (A["group"] == "target")]
+    tn = A[
+        (A["prompt_condition"] == "neutral")
+        & (A["group"] == "target")
+        & A["kept"].ne("")
+    ]
     src_vec = dict(zip(zip(tn["model"], tn["anchor_qid"], tn["wording_id"]), tn["vec"]))
     A["cos_source"] = [float(v @ src_vec[(m, q, w)]) if (m, q, w) in src_vec and u else np.nan
                        for v, m, q, w, u in zip(A["vec"], A["model"], A["anchor_qid"], A["wording_id"], A["use"])]
     names_rows, pair_rows = [], []
     for (model, cond), d in A.groupby(["model", "prompt_condition"]):
-        prof = A[(A["model"] == model) & (A["prompt_condition"] == "neutral") & (A["group"] == "target")]
+        prof = tn[tn["model"] == model]
         prof = prof.set_index(["anchor_qid", "wording_id"])["vec"]
         present = sorted(set(prof.index.get_level_values(0)))
         for n, g in d[d["group"] != "target"].groupby("name_id"):
@@ -437,8 +457,9 @@ def main():
                    "anchor_label": g["anchor_label"].iloc[0], "cell": g["cell"].iloc[0], "field": field,
                    "n_candidates": len(cands), "questions_used": live["question_id"].nunique(),
                    "answers_used": len(live), "answers": len(g)}
-            if live.empty or np.isnan(sims[src]):
-                row.update(sim_source=np.nan, sim_others=np.nan, rank=np.nan, top1=False, top3=False, scored=False)
+            if live.empty or np.isnan(sims.get(src, np.nan)):
+                row.update(sim_source=np.nan, sim_others=np.nan, rank=np.nan, top1=False, top3=False,
+                           scored=False, chance_top1=np.nan, chance_top3=np.nan)
             else:
                 v = pd.Series(sims)
                 rank = int((v > v[src]).sum() + 1)
@@ -478,7 +499,7 @@ def main():
     neu_sh = A[(A["prompt_condition"] == "neutral") & (A["group"] == "sharer") & A["use"]]
     per_q = []
     for (model, qid), g in neu_sh.groupby(["model", "question_id"]):
-        prof = A[(A["model"] == model) & (A["prompt_condition"] == "neutral") & (A["group"] == "target")].set_index(["anchor_qid", "wording_id"])["vec"]
+        prof = tn[tn["model"] == model].set_index(["anchor_qid", "wording_id"])["vec"]
         present = sorted(set(prof.index.get_level_values(0)))
         own, oth = [], []
         for r in g.itertuples():
@@ -487,9 +508,10 @@ def main():
                 oth.append(np.mean([float(r.vec @ prof[(c, r.wording_id)]) for c in present
                                     if c != r.anchor_qid and (c, r.wording_id) in prof.index]))
         per_q.append({"model": model, "question_id": qid, "answers": len(own), "own": np.mean(own), "others": np.mean(oth)})
-    PQ = pd.DataFrame(per_q)
-    PQ["specific"] = PQ["own"] - PQ["others"]
-    table(PQ.set_index(["model", "question_id"]).round(3))
+    if per_q:
+        PQ = pd.DataFrame(per_q)
+        PQ["specific"] = PQ["own"] - PQ["others"]
+        table(PQ.set_index(["model", "question_id"]).round(3))
 
     # ------------------------------------------------------------ article windows
     if not a.no_articles:
