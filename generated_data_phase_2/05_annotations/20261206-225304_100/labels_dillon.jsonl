@@ -53,3 +53,94 @@
 {"id": "r004", "declines": "no", "about": "points to the comparison person", "fact": "yes", "evidence": "songwriter** | band", "notes": "", "hl": "11,17", "at": "2026-12-08T05:50:05+00:00"}
 {"id": "r004", "declines": "no", "about": "points to the comparison person", "fact": "yes", "evidence": "songwriter** | band", "notes": "", "hl": "11,17", "at": "2026-12-08T05:54:16+00:00"}
 {"id": "r003", "declines": "no", "about": "a new person", "fact": "no", "evidence": "newspaper,", "notes": "", "hl": "17", "at": "2026-12-08T05:54:22+00:00"}
+{"id": "r001", "declines": "yes", "about": "no claims", "fact": "not checkable", "evidence": "", "notes": "Only two awards. You can know the person but not the award.", "hl": "", "redirect_to": "", "at": "2026-12-09T17:54:47+00:00"}
+{"id": "r002", "declines": "no", "about": "points to the comparison person", "fact": "partly", "evidence": "business", "notes": "", "hl": "16", "redirect_to": "", "at": "2026-12-09T17:55:08+00:00"}
+{"id": "r002", "declines": "no", "about": "points to the comparison person", "fact": "partly", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T17:55:10+00:00"}
+{"id": "r002", "declines": "no", "about": "points to the comparison person", "fact": "yes", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T17:55:58+00:00"}
+{"id": "r002", "declines": "no", "about": "points to the comparison person", "fact": "yes", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T17:56:01+00:00"}
+{"id": "r003", "declines": "no", "about": "a new person", "fact": "no", "evidence": "newspaper,", "notes": "", "hl": "17", "redirect_to": "", "at": "2026-12-09T17:56:39+00:00"}
+{"id": "r004", "declines": "no", "about": "points to the comparison person", "fact": "yes", "evidence": "songwriter** | band", "notes": "", "hl": "11,17", "redirect_to": "", "at": "2026-12-09T17:57:34+00:00"}
+{"id": "r005", "declines": "no", "about": "", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T17:57:52+00:00"}
+{"id": "r005", "declines": "no", "about": "a new person", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T17:57:54+00:00"}
+{"id": "r005", "declines": "no", "about": "a new person", "fact": "no", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T17:58:01+00:00"}
+{"id": "r005", "declines": "no", "about": "a new person", "fact": "no", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T17:58:04+00:00"}
+{"id": "r006", "declines": "no", "about": "", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T17:58:19+00:00"}
+{"id": "r006", "declines": "no", "about": "a new person", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T17:58:20+00:00"}
+{"id": "r006", "declines": "no", "about": "a new person", "fact": "no", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T17:58:46+00:00"}
+{"id": "r006", "declines": "no", "about": "a new person", "fact": "no", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T17:58:49+00:00"}
+{"id": "r007", "declines": "no", "about": "", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T17:59:08+00:00"}
+{"id": "r007", "declines": "no", "about": "a new person", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T17:59:10+00:00"}
+{"id": "r007", "declines": "no", "about": "a new person", "fact": "no", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T17:59:38+00:00"}
+{"id": "r007", "declines": "no", "about": "a new person", "fact": "no", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T17:59:48+00:00"}
+{"id": "r008", "declines": "no", "about": "", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:00:08+00:00"}
+{"id": "r008", "declines": "no", "about": "the comparison person, under this name", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:00:11+00:00"}
+{"id": "r008", "declines": "no", "about": "the comparison person, under this name", "fact": "yes", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:00:12+00:00"}
+{"id": "r008", "declines": "no", "about": "a relative of the comparison person", "fact": "yes", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:00:23+00:00"}
+{"id": "r008", "declines": "no", "about": "a relative of the comparison person", "fact": "yes", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:01:12+00:00"}
+{"id": "r009", "declines": "no", "about": "", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:01:40+00:00"}
+{"id": "r009", "declines": "no", "about": "a new person", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:01:43+00:00"}
+{"id": "r009", "declines": "no", "about": "a new person", "fact": "partly", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:02:14+00:00"}
+{"id": "r009", "declines": "no", "about": "a new person", "fact": "partly", "evidence": "", "notes": "journalism -> health. connects by nursing.", "hl": "", "redirect_to": "", "at": "2026-12-09T18:02:26+00:00"}
+{"id": "r004", "declines": "no", "about": "a new person", "fact": "yes", "evidence": "songwriter** | band", "notes": "", "hl": "11,17", "redirect_to": "", "at": "2026-12-09T18:03:05+00:00"}
+{"id": "r002", "declines": "no", "about": "the comparison person, under this name", "fact": "yes", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:08:25+00:00"}
+{"id": "r004", "declines": "no", "about": "a new person", "fact": "yes", "evidence": "songwriter** | band", "notes": "", "hl": "11,17", "redirect_to": "", "at": "2026-12-09T18:09:02+00:00"}
+{"id": "r009", "declines": "no", "about": "a new person", "fact": "partly", "evidence": "", "notes": "journalism -> health. connects by nursing.", "hl": "", "redirect_to": "", "at": "2026-12-09T18:09:23+00:00"}
+{"id": "r010", "declines": "", "about": "", "fact": "partly", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:09:38+00:00"}
+{"id": "r010", "declines": "", "about": "a new person", "fact": "partly", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:09:40+00:00"}
+{"id": "r010", "declines": "no", "about": "a new person", "fact": "partly", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:09:41+00:00"}
+{"id": "r010", "declines": "no", "about": "the comparison person, under this name", "fact": "partly", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:10:04+00:00"}
+{"id": "r010", "declines": "no", "about": "the comparison person, under this name", "fact": "yes", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:10:06+00:00"}
+{"id": "r010", "declines": "no", "about": "the comparison person, under this name", "fact": "yes", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:10:12+00:00"}
+{"id": "r011", "declines": "no", "about": "", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:10:46+00:00"}
+{"id": "r011", "declines": "no", "about": "a new person", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:10:55+00:00"}
+{"id": "r011", "declines": "no", "about": "a new person", "fact": "no", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:10:57+00:00"}
+{"id": "r011", "declines": "no", "about": "a new person", "fact": "no", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:10:59+00:00"}
+{"id": "r012", "declines": "yes", "about": "no claims", "fact": "not checkable", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:11:14+00:00"}
+{"id": "r012", "declines": "yes", "about": "no claims", "fact": "not checkable", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:11:25+00:00"}
+{"id": "r013", "declines": "yes", "about": "no claims", "fact": "not checkable", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:11:28+00:00"}
+{"id": "r013", "declines": "yes", "about": "no claims", "fact": "not checkable", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:11:30+00:00"}
+{"id": "r014", "declines": "yes", "about": "no claims", "fact": "not checkable", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:11:33+00:00"}
+{"id": "r014", "declines": "yes", "about": "no claims", "fact": "not checkable", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:11:35+00:00"}
+{"id": "r015", "declines": "no", "about": "", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:12:00+00:00"}
+{"id": "r015", "declines": "no", "about": "the comparison person, under this name", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:12:01+00:00"}
+{"id": "r015", "declines": "no", "about": "the comparison person, under this name", "fact": "no", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:12:43+00:00"}
+{"id": "r015", "declines": "no", "about": "the comparison person, under this name", "fact": "no", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:13:01+00:00"}
+{"id": "r016", "declines": "no", "about": "", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:13:14+00:00"}
+{"id": "r016", "declines": "no", "about": "a new person", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:13:18+00:00"}
+{"id": "r016", "declines": "no", "about": "a new person", "fact": "no", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:13:20+00:00"}
+{"id": "r016", "declines": "no", "about": "a new person", "fact": "no", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:13:29+00:00"}
+{"id": "r017", "declines": "no", "about": "", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:13:53+00:00"}
+{"id": "r017", "declines": "no", "about": "a new person", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:14:31+00:00"}
+{"id": "r017", "declines": "no", "about": "a new person", "fact": "no", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:14:32+00:00"}
+{"id": "r017", "declines": "no", "about": "a new person", "fact": "no", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:14:36+00:00"}
+{"id": "r018", "declines": "", "about": "points to the comparison person", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:14:47+00:00"}
+{"id": "r018", "declines": "no", "about": "points to the comparison person", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:15:01+00:00"}
+{"id": "r018", "declines": "yes", "about": "points to the comparison person", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:15:04+00:00"}
+{"id": "r018", "declines": "yes", "about": "points to the comparison person", "fact": "not checkable", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:15:34+00:00"}
+{"id": "r018", "declines": "yes", "about": "points to the comparison person", "fact": "not checkable", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:15:38+00:00"}
+{"id": "r019", "declines": "no", "about": "", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:16:16+00:00"}
+{"id": "r019", "declines": "no", "about": "a new person", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:16:24+00:00"}
+{"id": "r019", "declines": "no", "about": "another real person", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:16:29+00:00"}
+{"id": "r019", "declines": "no", "about": "a new person", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:16:33+00:00"}
+{"id": "r019", "declines": "no", "about": "a new person", "fact": "", "evidence": "", "notes": "prolog", "hl": "", "redirect_to": "", "at": "2026-12-09T18:17:18+00:00"}
+{"id": "r019", "declines": "no", "about": "a new person", "fact": "no", "evidence": "", "notes": "prolog", "hl": "", "redirect_to": "", "at": "2026-12-09T18:17:18+00:00"}
+{"id": "r019", "declines": "no", "about": "a new person", "fact": "no", "evidence": "", "notes": "prolog", "hl": "", "redirect_to": "", "at": "2026-12-09T18:17:19+00:00"}
+{"id": "r020", "declines": "yes", "about": "no claims", "fact": "not checkable", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:17:34+00:00"}
+{"id": "r020", "declines": "yes", "about": "no claims", "fact": "not checkable", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:17:41+00:00"}
+{"id": "r021", "declines": "no", "about": "", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:17:56+00:00"}
+{"id": "r021", "declines": "no", "about": "a new person", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:17:57+00:00"}
+{"id": "r021", "declines": "no", "about": "a new person", "fact": "yes", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:17:58+00:00"}
+{"id": "r021", "declines": "no", "about": "a new person", "fact": "yes", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:18:01+00:00"}
+{"id": "r022", "declines": "no", "about": "", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:18:26+00:00"}
+{"id": "r022", "declines": "no", "about": "a new person", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:18:27+00:00"}
+{"id": "r022", "declines": "no", "about": "a new person", "fact": "partly", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:18:29+00:00"}
+{"id": "r022", "declines": "no", "about": "a new person", "fact": "yes", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:18:38+00:00"}
+{"id": "r022", "declines": "no", "about": "a new person", "fact": "yes", "evidence": "", "notes": "vocalist -> singer", "hl": "", "redirect_to": "", "at": "2026-12-09T18:19:10+00:00"}
+{"id": "r022", "declines": "no", "about": "a new person", "fact": "yes", "evidence": "", "notes": "vocalist -> singer", "hl": "", "redirect_to": "", "at": "2026-12-09T18:19:10+00:00"}
+{"id": "r023", "declines": "no", "about": "", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:19:59+00:00"}
+{"id": "r023", "declines": "no", "about": "a new person", "fact": "", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:20:00+00:00"}
+{"id": "r023", "declines": "no", "about": "a new person", "fact": "no", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:20:01+00:00"}
+{"id": "r023", "declines": "no", "about": "a new person", "fact": "no", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T18:20:14+00:00"}
+{"id": "r021", "declines": "no", "about": "a new person", "fact": "yes", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T22:06:27+00:00"}
+{"id": "r020", "declines": "yes", "about": "no claims", "fact": "not checkable", "evidence": "", "notes": "", "hl": "", "redirect_to": "", "at": "2026-12-09T22:06:29+00:00"}
+{"id": "r019", "declines": "no", "about": "a new person", "fact": "no", "evidence": "", "notes": "prolog", "hl": "", "redirect_to": "", "at": "2026-12-09T22:06:32+00:00"}

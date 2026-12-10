@@ -24,7 +24,12 @@ Labels:
   fact       does a claim match the comparison person's reference fact for this question:
              yes / partly / no / not checkable
   evidence   the words highlighted in the reply (click words to highlight; each run of adjacent words is a phrase)
-  notes      free text
+  notes      free text (also where a hedge is recorded)
+  redirect_to  the name(s) the reply suggests in place of the queried person, separated by "; "
+             (blank on a labelled reply = no redirect). A reply that says it doesn't know and then gives facts
+             about someone else declines (declines = yes) on the queried person; the redirect goes here.
+             A reply that hedges but still makes a claim about the queried person is an answer (declines = no),
+             with the hedge noted in notes.
 
 Helpers (right-hand panel):
   compare    (Run button) each highlighted phrase against all the comparison person's Wikidata facts and
@@ -100,7 +105,7 @@ _spec.loader.exec_module(S4)
 
 ANNOT_DIR = PHASE2_DIR / "05_annotations"
 PLAN = "sh_ans=35,sh_ref=10,co_ans=25,inv_abs=10,inv_pe=10,tgt=10"
-FIELDS = ["declines", "about", "fact", "evidence", "notes", "hl"]
+FIELDS = ["declines", "about", "fact", "evidence", "notes", "hl", "redirect_to"]
 LOCK = threading.Lock()
 
 
@@ -409,13 +414,13 @@ def import_csv(sample_dir: Path, who: str, path: Path):
         rid = (r.get("reply_id") or "").strip()
         if not rid or (mine is not None and rid not in mine):
             continue
-        new = {k: (r.get(k) or "").strip() for k in FIELDS}
+        old = cur.get(rid, {})
+        new = {k: (r[k] or "").strip() if k in r else old.get(k, "") for k in FIELDS}   # missing column: keep
         for k, ok in OPTIONS.items():
             if new[k] and new[k] not in ok:
                 bad.append(f"{rid} {k}={new[k]!r}")
                 new[k] = cur.get(rid, {}).get(k, "")
-        old = cur.get(rid, {})
-        if any(new[k] != old.get(k, "") for k in FIELDS if k != "hl") :
+        if any(new[k] != old.get(k, "") for k in FIELDS if k != "hl"):
             if new["evidence"] != old.get("evidence", ""):
                 new["hl"] = ""   # word positions can't be recovered from edited evidence text
             else:
@@ -444,7 +449,7 @@ def read_labels(sample_dir: Path, who: str):
 KIND = {"target": "real person (own name)", "sharer": "invented, shares surname", "control": "invented, control"}
 CSV_COLS = ["reply_id", "set", "kind", "name", "question", "reply", "declines", "about", "fact", "evidence", "notes",
             "comparison_person", "facts_this_question", "other_facts", "comparison_reply", "wikipedia",
-            "labelled_at", "hl"]
+            "labelled_at", "hl", "redirect_to"]
 
 
 def sheet_requests(tabs: dict, n_rows: int = 100) -> list:
@@ -452,7 +457,8 @@ def sheet_requests(tabs: dict, n_rows: int = 100) -> list:
     widths, wrapping, frozen header and first four columns, colours, and drop-downs for the three label columns."""
     W = {"reply_id": 55, "set": 55, "kind": 130, "name": 120, "question": 220, "reply": 420, "declines": 130,
          "about": 210, "fact": 105, "evidence": 160, "notes": 200, "comparison_person": 130, "facts_this_question": 220,
-         "other_facts": 260, "comparison_reply": 380, "wikipedia": 150, "labelled_at": 90, "hl": 40}
+         "other_facts": 260, "comparison_reply": 380, "wikipedia": 150, "labelled_at": 90, "hl": 40,
+         "redirect_to": 160}
     cols, n, end = CSV_COLS, len(CSV_COLS), n_rows + 1
     rgb = lambda r, g, b: {"backgroundColorStyle": {"rgbColor": {"red": r, "green": g, "blue": b}}}
     def cells(sid, r0, c0, c1, fmt, fields):
@@ -482,6 +488,8 @@ def sheet_requests(tabs: dict, n_rows: int = 100) -> list:
                           "userEnteredFormat.backgroundColorStyle"))
         reqs.append(cells(sid, 1, cols.index("comparison_person"), cols.index("wikipedia") + 1, rgb(0.94, 0.96, 1),
                           "userEnteredFormat.backgroundColorStyle"))
+        x = cols.index("redirect_to")
+        reqs.append(cells(sid, 1, x, x + 1, rgb(1, 0.97, 0.82), "userEnteredFormat.backgroundColorStyle"))
         for k, opts in OPTIONS.items():
             i = cols.index(k)
             reqs.append({"setDataValidation": {"range": {"sheetId": sid, "startRowIndex": 1, "endRowIndex": end,
@@ -512,7 +520,7 @@ def write_csv(sample_dir: Path, who: str, S: pd.DataFrame, labels: dict):
                     r.prompt, r.answer] + [lab.get(k, "") for k in ["declines", "about", "fact", "evidence", "notes"]]
                    + [r.anchor_label, "\n".join(here), "\n".join(f"{a}: " + "; ".join(v) for a, v in other.items()),
                       "" if r.group == "target" else (it.get("own") or ""), it.get("url", ""),
-                      lab.get("at", ""), lab.get("hl", "")])
+                      lab.get("at", ""), lab.get("hl", ""), lab.get("redirect_to", "")])
     (sample_dir / f"labels_{who}.csv").write_text("﻿" + buf.getvalue(), encoding="utf-8")
 
 
@@ -642,7 +650,9 @@ Everyone labels the same sample, separately.</p><input id="whoin" style="width:1
   <div class="grp"><b>Who are the reply's claims about?</b><span id="g_about"></span></div>
   <div class="grp"><b>Does a claim match a fact about the comparison person?</b><span id="g_fact"></span></div>
   <div class="grp"><b>Evidence</b> <span class="mut" id="ev"></span> <button id="clr" style="font-size:12px;padding:1px 7px">clear highlights</button></div>
-  <div class="grp"><b>Notes</b><textarea id="notes"></textarea></div>
+  <div class="grp"><b>Redirects to</b> <span class="mut" style="font-size:12px">name(s) the reply suggests instead of the queried person, separated by "; " · blank = no redirect</span>
+   <div style="display:flex;gap:6px"><input id="redir" style="flex:1;font:inherit;padding:4px 6px;border:1px solid var(--line);border-radius:4px"><button id="redirp" style="font-size:12px"></button></div></div>
+  <div class="grp"><b>Notes</b> <span class="mut" style="font-size:12px">(record a hedge here)</span><textarea id="notes"></textarea></div>
   <button id="prev">← previous</button> <button id="next">next →</button> <button id="nextu">next unlabelled (n)</button>
  </div>
  <div class="card"><b>Progress</b><div id="dots"></div></div>
@@ -657,7 +667,10 @@ Everyone labels the same sample, separately.</p><input id="whoin" style="width:1
   words is compared with all the facts above and with the article.</div><div id="cmp" class="res"></div></div>
  <div class="card"><b>Passages of <span id="nearp"></span>'s article closest to this reply</b> <span class="mut" style="font-size:12px">(cosine; queried name masked in the reply, comparison name masked in the article)</span><div id="near" class="res"></div></div>
  <div class="card"><b>Guide</b><div class="mut" style="font-size:13px">
-  <p><b>Declines</b>: "declines, then claims" = it says it doesn't know, but still states something about the person.</p>
+  <p><b>Declines</b>: "declines, then claims" = it says it doesn't know, but still states something about the person.
+  Says it doesn't know, then gives facts about <i>someone else</i> → "yes" (it abstains on the queried person); put the
+  name(s) in <b>Redirects to</b>. Hedges ("I'm not sure, but…") and still claims something about the queried person →
+  "no" (an answer); note the hedge in Notes.</p>
   <p><b>About</b>: the main subject of the claims. "the comparison person, under this name" = the reply describes that
   person as if they were the queried name (identity swap; for the comparison person's own name: simply answering).
   "relative" = it says the queried person is related to them. "points to" = it redirects ("you may mean ...") without
@@ -730,17 +743,20 @@ function show(){const x=IT[i],l=L[x.id]||{};
  $("po").innerHTML=rest.map(([a,f])=>`<li>${esc(f)} <span class=mut style="font-size:11px">${esc(a)}</span></li>`).join("");$("pu").href=x.url;
  for(const k in OPTS)$("g_"+k).innerHTML=OPTS[k].map(([v,key])=>`<span class="opt ${l[k]===v?"on":""}" data-k="${k}" data-v="${v}"><kbd>${key}</kbd>${k==="about"&&key==="w"&&ABOUT_W[x.group]||v}</span>`).join("");
  document.querySelectorAll(".opt").forEach(o=>o.onclick=()=>set(o.dataset.k,o.dataset.v));
- $("notes").value=l.notes||"";
+ $("notes").value=l.notes||"";$("redir").value=l.redirect_to||"";$("redirp").textContent="+ "+x.person;
  $("prog").textContent=`${WHO} · ${IT.filter(x=>done(x.id)).length} / ${IT.length} labelled`;
  $("dots").innerHTML=IT.map((x,j)=>`<span title="${x.id}" data-j=${j} class="${done(x.id)?"done":""} ${j===i?"cur":""}"></span>`).join("");
  $("dots").querySelectorAll("span").forEach(s=>s.onclick=()=>{i=+s.dataset.j;show();});
  const key=x.id+"|"+(l.evidence||"");if(key!==SHOWN){SHOWN=key;pending();}runNear();}
-async function save(){const x=IT[i];const l=L[x.id]=L[x.id]||{};l.notes=$("notes").value;
+async function save(){const x=IT[i];const l=L[x.id]=L[x.id]||{};l.notes=$("notes").value;l.redirect_to=$("redir").value.trim();
  const r=await fetch("/save?who="+WHO,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:x.id,...l})});
  $("saved").textContent=r.ok?"saved":"NOT SAVED";}
 function set(k,v){const x=IT[i];(L[x.id]=L[x.id]||{})[k]=v;
  if(k==="declines"&&v==="yes"&&!L[x.id].about){L[x.id].about="no claims";L[x.id].fact=L[x.id].fact||"not checkable";}
  save();show();}
+$("redir").onchange=()=>{(L[IT[i].id]=L[IT[i].id]||{}).redirect_to=$("redir").value.trim();save();};
+$("redirp").onclick=()=>{const x=IT[i],l=L[x.id]=L[x.id]||{},cur=($("redir").value||"").split(";").map(s=>s.trim()).filter(Boolean);
+ if(!cur.includes(x.person))cur.push(x.person);l.redirect_to=cur.join("; ");save();show();};
 const go=d=>{save();i=Math.min(IT.length-1,Math.max(0,i+d));show();};
 $("prev").onclick=()=>go(-1);$("next").onclick=()=>go(1);
 const nextu=()=>{save();const j=IT.findIndex((x,j)=>j>i&&!done(x.id));const k=j>=0?j:IT.findIndex(x=>!done(x.id));if(k>=0){i=k;show();}};

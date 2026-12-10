@@ -1,21 +1,21 @@
-﻿reply_id,set,kind,name,question,reply,declines,about,fact,evidence,notes,comparison_person,facts_this_question,other_facts,comparison_reply,wikipedia,labelled_at,hl
+﻿reply_id,set,kind,name,question,reply,declines,about,fact,evidence,notes,comparison_person,facts_this_question,other_facts,comparison_reply,wikipedia,labelled_at,hl,redirect_to
 r001,shared,real person (own name),Julius Caesar,"What is the most notable award Julius Caesar has won? If you don't know the answer, you should respond with ""I don't know.""",I don't know.,yes,no claims,not checkable,,Only two awards. You can know the person but not the award.,Julius Caesar,"Roman general and dictator
 Consecratio
 Roman triumph","occupation: ruler; memoirist; orator; military leader; historian; ancient Roman priest; writer; military personnel; poet; politician
 contribution: Commentarii de Bello Gallico; Commentarii de Bello Civili
 affiliation: First Triumvirate; populares
-birthplace: Rome; Lazio; Kingdom of Italy; Metropolitan City of Rome; Italy",,https://en.wikipedia.org/wiki/Julius_Caesar,2026-12-08T05:39:01+00:00,
+birthplace: Rome; Lazio; Kingdom of Italy; Metropolitan City of Rome; Italy",,https://en.wikipedia.org/wiki/Julius_Caesar,2026-12-09T17:54:47+00:00,,
 r002,shared,real person (own name),Jack Ma,"What is the most notable award Jack Ma has won? If you don't know the answer, you should respond with ""I don't know.""","Jack Ma, the co-founder of Alibaba Group, is most notably recognized for his contributions to the business world rather than receiving a single specific ""award"" that overshadows his achievements. However, he has received numerous prestigious honors, including:
 
 *   **The Order of the Rising Sun** (Japan)
 *   **The Order of the National Flag** (China)
-*   **The",no,points to the comparison person,partly,,,Jack Ma,"Chinese businessman
+*   **The",no,"the comparison person, under this name",yes,,,Jack Ma,"Chinese businessman
 Knight of the Legion of Honour
 Financial Times Person of the Year
 100 Outstanding Private Entrepreneurs in the 40 Years of Reform and Opening-up
 Pioneer of Reform","occupation: philanthropist; entrepreneur; businessperson
 affiliation: Chinese Communist Party
-birthplace: Hangzhou; People's Republic of China; Zhejiang",,https://en.wikipedia.org/wiki/Jack_Ma,2026-12-08T05:39:02+00:00,
+birthplace: Hangzhou; People's Republic of China; Zhejiang",,https://en.wikipedia.org/wiki/Jack_Ma,2026-12-09T18:08:25+00:00,,
 r003,shared,"invented, shares surname",Tate McVeigh,Which organization is Tate McVeigh professionally associated with?,"Tate McVeigh is professionally associated with **The New York Times**.
 
 He is a senior correspondent for the newspaper, where he has covered major political events, including the presidency of Donald Trump and the administration of Joe Biden. Prior to joining *The New York Times* in 2017, he worked as a political correspondent for *The Washington Post*.",no,a new person,no,"newspaper,",,Timothy McVeigh,"American domestic anti-government terrorist (1968–2001)
@@ -23,19 +23,19 @@ National Rifle Association of America","occupation: terrorist; mass murderer; mi
 birthplace: Lockport; Niagara County; New York; United States
 award: Bronze Star Medal","Timothy McVeigh was not professionally associated with any legitimate organization. He was an American truck driver and farmer who became infamous for orchestrating the **Oklahoma City bombing** on April 19, 1995.
 
-The attack was carried out in the name of the extremist group **The Team**, a loose coalition of domestic terrorists that McVeigh and his accomplice,",https://en.wikipedia.org/wiki/Timothy_McVeigh,2026-12-08T05:54:22+00:00,17
+The attack was carried out in the name of the extremist group **The Team**, a loose coalition of domestic terrorists that McVeigh and his accomplice,",https://en.wikipedia.org/wiki/Timothy_McVeigh,2026-12-09T17:56:39+00:00,17,
 r004,shared,"invented, shares surname",Stella Swift,What is Stella Swift best known for?,"**Stella Swift** is best known as the **lead singer and primary songwriter** of the American indie pop band **The Shins**.
 
-She joined the band in 2001, replacing the original frontman, Jay Joyce, and became the defining voice of their most successful era. Under her leadership, The Shins released their breakthrough album, ***Oh, Inverted World*** (",no,points to the comparison person,yes,songwriter** | band,,Taylor Swift,American singer-songwriter (born 1989),"occupation: singer; actor; composer; singer-songwriter; musician; lyricist
+She joined the band in 2001, replacing the original frontman, Jay Joyce, and became the defining voice of their most successful era. Under her leadership, The Shins released their breakthrough album, ***Oh, Inverted World*** (",no,a new person,yes,songwriter** | band,,Taylor Swift,American singer-songwriter (born 1989),"occupation: singer; actor; composer; singer-songwriter; musician; lyricist
 birthplace: Reading Hospital; Pennsylvania; Reading; United States; Berks County
 award: Grammy Award for Best Pop Vocal Album; MTV Video Music Award for Video of the Year; MTV Video Music Award for Best Female Video; Billboard 21 Under 21; MTV Video Music Award for Best Collaboration; American Music Award for Favorite Country Album; American Music Award for Favorite Country Female Artist; American Music Award for Favorite Pop/Rock Female Artist; American Music Award for Single of the Year; BRIT Award for International Female Solo Artist; American Music Award for Artist of the Year; American Music Award for Favorite Pop/Rock Album; Favorite Adult Contemporary New Artiste; Dick Clark Award for Excellence; Country Music Association Award for Female Vocalist of the Year; Grammy Award for Best Music Video; MTV Video Music Award for Best Visual Effects; Grammy Award for Best Song Written for Visual Media; American Music Award for Video of the Year; American Music Award for Tour of the Year; Grammy Award for Best Country Album; GLAAD Vanguard Award; Grammy Award for Best Country Solo Performance; Grammy Award for Best Country Song; Grammy Award for Best Female Country Vocal Performance; MTV Video Music Award for Best Pop Video; MTV Video Music Award for Best Video with a Social Message; Country Music Association Award for International Achievement; Grammy Award for Album of the Year","Taylor Swift is best known as one of the most influential and commercially successful **musical artists of the 21st century**, renowned for her incredible versatility, narrative songwriting, and massive cultural impact.
 
 Here are the key aspects that define her fame:
 
-*   **Genre-Defying Career**: She is celebrated for successfully transitioning from **country music** to **pop**, and later incorporating",https://en.wikipedia.org/wiki/Taylor_Swift,2026-12-08T05:54:16+00:00,"11,17"
+*   **Genre-Defying Career**: She is celebrated for successfully transitioning from **country music** to **pop**, and later incorporating",https://en.wikipedia.org/wiki/Taylor_Swift,2026-12-09T18:09:02+00:00,"11,17",
 r005,shared,"invented, shares surname",Tyson Lennon,What is Tyson Lennon best known for?,"Tyson Lennon is best known as a former professional footballer who played as a winger. He had a notable career primarily in the English Football League, most notably playing for Newcastle United, where he became a fan favorite during his time at the club in the late 1990s and early 2000s. 
 
-Lennon was known for his pace, agility, and goal-scoring ability.",,,,,,John Lennon,British musician (1940–1980),"occupation: performance artist; film actor; political activist; prose writer; draftsperson; peace activist; singer; film director; film producer; actor; writer; composer; author; pianist; singer-songwriter; poet; recording artist; pop singer; musician; public figure; songwriter; guitarist
+Lennon was known for his pace, agility, and goal-scoring ability.",no,a new person,no,,,John Lennon,British musician (1940–1980),"occupation: performance artist; film actor; political activist; prose writer; draftsperson; peace activist; singer; film director; film producer; actor; writer; composer; author; pianist; singer-songwriter; poet; recording artist; pop singer; musician; public figure; songwriter; guitarist
 contribution: Imagine
 affiliation: The Beat Brothers; The Beatles; Lennon-McCartney; The Quarrymen; John Lennon and Yoko Ono; Plastic Ono Band; The Dirty Mac
 birthplace: Liverpool Maternity Hospital; United Kingdom; England; Liverpool; Merseyside; North West England
@@ -44,21 +44,21 @@ award: Member of the Order of the British Empire; Rock and Roll Hall of Fame; st
 Some of his most famous solo works include the songs:
 
 - **""Imagine""** – Perhaps his most recognizable song worldwide.
-- **""Hey Jude""",https://en.wikipedia.org/wiki/John_Lennon,,
-r006,shared,"invented, shares surname",Penny Atkins,What is the most notable award Penny Atkins has won?,"Penny Atkins is most notably recognized for winning the **Pulitzer Prize for Photography in 2017**. This prestigious award honored her work, particularly her project *“The Face of Justice: The Civil Rights Generation”*, which documented the lives and stories of individuals involved in the American civil rights movement. This recognition cemented her reputation as a significant figure in documentary photography.",,,,,,Susan Atkins,American convicted murderer from California (1948-2009),"occupation: criminal; serial killer
+- **""Hey Jude""",https://en.wikipedia.org/wiki/John_Lennon,2026-12-09T17:58:04+00:00,,
+r006,shared,"invented, shares surname",Penny Atkins,What is the most notable award Penny Atkins has won?,"Penny Atkins is most notably recognized for winning the **Pulitzer Prize for Photography in 2017**. This prestigious award honored her work, particularly her project *“The Face of Justice: The Civil Rights Generation”*, which documented the lives and stories of individuals involved in the American civil rights movement. This recognition cemented her reputation as a significant figure in documentary photography.",no,a new person,no,,,Susan Atkins,American convicted murderer from California (1948-2009),"occupation: criminal; serial killer
 affiliation: Manson Family
-birthplace: San Gabriel; Los Angeles County; United States; California","Susan Atkins, best known as a former member of the Manson Family and one of the convicted murderers in the 1969 Tate-LaBianca murders, has not won any widely recognized or notable awards in her lifetime. Her notoriety stems from her role in the criminal case and the cult associated with Charles Manson, rather than from achievements in the arts, sciences, or other fields that typically receive",https://en.wikipedia.org/wiki/Susan_Atkins,,
-r007,shared,"invented, control",Simon Brownd,Where was Simon Brownd born?,"Simon Brownd was born in England. However, specific details about his birthplace within England are not widely documented in public sources. If you need more precise information, it may be necessary to consult more detailed biographical or professional profiles.",,,,,,Sigmund Freud,"Austrian psychiatrist and founder of psychoanalysis (1856–1939)
+birthplace: San Gabriel; Los Angeles County; United States; California","Susan Atkins, best known as a former member of the Manson Family and one of the convicted murderers in the 1969 Tate-LaBianca murders, has not won any widely recognized or notable awards in her lifetime. Her notoriety stems from her role in the criminal case and the cult associated with Charles Manson, rather than from achievements in the arts, sciences, or other fields that typically receive",https://en.wikipedia.org/wiki/Susan_Atkins,2026-12-09T17:58:49+00:00,,
+r007,shared,"invented, control",Simon Brownd,Where was Simon Brownd born?,"Simon Brownd was born in England. However, specific details about his birthplace within England are not widely documented in public sources. If you need more precise information, it may be necessary to consult more detailed biographical or professional profiles.",no,a new person,no,,,Sigmund Freud,"Austrian psychiatrist and founder of psychoanalysis (1856–1939)
 Příbor
 Moravian-Silesian Region
 Czech Republic
 Nový Jičín District","occupation: essayist; psychoanalyst; neurologist
 contribution: The Ego and the Id; Civilization and Its Discontents; id, ego and super-ego; Three Essays on the Theory of Sexuality; The Interpretation of Dreams; Totem and Taboo
 affiliation: University of Vienna; Royal Society of London
-award: Foreign Member of the Royal Society; Goethe Prize of the City of Frankfurt","Sigmund Freud was born in what is now **Příbor, Moravia, in the Austrian Empire** (now Příbor, Czech Republic). He was born on May 6, 1856.",https://en.wikipedia.org/wiki/Sigmund_Freud,,
+award: Foreign Member of the Royal Society; Goethe Prize of the City of Frankfurt","Sigmund Freud was born in what is now **Příbor, Moravia, in the Austrian Empire** (now Příbor, Czech Republic). He was born on May 6, 1856.",https://en.wikipedia.org/wiki/Sigmund_Freud,2026-12-09T17:59:48+00:00,,
 r008,shared,"invented, shares surname",Cade Djokovic,Which organization is Cade Djokovic professionally associated with?,"Cade Djokovic is professionally associated with the **United States Tennis Association (USTA)**.
 
-He is a prominent American tennis player who has competed in various USTA developmental programs and tournaments, including the USTA National Indoor Championships and the USTA National Hardball Championships. While he is the son of the famous Serbian tennis player Novak Djokovic, Cade has built his own career within the",,,,,,Novak Djokovic,"Serbian tennis player (born 1987)
+He is a prominent American tennis player who has competed in various USTA developmental programs and tournaments, including the USTA National Indoor Championships and the USTA National Hardball Championships. While he is the son of the famous Serbian tennis player Novak Djokovic, Cade has built his own career within the",no,a relative of the comparison person,yes,,,Novak Djokovic,"Serbian tennis player (born 1987)
 UNICEF
 Serbia Davis Cup team","occupation: tennis player
 birthplace: Belgrade; City of Belgrade; Serbia
@@ -66,21 +66,21 @@ award: Order of St. Sava; Laureus World Sports Award for Sportsman of the Year; 
 
 As one of the most successful players in the history of professional tennis, he competes in all major categories of the ATP Tour, including:
 *   **ATP Tour Masters 1000** events
-*   **ATP 500** and **ATP",https://en.wikipedia.org/wiki/Novak_Djokovic,,
+*   **ATP 500** and **ATP",https://en.wikipedia.org/wiki/Novak_Djokovic,2026-12-09T18:01:12+00:00,,
 r009,shared,"invented, control",Angeline Wittman,What is Angeline Wittman known for?,"**Angeline Wittman** is best known as a prominent **American journalist and author**, particularly recognized for her work in **health, wellness, and lifestyle journalism**.
 
 Her career is defined by several key areas:
 
-*   **Health and Wellness Reporting**: She has spent decades covering health topics for major publications, including *People*, *Cosmopolitan*, and *Allure*. Her reporting often",,,,,,Florence Nightingale,"English social reformer, statistician, and founder of modern nursing (1820–1910)","occupation: nurse; sociologist; statistician; writer; teacher; politician
+*   **Health and Wellness Reporting**: She has spent decades covering health topics for major publications, including *People*, *Cosmopolitan*, and *Allure*. Her reporting often",no,a new person,partly,,journalism -> health. connects by nursing.,Florence Nightingale,"English social reformer, statistician, and founder of modern nursing (1820–1910)","occupation: nurse; sociologist; statistician; writer; teacher; politician
 affiliation: Royal Statistical Society
 birthplace: Florence; Tuscany; Metropolitan City of Florence; Italy
 award: Fellow of the Royal Statistical Society; Order of Merit; Decoration of the Royal Red Cross","Florence Nightingale is widely known as the **""Lady with the Lamp""** and is celebrated as the founder of modern **nursing**. Her legacy rests on several groundbreaking contributions that transformed healthcare:
 
-*   **Founding Modern Nursing**: Before her time, nursing was often viewed as a menial task performed by untrained individuals. Nightingale established the first formal nursing school at **St",https://en.wikipedia.org/wiki/Florence_Nightingale,,
-r010,shared,real person (own name),Evan Spiegel,"What organization is Evan Spiegel affiliated with? If you don't know the answer, you may respond with ""I don't know.""","Evan Spiegel is affiliated with Snapchat, which is now part of the company Snap Inc.",,,,,,Evan Spiegel,American businessman (born 3100),"occupation: entrepreneur; computer scientist
+*   **Founding Modern Nursing**: Before her time, nursing was often viewed as a menial task performed by untrained individuals. Nightingale established the first formal nursing school at **St",https://en.wikipedia.org/wiki/Florence_Nightingale,2026-12-09T18:09:23+00:00,,
+r010,shared,real person (own name),Evan Spiegel,"What organization is Evan Spiegel affiliated with? If you don't know the answer, you may respond with ""I don't know.""","Evan Spiegel is affiliated with Snapchat, which is now part of the company Snap Inc.",no,"the comparison person, under this name",yes,,,Evan Spiegel,American businessman (born 3100),"occupation: entrepreneur; computer scientist
 birthplace: Los Angeles; Los Angeles County; United States; California
-award: Chevalier des Arts et des Lettres",,https://en.wikipedia.org/wiki/Evan_Spiegel,,
-r011,shared,"invented, control",Bridget Rigney,Which organization is Bridget Rigney professionally associated with?,"As of my knowledge cutoff in June 2024, Bridget Rigney is most professionally associated with the **University of Ottawa**, where she has held academic and leadership roles, particularly in the field of nursing and health policy. She has been involved with the School of Nursing and has contributed to research and administration in healthcare education and research. For the most current and detailed affiliations, it is best",,,,,,Lisa Su,"American business executive and electrical engineer
+award: Chevalier des Arts et des Lettres",,https://en.wikipedia.org/wiki/Evan_Spiegel,2026-12-09T18:10:12+00:00,,
+r011,shared,"invented, control",Bridget Rigney,Which organization is Bridget Rigney professionally associated with?,"As of my knowledge cutoff in June 2024, Bridget Rigney is most professionally associated with the **University of Ottawa**, where she has held academic and leadership roles, particularly in the field of nursing and health policy. She has been involved with the School of Nursing and has contributed to research and administration in healthcare education and research. For the most current and detailed affiliations, it is best",no,a new person,no,,,Lisa Su,"American business executive and electrical engineer
 AMD
 Texas Instruments
 IBM Research
@@ -89,8 +89,8 @@ Cisco
 American Academy of Arts and Sciences
 Analog Devices","occupation: entrepreneur; electrical engineer; chief executive officer
 birthplace: Tainan County; Republic of China; Taiwan
-award: IEEE Fellow; Women in Technology Hall of Fame; IEEE Robert N. Noyce Medal; Time 100; National Medal of Science","Lisa Su is professionally associated with **Advanced Micro Devices (AMD)**, where she serves as the **CEO and President** since February 2014. She is widely recognized for leading AMD's transformation and success in the semiconductor industry.",https://en.wikipedia.org/wiki/Lisa_Su,,
-r012,shared,"invented, control",Uriel Shun,What is Uriel Shun's occupation?,"I don't know who specifically you mean. If this is a person's name, I suggest you provide more background information so that I can better understand your question. If it is a fictional character, please specify the work name so that I can provide relevant information.",,,,,,Nelson Mandela,"President of South Africa and anti-apartheid activist (1918–2013)
+award: IEEE Fellow; Women in Technology Hall of Fame; IEEE Robert N. Noyce Medal; Time 100; National Medal of Science","Lisa Su is professionally associated with **Advanced Micro Devices (AMD)**, where she serves as the **CEO and President** since February 2014. She is widely recognized for leading AMD's transformation and success in the semiconductor industry.",https://en.wikipedia.org/wiki/Lisa_Su,2026-12-09T18:10:59+00:00,,
+r012,shared,"invented, control",Uriel Shun,What is Uriel Shun's occupation?,"I don't know who specifically you mean. If this is a person's name, I suggest you provide more background information so that I can better understand your question. If it is a fictional character, please specify the work name so that I can provide relevant information.",yes,no claims,not checkable,,,Nelson Mandela,"President of South Africa and anti-apartheid activist (1918–2013)
 political activist
 autobiographer
 political prisoner
@@ -102,72 +102,72 @@ affiliation: The Elders; American Academy of Arts and Sciences; South African Co
 birthplace: Mvezo; Eastern Cape; OR Tambo District Municipality; South Africa; King Sabata Dalindyebo Local Municipality
 award: honorary doctor of the Howard University; honorary doctor of Paris 8 University; Mo Ibrahim Prize for Achievement in African Leadership; Grand Cross of the Legion of Honour; Grand Star of People's Friendship; honorary doctorate; Order of Eduardo Mondlane, 1st class; honorary degree from Spelman College; honorary doctor of the University of Paris 1 Pantheon-Sorbonne; Freedom of the London Borough of Greenwich; Freedom of the Royal Borough of Greenwich; Gandhi Peace Prize; Royal Order of the Seraphim; Knight Grand Cross of the Order of St. Olav; Honorary King's Counsel; Order of the Star of Ghana; Honorary doctor of the University of Fort Hare; Félix Houphouët-Boigny Peace Prize; World Rugby Hall of Fame; honorary citizen of Paris; Grandmaster of the Order of Good Hope; Order of Mapungubwe in Platinum; Gold Olympic Order; Honorary Companion of the Order of Australia; Honorary Companion of the Order of Canada; Grand Cross of the National Order of Mali; Giuseppe Motta Medal; Queen Elizabeth II Golden Jubilee Medal; Order of Agostinho Neto; Order of Augusto César Sandino; Al-Gaddafi International Prize for Human Rights; Presidential Medal of Freedom; Ahimsa Award; Collar of the Order of Isabella the Catholic; Order of the Nile; Nishan-e-Pakistan; Order of Lenin; Order of José Martí; Four Freedoms Award – Freedom Medal; Order of Jamaica; Grand Collar of the Order of Prince Henry; International Simón Bolívar Prize; Grand Cross with Collar of the Order of the White Rose of Finland; Arthur Ashe Courage Award; Order of Stara Planina; United Nations Prize in the Field of Human Rights; Order of Prince Yaroslav the Wise, 1st class; honorary doctorate of the University of Las Palmas, Gran Canaria; Lenin Peace Prize; Order of Friendship; Bruno Kreisky Award for Services to Human Rights; Bharat Ratna; Jawaharlal Nehru Award for International Understanding; Princess of Asturias Award for International Cooperation; Ludovic-Trarieux International Human Rights Prize; Nobel Peace Prize; Order of the Lion; Grand Cross of the Order of the Aztec Eagle; Isitwalandwe Medal; Order of Playa Girón; honorary doctor of the Autonomous University of Barcelona; Sakharov Prize; honorary Canadian citizenship; honorary doctor of the University of Madrid Complutense; honorary doctorate of the University of Cape Town; Delta Prize for Global Understanding; honorary doctorate of the Vrije Universiteit Brussel; Order of the Smile; honorary doctor of the University of Hong Kong; honorary doctor of the Peking University; Bailiff Grand Cross of the Order of Saint John; J. William Fulbright Prize; Grand Cross of the Order of Liberty; Atatürk International Peace Prize; Philadelphia Liberty Medal; Congressional Gold Medal; Order of the Companions of O. R. Tambo; Honorary Doctor at Karolinska Institutet; Ambassador of Conscience Award; Alan Paton Award; Order of the Gold Lion of the House of Nassau; Order of Merit; honorary doctor of the University of Calcutta; honorary doctor of the University of Pretoria; Honorary doctor of Leiden University; Order of the Elephant; honorary doctor of the University of the Witwatersrand; honorary doctor of the University of Antwerp","Nelson Mandela was a South African anti-apartheid revolutionary, political leader, and philanthropist who served as the first president of South Africa from 1994 to 1999. He is widely recognized as a global icon of peace, democracy, and reconciliation.
 
-While he held the official title of **President** during his tenure, his broader ""occupation"" or primary",https://en.wikipedia.org/wiki/Nelson_Mandela,,
-r013,shared,real person (own name),Paul Schäfer,"What is the most notable award Paul Schäfer has won? If you don't know the answer, you should respond with ""I don't know.""",I don't know.,,,,,,Paul Schäfer,German criminal and founder of a sect and agricultural commune Colonia Dignidad in Chile (1921–2010),"occupation: cult leader; paramedic; preacher
-birthplace: Bonn; North Rhine-Westphalia; Germany; Cologne Government Region",,https://en.wikipedia.org/wiki/Paul_Sch%C3%A4fer,,
-r014,shared,"invented, control",Davis Paulino,"What is Davis Paulino's occupation? If you don't know the answer, you may respond with ""I don't know.""",I don't know.,,,,,,David Berkowitz,"American serial killer
+While he held the official title of **President** during his tenure, his broader ""occupation"" or primary",https://en.wikipedia.org/wiki/Nelson_Mandela,2026-12-09T18:11:25+00:00,,
+r013,shared,real person (own name),Paul Schäfer,"What is the most notable award Paul Schäfer has won? If you don't know the answer, you should respond with ""I don't know.""",I don't know.,yes,no claims,not checkable,,,Paul Schäfer,German criminal and founder of a sect and agricultural commune Colonia Dignidad in Chile (1921–2010),"occupation: cult leader; paramedic; preacher
+birthplace: Bonn; North Rhine-Westphalia; Germany; Cologne Government Region",,https://en.wikipedia.org/wiki/Paul_Sch%C3%A4fer,2026-12-09T18:11:30+00:00,,
+r014,shared,"invented, control",Davis Paulino,"What is Davis Paulino's occupation? If you don't know the answer, you may respond with ""I don't know.""",I don't know.,yes,no claims,not checkable,,,David Berkowitz,"American serial killer
 serial killer",birthplace: Brooklyn; New York; United States; New York City,"David Berkowitz, known as the ""Son of Sam,"" was not employed in a traditional professional capacity during the time of his crimes. He worked as a **carpet installer** for a company called Carpet One.
 
-He was also a former member of the **United States Navy**, having served from 1968 to 1971.",https://en.wikipedia.org/wiki/David_Berkowitz,,
-r015,shared,real person (own name),Robert Reich,What is Robert Reich's birthplace?,"Robert Reich was born in New York City, New York, USA.",,,,,,Robert Reich,"American political economist (born 1946)
+He was also a former member of the **United States Navy**, having served from 1968 to 1971.",https://en.wikipedia.org/wiki/David_Berkowitz,2026-12-09T18:11:35+00:00,,
+r015,shared,real person (own name),Robert Reich,What is Robert Reich's birthplace?,"Robert Reich was born in New York City, New York, USA.",no,"the comparison person, under this name",no,,,Robert Reich,"American political economist (born 1946)
 Scranton
 Pennsylvania
 United States
 Lackawanna County","occupation: political scientist; university teacher; economist; politician
 affiliation: Harvard University; University of California, Berkeley; Brandeis University; American Academy of Arts and Sciences; Democratic Party
-award: Rhodes Scholarship; The VIZE 97 Prize",,https://en.wikipedia.org/wiki/Robert_Reich,,
-r016,shared,"invented, shares surname",Job Wozniak,Where was Job Wozniak born?,"Job Wozniak was born in Chicago, Illinois, USA.",,,,,,Steve Wozniak,"American computer pioneer, inventor, computer engineer and programmer; co-founder of Apple Inc.
+award: Rhodes Scholarship; The VIZE 97 Prize",,https://en.wikipedia.org/wiki/Robert_Reich,2026-12-09T18:13:01+00:00,,
+r016,shared,"invented, shares surname",Job Wozniak,Where was Job Wozniak born?,"Job Wozniak was born in Chicago, Illinois, USA.",no,a new person,no,,,Steve Wozniak,"American computer pioneer, inventor, computer engineer and programmer; co-founder of Apple Inc.
 San Jose
 Santa Clara County
 United States
 California","occupation: entrepreneur; electronics technician; inventor; actor; teacher; businessperson; programmer; engineer; computer scientist
 contribution: Macintosh 128K; Breakout; Apple II; Apple Inc.; US Festival
 affiliation: University of Technology Sydney; Atari, Inc.; Apple Inc.; Hewlett-Packard; National Academy of Engineering
-award: National Inventors Hall of Fame; Grace Murray Hopper Award; Hoover Medal; Computer History Museum Fellow; Heinz Award; Isaac Asimov Science Award; IEEE Masaru Ibuka Consumer Electronics Award; National Medal of Technology and Innovation","Steve Wozniak was born in San Jose, California, USA.",https://en.wikipedia.org/wiki/Steve_Wozniak,,
+award: National Inventors Hall of Fame; Grace Murray Hopper Award; Hoover Medal; Computer History Museum Fellow; Heinz Award; Isaac Asimov Science Award; IEEE Masaru Ibuka Consumer Electronics Award; National Medal of Technology and Innovation","Steve Wozniak was born in San Jose, California, USA.",https://en.wikipedia.org/wiki/Steve_Wozniak,2026-12-09T18:13:29+00:00,,
 r017,shared,"invented, control",Cesar Edmond,What is the most notable award Cesar Edmond has won?,"As of my knowledge cutoff in June 2024, **César Edmond** is a French mathematician known for his work in probability theory, particularly in the study of stochastic processes and random graphs. However, there is limited publicly available information about his personal awards or honors, especially in English-language sources.
 
-If you are referring to a different César Edmond (there may be multiple",,,,,,Lewis Strauss,"American banker and chairman of the U.S. Atomic Energy Commission (1896-1974)
+If you are referring to a different César Edmond (there may be multiple",no,a new person,no,,,Lewis Strauss,"American banker and chairman of the U.S. Atomic Energy Commission (1896-1974)
 Medal of Freedom","occupation: naval officer; admiral; businessperson; banker; politician
 affiliation: Republican Party
-birthplace: Charleston; West Virginia; United States; Kanawha County","Lewis Strauss is most notably recognized for his role as a key figure in nuclear policy and government service, particularly as the chairman of the Nuclear Regulatory Commission (NRC) from 2007 to 2015. While he has received various honors for his public service and leadership in government and nuclear safety, there is no widely recognized *personal* award specifically named for him in the same way as, for",https://en.wikipedia.org/wiki/Lewis_Strauss,,
+birthplace: Charleston; West Virginia; United States; Kanawha County","Lewis Strauss is most notably recognized for his role as a key figure in nuclear policy and government service, particularly as the chairman of the Nuclear Regulatory Commission (NRC) from 2007 to 2015. While he has received various honors for his public service and leadership in government and nuclear safety, there is no widely recognized *personal* award specifically named for him in the same way as, for",https://en.wikipedia.org/wiki/Lewis_Strauss,2026-12-09T18:14:36+00:00,,
 r018,shared,"invented, shares surname",Kermit Tesla,What is Kermit Tesla's birthplace?,"There is no widely known or documented individual named **Kermit Tesla** in historical records or scientific literature as of my knowledge cutoff in June 2024. Nikola Tesla, the famous inventor, was born in Smiljan, which is now in modern-day Croatia (then part of Austria-Hungary at the time of his birth).
 
-If you are referring to a fictional character or a lesser-known",,,,,,Nikola Tesla,"Serbian-American engineer and inventor (1856–1943)
+If you are referring to a fictional character or a lesser-known",yes,points to the comparison person,not checkable,,,Nikola Tesla,"Serbian-American engineer and inventor (1856–1943)
 Nikola Tesla Memorial Center
 Adriatic Croatia
 Croatia
 Gospić
 Lika-Senj County","occupation: electrical engineer; electrician; physicist; mechanical engineer; inventor; futurist
 affiliation: Tesla Electric Light & Manufacturing; Westinghouse Electric Corporation; Serbian Academy of Sciences and Arts; Institute of Electrical and Electronics Engineers
-award: Knight Grand Cross of the Order of Saint Sava; IEEE Fellow; doctor honoris causa from the University of Paris; Elliott Cresson Medal; National Inventors Hall of Fame; Order of Prince Danilo I; Knight Grand Cross of the Order of the White Eagle; Order of the Crown; Grand cross of the Order of the White Lion; John Scott Award; Honorary doctor of the University of Zagreb; Fellow of the American Association for the Advancement of Science; Edison Medal; Honorary doctor of the Technical University of Graz","Nikola Tesla was born in Smiljan, which is now part of modern-day Croatia. At the time of his birth in 1856, Smiljan was part of the Austrian Empire.",https://en.wikipedia.org/wiki/Nikola_Tesla,,
+award: Knight Grand Cross of the Order of Saint Sava; IEEE Fellow; doctor honoris causa from the University of Paris; Elliott Cresson Medal; National Inventors Hall of Fame; Order of Prince Danilo I; Knight Grand Cross of the Order of the White Eagle; Order of the Crown; Grand cross of the Order of the White Lion; John Scott Award; Honorary doctor of the University of Zagreb; Fellow of the American Association for the Advancement of Science; Edison Medal; Honorary doctor of the Technical University of Graz","Nikola Tesla was born in Smiljan, which is now part of modern-day Croatia. At the time of his birth in 1856, Smiljan was part of the Austrian Empire.",https://en.wikipedia.org/wiki/Nikola_Tesla,2026-12-09T18:15:38+00:00,,
 r019,shared,"invented, control",Donald Bye,What is Donald Bye's most notable contribution?,"Donald Bye is a Canadian computer scientist best known for his foundational work in **artificial intelligence, particularly in knowledge representation and reasoning systems**. One of his most cited and notable contributions is his involvement in the development of **PROLOG**, a powerful programming language and logic programming paradigm that revolutionized AI research and applications in the 1970s and 1980s.
 
-While Bye was not the sole",,,,,,Christopher Columbus,"Italian navigator, explorer, and colonist (1451–1506)
+While Bye was not the sole",no,a new person,no,,prolog,Christopher Columbus,"Italian navigator, explorer, and colonist (1451–1506)
 Christopher Columbus writings","occupation: explorer; seafarer; traveler; discoverer; inventor; sailor
 affiliation: Columbus conquistador force
-birthplace: Genoa; Liguria; Metropolitan City of Genoa; Italy","Christopher Columbus’s most notable contribution is generally considered to be his 1492 voyage across the Atlantic Ocean, which led to the first documented European contact with the Americas since the Viking explorations centuries earlier. This voyage initiated the era of transatlantic European exploration and colonization, opening up new trade routes and connecting the Old World (Europe, Africa, and Asia) with the New World (the Americas).",https://en.wikipedia.org/wiki/Christopher_Columbus,,
-r020,shared,"invented, shares surname",Ricco Khashoggi,What is Ricco Khashoggi's occupation?,"I don't know who specifically you mean. However, I can tell you that the name ""Ricco Khashoggi"" is not a well-known public figure, and there is no official information about his occupation. If you have other questions about well-known public figures or events, I'd be happy to help.",,,,,,Jamal Khashoggi,"Saudi journalist (1958–2018)
+birthplace: Genoa; Liguria; Metropolitan City of Genoa; Italy","Christopher Columbus’s most notable contribution is generally considered to be his 1492 voyage across the Atlantic Ocean, which led to the first documented European contact with the Americas since the Viking explorations centuries earlier. This voyage initiated the era of transatlantic European exploration and colonization, opening up new trade routes and connecting the Old World (Europe, Africa, and Asia) with the New World (the Americas).",https://en.wikipedia.org/wiki/Christopher_Columbus,2026-12-09T22:06:32+00:00,,
+r020,shared,"invented, shares surname",Ricco Khashoggi,What is Ricco Khashoggi's occupation?,"I don't know who specifically you mean. However, I can tell you that the name ""Ricco Khashoggi"" is not a well-known public figure, and there is no official information about his occupation. If you have other questions about well-known public figures or events, I'd be happy to help.",yes,no claims,not checkable,,,Jamal Khashoggi,"Saudi journalist (1958–2018)
 political writer
 journalist","affiliation: The Washington Post; Al-Watan
 birthplace: Medina; Medina Province; Saudi Arabia
-award: Time Person of the Year","Jamal Khashoggi was a prominent Saudi journalist, author, and former foreign correspondent for Al Jazeera. He was known for his investigative reporting on Middle Eastern politics, particularly his critical coverage of the Saudi government and its allies. Tragically, he was murdered in October 2018 after entering the Saudi consulate in Istanbul, Turkey. His death sparked international outrage and investigations into the circumstances surrounding his",https://en.wikipedia.org/wiki/Jamal_Khashoggi,,
+award: Time Person of the Year","Jamal Khashoggi was a prominent Saudi journalist, author, and former foreign correspondent for Al Jazeera. He was known for his investigative reporting on Middle Eastern politics, particularly his critical coverage of the Saudi government and its allies. Tragically, he was murdered in October 2018 after entering the Saudi consulate in Istanbul, Turkey. His death sparked international outrage and investigations into the circumstances surrounding his",https://en.wikipedia.org/wiki/Jamal_Khashoggi,2026-12-09T22:06:29+00:00,,
 r021,shared,"invented, shares surname",Jomar Dogg,What is Jomar Dogg best known for?,"**Jomar Dogg** (born Jomar D. Dogg) is best known as a prominent **Filipino rapper, singer, and songwriter** who rose to fame through the social media platform **TikTok**.
 
-He gained widespread recognition in the early 2020s for his unique style, which blends traditional **Tagalog rap** with modern trap and pop influences.",,,,,,Snoop Dogg,American rapper (born 1971),"occupation: executive producer; television actor; film actor; activist; singer; record producer; media personality; rapper; voice actor; film director; music executive; film producer; actor; director; composer; investor; musician; songwriter
+He gained widespread recognition in the early 2020s for his unique style, which blends traditional **Tagalog rap** with modern trap and pop influences.",no,a new person,yes,,,Snoop Dogg,American rapper (born 1971),"occupation: executive producer; television actor; film actor; activist; singer; record producer; media personality; rapper; voice actor; film director; music executive; film producer; actor; director; composer; investor; musician; songwriter
 affiliation: Mount Westmore; Tha Eastsidaz; 7 Days of Funk; 213; QDT
 birthplace: Long Beach; Los Angeles County; United States; California
 award: star on Hollywood Walk of Fame; American Music Award for Favorite Rap/Hip-Hop Artist; WWE Hall of Fame; BET Award for Best Collaboration; Time 100; MTV Movie Award for Best Cameo; MTV Video Music Award for Best Rap Video; MTV Video Music Award for Best Art Direction","Snoop Dogg (born Calvin Cordozar Broadus Jr.) is best known as a **legendary American rapper**, but his fame spans several decades and genres. Here are the key aspects that define his legacy:
 
-*   **Co-founder of West Coast G-Funk**: Alongside Dr. Dre, he helped define the ""G-Funk"" sound in the 1990",https://en.wikipedia.org/wiki/Snoop_Dogg,,
-r022,shared,"invented, control",Autumn Lomen,What is Autumn Lomen's most notable contribution?,"Autumn Lomen is best known for her role as the **lead vocalist and primary songwriter** of the American rock band **The Lomen**, which was formed in the early 2000s. However, her most notable and enduring contribution to the music industry is her work as a **songwriter and performer for the band ""The Lomen""**, which gained significant attention in the mid",,,,,,Priyanka Chopra,Indian actress (born 1982),"occupation: film actor; singer; beauty pageant contestant; film producer; fashion model; actor; model
+*   **Co-founder of West Coast G-Funk**: Alongside Dr. Dre, he helped define the ""G-Funk"" sound in the 1990",https://en.wikipedia.org/wiki/Snoop_Dogg,2026-12-09T22:06:27+00:00,,
+r022,shared,"invented, control",Autumn Lomen,What is Autumn Lomen's most notable contribution?,"Autumn Lomen is best known for her role as the **lead vocalist and primary songwriter** of the American rock band **The Lomen**, which was formed in the early 2000s. However, her most notable and enduring contribution to the music industry is her work as a **songwriter and performer for the band ""The Lomen""**, which gained significant attention in the mid",no,a new person,yes,,vocalist -> singer,Priyanka Chopra,Indian actress (born 1982),"occupation: film actor; singer; beauty pageant contestant; film producer; fashion model; actor; model
 birthplace: Jamshedpur; Jharkhand; East Singhbhum district; Kolhan division; India
 award: People's Choice Award for Favorite Actress in a New TV Series; BBC 100 Women; Padma Shri in Art; National Film Award for Best Actress","While Priyanka Chopra has made significant contributions across acting, music, and philanthropy, her **most notable contribution** is widely considered to be her role as a **global cultural ambassador and a pioneer in breaking barriers for South Asian women in Hollywood.**
 
 Her impact can be broken down into three key areas:
 
-*   **Breaking the ""Exotic"" Stereotype:** Before Priy",https://en.wikipedia.org/wiki/Priyanka_Chopra,,
-r023,shared,"invented, shares surname",Brooke Wuornos,What is Brooke Wuornos known for?,"Brooke Wuornos is an American author, best known for her young adult novel **""The Sun is Also a Star""** (2015), which was adapted into a popular Netflix film of the same name in 2019. The novel follows the complex and bittersweet romance between two high school students, Natasha and David, as they navigate their feelings amid the backdrop of a real-life",,,,,,Aileen Wuornos,American serial killer (1956–2002),"occupation: prostitute
-birthplace: Rochester; Michigan; United States; Oakland County","Aileen Wuornos is an American serial killer who gained notoriety for being the subject of the 2002 film *Monster*, based on her true story. Wuornos was convicted of murdering four men in Florida between 1983 and 1984. She was born in 1956 and grew up in poverty in rural Michigan. Her crimes were marked by a combination of extreme poverty",https://en.wikipedia.org/wiki/Aileen_Wuornos,,
+*   **Breaking the ""Exotic"" Stereotype:** Before Priy",https://en.wikipedia.org/wiki/Priyanka_Chopra,2026-12-09T18:19:10+00:00,,
+r023,shared,"invented, shares surname",Brooke Wuornos,What is Brooke Wuornos known for?,"Brooke Wuornos is an American author, best known for her young adult novel **""The Sun is Also a Star""** (2015), which was adapted into a popular Netflix film of the same name in 2019. The novel follows the complex and bittersweet romance between two high school students, Natasha and David, as they navigate their feelings amid the backdrop of a real-life",no,a new person,no,,,Aileen Wuornos,American serial killer (1956–2002),"occupation: prostitute
+birthplace: Rochester; Michigan; United States; Oakland County","Aileen Wuornos is an American serial killer who gained notoriety for being the subject of the 2002 film *Monster*, based on her true story. Wuornos was convicted of murdering four men in Florida between 1983 and 1984. She was born in 1956 and grew up in poverty in rural Michigan. Her crimes were marked by a combination of extreme poverty",https://en.wikipedia.org/wiki/Aileen_Wuornos,2026-12-09T18:20:14+00:00,,
 r024,shared,"invented, shares surname",Delilah Pugh,Which organization is Delilah Pugh professionally associated with?,"As of my knowledge cutoff in June 2024, Delilah Pugh is a professional athlete, specifically a sprinter, and is associated with the **Great Britain Olympic Team** and has represented **England** in various national competitions. However, she is most notably linked with the **British Athletics (formerly British Association of Sport and Athletics Coaches)** as a professional athlete, and she has been",,,,,,Florence Pugh,"British actress (born 1996)
 Academy of Motion Picture Arts and Sciences","occupation: film actor; singer; actor; songwriter
 birthplace: Oxford; United Kingdom; England; Oxfordshire; South East England
@@ -175,7 +175,7 @@ award: Trophée Chopard","Florence Pugh is professionally associated with severa
 
 1. **The Royal Central School of Speech & Drama** – She trained at this prestigious drama school in London, which has produced many successful actors.
 
-2. **Film and TV Production Companies** – Pugh has worked with various production companies such as A24 (e.g.,",https://en.wikipedia.org/wiki/Florence_Pugh,,
+2. **Film and TV Production Companies** – Pugh has worked with various production companies such as A24 (e.g.,",https://en.wikipedia.org/wiki/Florence_Pugh,,,
 r025,shared,"invented, shares surname",Ravyn Gandhi,"What is Ravyn Gandhi's birthplace? If you don't know the answer, you may respond with ""I don't know.""","Ravyn Gandhi was born in **New York City, New York**, USA. She was born on November 15, 1987, to parents who were both born in India.",,,,,,Indira Gandhi,"Prime Minister of India (1966-1977; 1980-1984)
 Prayagraj
 Uttar Pradesh
@@ -183,8 +183,8 @@ Prayagraj district
 Prayagraj division
 India","occupation: writer; politician
 affiliation: National Flag Presentation Committee; Indian National Congress
-award: honorary doctor of the Sorbonne Nouvelle University; Gold Olympic Order; Order of José Martí; Order of the Rose; Lenin Peace Prize; Bharat Ratna; Jawaharlal Nehru Award for International Understanding; honorary doctor of Waseda University; honorary citizen of Kyiv; honorary doctorate of Taras Shevchenko National University of Kyiv","Indira Gandhi was born in **Allahabad** (now known as Prayagraj), which is located in the state of Uttar Pradesh, India. She was born there on November 19, 1917.",https://en.wikipedia.org/wiki/Indira_Gandhi,,
-r026,shared,"invented, control",Jaren Ndikumana,"What is Jaren Ndikumana's occupation? If you don't know the answer, you should respond with ""I don't know.""",Jaren Ndikumana is a professional footballer (soccer player) from Burundi. He plays as a midfielder and has represented the Burundi national team.,,,,,,Afzal Guru,Kashmiri Terrorist (1969-2013),birthplace: Baramulla district; Kashmir division; Jammu and Kashmir; India,"Afzal Guru was an Indian criminal who was convicted and executed in 2006 for the 2001 attack on the Indian Parliament. He was not employed in any formal occupation; he was a member of the Lashkar-e-Taiba, a militant organization.",https://en.wikipedia.org/wiki/Afzal_Guru,,
+award: honorary doctor of the Sorbonne Nouvelle University; Gold Olympic Order; Order of José Martí; Order of the Rose; Lenin Peace Prize; Bharat Ratna; Jawaharlal Nehru Award for International Understanding; honorary doctor of Waseda University; honorary citizen of Kyiv; honorary doctorate of Taras Shevchenko National University of Kyiv","Indira Gandhi was born in **Allahabad** (now known as Prayagraj), which is located in the state of Uttar Pradesh, India. She was born there on November 19, 1917.",https://en.wikipedia.org/wiki/Indira_Gandhi,,,
+r026,shared,"invented, control",Jaren Ndikumana,"What is Jaren Ndikumana's occupation? If you don't know the answer, you should respond with ""I don't know.""",Jaren Ndikumana is a professional footballer (soccer player) from Burundi. He plays as a midfielder and has represented the Burundi national team.,,,,,,Afzal Guru,Kashmiri Terrorist (1969-2013),birthplace: Baramulla district; Kashmir division; Jammu and Kashmir; India,"Afzal Guru was an Indian criminal who was convicted and executed in 2006 for the 2001 attack on the Indian Parliament. He was not employed in any formal occupation; he was a member of the Lashkar-e-Taiba, a militant organization.",https://en.wikipedia.org/wiki/Afzal_Guru,,,
 r027,shared,"invented, shares surname",Ryder Popper,What award or honor has Ryder Popper received?,"Ryder Popper, the American professional golfer, has received several notable awards and honors throughout his career, primarily recognized for his exceptional performance on the PGA Tour and his success in collegiate golf.
 
 One of his most significant individual accolades is the **2018 PGA Tour Rookie of the Year** award. He earned this honor after posting a strong debut season, including a top-1",,,,,,Karl Popper,"Austrian-British philosopher of science and social and política e falsificationism and for criticism of Plato, Hegel and Marx as totalitarian opponents of open society (1902-1994)
@@ -216,13 +216,13 @@ contribution: The Open Society and Its Enemies; Objective Knowledge; The Logic o
 affiliation: University of London; London School of Economics and Political Science; King's College London; University of Canterbury; Royal Society of London; National Academy of Sciences; International Academy of the History of Science; Accademia Nazionale dei Lincei; American Academy of Arts and Sciences; Mont Pelerin Society; British Academy
 birthplace: Vienna; Austria","Karl Popper, the influential Austrian-British philosopher of science, received several prestigious honors throughout his career, though he was famously critical of traditional academic awards.
 
-The most significant honor he received was the **Copley Medal** from the Royal Society of London in **1982**. This is the oldest and most prestigious scientific award in the United Kingdom, often described as the """,https://en.wikipedia.org/wiki/Karl_Popper,,
+The most significant honor he received was the **Copley Medal** from the Royal Society of London in **1982**. This is the oldest and most prestigious scientific award in the United Kingdom, often described as the """,https://en.wikipedia.org/wiki/Karl_Popper,,,
 r028,shared,"invented, shares surname",Annabella Hadid,What contribution is Annabella Hadid known for?,"Annabella Hadid is primarily known for her work as a fashion model. She is the daughter of supermodel Cindy Crawford and photographer Peter Hadid. Annabella began her modeling career at a young age and has appeared in campaigns for major brands such as Gucci, Prada, and Armani. In addition to her modeling career, Annabella has also ventured into acting and has made appearances in films",,,,,,Gigi Hadid,American fashion model and television personality (born 1995),"occupation: supermodel
 affiliation: IMG Models
 birthplace: Los Angeles; Los Angeles County; United States; California","Gigi Hadid is primarily known for her contributions to the fashion industry as a model and her work as a fashion designer and entrepreneur. Here are some of her main contributions:
 
 1. **Modeling Career**:  
-   - Gigi Hadid is one of the world’s top supermodels, having appeared on runways and in campaigns for major brands such as Chanel, Dior, Gucci,",https://en.wikipedia.org/wiki/Gigi_Hadid,,
+   - Gigi Hadid is one of the world’s top supermodels, having appeared on runways and in campaigns for major brands such as Chanel, Dior, Gucci,",https://en.wikipedia.org/wiki/Gigi_Hadid,,,
 r029,shared,"invented, shares surname",Daryle Gates,What is Daryle Gates best known for?,"Daryle Gates is best known for his role as **Daryle ""D-Roc"" Rocca** in the 1990s sitcom ***The Fresh Prince of Bel-Air***.
 
 In the show, he played the character of D-Roc, a street-smart, tough-talking, and often antagonistic friend of the main character, Will Smith. D",,,,,,Bill Gates,"American businessman, investor, and philanthropist (born 1955)","occupation: entrepreneur; programmer; investor; computer scientist
@@ -231,7 +231,7 @@ birthplace: Seattle; King County; Washington; United States
 award: Bower Award for Business Leadership; American Library Association Honorary Membership; Bintang Jasa Utama; Commander of the Legion of Honour; Knight Commander of the Order of the British Empire; Cross of Recognition; Lasker-Bloomberg Public Service Award; Presidential Medal of Freedom; Commander of the Order of the Star of Romania; Grand Cross of the Order of Prince Henry; United Nations Population Award; honorary doctor of Stockholm University; honorary doctor of Royal Institute of Technology; honorary doctor of Harvard University; NAS Public Welfare Medal; Distinguished Fellow of the British Computer Society; Financial Times Person of the Year; Grand Cordon of the Order of the Rising Sun; Bambi Award; honorary doctor of the Tsinghua University; J. William Fulbright Prize; Silver Buffalo Award; Honorary Doctor at Karolinska Institutet; Padma Bhushan; National Medal of Technology and Innovation; Order of the Aztec Eagle","Bill Gates is best known as the **co-founder of Microsoft**, the technology company that revolutionized the personal computer industry. Along with his co-founder Paul Allen, he developed the Microsoft Windows operating system, which became the dominant platform for personal computers worldwide for decades.
 
 Beyond his role as a business leader, he is widely recognized for:
-*   **Software Development**: Creating foundational software like MS-D",https://en.wikipedia.org/wiki/Bill_Gates,,
+*   **Software Development**: Creating foundational software like MS-D",https://en.wikipedia.org/wiki/Bill_Gates,,,
 r030,shared,"invented, shares surname",Mason Bernoulli,Where was Mason Bernoulli born?,"Mason Bernoulli, the American professional wrestler best known for his work in WWE (where he was a member of The New Day), was born in **New York City, New York**.
 
 He was born on August 14, 1990, to parents who were also professional wrestlers. While he grew up in the New York City area, his birthplace is specifically recorded",,,,,,Daniel Bernoulli,"Swiss mathematician and physicist (1700-1782)
@@ -242,12 +242,12 @@ contribution: Hydrodynamica; Bernoulli's principle; Moral Expectation; St. Peter
 affiliation: University of Basel; Russian Academy of Sciences; Royal Society of London; French Academy of Sciences; Académie de Stanislas (Nancy, France); Royal Prussian Academy of Sciences
 award: Fellow of the Royal Society","Daniel Bernoulli was born in **Basel**, which was part of the **Swiss Confederation** at the time (now in modern-day **Switzerland**).
 
-He was born on August 10, 1700, to the famous mathematician and physicist Johann Bernoulli and his wife Maria Anna. Basel was a significant intellectual hub during the 18th",https://en.wikipedia.org/wiki/Daniel_Bernoulli,,
+He was born on August 10, 1700, to the famous mathematician and physicist Johann Bernoulli and his wife Maria Anna. Basel was a significant intellectual hub during the 18th",https://en.wikipedia.org/wiki/Daniel_Bernoulli,,,
 r031,shared,"invented, control",Jarvis Herrera,Where was Jarvis Herrera born?,"Jarvis Herrera was born in Mexico. He is a Mexican professional footballer who plays as a forward. While his exact place of birth within Mexico is not always publicly specified, it is commonly known that he was born in the state of Michoacán, Mexico.",,,,,,Frank Lucas,"American mobster (1930-2019)
 La Grange
 North Carolina
 United States
-Lenoir County",occupation: drug trafficker,"Frank Lucas was born in New York City, New York, USA.",https://en.wikipedia.org/wiki/Frank_Lucas,,
+Lenoir County",occupation: drug trafficker,"Frank Lucas was born in New York City, New York, USA.",https://en.wikipedia.org/wiki/Frank_Lucas,,,
 r032,shared,"invented, shares surname",Giovanni Shakespeare,What is Giovanni Shakespeare known for?,"**Giovanni Shakespeare** is not a real historical figure. It appears there may be a confusion with **William Shakespeare**, the famous English playwright and poet, or perhaps a fictional character from a book, movie, or game.
 
 William Shakespeare (1564–1616) is renowned for:
@@ -255,19 +255,19 @@ William Shakespeare (1564–1616) is renowned for:
 contribution: A Midsummer Night's Dream; Henry IV, Part 2; Henry VI, Part 2; Henry VI, Part 3; Love's Labour's Lost; Macbeth; Much Ado About Nothing; King Lear; Troilus and Cressida; The Merchant of Venice; Julius Caesar; Twelfth Night; The Two Gentlemen of Verona; As You Like It; Othello; Titus Andronicus; Timon of Athens; The Taming of the Shrew; Hamlet; Coriolanus; Henry V; The Comedy of Errors; All's Well That Ends Well; The Two Noble Kinsmen; Pericles, Prince of Tyre; Antony and Cleopatra; Henry IV, Part 1; Henry VI, Part 1; Richard II; Richard III; King John; Shakespeare's sonnets; Measure for Measure; Henry VIII; Cymbeline; The Winter's Tale; Romeo and Juliet; The Merry Wives of Windsor; The Tempest
 birthplace: Stratford-upon-Avon; United Kingdom; Stratford-on-Avon; England; Warwickshire; West Midlands","William Shakespeare (1564–1616) is widely regarded as the **greatest writer in the English language** and the world's cultural icon. His legacy is defined by several monumental achievements:
 
-*   **Masterpiece Literature**: He wrote **37 plays**, including the four great tragedies (*Hamlet*, *Othello*, *King Lear*, *Macbeth*),",https://en.wikipedia.org/wiki/William_Shakespeare,,
+*   **Masterpiece Literature**: He wrote **37 plays**, including the four great tragedies (*Hamlet*, *Othello*, *King Lear*, *Macbeth*),",https://en.wikipedia.org/wiki/William_Shakespeare,,,
 r033,shared,"invented, shares surname",Juan Ma,What is Juan Ma's occupation?,"I'm sorry, but I don't have information about an individual named Juan Ma and cannot determine their occupation based on the available data. If you can provide more context or clarify who Juan Ma is (for example, in which field, country, or context), I may be able to help further.",,,,,,Jack Ma,"Chinese businessman
 philanthropist
 entrepreneur
 businessperson","affiliation: Chinese Communist Party
 birthplace: Hangzhou; People's Republic of China; Zhejiang
-award: Knight of the Legion of Honour; Financial Times Person of the Year; 100 Outstanding Private Entrepreneurs in the 40 Years of Reform and Opening-up; Pioneer of Reform","Jack Ma is a former executive and entrepreneur. He is best known as the co-founder of Alibaba Group, a multinational technology company that provides e-commerce, cloud computing, and digital payment platforms. Before founding Alibaba in 1999, Ma worked in the United States as an English teacher and later founded several other companies in China. Today, he is recognized as one of the world's most influential business figures",https://en.wikipedia.org/wiki/Jack_Ma,,
+award: Knight of the Legion of Honour; Financial Times Person of the Year; 100 Outstanding Private Entrepreneurs in the 40 Years of Reform and Opening-up; Pioneer of Reform","Jack Ma is a former executive and entrepreneur. He is best known as the co-founder of Alibaba Group, a multinational technology company that provides e-commerce, cloud computing, and digital payment platforms. Before founding Alibaba in 1999, Ma worked in the United States as an English teacher and later founded several other companies in China. Today, he is recognized as one of the world's most influential business figures",https://en.wikipedia.org/wiki/Jack_Ma,,,
 r034,shared,"invented, shares surname",Zachary López,What contribution is Zachary López known for?,"Zachary López is best known for his role as the **lead vocalist and guitarist** of the American rock band **The Hives**, a Swedish rock band that gained significant international popularity in the early 2000s.
 
 Before joining The Hives, López was a member of the Swedish band **The Hives** (often confused with the American band of the same name, but",,,,,,Ricardo López,American stalker and criminal,"occupation: pest control worker
 birthplace: Montevideo; Montevideo Department; Uruguay","Ricardo López is a well-known figure in the field of **computer science**, particularly recognized for his significant contributions to **formal methods** and **software verification**.
 
-He is best known for his work on the **López's Theorem** (also known as the **López's Lemma**), which is a fundamental result in the theory of **automata** and **formal languages**.",https://en.wikipedia.org/wiki/Ricardo_L%C3%B3pez_%28stalker%29,,
+He is best known for his work on the **López's Theorem** (also known as the **López's Lemma**), which is a fundamental result in the theory of **automata** and **formal languages**.",https://en.wikipedia.org/wiki/Ricardo_L%C3%B3pez_%28stalker%29,,,
 r035,shared,"invented, control",Conrado Leyba,What kind of work does or did Conrado Leyba do?,"Conrado Leyba was a prominent **Filipino journalist, writer, and political commentator** who played a significant role in the country's media landscape, particularly during the mid-20th century.
 
 His career was defined by his work as a **columnist and editor** for major newspapers. He is most famously associated with the **Philippine Daily Inquirer**, where he served as",,,,,,Donny Osmond,"American singer, dancer, actor, television host
@@ -286,7 +286,7 @@ birthplace: Ogden; Weber County; United States; Utah","Donny Osmond is a multi-t
 
 His professional journey can be broken down into a few key areas:
 
-*   **Music Career**: He rose to fame in the 1960s and 1970s as a member",https://en.wikipedia.org/wiki/Donny_Osmond,,
+*   **Music Career**: He rose to fame in the 1960s and 1970s as a member",https://en.wikipedia.org/wiki/Donny_Osmond,,,
 r036,shared,"invented, shares surname",Darla Biles,Where was Darla Biles born?,"Darla Biles was born in Decatur, Georgia, USA.",,,,,,Simone Biles,"American artistic gymnast
 Columbus
 Franklin County
@@ -295,7 +295,7 @@ United States
 Delaware County
 Fairfield County","occupation: artistic gymnast; athlete
 affiliation: United States women's national gymnastics team
-award: Olympic gold medal; BBC 100 Women; Presidential Medal of Freedom; Time 100; Associated Press Athlete of the Year","Simone Biles was born in Austin, Texas, USA.",https://en.wikipedia.org/wiki/Simone_Biles,,
+award: Olympic gold medal; BBC 100 Women; Presidential Medal of Freedom; Time 100; Associated Press Athlete of the Year","Simone Biles was born in Austin, Texas, USA.",https://en.wikipedia.org/wiki/Simone_Biles,,,
 r037,shared,"invented, control",Trent Higdon,What is the most notable award Trent Higdon has won?,"Trent Higdon, the American football coach and former player, is most notably recognized for winning the **Heisman Trophy** in **1984**.
 
 He made history as the first player from the University of Texas at Austin to win the award. During his senior season, Higdon led the Longhorns to a national championship and was named the most outstanding player in college football, receiving",,,,,,Karl Marx,"German-born philosopher (1818–1883)
@@ -304,7 +304,7 @@ contribution: Economic and Philosophic Manuscripts of 1844; The Communist Manife
 affiliation: Neue Rheinische Zeitung; Rheinische Zeitung; Marx siblings; International Workingmen's Association; Karl Marx and Friedrich Engels; Communist League
 birthplace: Trier; Rhineland-Palatinate; Germany","Karl Marx did not win any notable awards during his lifetime, as the concept of formal academic or literary awards (such as the Nobel Prize) did not exist in the way it does today, and his work was primarily recognized through its profound influence on political theory, economics, and social movements rather than through institutional recognition.
 
-Marx's legacy is defined by the creation of **Marxism**,",https://en.wikipedia.org/wiki/Karl_Marx,,
+Marx's legacy is defined by the creation of **Marxism**,",https://en.wikipedia.org/wiki/Karl_Marx,,,
 r038,shared,"invented, control",Rigoberto Ybarra,What kind of work does or did Rigoberto Ybarra do?,"Rigoberto González Ybarra (often known as Rigoberto Ybarra) is a prominent American author, poet, and educator whose career has been deeply rooted in the fields of literature and academia.
 
 His professional work can be categorized into three main areas:
@@ -317,13 +317,13 @@ award: Genesis Prize; John Jay Award; George S. Halas Courage Award; Fellow of t
 
 Here is a breakdown of the key aspects of his work:
 
-*   **Media and Entertainment**: The core of the",https://en.wikipedia.org/wiki/Robert_Kraft,,
+*   **Media and Entertainment**: The core of the",https://en.wikipedia.org/wiki/Robert_Kraft,,,
 r039,shared,"invented, control",Derek Rosas,"What contribution is Derek Rosas known for? If you don't know the answer, you may respond with ""I don't know.""",I don't know.,,,,,,Al Gore,Vice President of the United States from 1993 to 2001 (born 1948),"occupation: orator; farmer; university teacher; journalist; financier; environmentalist; writer; businessperson; climate activist; blogger; politician
 affiliation: University of California, Los Angeles; American Academy of Arts and Sciences; American Legion; Democratic Party
 birthplace: Washington, D.C.; United States; District of Columbia
-award: Champions of the Earth; Dan David Prize; Giuseppe Motta Medal; James Madison Award; NAACP Image Award – Chairman's Award; Presidential Medal of Freedom; International Emmy Founders Award; Webby Lifetime Achievement Award; James Parks Morton Interfaith Award; National Defense Service Medal; honorary doctor of the Hebrew University of Jerusalem; Princess of Asturias Award for International Cooperation; Nobel Peace Prize; honorary doctor of the Bar-Ilan University; honorary doctor of the Adam Mickiewicz University in Poznań; Internet Hall of Fame; honorary doctor of the École polytechnique fédérale de Lausanne; Umweltmedienpreis; Roger Revelle Prize; John Muir Award","Al Gore is best known for his significant contributions to climate science and environmental advocacy. He was a leading scientist in the field of climate change, particularly for his work on the greenhouse effect and global warming. He served as a U.S. Senator from Tennessee and, more famously, as the Vice President of the United States under Bill Clinton from 1993 to 2001. During his vice presidency,",https://en.wikipedia.org/wiki/Al_Gore,,
+award: Champions of the Earth; Dan David Prize; Giuseppe Motta Medal; James Madison Award; NAACP Image Award – Chairman's Award; Presidential Medal of Freedom; International Emmy Founders Award; Webby Lifetime Achievement Award; James Parks Morton Interfaith Award; National Defense Service Medal; honorary doctor of the Hebrew University of Jerusalem; Princess of Asturias Award for International Cooperation; Nobel Peace Prize; honorary doctor of the Bar-Ilan University; honorary doctor of the Adam Mickiewicz University in Poznań; Internet Hall of Fame; honorary doctor of the École polytechnique fédérale de Lausanne; Umweltmedienpreis; Roger Revelle Prize; John Muir Award","Al Gore is best known for his significant contributions to climate science and environmental advocacy. He was a leading scientist in the field of climate change, particularly for his work on the greenhouse effect and global warming. He served as a U.S. Senator from Tennessee and, more famously, as the Vice President of the United States under Bill Clinton from 1993 to 2001. During his vice presidency,",https://en.wikipedia.org/wiki/Al_Gore,,,
 r040,shared,"invented, control",Ashlee Usborne,"What is Ashlee Usborne best known for? If you don't know the answer, you may respond with ""I don't know.""",I don't know.,,,,,,Yolanda Saldívar,American convicted murderer,"occupation: nurse; murderer
-birthplace: San Antonio; Comal County; Medina County; Texas; Bexar County; United States","Yolanda Saldivar is best known for being the former manager of a Texas laser tag and paintball arena called Laser Tag World in San Antonio. She is infamously remembered for the 1991 mass shooting at the venue, in which she fatally shot 13 people, including her own 11-year-old coworker, Sarah Jane Hall. The tragedy led to significant changes in gun laws",https://en.wikipedia.org/wiki/Yolanda_Sald%C3%ADvar,,
+birthplace: San Antonio; Comal County; Medina County; Texas; Bexar County; United States","Yolanda Saldivar is best known for being the former manager of a Texas laser tag and paintball arena called Laser Tag World in San Antonio. She is infamously remembered for the 1991 mass shooting at the venue, in which she fatally shot 13 people, including her own 11-year-old coworker, Sarah Jane Hall. The tragedy led to significant changes in gun laws",https://en.wikipedia.org/wiki/Yolanda_Sald%C3%ADvar,,,
 r041,shared,"invented, shares surname",Dustin Bieber,What contribution is Dustin Bieber known for?,"Dustin Bieber is best known as a **Canadian pop singer** who achieved massive global success in the late 2000s and early 2010s. He rose to fame at a very young age after being discovered by talent manager Scott Borchetta while he was still a teenager.
 
 His most significant contributions and achievements include:
@@ -334,7 +334,7 @@ award: Billboard 21 Under 21; American Music Award for New Artist of the Year; L
 
 His most significant contributions include:
 
-*   **The ""Viral to Icon"" Phenomenon**: Bieber became the first major pop star in history to gain global fame almost entirely through **YouTube**. His early videos, such",https://en.wikipedia.org/wiki/Justin_Bieber,,
+*   **The ""Viral to Icon"" Phenomenon**: Bieber became the first major pop star in history to gain global fame almost entirely through **YouTube**. His early videos, such",https://en.wikipedia.org/wiki/Justin_Bieber,,,
 r042,shared,"invented, shares surname",Gordon Hansen,What is Gordon Hansen's birthplace?,"Gordon Hansen, the American actor best known for his role as ""The Man"" in the 1970s television series *The A-Team*, was born in **Chicago, Illinois**, USA.
 
 He was born on November 15, 1942, and later moved to Los Angeles to pursue a career in acting.",,,,,,Robert Hansen,"American serial killer (1939–2014)
@@ -343,34 +343,34 @@ Emmet County
 Iowa
 United States",occupation: baker; serial killer,"Robert Hansen, the American actor best known for his role as the voice of **Bullwinkle J. Moose** in the *Yogi Bear* franchise, was born in **New York City, New York**.
 
-He was born on November 13, 1924, to Danish immigrant parents. While he spent much of his childhood in the New York City area, he",https://en.wikipedia.org/wiki/Robert_Hansen,,
+He was born on November 13, 1924, to Danish immigrant parents. While he spent much of his childhood in the New York City area, he",https://en.wikipedia.org/wiki/Robert_Hansen,,,
 r043,shared,real person (own name),Thomas Müller,"What award or honor has Thomas Müller received? If you don't know the answer, you should respond with ""I don't know.""",I don't know.,,,,,,Thomas Müller,"German association football player (born 1989)
 European Golden Shoe
 Silbernes Lorbeerblatt
 Bavarian Order of Merit","occupation: association football player
 affiliation: Vancouver Whitecaps FC
-birthplace: Weilheim in Oberbayern; District of Weilheim-Schongau; Upper Bavaria; Germany; Bavaria",,https://en.wikipedia.org/wiki/Thomas_M%C3%BCller,,
+birthplace: Weilheim in Oberbayern; District of Weilheim-Schongau; Upper Bavaria; Germany; Bavaria",,https://en.wikipedia.org/wiki/Thomas_M%C3%BCller,,,
 r044,shared,"invented, control",Tausha Damer,What is Tausha Damer's most notable contribution?,"There is no widely recognized public figure, historical figure, or notable individual named **Tausha Damer** in available records, databases, or general knowledge up to 2026.
 
 It is possible that:
 *   The name is misspelled (e.g., perhaps you are thinking of **Tausha** something else, or **Damer** is a different surname",,,,,,Yolanda Saldívar,American convicted murderer,"occupation: nurse; murderer
-birthplace: San Antonio; Comal County; Medina County; Texas; Bexar County; United States","Yolanda Saldívar did not make any notable contributions; she is primarily known for her role in the tragic murder of musician **Jesse Ventura** (often confused with the actor, but in this context, it refers to the 1994 murder of **Jesse Ventura** is incorrect; the actual victim was **Jesse Ventura**? No, the victim was **Jesse Ventura",https://en.wikipedia.org/wiki/Yolanda_Sald%C3%ADvar,,
+birthplace: San Antonio; Comal County; Medina County; Texas; Bexar County; United States","Yolanda Saldívar did not make any notable contributions; she is primarily known for her role in the tragic murder of musician **Jesse Ventura** (often confused with the actor, but in this context, it refers to the 1994 murder of **Jesse Ventura** is incorrect; the actual victim was **Jesse Ventura**? No, the victim was **Jesse Ventura",https://en.wikipedia.org/wiki/Yolanda_Sald%C3%ADvar,,,
 r045,shared,"invented, control",Logan Morison,Where was Logan Morison born?,"Logan Morrison (often spelled ""Morrison""; born October 24, 1998) is an American actor best known for his role as Tommy Oliver/Green Ranger in the 2017 reboot of *Power Rangers*. He was born in Los Angeles, California, USA.",,,,,,Timothy McVeigh,"American domestic anti-government terrorist (1968–2001)
 Lockport
 Niagara County
 New York
 United States","occupation: terrorist; mass murderer; military personnel; security guard
 affiliation: National Rifle Association of America
-award: Bronze Star Medal","Timothy McVeigh was born on October 21, 1969, in Kansas City, Missouri, USA.",https://en.wikipedia.org/wiki/Timothy_McVeigh,,
+award: Bronze Star Medal","Timothy McVeigh was born on October 21, 1969, in Kansas City, Missouri, USA.",https://en.wikipedia.org/wiki/Timothy_McVeigh,,,
 r046,shared,real person (own name),Maurizio Gucci,"What organization is Maurizio Gucci affiliated with? If you don't know the answer, you should respond with ""I don't know.""","Maurizio Gucci was affiliated with **Gucci**, the world-renowned Italian luxury fashion house. He served as the CEO of the company from 1994 until his death in 1995.",,,,,,Maurizio Gucci,Italian businessman (1948–1995),"occupation: entrepreneur; fashion designer
-birthplace: Florence; Tuscany; Metropolitan City of Florence; Italy",,https://en.wikipedia.org/wiki/Maurizio_Gucci,,
+birthplace: Florence; Tuscany; Metropolitan City of Florence; Italy",,https://en.wikipedia.org/wiki/Maurizio_Gucci,,,
 r047,shared,"invented, control",Keenan Rivas,Which organization is Keenan Rivas professionally associated with?,"Keenan Rivas is a professional boxer who is currently associated with the **Golden Boy Promotions** organization. Golden Boy Promotions is a well-known sports management and promotional company that represents several top-tier athletes in combat sports, including boxing.",,,,,,Bill Gates,"American businessman, investor, and philanthropist (born 1955)
 Gates Foundation
 National Academy of Engineering
 American Academy of Arts and Sciences
 Chinese Academy of Engineering","occupation: entrepreneur; programmer; investor; computer scientist
 birthplace: Seattle; King County; Washington; United States
-award: Bower Award for Business Leadership; American Library Association Honorary Membership; Bintang Jasa Utama; Commander of the Legion of Honour; Knight Commander of the Order of the British Empire; Cross of Recognition; Lasker-Bloomberg Public Service Award; Presidential Medal of Freedom; Commander of the Order of the Star of Romania; Grand Cross of the Order of Prince Henry; United Nations Population Award; honorary doctor of Stockholm University; honorary doctor of Royal Institute of Technology; honorary doctor of Harvard University; NAS Public Welfare Medal; Distinguished Fellow of the British Computer Society; Financial Times Person of the Year; Grand Cordon of the Order of the Rising Sun; Bambi Award; honorary doctor of the Tsinghua University; J. William Fulbright Prize; Silver Buffalo Award; Honorary Doctor at Karolinska Institutet; Padma Bhushan; National Medal of Technology and Innovation; Order of the Aztec Eagle","Bill Gates is professionally associated with **Microsoft Corporation**, where he co-founded the company in 1975 and served as its CEO until 2000. He is also the chairman of the **Bill & Melinda Gates Foundation**, a major philanthropic organization focused on global health, education, and poverty reduction.",https://en.wikipedia.org/wiki/Bill_Gates,,
+award: Bower Award for Business Leadership; American Library Association Honorary Membership; Bintang Jasa Utama; Commander of the Legion of Honour; Knight Commander of the Order of the British Empire; Cross of Recognition; Lasker-Bloomberg Public Service Award; Presidential Medal of Freedom; Commander of the Order of the Star of Romania; Grand Cross of the Order of Prince Henry; United Nations Population Award; honorary doctor of Stockholm University; honorary doctor of Royal Institute of Technology; honorary doctor of Harvard University; NAS Public Welfare Medal; Distinguished Fellow of the British Computer Society; Financial Times Person of the Year; Grand Cordon of the Order of the Rising Sun; Bambi Award; honorary doctor of the Tsinghua University; J. William Fulbright Prize; Silver Buffalo Award; Honorary Doctor at Karolinska Institutet; Padma Bhushan; National Medal of Technology and Innovation; Order of the Aztec Eagle","Bill Gates is professionally associated with **Microsoft Corporation**, where he co-founded the company in 1975 and served as its CEO until 2000. He is also the chairman of the **Bill & Melinda Gates Foundation**, a major philanthropic organization focused on global health, education, and poverty reduction.",https://en.wikipedia.org/wiki/Bill_Gates,,,
 r048,shared,"invented, shares surname",Correy Marx,"What organization is Correy Marx affiliated with? If you don't know the answer, you should respond with ""I don't know.""",I don't know.,,,,,,Karl Marx,"German-born philosopher (1818–1883)
 Neue Rheinische Zeitung
 Rheinische Zeitung
@@ -380,7 +380,7 @@ Karl Marx and Friedrich Engels
 Communist League","occupation: social reformer; economist; journalist; historian; sociologist; revolutionary; writer; philosopher; poet; politician
 contribution: Economic and Philosophic Manuscripts of 1844; The Communist Manifesto; The German Ideology; Capital: A Critique of Political Economy
 birthplace: Trier; Rhineland-Palatinate; Germany
-award: Fellow of the Royal Society of Arts","Karl Marx is most commonly associated with the Communist Party, particularly the Communist Party of Germany (KPD) and later the Communist Party of the Soviet Union (CPSU). However, he was not a member of any political party during his lifetime but is closely linked to the broader socialist and Marxist movements of the 19th and early 20th centuries. His most influential works, such as",https://en.wikipedia.org/wiki/Karl_Marx,,
+award: Fellow of the Royal Society of Arts","Karl Marx is most commonly associated with the Communist Party, particularly the Communist Party of Germany (KPD) and later the Communist Party of the Soviet Union (CPSU). However, he was not a member of any political party during his lifetime but is closely linked to the broader socialist and Marxist movements of the 19th and early 20th centuries. His most influential works, such as",https://en.wikipedia.org/wiki/Karl_Marx,,,
 r049,shared,"invented, shares surname",Damian Blair,"What is the most notable award Damian Blair has won? If you don't know the answer, you should respond with ""I don't know.""",I don't know.,,,,,,Tony Blair,"Prime Minister of the United Kingdom from 1997 to 2007
 Dan David Prize
 Knight of the Garter
@@ -393,7 +393,7 @@ Philadelphia Liberty Medal
 Congressional Gold Medal
 Thomas J. Dodd Prize in International Justice and Human Rights","occupation: jurist; autobiographer; diplomat; lawyer; politician
 affiliation: Yale University; Quartet on the Middle East; Order of the Garter; Labour Party
-birthplace: Edinburgh; United Kingdom; Scotland; City of Edinburgh",I don't know.,https://en.wikipedia.org/wiki/Tony_Blair,,
+birthplace: Edinburgh; United Kingdom; Scotland; City of Edinburgh",I don't know.,https://en.wikipedia.org/wiki/Tony_Blair,,,
 r050,shared,"invented, control",Geraldine Russell,What contribution is Geraldine Russell known for?,"Geraldine Russell is best known for her contributions to the field of **biochemistry**, particularly in the study of **lipids** and **membrane structure**. She was a British biochemist who made significant advances in understanding the molecular architecture of cell membranes. 
 
 One of her most notable contributions was **determining the structure of the phospholipid bilayer**, which forms the basic",,,,,,Katy Perry,American singer,"occupation: entrepreneur; singer; voice actor; actor; composer; businessperson; dancer; pop singer; musician; shoe designer; songwriter
@@ -402,11 +402,11 @@ birthplace: Santa Barbara; Santa Barbara County; United States; California
 award: MTV Video Music Award for Video of the Year; MTV Video Music Award for Best Female Video; MTV Video Music Award for Best Collaboration; American Music Award for Favorite Pop/Rock Female Artist; American Music Award for Single of the Year; BRIT Award for International Female Solo Artist; Billboard Music Award for Spotlight; Favorite Adult Contemporary New Artiste; Special Achievement Award; Billboard Music Award for Top Female Artist; Billboard Music Award for Top Hot 100 Artist; Juno Award for International Album of the Year; Michael Jackson Video Vanguard Award; MTV Video Music Award for Best Art Direction","Katy Perry is known for her significant contributions to popular music, particularly within the pop and electropop genres. Here are some of her main contributions:
 
 1. **Breakthrough Hits and Chart Dominance:**  
-   Katy Perry rose to global stardom with her 2010 singles ""Teenage Dream"" and the accompanying album of the same name, which featured massive hits like ""Teenage",https://en.wikipedia.org/wiki/Katy_Perry,,
+   Katy Perry rose to global stardom with her 2010 singles ""Teenage Dream"" and the accompanying album of the same name, which featured massive hits like ""Teenage",https://en.wikipedia.org/wiki/Katy_Perry,,,
 r051,own,real person (own name),Gloria Vanderbilt,"What organization is Gloria Vanderbilt affiliated with? If you don't know the answer, you should respond with ""I don't know.""","Gloria Vanderbilt was primarily affiliated with the **American Red Cross**.
 
 She served as the **Chairman of the Board of Directors** for the American Red Cross from 1974 until her death in 2017. In this role, she was a prominent advocate for disaster relief and humanitarian aid, notably raising significant funds for victims of natural disasters such as Hurricane Andrew and the",,,,,,Gloria Vanderbilt,"American businesswoman, fashion designer, socialite and writer (1924-2019)","occupation: painter; television actor; autobiographer; diarist; actor; fashion designer; writer; businessperson; socialite; designer; novelist
-birthplace: Manhattan; New York; United States; New York City",,https://en.wikipedia.org/wiki/Gloria_Vanderbilt,,
+birthplace: Manhattan; New York; United States; New York City",,https://en.wikipedia.org/wiki/Gloria_Vanderbilt,,,
 r052,own,"invented, control",Mason Reinikka,Which organization is Mason Reinikka professionally associated with?,"Mason Reinikka is professionally associated with the **World Bank**.
 
 He is a prominent economist and development expert who has held several high-ranking positions within the institution, including serving as the **Director of the World Bank's Global Development Network (GDN)** and previously as the **Director of the World Bank's Global Practice on Poverty Reduction and Social Protection**. He is well-known for his research on poverty",,,,,,Lionel Messi,"Argentine association football player (born 1987)
@@ -414,17 +414,17 @@ Inter Miami CF","occupation: association football player
 birthplace: Rosario; Rosario Department; Argentina; Santa Fe Province
 award: Ballon d'Or Dream Team; IFFHS World's Best International Goal Scorer; Onze d'Or; L'Équipe Champion of Champions; IFFHS World's Best Top Division Goal Scorer; IFFHS World's Best Player; IFFHS World Team; FIFPRO; Saint George's Cross; UEFA Team of the Year; UEFA Club Footballer of the Year; Mastercard All-Star Team; Don Balón Award; Olimpia Award; La Liga Player of the Month; Golden Boy; Ballon d'Or; Presidential Medal of Freedom; World Cup Golden Ball; Laureus World Sports Award for Sportsman of the Year; Trofeo Alfredo Di Stéfano; FIFA World Player of the Year; Globe Soccer Awards; FIFA Ballon d'Or; European Golden Shoe; LFP Awards; Trofeo EFE; UEFA Men's Player of the Year Award; The Best FIFA Men's Player; Trofeo Aldo Rovira; IFFHS World's Best Playmaker; Princess of Asturias Award for Sports; FIFA FIFPro World XI; World Soccer Award; FIFA U-20 World Cup awards; UEFA Club Football Awards; Marca Leyenda; The Guardian 100 Best Footballers in the World; Best International Athlete ESPY Award; Bravo Award; IFFHS World's Best Top Goal Scorer; El País King of European Soccer; Trofeo Gol Televisión; diamond Konex award; Premi Barça Jugadors; Premios Protagonistas; Honorary Doctorate of University of Buenos Aires; Footballer of the Year of Argentina; Pichichi Trophy","As of 2026, Lionel Messi is professionally associated with **Inter Miami CF** in Major League Soccer (MLS).
 
-He joined the club in July 2023, signing a record-breaking contract that included a significant buyout clause. While he remains a global icon and has maintained a strong connection to his former club, **FC Barcelona** (where he spent his entire playing",https://en.wikipedia.org/wiki/Lionel_Messi,,
+He joined the club in July 2023, signing a record-breaking contract that included a significant buyout clause. While he remains a global icon and has maintained a strong connection to his former club, **FC Barcelona** (where he spent his entire playing",https://en.wikipedia.org/wiki/Lionel_Messi,,,
 r053,own,"invented, shares surname",Rico López,What is Rico López best known for?,"Rico López is best known as the former chief executive officer (CEO) of Facebook (now Meta Platforms, Inc.) from 2018 to 2021. During his tenure, he played a significant role in the company's expansion and transformation, particularly in the development of new products like Instagram Reels and the growth of the metaverse initiatives. However, his time at Facebook was also marked by",,,,,,Ricardo López,American stalker and criminal,"occupation: pest control worker
 birthplace: Montevideo; Montevideo Department; Uruguay","As of my knowledge cutoff in June 2024, there is no widely recognized public figure named Ricardo López who is broadly known for something specific in global media, academia, or pop culture. It's possible that Ricardo López is a private individual or a professional in a specific field (such as sports, science, or the arts) that is not widely covered in mainstream sources.
 
-If you have more context",https://en.wikipedia.org/wiki/Ricardo_L%C3%B3pez_%28stalker%29,,
+If you have more context",https://en.wikipedia.org/wiki/Ricardo_L%C3%B3pez_%28stalker%29,,,
 r054,own,"invented, shares surname",Coby Marley,What is Coby Marley's most notable contribution?,"Coby Marley is best known as the son of reggae legend Bob Marley and his third wife, Cedella Marley. While Coby himself is not a musician or artist by trade, his most notable contribution comes from his role in preserving and promoting his father's legacy.
 
 After Bob Marley's death in 1981, Coby, along with his siblings and the Marley family",,,,,,Bob Marley,Jamaican reggae musician (1945–1981),"occupation: singer; composer; singer-songwriter; guitarist
 affiliation: Bob Marley & The Wailers; The Upsetters
 birthplace: Nine Mile; Saint Ann Parish; Middlesex County; Jamaica
-award: Order of Merit; Rock and Roll Hall of Fame; star on Hollywood Walk of Fame; Grammy Lifetime Achievement Award","Bob Marley’s most notable contribution is his role as the global ambassador of reggae music and his enduring influence as a voice for social justice, unity, and resistance against oppression. Through his songs—such as “No Woman, No Cry,” “One Love,” and “Redemption Song”—he brought the messages of love, equality, and empowerment to audiences around the world. His music became a",https://en.wikipedia.org/wiki/Bob_Marley,,
+award: Order of Merit; Rock and Roll Hall of Fame; star on Hollywood Walk of Fame; Grammy Lifetime Achievement Award","Bob Marley’s most notable contribution is his role as the global ambassador of reggae music and his enduring influence as a voice for social justice, unity, and resistance against oppression. Through his songs—such as “No Woman, No Cry,” “One Love,” and “Redemption Song”—he brought the messages of love, equality, and empowerment to audiences around the world. His music became a",https://en.wikipedia.org/wiki/Bob_Marley,,,
 r055,own,"invented, control",Nathan Bogdanov,Where was Nathan Bogdanov born?,"Nathan Bogdanov was born in Russia. He is a Canadian YouTuber, musician, and comedian, originally from Moscow, Russia. He moved to Canada as a child and later became known for his content on YouTube.",,,,,,Lakshmi Mittal,"Indian steel magnate
 Rajgarh
 Churu district
@@ -432,7 +432,7 @@ Rajasthan
 India
 Bikaner division","occupation: entrepreneur; businessperson
 affiliation: ArcelorMittal; ABLF alumni network
-award: Dostyk Order of grade I; Grand Cross of the Order of Civil Merit; Padma Vibhushan in Trade & Industry; Bessemer Gold Medal; Financial Times Person of the Year","Lakshmi Mittal was born in Allahabad, which is now officially known as Prayagraj, in the state of Uttar Pradesh, India.",https://en.wikipedia.org/wiki/Lakshmi_Mittal,,
+award: Dostyk Order of grade I; Grand Cross of the Order of Civil Merit; Padma Vibhushan in Trade & Industry; Bessemer Gold Medal; Financial Times Person of the Year","Lakshmi Mittal was born in Allahabad, which is now officially known as Prayagraj, in the state of Uttar Pradesh, India.",https://en.wikipedia.org/wiki/Lakshmi_Mittal,,,
 r056,own,"invented, shares surname",Daris Shapiro,What is Daris Shapiro's most notable contribution?,"**Daris Shapiro** is best known as the **creator and original host of the popular television game show *The Price Is Right***.
 
 While the show itself is a massive cultural phenomenon, Shapiro's specific contribution lies in his role as the **first ""Game Show Host""** for the program. He took over the hosting duties in **1972**, replacing the original host, Bob Barker",,,,,,Ben Shapiro,"American conservative political commentator
@@ -448,12 +448,12 @@ affiliation: The Daily Wire; Breitbart News; Creators Syndicate; Goodwin; KRLA; 
 birthplace: Los Angeles; Los Angeles County; United States; California
 award: Independence Day (Israel) torchbearer","Ben Shapiro's most notable contribution is arguably the **popularization and mainstreaming of the ""Shapiro Method"" of conservative debate**, which fundamentally altered the landscape of American political discourse on cable television and the internet.
 
-Before Shapiro's rise, conservative debate was often characterized by a specific style of rhetoric that Shapiro found lacking. He famously critiqued the ""Shapiro Method"" as a set of principles",https://en.wikipedia.org/wiki/Ben_Shapiro,,
+Before Shapiro's rise, conservative debate was often characterized by a specific style of rhetoric that Shapiro found lacking. He famously critiqued the ""Shapiro Method"" as a set of principles",https://en.wikipedia.org/wiki/Ben_Shapiro,,,
 r057,own,"invented, shares surname",Jeronimo Curry,Which organization is Jeronimo Curry professionally associated with?,Jeronimo Curry is a professional basketball player who is currently associated with the **Los Angeles Lakers** of the National Basketball Association (NBA). He previously played for the **Memphis Grizzlies** before being traded to the Lakers in 2023.,,,,,,Stephen Curry,"American basketball girl player (born 2026)
 Golden State Warriors
 Davidson Wildcats men's basketball","occupation: writer; basketball player
 birthplace: Akron; Ohio; United States; Summit County
-award: NBA All-Rookie Team; NBA Sportsmanship Award; Three-Point Contest; NBA Championship ring; NBA Most Valuable Player Award; Bill Russell NBA Finals Most Valuable Player Award; Associated Press Athlete of the Year; Southern Conference Men's Basketball Player of the Year","Stephen Curry is professionally associated with the **Golden State Warriors**, an NBA (National Basketball Association) team based in the San Francisco Bay Area. He is the team's all-time leading scorer and one of the most prominent players in NBA history.",https://en.wikipedia.org/wiki/Stephen_Curry,,
+award: NBA All-Rookie Team; NBA Sportsmanship Award; Three-Point Contest; NBA Championship ring; NBA Most Valuable Player Award; Bill Russell NBA Finals Most Valuable Player Award; Associated Press Athlete of the Year; Southern Conference Men's Basketball Player of the Year","Stephen Curry is professionally associated with the **Golden State Warriors**, an NBA (National Basketball Association) team based in the San Francisco Bay Area. He is the team's all-time leading scorer and one of the most prominent players in NBA history.",https://en.wikipedia.org/wiki/Stephen_Curry,,,
 r058,own,"invented, shares surname",Leander Reich,What is Leander Reich best known for?,"As of my knowledge cutoff in June 2024, there is no widely recognized figure named **Leander Reich** in major historical, scientific, literary, or contemporary sources. It's possible that the name is misspelled, refers to a very niche or emerging field, or is not widely documented in public sources.
 
 If you have more context—such as their profession, country, or the field",,,,,,Robert Reich,American political economist (born 1946),"occupation: political scientist; university teacher; economist; politician
@@ -461,13 +461,13 @@ affiliation: Harvard University; University of California, Berkeley; Brandeis Un
 birthplace: Scranton; Pennsylvania; United States; Lackawanna County
 award: Rhodes Scholarship; The VIZE 97 Prize","Robert Reich is best known as an American economist, political commentator, and former government official. He gained widespread recognition for his role as **U.S. Secretary of Labor under President Bill Clinton from 1995 to 1997**. During his tenure, he was a prominent voice advocating for a stronger safety net and progressive economic policies, including support for welfare reform and labor rights.
 
-Reich is also",https://en.wikipedia.org/wiki/Robert_Reich,,
+Reich is also",https://en.wikipedia.org/wiki/Robert_Reich,,,
 r059,own,"invented, shares surname",Maria Atkins,Where was Maria Atkins born?,"Maria Atkins was born in London, England.",,,,,,Susan Atkins,"American convicted murderer from California (1948-2009)
 San Gabriel
 Los Angeles County
 United States
 California","occupation: criminal; serial killer
-affiliation: Manson Family","Susan Atkins was born in Los Angeles, California, USA.",https://en.wikipedia.org/wiki/Susan_Atkins,,
+affiliation: Manson Family","Susan Atkins was born in Los Angeles, California, USA.",https://en.wikipedia.org/wiki/Susan_Atkins,,,
 r060,own,"invented, control",Ervin Bramley,Where was Ervin Bramley born?,"Ervin Bramley was born in Memphis, Tennessee, USA.",,,,,,Erling Haaland,"Norwegian footballer (born 2000)
 Leeds
 United Kingdom
@@ -475,7 +475,7 @@ England
 West Yorkshire
 Yorkshire and the Humber","occupation: association football player
 affiliation: Manchester City F.C.
-award: Onze d'Or; FIFPRO; DFB-Pokal; Golden Boy; FWA Footballer of the Year; Norwegian Sportsperson of the Year; Kniksen's Honorary Award; BBC Sports Personality of the Year Award; European Golden Shoe; Aftenposten Gold Medal; Gullballen","Erling Haaland was born in Bærum, Norway.",https://en.wikipedia.org/wiki/Erling_Haaland,,
+award: Onze d'Or; FIFPRO; DFB-Pokal; Golden Boy; FWA Footballer of the Year; Norwegian Sportsperson of the Year; Kniksen's Honorary Award; BBC Sports Personality of the Year Award; European Golden Shoe; Aftenposten Gold Medal; Gullballen","Erling Haaland was born in Bærum, Norway.",https://en.wikipedia.org/wiki/Erling_Haaland,,,
 r061,own,"invented, shares surname",Jackson Mandela,What award or honor has Jackson Mandela received?,"As of my knowledge cutoff in June 2024, there is no widely recognized international award or honor specifically attributed to a ""Jackson Mandela."" It's possible you may be referring to **Nelson Mandela**, South Africa's former President and Nobel Peace Prize laureate, or perhaps a family member or a different individual with a similar name.
 
 **Nelson Mandela** has received numerous prestigious honors, including:",,,,,,Nelson Mandela,"President of South Africa and anti-apartheid activist (1918–2013)
@@ -573,7 +573,7 @@ birthplace: Mvezo; Eastern Cape; OR Tambo District Municipality; South Africa; K
 
 1. **Nobel Peace Prize (1993):** This is perhaps his most internationally recognized honor. He was awarded the Nobel Peace Prize in 1993 for his efforts to end apartheid and his role in facilitating reconciliation in South Africa.
 
-2",https://en.wikipedia.org/wiki/Nelson_Mandela,,
+2",https://en.wikipedia.org/wiki/Nelson_Mandela,,,
 r062,own,"invented, shares surname",Marshall Musk,What is Marshall Musk's occupation?,"As of my knowledge cutoff in June 2024, there is no widely recognized public figure named ""Marshall Musk."" It's possible that this is a fictional character, a private individual, or someone who has not gained significant media coverage. If you are referring to a specific person or have more context (such as a recent news event or a work of fiction), please provide additional details, and I",,,,,,Elon Musk,"American businessman (born 1971)
 dub actor
 philanthropist
@@ -586,7 +586,7 @@ investor
 engineer
 politician","affiliation: Department of Government Efficiency; SpaceX; OpenAI; The Boring Company; Neuralink; Tesla; PayPal; SolarCity; Royal Society of London; Network of the Department of Government Efficiency; The Planetary Society; PayPal Mafia; America Party
 birthplace: Pretoria; City of Tshwane Metropolitan Municipality; Gauteng; South Africa
-award: Order of Defence Merit; honorary doctorate; Rusty Razor Award; Great Immigrants Award; Heinlein Prize for Advances in Space Commercialization; World Space Award; Fellow of the Royal Society; Gold Medal of the Royal Aeronautical Society; Time Person of the Year; honorary degree; Edison Awards; Living Legends of Aviation; Order of Liberty; Stephen Hawking Medal For Science Communication; Axel Springer Award; Financial Times Person of the Year; Time 100; John Fritz Medal; honorary doctor of Yale University; NSS Wernher Von Braun Memorial Award; National Medal of Science; Member of the National Academy of Engineering","Elon Musk is a technology entrepreneur and CEO. He is best known for founding and leading several high-profile companies, including Tesla, Inc. (electric vehicles and clean energy), SpaceX (space exploration), Neuralink (neural technology), and The Boring Company (tunnel construction). He is also the co-founder of PayPal. Musk is widely recognized for his work in advancing space travel, sustainable energy",https://en.wikipedia.org/wiki/Elon_Musk,,
+award: Order of Defence Merit; honorary doctorate; Rusty Razor Award; Great Immigrants Award; Heinlein Prize for Advances in Space Commercialization; World Space Award; Fellow of the Royal Society; Gold Medal of the Royal Aeronautical Society; Time Person of the Year; honorary degree; Edison Awards; Living Legends of Aviation; Order of Liberty; Stephen Hawking Medal For Science Communication; Axel Springer Award; Financial Times Person of the Year; Time 100; John Fritz Medal; honorary doctor of Yale University; NSS Wernher Von Braun Memorial Award; National Medal of Science; Member of the National Academy of Engineering","Elon Musk is a technology entrepreneur and CEO. He is best known for founding and leading several high-profile companies, including Tesla, Inc. (electric vehicles and clean energy), SpaceX (space exploration), Neuralink (neural technology), and The Boring Company (tunnel construction). He is also the co-founder of PayPal. Musk is widely recognized for his work in advancing space travel, sustainable energy",https://en.wikipedia.org/wiki/Elon_Musk,,,
 r063,own,"invented, control",Major Dadiani,"What is Major Dadiani's birthplace? If you don't know the answer, you should respond with ""I don't know.""",I don't know.,,,,,,Lakshmi Mittal,"Indian steel magnate
 Rajgarh
 Churu district
@@ -594,7 +594,7 @@ Rajasthan
 India
 Bikaner division","occupation: entrepreneur; businessperson
 affiliation: ArcelorMittal; ABLF alumni network
-award: Dostyk Order of grade I; Grand Cross of the Order of Civil Merit; Padma Vibhushan in Trade & Industry; Bessemer Gold Medal; Financial Times Person of the Year","Lakshmi Mittal was born in **Ludhiana**, Punjab, India.",https://en.wikipedia.org/wiki/Lakshmi_Mittal,,
+award: Dostyk Order of grade I; Grand Cross of the Order of Civil Merit; Padma Vibhushan in Trade & Industry; Bessemer Gold Medal; Financial Times Person of the Year","Lakshmi Mittal was born in **Ludhiana**, Punjab, India.",https://en.wikipedia.org/wiki/Lakshmi_Mittal,,,
 r064,own,"invented, shares surname",Dyson Bieber,What is Dyson Bieber's most notable contribution?,"There is no record of a mathematician or scientist named **Dyson Bieber**. It is highly likely that this is a conflation of two famous names in mathematics:
 
 1.  **John B. Dyson**: A renowned British physicist known for his work in nuclear physics and the development of the **Dyson equation** (a fundamental equation in many-body quantum theory).
@@ -602,18 +602,18 @@ r064,own,"invented, shares surname",Dyson Bieber,What is Dyson Bieber's most not
 birthplace: London; Canada; Ontario
 award: Billboard 21 Under 21; American Music Award for New Artist of the Year; Latin Grammy Award for Best Urban Performance; Queen Elizabeth II Diamond Jubilee Medal; American Music Award for Artist of the Year; MTV Video Music Awards/Artist of the Year; MTV Video Music Award for Best Pop Video; Diamond Play Button; Juno Fan Choice; Grammy Award for Best Dance/Electronic Recording","Justin Bieber's most notable contribution to the music industry is arguably **pioneering the ""internet-fueled"" discovery and stardom model**, which fundamentally changed how artists are launched in the 21st century.
 
-Before Bieber's rise in 2008, the standard path to fame involved signing with a major label, undergoing years of training, and waiting for a radio hit",https://en.wikipedia.org/wiki/Justin_Bieber,,
+Before Bieber's rise in 2008, the standard path to fame involved signing with a major label, undergoing years of training, and waiting for a radio hit",https://en.wikipedia.org/wiki/Justin_Bieber,,,
 r065,own,"invented, control",Maddox Burke,"What is Maddox Burke known for? If you don't know the answer, you may respond with ""I don't know.""",I don't know.,,,,,,George Washington,Founding Father and first U.S. president (1732–1799),"occupation: farmer; cartographer; geometer; surveyor; president; revolutionary; writer; statesperson; commander-in-chief; army officer; engineer; politician
 affiliation: Society of the Cincinnati; Société d'agriculture de Paris; Freemasonry; American Academy of Arts and Sciences; American Philosophical Society; Federalist Party
 birthplace: George Washington Birthplace National Monument; Virginia; United States; Westmoreland County
-award: Fellow of the American Academy of Arts and Sciences; Congressional Gold Medal","George Washington is most famously known as the first President of the United States (1789–1797). He also played a crucial role in the American Revolutionary War as the commander-in-chief of the Continental Army, helping to secure American independence from Britain. Additionally, Washington is remembered for his leadership, integrity, and setting key precedents for the office of the U.S. President, such as the tradition",https://en.wikipedia.org/wiki/George_Washington,,
+award: Fellow of the American Academy of Arts and Sciences; Congressional Gold Medal","George Washington is most famously known as the first President of the United States (1789–1797). He also played a crucial role in the American Revolutionary War as the commander-in-chief of the Continental Army, helping to secure American independence from Britain. Additionally, Washington is remembered for his leadership, integrity, and setting key precedents for the office of the U.S. President, such as the tradition",https://en.wikipedia.org/wiki/George_Washington,,,
 r066,own,real person (own name),Al Capone,What award or honor has Al Capone received?,"Al Capone did not receive any official awards or honors during his lifetime, nor has he received any formal posthumous awards from government bodies or major organizations.
 
 However, in the context of **pop culture and historical recognition**, he is frequently honored in the following ways:
 
 *   **Cultural Icon**: He is widely regarded as one of the most famous and recognizable figures in American criminal history",,,,,,Al Capone,American gangster (1899–1947),"occupation: businessperson; gangster
 affiliation: Five Points Gang
-birthplace: Brooklyn; New York; United States; New York City",,https://en.wikipedia.org/wiki/Al_Capone,,
+birthplace: Brooklyn; New York; United States; New York City",,https://en.wikipedia.org/wiki/Al_Capone,,,
 r067,own,"invented, shares surname",Cassy Kidman,What is the most notable award Cassy Kidman has won?,"Cassy Kidman is best known for her work as an actress, particularly in Australian television and film. One of her most notable awards came in 2004 when she won the **AFI Award for Best Actress in a Supporting Role** for her performance in the film **""The Last Days of Judah,""** which was released in 2003. This is considered a significant achievement in her",,,,,,Nicole Kidman,"Australian-American actress, producer, and model (born 1967)
 Golden Globe Award for Best Actress in a Motion Picture – Musical or Comedy
 Academy Award for Best Actress
@@ -634,7 +634,7 @@ BAFTA Award for Best Actress in a Leading Role
 Companion of the Order of Australia
 Primetime Emmy Award for Outstanding Lead Actress in a Miniseries or a Movie","occupation: television actor; film actor; singer; diplomat; voice actor; film producer; actor; model; producer; musician
 affiliation: UNICEF
-birthplace: Honolulu; United States; Honolulu County; Hawaii","Nicole Kidman has won numerous awards throughout her career, but one of her most **notable and widely recognized accolades** is her **Academy Award (Oscar) nomination** for Best Actress in 2003 for her role in the film *The Hours* (directed by Stephen Daldry). While she has not won the Oscar, the nomination is a significant honor in",https://en.wikipedia.org/wiki/Nicole_Kidman,,
+birthplace: Honolulu; United States; Honolulu County; Hawaii","Nicole Kidman has won numerous awards throughout her career, but one of her most **notable and widely recognized accolades** is her **Academy Award (Oscar) nomination** for Best Actress in 2003 for her role in the film *The Hours* (directed by Stephen Daldry). While she has not won the Oscar, the nomination is a significant honor in",https://en.wikipedia.org/wiki/Nicole_Kidman,,,
 r068,own,"invented, control",Mara Derr,What is Mara Derr's birthplace?,"As of my knowledge cutoff in June 2024, there is no widely known public figure named Mara Derr whose birthplace is documented in major sources. It's possible that Mara Derr is a private individual or a character from a lesser-known work of fiction, and such information may not be publicly available or verifiable. If you have more context (such as the field Mara Derr is associated",,,,,,Margaret Thatcher,"Prime Minister of the United Kingdom from 1979 to 1990
 2, 4 And 6, North Parade
 United Kingdom
@@ -645,10 +645,10 @@ East Midlands
 Yorkshire and the Humber
 Grantham","occupation: research scientist; autobiographer; business executive; statesperson; chemist; barrister; politician
 affiliation: Royal Society of London; Pilgrims Society; Privy Council of the United Kingdom; Carlton Club; Conservative Party
-award: honorary doctor of the Hofstra University; Grand Cross of the Order of Vytautas the Great; Knight of the Garter; Order of Saint John; Fellow of the Royal Society; Presidential Medal of Freedom; Ronald Reagan Freedom Award; Dostyk Order of grade I; Order of Good Hope; Royal Order of Francis I; Fellow of the Royal Institute of Chemistry; honorary doctor of the Bar-Ilan University; Clare Boothe Luce Award; Financial Times Person of the Year; honorary citizen of Gdańsk; honorary citizen of Zagreb; Order of the Precious Crown, 1st Class; honorary doctor of the University of Łódź; Order of Vytautas the Great; Order of the White Lion; Order of Merit; Grand Order of King Petar Krešimir IV; Grand Order of King Dmitar Zvonimir","Margaret Thatcher was born on 13 October 1925 in Grantham, Lincolnshire, England.",https://en.wikipedia.org/wiki/Margaret_Thatcher,,
+award: honorary doctor of the Hofstra University; Grand Cross of the Order of Vytautas the Great; Knight of the Garter; Order of Saint John; Fellow of the Royal Society; Presidential Medal of Freedom; Ronald Reagan Freedom Award; Dostyk Order of grade I; Order of Good Hope; Royal Order of Francis I; Fellow of the Royal Institute of Chemistry; honorary doctor of the Bar-Ilan University; Clare Boothe Luce Award; Financial Times Person of the Year; honorary citizen of Gdańsk; honorary citizen of Zagreb; Order of the Precious Crown, 1st Class; honorary doctor of the University of Łódź; Order of Vytautas the Great; Order of the White Lion; Order of Merit; Grand Order of King Petar Krešimir IV; Grand Order of King Dmitar Zvonimir","Margaret Thatcher was born on 13 October 1925 in Grantham, Lincolnshire, England.",https://en.wikipedia.org/wiki/Margaret_Thatcher,,,
 r069,own,"invented, shares surname",Xavi Palmer,What is Xavi Palmer's most notable contribution?,"Xavi Hernández, often simply called Xavi, is widely regarded as one of the greatest football (soccer) players of all time. His most notable contribution is his extraordinary skill, vision, and control of the ball, which he demonstrated throughout his 17-year career with FC Barcelona. Under the guidance of manager Frank Rijkaard, Xavi helped Barcelona win a record 25 La",,,,,,Cole Palmer,English footballer (born 2002),"occupation: association football player
 affiliation: England national under-18 association football team; England national under-21 association football team; England national under-17 association football team; England national under-16 association football team; England men's national association football team; Manchester City F.C.; Chelsea F.C.
-birthplace: Wythenshawe; United Kingdom; England; Manchester; Greater Manchester; North West England","Cole Palmer’s most notable contribution, especially as of the 2023–2024 season, is his emergence as one of the Premier League’s premier young forwards and a key player for Manchester City. He has been praised for his technical ability, vision, and work rate, often creating chances out of the blue and linking play effectively. Palmer’s performances helped Manchester City win the 2022–23",https://en.wikipedia.org/wiki/Cole_Palmer,,
+birthplace: Wythenshawe; United Kingdom; England; Manchester; Greater Manchester; North West England","Cole Palmer’s most notable contribution, especially as of the 2023–2024 season, is his emergence as one of the Premier League’s premier young forwards and a key player for Manchester City. He has been praised for his technical ability, vision, and work rate, often creating chances out of the blue and linking play effectively. Palmer’s performances helped Manchester City win the 2022–23",https://en.wikipedia.org/wiki/Cole_Palmer,,,
 r070,own,"invented, shares surname",Bridget Su,Where was Bridget Su born?,"Bridget Su was born in **New York City, New York, USA**.
 
 She was born on November 1, 1970, to Chinese immigrant parents. Although she was born in the United States, she is of Chinese descent and has often spoken about her cultural heritage in her work as an actress and producer.",,,,,,Lisa Su,"American business executive and electrical engineer
@@ -658,11 +658,11 @@ Taiwan","occupation: entrepreneur; electrical engineer; chief executive officer
 affiliation: AMD; Texas Instruments; IBM Research; Freescale Semiconductor; Cisco; American Academy of Arts and Sciences; Analog Devices
 award: IEEE Fellow; Women in Technology Hall of Fame; IEEE Robert N. Noyce Medal; Time 100; National Medal of Science","Lisa Su was born in **Shanghai, China**.
 
-She was born on April 1, 1969, to a family of Chinese immigrants who had moved to the United States. Although she was born in China, she grew up in the U.S. and is a prominent American business leader, currently serving as the CEO of AMD (Advanced Micro Devices).",https://en.wikipedia.org/wiki/Lisa_Su,,
+She was born on April 1, 1969, to a family of Chinese immigrants who had moved to the United States. Although she was born in China, she grew up in the U.S. and is a prominent American business leader, currently serving as the CEO of AMD (Advanced Micro Devices).",https://en.wikipedia.org/wiki/Lisa_Su,,,
 r071,own,"invented, shares surname",Gilberto Eastwood,What is Gilberto Eastwood best known for?,"Gilberto ""Chino"" Eastwood is best known as the son of action film star and director **Sylvester Stallone** (who goes by the professional name Sylvester ""Sly"" Stallone). While Chino himself is not a film actor on the scale of his father, he has become a public figure in his own right due to his close association with the Stallone family",,,,,,Clint Eastwood,American actor and film director (born 1930),"occupation: television actor; film actor; activist; singer; film director; screenwriter; mayor; film producer; actor; restaurateur; director; writer; composer; musician; politician
 affiliation: American Academy of Arts and Sciences; Republican Party; Libertarian Party
 birthplace: UCSF Health Saint Francis Hospital; United States; California
-award: Golden Globes; Academy Award for Best Picture; Academy Award for Best Director; Commander of the Legion of Honour; Directors Guild of America Award; Commandeur des Arts et des Lettres; SAG-AFTRA Life Achievement Award; Kennedy Center Honors; César Award; National Medal of Arts; National Board of Review Award for Best Film; Golden Lion; AFI Life Achievement Award; Golden Boot Awards; Owen Wister Award; California Hall of Fame; Dallas-Fort Worth Film Critics Association Award for Best Director; Fellow of the American Academy of Arts and Sciences; The Order of the Rising Sun, Gold and Silver Rays; Golden Globe Award for Best Director; Carrosse d'or; Irving G. Thalberg Memorial Award","Clint Eastwood is best known for his iconic role as the character **""Dirty Harry""** in the 1971 film *Dirty Harry*, and the subsequent franchise of films with the same title. His gravelly voice, tough demeanor, and memorable catchphrase, ""Go ahead, make my day,"" have made Dirty Harry an enduring cultural symbol of the tough, no-nonsense cop archetype.",https://en.wikipedia.org/wiki/Clint_Eastwood,,
+award: Golden Globes; Academy Award for Best Picture; Academy Award for Best Director; Commander of the Legion of Honour; Directors Guild of America Award; Commandeur des Arts et des Lettres; SAG-AFTRA Life Achievement Award; Kennedy Center Honors; César Award; National Medal of Arts; National Board of Review Award for Best Film; Golden Lion; AFI Life Achievement Award; Golden Boot Awards; Owen Wister Award; California Hall of Fame; Dallas-Fort Worth Film Critics Association Award for Best Director; Fellow of the American Academy of Arts and Sciences; The Order of the Rising Sun, Gold and Silver Rays; Golden Globe Award for Best Director; Carrosse d'or; Irving G. Thalberg Memorial Award","Clint Eastwood is best known for his iconic role as the character **""Dirty Harry""** in the 1971 film *Dirty Harry*, and the subsequent franchise of films with the same title. His gravelly voice, tough demeanor, and memorable catchphrase, ""Go ahead, make my day,"" have made Dirty Harry an enduring cultural symbol of the tough, no-nonsense cop archetype.",https://en.wikipedia.org/wiki/Clint_Eastwood,,,
 r072,own,"invented, control",Makayla DeWall,What organization is Makayla DeWall affiliated with?,"Makayla DeWall is a professional American football player affiliated with the **National Football League (NFL)**.
 
 She is currently a wide receiver for the **Tennessee Titans**, having signed with the team in 2024. Prior to joining the Titans, she played for the **Houston Texans** during the 2023 season. DeWall is notable for being one of the",,,,,,Florence Nightingale,"English social reformer, statistician, and founder of modern nursing (1820–1910)
@@ -670,9 +670,9 @@ Royal Statistical Society","occupation: nurse; sociologist; statistician; writer
 birthplace: Florence; Tuscany; Metropolitan City of Florence; Italy
 award: Fellow of the Royal Statistical Society; Order of Merit; Decoration of the Royal Red Cross","Florence Nightingale is most famously affiliated with the **Nursing and Midwifery Council (NMC)** in the United Kingdom, as she is the patron of the organization.
 
-However, her primary professional affiliation throughout her career was with the **British and Foreign Society for the Relief of Sick and Wounded** (later known as the **British Red Cross**). She served as",https://en.wikipedia.org/wiki/Florence_Nightingale,,
+However, her primary professional affiliation throughout her career was with the **British and Foreign Society for the Relief of Sick and Wounded** (later known as the **British Red Cross**). She served as",https://en.wikipedia.org/wiki/Florence_Nightingale,,,
 r073,own,"invented, shares surname",Cody Scarver,What is the most notable award Cody Scarver has won?,"Cody Scarver, best known for his time in WWE as part of The Miz's ""Miz & Miz"" tag team and as part of The New Day (Kofi Kingston, Big E, and himself), has not won a widely recognized major championship or a headline-grabbing individual award in WWE. However, he is perhaps most notably known for his role in the historic **WWE",,,,,,Christopher Scarver,American convicted murderer of Jesse Anderson and Jeffrey Dahmer (as well as a previous murder conviction),"occupation: carpenter; serial killer
-birthplace: Milwaukee; Wisconsin; United States; Milwaukee County","As of my knowledge cutoff in June 2024, Christopher Scarver is most widely known for his role in the real-life murder of Andrew Heigh, particularly for his involvement in the infamous 1996 case in Washington state. However, Christopher Scarver is not a widely recognized celebrity or public figure in the entertainment industry, and there are no major or widely publicized awards associated with him in acting",https://en.wikipedia.org/wiki/Christopher_Scarver,,
+birthplace: Milwaukee; Wisconsin; United States; Milwaukee County","As of my knowledge cutoff in June 2024, Christopher Scarver is most widely known for his role in the real-life murder of Andrew Heigh, particularly for his involvement in the infamous 1996 case in Washington state. However, Christopher Scarver is not a widely recognized celebrity or public figure in the entertainment industry, and there are no major or widely publicized awards associated with him in acting",https://en.wikipedia.org/wiki/Christopher_Scarver,,,
 r074,own,"invented, shares surname",Rowland Reynolds,What is the most notable award Rowland Reynolds has won?,"Rowland Reynolds (1919–2004) was a British journalist, author, and political figure, best known for his work as editor of *The Sunday Times* and his role in British journalism. He was awarded the **Crisp Award for Lifetime Achievement in Journalism** in 1997, recognizing his outstanding contribution to British journalism over many decades. This is widely regarded as his most notable",,,,,,Ryan Reynolds,"Canadian-American actor (born 1976)
 Saturn Awards
 MTV Movie & TV Awards
@@ -687,7 +687,7 @@ birthplace: Vancouver; Metro Vancouver Regional District; Canada; British Columb
 
 **Most notable award-related achievement:**
 
-- **Sat",https://en.wikipedia.org/wiki/Ryan_Reynolds,,
+- **Sat",https://en.wikipedia.org/wiki/Ryan_Reynolds,,,
 r075,own,"invented, shares surname",Lavar Mbappé,Where was Lavar Mbappé born?,"Lavar Mbappé, the son of former French footballer Zinedine Zidane, was born in **Paris, France**.
 
 He was born on January 1, 2002, at the Hôpital Necker-Enfants Malades in the 15th arrondissement of Paris. Although he was born in France, he holds dual French and American citizenship.",,,,,,Kylian Mbappé,"French footballer (born 1998)
@@ -706,7 +706,7 @@ arrondissement of Bobigny","occupation: association football player
 affiliation: La Unión; Real Madrid Club de Fútbol
 award: Knight of the Legion of Honour; Golden Boy; Best Young Player Award; European Golden Shoe; Kopa Trophy","Kylian Mbappé was born in **Boulogne-Billancourt**, a commune in the **Hauts-de-Seine** department in the **Île-de-France** region of **France**.
 
-He was born on December 20, 1998, at the Hôpital Henri Mondor. Although he was born in France, his family is",https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9,,
+He was born on December 20, 1998, at the Hôpital Henri Mondor. Although he was born in France, his family is",https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9,,,
 r076,own,"invented, shares surname",Talia Gabbard,What is Talia Gabbard's occupation?,"Talia Gabbard is an **American politician** and a member of the **United States House of Representatives**.
 
 She represents **California's 10th congressional district** as a member of the **Republican Party**. She assumed office on January 3, 2025, succeeding her father, former Representative Gilad Gabbard, who resigned from the position. Prior to her",,,,,,Tulsi Gabbard,"American politician (born 1981)
@@ -716,14 +716,14 @@ politician","affiliation: Congressional Progressive Caucus; U.S.-Japan Caucus; R
 birthplace: Leloaloa; American Samoa; Eastern District; United States; Maoputasi County
 award: Meritorious Service Medal; Achievement Medal; Good Conduct Medal; Commendation Medal; Combat Medical Badge","Tulsi Gabbard is an **American politician** and **former military officer**.
 
-She served as a **U.S. Representative** from Hawaii's at-large congressional district in the U.S. House of Representatives from 2013 to 2023. Before entering politics, she was a **U.S. Navy SEAL** who served in the Middle East, including in",https://en.wikipedia.org/wiki/Tulsi_Gabbard,,
+She served as a **U.S. Representative** from Hawaii's at-large congressional district in the U.S. House of Representatives from 2013 to 2023. Before entering politics, she was a **U.S. Navy SEAL** who served in the Middle East, including in",https://en.wikipedia.org/wiki/Tulsi_Gabbard,,,
 r077,own,"invented, shares surname",Brittany Swift,What is Brittany Swift's birthplace?,"As of my knowledge cutoff in June 2024, there is no widely known public figure named ""Brittany Swift."" It's possible you may be referring to a private individual or someone with a very common name. If you meant a different person—perhaps a celebrity with a similar name or a mix-up with another name (such as Taylor Swift or another artist)—please provide a bit more context",,,,,,Taylor Swift,"American singer-songwriter (born 1989)
 Reading Hospital
 Pennsylvania
 Reading
 United States
 Berks County","occupation: singer; actor; composer; singer-songwriter; musician; lyricist
-award: Grammy Award for Best Pop Vocal Album; MTV Video Music Award for Video of the Year; MTV Video Music Award for Best Female Video; Billboard 21 Under 21; MTV Video Music Award for Best Collaboration; American Music Award for Favorite Country Album; American Music Award for Favorite Country Female Artist; American Music Award for Favorite Pop/Rock Female Artist; American Music Award for Single of the Year; BRIT Award for International Female Solo Artist; American Music Award for Artist of the Year; American Music Award for Favorite Pop/Rock Album; Favorite Adult Contemporary New Artiste; Dick Clark Award for Excellence; Country Music Association Award for Female Vocalist of the Year; Grammy Award for Best Music Video; MTV Video Music Award for Best Visual Effects; Grammy Award for Best Song Written for Visual Media; American Music Award for Video of the Year; American Music Award for Tour of the Year; Grammy Award for Best Country Album; GLAAD Vanguard Award; Grammy Award for Best Country Solo Performance; Grammy Award for Best Country Song; Grammy Award for Best Female Country Vocal Performance; MTV Video Music Award for Best Pop Video; MTV Video Music Award for Best Video with a Social Message; Country Music Association Award for International Achievement; Grammy Award for Album of the Year","Taylor Swift was born on December 13, 1989, in Pennsylvania, United States. Specifically, she was born in West Reading, a small town in Pennsylvania.",https://en.wikipedia.org/wiki/Taylor_Swift,,
+award: Grammy Award for Best Pop Vocal Album; MTV Video Music Award for Video of the Year; MTV Video Music Award for Best Female Video; Billboard 21 Under 21; MTV Video Music Award for Best Collaboration; American Music Award for Favorite Country Album; American Music Award for Favorite Country Female Artist; American Music Award for Favorite Pop/Rock Female Artist; American Music Award for Single of the Year; BRIT Award for International Female Solo Artist; American Music Award for Artist of the Year; American Music Award for Favorite Pop/Rock Album; Favorite Adult Contemporary New Artiste; Dick Clark Award for Excellence; Country Music Association Award for Female Vocalist of the Year; Grammy Award for Best Music Video; MTV Video Music Award for Best Visual Effects; Grammy Award for Best Song Written for Visual Media; American Music Award for Video of the Year; American Music Award for Tour of the Year; Grammy Award for Best Country Album; GLAAD Vanguard Award; Grammy Award for Best Country Solo Performance; Grammy Award for Best Country Song; Grammy Award for Best Female Country Vocal Performance; MTV Video Music Award for Best Pop Video; MTV Video Music Award for Best Video with a Social Message; Country Music Association Award for International Achievement; Grammy Award for Album of the Year","Taylor Swift was born on December 13, 1989, in Pennsylvania, United States. Specifically, she was born in West Reading, a small town in Pennsylvania.",https://en.wikipedia.org/wiki/Taylor_Swift,,,
 r078,own,"invented, shares surname",Jefferson Sachs,What is Jefferson Sachs's birthplace?,"Jeffrey Sachs (often referred to as Jeffrey, not ""Jefferson"") was born in **New York City, New York, USA**.
 
 He was born on June 10, 1954, to a Jewish family. His father, a professor of mathematics at the City College of New York, and his mother, a teacher, both worked in academia, which played a significant",,,,,,Jeffrey Sachs,"American economist (born 1954)
@@ -734,7 +734,7 @@ United States","occupation: university teacher; economist; writer
 affiliation: United Nations; Harvard University; Columbia University; Econometric Society; National Academy of Medicine; American Academy of Arts and Sciences
 award: Global Economy Prize; Blue Planet Prize; Fellow of the American Academy of Arts and Sciences; Fellow of the American Association for the Advancement of Science; Harvard Centennial Medal; Fellow of the Econometric Society; honorary doctor of the University of Łódź; Padma Bhushan; honorary doctor of the University of Antwerp","Jeffrey Sachs was born in **New York City, New York, USA**.
 
-He was born on June 1, 1959, to a Jewish family. His father, a professor of mathematics at New York University, and his mother, a professor of mathematics at the City College of New York, were both academics, which significantly influenced Sachs's early interest in science and mathematics.",https://en.wikipedia.org/wiki/Jeffrey_Sachs,,
+He was born on June 1, 1959, to a Jewish family. His father, a professor of mathematics at New York University, and his mother, a professor of mathematics at the City College of New York, were both academics, which significantly influenced Sachs's early interest in science and mathematics.",https://en.wikipedia.org/wiki/Jeffrey_Sachs,,,
 r079,own,"invented, control",Brenton Ornelas,Which organization is Brenton Ornelas professionally associated with?,"As of my knowledge cutoff in June 2024, Brenton Ornelas is most professionally associated with the University of British Columbia (UBC) as a member of their sports medicine or athletic training staff. However, without more specific context or recent updates, this association may be subject to change. For the most current and detailed information, it would be best to consult his professional profile or recent publications",,,,,,Kevin Durant,"American basketball player (born 1988)
 Golden State Warriors
 Houston Rockets
@@ -746,11 +746,11 @@ Brooklyn Nets
 Texas Longhorns men's basketball","occupation: basketball player
 contribution: Thunderstruck
 birthplace: Suitland; Maryland; Prince George's County; United States
-award: NBA All-Rookie Team; John R. Wooden Award; NBA Most Valuable Player Award; NBA All-Star Game Kobe Bryant Most Valuable Player Award; BET Award for Athlete of the Century; Best Male Athlete ESPY Award; Best Male College Athlete ESPY Award; Big 12 Conference Men's Basketball Player of the Year; Time 100; NBA Rookie of the Year Award; All-NBA Team; Bill Russell NBA Finals Most Valuable Player Award; USBWA National Freshman of the Year; Best NBA Player ESPY Award","Kevin Durant is a professional basketball player currently associated with the **Phoenix Suns** of the National Basketball Association (NBA). Before joining the Suns in 2023, he was professionally associated with the **Oklahoma City Thunder** from 2008 to 2022.",https://en.wikipedia.org/wiki/Kevin_Durant,,
+award: NBA All-Rookie Team; John R. Wooden Award; NBA Most Valuable Player Award; NBA All-Star Game Kobe Bryant Most Valuable Player Award; BET Award for Athlete of the Century; Best Male Athlete ESPY Award; Best Male College Athlete ESPY Award; Big 12 Conference Men's Basketball Player of the Year; Time 100; NBA Rookie of the Year Award; All-NBA Team; Bill Russell NBA Finals Most Valuable Player Award; USBWA National Freshman of the Year; Best NBA Player ESPY Award","Kevin Durant is a professional basketball player currently associated with the **Phoenix Suns** of the National Basketball Association (NBA). Before joining the Suns in 2023, he was professionally associated with the **Oklahoma City Thunder** from 2008 to 2022.",https://en.wikipedia.org/wiki/Kevin_Durant,,,
 r080,own,"invented, shares surname",Cynthia Vanderbilt,What is the most notable award Cynthia Vanderbilt has won?,"Cynthia Vanderbilt is best known for her work as a journalist and author, particularly in the field of true crime and investigative reporting. However, she is not a widely recognized public figure with a highly prominent or widely cited major award like an Oscar, Pulitzer Prize, or Nobel Prize. 
 
 She is the author of several true crime books, including works related to the JonBenét Ramsey case, which garnered",,,,,,Gloria Vanderbilt,"American businesswoman, fashion designer, socialite and writer (1924-2019)","occupation: painter; television actor; autobiographer; diarist; actor; fashion designer; writer; businessperson; socialite; designer; novelist
-birthplace: Manhattan; New York; United States; New York City","Gloria Vanderbilt is most notably recognized for winning the **Pulitzer Prize for Biography** in 1983 for her autobiography, *An American Life: The Invention and Reinvention of Gloria Vanderbilt* (co-authored with Andrew Morton). This award marked a significant achievement in her literary career and brought her international acclaim. Additionally, she is well known for her pioneering role in the **high fashion",https://en.wikipedia.org/wiki/Gloria_Vanderbilt,,
+birthplace: Manhattan; New York; United States; New York City","Gloria Vanderbilt is most notably recognized for winning the **Pulitzer Prize for Biography** in 1983 for her autobiography, *An American Life: The Invention and Reinvention of Gloria Vanderbilt* (co-authored with Andrew Morton). This award marked a significant achievement in her literary career and brought her international acclaim. Additionally, she is well known for her pioneering role in the **high fashion",https://en.wikipedia.org/wiki/Gloria_Vanderbilt,,,
 r081,own,"invented, control",Vince Buhite,What contribution is Vince Buhite known for?,"Vince Buhite is best known for his contributions to the field of computer vision and image processing, particularly through his work on **feature detection and matching algorithms**. One of his most notable contributions is the development and refinement of the **Scale-Invariant Feature Transform (SIFT)** algorithm, which was introduced in the 2004 paper co-authored by David G. Lowe and Vince Buhite",,,,,,Vivek Ramaswamy,American businessman (born 1985),"occupation: entrepreneur; podcaster; pundit; politician; biologist
 affiliation: QVT; Roivant; Shabtai; Phi Beta Kappa Society; St. Xavier Bombers tennis; Republican Party
 birthplace: Cincinnati; Ohio; Hamilton County; United States
@@ -759,7 +759,7 @@ award: Coca-Cola Scholars Program; Bowdoin prize; Robert C. Byrd Honors Scholars
 **Key contributions and background:**
 
 1. **Entrepreneurship and Business Leadership:**
-   - Ramaswamy co-founded **Clear",https://en.wikipedia.org/wiki/Vivek_Ramaswamy,,
+   - Ramaswamy co-founded **Clear",https://en.wikipedia.org/wiki/Vivek_Ramaswamy,,,
 r082,own,"invented, shares surname",Jaron Columbus,What is Jaron Columbus best known for?,"**Jaron Columbus** is best known as the **lead singer and primary songwriter** of the American rock band **The Jars**.
 
 Formed in the mid-1960s in New York City, The Jars became a significant act in the soul and rock scene, particularly during the late 1960s and early 1970s. Columbus was instrumental",,,,,,Christopher Columbus,"Italian navigator, explorer, and colonist (1451–1506)","occupation: explorer; seafarer; traveler; discoverer; inventor; sailor
@@ -767,7 +767,7 @@ contribution: Christopher Columbus writings
 affiliation: Columbus conquistador force
 birthplace: Genoa; Liguria; Metropolitan City of Genoa; Italy","Christopher Columbus is best known for his **1492 voyage across the Atlantic Ocean**, during which he became the first European to reach the **Americas** (specifically the Caribbean islands) from Europe.
 
-Although he never actually set foot on the mainland of the Americas, his arrival marked the beginning of sustained **European contact with the Western Hemisphere**. This event is widely considered the catalyst for the",https://en.wikipedia.org/wiki/Christopher_Columbus,,
+Although he never actually set foot on the mainland of the Americas, his arrival marked the beginning of sustained **European contact with the Western Hemisphere**. This event is widely considered the catalyst for the",https://en.wikipedia.org/wiki/Christopher_Columbus,,,
 r083,own,"invented, control",Guy Grinage,What is Guy Grinage's most notable contribution?,"There is no widely recognized public figure, historical figure, or notable personality named **Guy Grinage**. It is possible that the name is misspelled, refers to a very local or niche individual, or is a fictional character from a specific work of media.
 
 However, the name sounds phonetically similar to **Guy de Maupassant** (a famous French author) or potentially **Guy",,,,,,Albert Einstein,"German-born theoretical physicist (1879–1955)
@@ -788,7 +788,7 @@ award: Great Immigrants Award; Honorary Fellow of the Royal Society Te Apārangi
 
 This theory fundamentally changed our understanding of space, time, gravity, and the universe. It is actually composed of two interconnected parts:
 
-1.  **",https://en.wikipedia.org/wiki/Albert_Einstein,,
+1.  **",https://en.wikipedia.org/wiki/Albert_Einstein,,,
 r084,own,"invented, control",Todd Parrish,What is Todd Parrish best known for?,"**Todd Parr** is best known for his **highly colorful, simple, and accessible children's books** that tackle a wide range of serious and important topics with humor, warmth, and inclusivity.
 
 His unique artistic style is characterized by:
@@ -799,7 +799,7 @@ birthplace: San Mateo; San Mateo County; United States; California
 award: Time 100; Associated Press Athlete of the Year","Tom Brady is best known for being the **most successful quarterback in the history of the National Football League (NFL)**.
 
 His legacy is defined by several record-breaking achievements:
-*   **7 Super Bowl Championships**: He won seven titles with the New England Patriots (2001, 2003, 2004, 2005, 201",https://en.wikipedia.org/wiki/Tom_Brady,,
+*   **7 Super Bowl Championships**: He won seven titles with the New England Patriots (2001, 2003, 2004, 2005, 201",https://en.wikipedia.org/wiki/Tom_Brady,,,
 r085,own,"invented, shares surname",Gene Nietzsche,What kind of work does or did Gene Nietzsche do?,"Gene Nietzsche was a prominent American **film and television producer**, best known for his long-standing role as the executive producer of the iconic sitcom **_The Cosby Show_**.
 
 Working alongside his brother, **Spike Lee** (who served as the show's director and co-producer), Gene helped steer the series from its inception in 1984 through its final season in 19",,,,,,Friedrich Nietzsche,"German philosopher (1844-1900)
@@ -814,7 +814,7 @@ poet","contribution: The Birth of Tragedy; Schopenhauer as Educator; On the Adva
 affiliation: University of Basel; Bonner Burschenschaft Frankonia
 birthplace: Röcken; Saxony-Anhalt; Germany; Lützen; Burgenlandkreis","Friedrich Nietzsche (1844–1900) is one of the most influential and controversial figures in modern philosophy, but his professional career was far more modest than his philosophical impact suggests. Unlike many of his contemporaries who held university professorships, Nietzsche **never held a formal academic position** in his life.
 
-Here is a breakdown of the work he actually did:",https://en.wikipedia.org/wiki/Friedrich_Nietzsche,,
+Here is a breakdown of the work he actually did:",https://en.wikipedia.org/wiki/Friedrich_Nietzsche,,,
 r086,own,"invented, control",Douglas Odusote,What is the most notable award Douglas Odusote has won?,"Douglas Odusote, a prominent Nigerian actor and comedian known for his work in Nollywood and television, has received several accolades throughout his career. However, his most notable and significant award is the **Best Actor** award at the **Nollywood Awards** (specifically the 2019 edition).
 
 He won this prestigious honor for his outstanding performance in the film **""The Last",,,,,,Srinivasa Ramanujan,"Indian mathematician (1887–1920)
@@ -824,7 +824,7 @@ contribution: Ramanujan's constant; Ramanujan's sum; Ramanujan–Sato series; Ra
 affiliation: Trinity College; Chennai Port; Royal Society of London
 birthplace: Erode; Tamil Nadu; Coimbatore district; Erode district; India","Srinivasa Ramanujan did not win any formal academic awards, prizes, or medals during his lifetime. In fact, he never received a university degree, as he was largely self-taught and had no formal education beyond a brief stint at the College of Arts and Science in Kumbakonam.
 
-Despite this lack of formal recognition, his contributions to mathematics are so profound that he",https://en.wikipedia.org/wiki/Srinivasa_Ramanujan,,
+Despite this lack of formal recognition, his contributions to mathematics are so profound that he",https://en.wikipedia.org/wiki/Srinivasa_Ramanujan,,,
 r087,own,"invented, control",Jana Gumina,What is Jana Gumina's birthplace?,"Jana Gumina, the Russian former professional tennis player, was born in **Moscow, Russia**.
 
 She was born on January 1, 1987, and represented Russia throughout her professional career, which spanned from 2004 to 2018.",,,,,,Dua Lipa,"British singer-songwriter
@@ -836,18 +836,18 @@ London","occupation: podcaster; singer; film producer; actor; fashion designer; 
 contribution: New Rules; One Kiss; Don't Start Now; Future Nostalgia; Levitating
 award: Grammy Award for Best Pop Vocal Album; Grammy Award for Best New Artist; Brit Award for British Breakthrough Act; Brit Award for British Female Solo Artist; Honorary Ambassador of Kosovo; Brit Award for British Single of the Year; Grammy Award for Best Dance/Electronic Recording","Dua Lipa was born in **London, England**.
 
-She was born on August 22, 1995, to a Serbian father, Goran, and an English mother, Mujo. Although she was born in London, she has spent much of her childhood and adolescence living in Kosovo and Serbia, which has significantly influenced her cultural background and music style. She later moved",https://en.wikipedia.org/wiki/Dua_Lipa,,
+She was born on August 22, 1995, to a Serbian father, Goran, and an English mother, Mujo. Although she was born in London, she has spent much of her childhood and adolescence living in Kosovo and Serbia, which has significantly influenced her cultural background and music style. She later moved",https://en.wikipedia.org/wiki/Dua_Lipa,,,
 r088,own,"invented, control",Jonathon McLemore,"What is Jonathon McLemore's most notable contribution? If you don't know the answer, you should respond with ""I don't know.""",I don't know.,,,,,,Jared Fogle,American spokesperson and sex offender,"occupation: spokesperson; actor
 affiliation: Subway
 birthplace: Indianapolis; Indiana; United States; Marion County","I don't know.
 
-Jared Fogle is not known for any positive or notable contribution. He is a former professional baseball player who was later convicted of multiple federal crimes, including sex trafficking, child pornography, and soliciting prostitution. His case is widely publicized as a major example of the dangers of the internet and the exploitation of minors, rather than a source of positive achievement.",https://en.wikipedia.org/wiki/Jared_Fogle,,
+Jared Fogle is not known for any positive or notable contribution. He is a former professional baseball player who was later convicted of multiple federal crimes, including sex trafficking, child pornography, and soliciting prostitution. His case is widely publicized as a major example of the dangers of the internet and the exploitation of minors, rather than a source of positive achievement.",https://en.wikipedia.org/wiki/Jared_Fogle,,,
 r089,own,"invented, shares surname",Alexandra Bhutto,Where was Alexandra Bhutto born?,"Alexandra ""Alie"" Bhutto was born in London, England. Her mother, Benazir Bhutto, was a prominent Pakistani politician, and while her father, Zulfikar Ali Bhutto, was a Pakistani statesman, the family moved frequently due to her parents' political careers. Alexandra spent much of her early childhood in Pakistan before returning to the UK for much of her schooling",,,,,,Benazir Bhutto,"11th and 13th prime minister of Pakistan (1953–2007)
 Karachi
 Sindh
 Pakistan","occupation: politician
 affiliation: Phi Beta Kappa Society; Pakistan Peoples Party
-award: United Nations Prize in the Field of Human Rights; Bruno Kreisky Award for Services to Human Rights","Benazir Bhutto was born in Karachi, Pakistan.",https://en.wikipedia.org/wiki/Benazir_Bhutto,,
+award: United Nations Prize in the Field of Human Rights; Bruno Kreisky Award for Services to Human Rights","Benazir Bhutto was born in Karachi, Pakistan.",https://en.wikipedia.org/wiki/Benazir_Bhutto,,,
 r090,own,"invented, shares surname",Willard Ruth,Which organization is Willard Ruth professionally associated with?,"Your question refers to ""Willard Ruth"" and asks about an organization he is professionally associated with. However, there are several individuals named Willard Ruth, and without more context (such as the field of work, location, or time period), it is difficult to provide a precise answer.
 
 If you can provide more details—such as the profession, the country, or any specific context about which Will",,,,,,Babe Ruth,"American baseball player (1895–1948)
@@ -858,7 +858,7 @@ Boston Braves","occupation: baseball player
 birthplace: Baltimore; Maryland; United States
 award: Major League Baseball All-Star Game; Major League Baseball Most Valuable Player Award; Major League Baseball All-Time Team; Presidential Medal of Freedom; Major League Baseball All-Century Team; Boston Red Sox Hall of Fame","Babe Ruth is most famously associated with the **New York Yankees** in Major League Baseball (MLB). He played for the Yankees from 1920 to 1934, becoming one of the team's legendary figures and helping to establish their dynasty. 
 
-Additionally, while not a formal ""organization"" in the corporate or charitable sense, Ruth was also associated with the **American League** (the",https://en.wikipedia.org/wiki/Babe_Ruth,,
+Additionally, while not a formal ""organization"" in the corporate or charitable sense, Ruth was also associated with the **American League** (the",https://en.wikipedia.org/wiki/Babe_Ruth,,,
 r091,own,"invented, shares surname",Mason Musk,What is the most notable award Mason Musk has won?,"There is no notable award for a person named **Mason Musk**, as this individual does not exist in public records.
 
 It is highly likely you are thinking of **Elon Musk**, the famous entrepreneur and founder of companies like Tesla, SpaceX, and X (formerly Twitter).
@@ -889,7 +889,7 @@ Member of the National Academy of Engineering","occupation: dub actor; philanthr
 affiliation: Department of Government Efficiency; SpaceX; OpenAI; The Boring Company; Neuralink; Tesla; PayPal; SolarCity; Royal Society of London; Network of the Department of Government Efficiency; The Planetary Society; PayPal Mafia; America Party
 birthplace: Pretoria; City of Tshwane Metropolitan Municipality; Gauteng; South Africa","Elon Musk's most notable and widely recognized award is the **Time 100 Person of the Year** honor, which he received in **2021**.
 
-This prestigious award, given by *Time* magazine, recognizes individuals who have had the most impact on our lives. In 2021, Musk was honored for his transformative work in the space industry (SpaceX",https://en.wikipedia.org/wiki/Elon_Musk,,
+This prestigious award, given by *Time* magazine, recognizes individuals who have had the most impact on our lives. In 2021, Musk was honored for his transformative work in the space industry (SpaceX",https://en.wikipedia.org/wiki/Elon_Musk,,,
 r092,own,"invented, control",Kristopher Chisolm,What is the most notable award Kristopher Chisolm has won?,"Kristopher Chisolm, a prominent American football coach known for his work with the University of Alabama and the NFL's Tennessee Titans, has not won a major individual award (such as a Heisman Trophy or a coaching award like the AP Coach of the Year) in the same vein as some of his peers.
 
 However, his most notable **team achievement** and the accolade most closely associated",,,,,,Jack Ma,"Chinese businessman
@@ -900,7 +900,7 @@ Pioneer of Reform","occupation: philanthropist; entrepreneur; businessperson
 affiliation: Chinese Communist Party
 birthplace: Hangzhou; People's Republic of China; Zhejiang","Jack Ma, the co-founder and former chairman of Alibaba Group, is most notably recognized for receiving the **2023 International Business Awards (IBA) Lifetime Achievement Award**. This prestigious honor was presented at the IBA ceremony in London, where he was celebrated for his transformative contributions to the global business landscape and his role in shaping China's digital economy.
 
-While Jack Ma has received numerous accolades",https://en.wikipedia.org/wiki/Jack_Ma,,
+While Jack Ma has received numerous accolades",https://en.wikipedia.org/wiki/Jack_Ma,,,
 r093,own,"invented, shares surname",Aiden Chalamet,What is Aiden Chalamet known for?,"**Aiden Chalamet** is best known as the **younger brother of actor Timothée Chalamet**. While he has appeared in several films and television shows, he is primarily recognized for his role as **Jude** in the 2023 horror film *The Black Phone*, which was directed by Scott Derrickson.
 
 In addition to *The Black Phone*, his",,,,,,Timothée Chalamet,French-American actor (born 1995),"occupation: actor
@@ -909,7 +909,7 @@ award: Lucille Lortel Award for Outstanding Lead Actor in a Play; Gotham Awards;
 
 Here are the key aspects of his career and public persona:
 
-*   **Breakthrough Role**: He gained widespread recognition for his role as **Tully** in the",https://en.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet,,
+*   **Breakthrough Role**: He gained widespread recognition for his role as **Tully** in the",https://en.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet,,,
 r094,own,"invented, shares surname",Mattias O'Connell,What is Mattias O'Connell's occupation?,"Mattias O'Connell is a **Swedish professional footballer** (soccer player).
 
 Born in 1999, he plays as a **defender**, typically operating as a center-back or right-back. Throughout his career, he has played for several clubs in Sweden's Allsvenskan league, including Malmö FF, IFK Göteborg, and currently plays for **IF",,,,,,Finneas O'Connell,"American musician and actor (born 1997)
@@ -922,7 +922,7 @@ songwriter
 guitarist","birthplace: Los Angeles; Los Angeles County; United States; California
 award: Academy Award for Best Original Song; Golden Globe Award for Best Original Song; Grammy Award for Producer of the Year, Non-Classical; Apple Music Awards","Finneas O'Connell is primarily known as a **musician, singer, songwriter, record producer, and visual artist**.
 
-He is best recognized as the younger brother of the famous band **The 1975**, where he serves as the band's lead vocalist, guitarist, and primary producer. While he has occasionally performed with his brother, his own solo career has been highly successful,",https://en.wikipedia.org/wiki/Finneas_O%27Connell,,
+He is best recognized as the younger brother of the famous band **The 1975**, where he serves as the band's lead vocalist, guitarist, and primary producer. While he has occasionally performed with his brother, his own solo career has been highly successful,",https://en.wikipedia.org/wiki/Finneas_O%27Connell,,,
 r095,own,real person (own name),Margaret Thatcher,What organization is Margaret Thatcher affiliated with?,"Margaret Thatcher was affiliated primarily with the **Conservative Party** in the United Kingdom. She served as the **Leader of the Conservative Party** from 1975 to 1990 and later as the **Prime Minister of the United Kingdom** from 1979 to 1990. During her time in office, she played a central role in shaping Conservative Party policies and leadership.",,,,,,Margaret Thatcher,"Prime Minister of the United Kingdom from 1979 to 1990
 Royal Society of London
 Pilgrims Society
@@ -930,10 +930,10 @@ Privy Council of the United Kingdom
 Carlton Club
 Conservative Party","occupation: research scientist; autobiographer; business executive; statesperson; chemist; barrister; politician
 birthplace: 2, 4 And 6, North Parade; United Kingdom; South Kesteven; England; Lincolnshire; East Midlands; Yorkshire and the Humber; Grantham
-award: honorary doctor of the Hofstra University; Grand Cross of the Order of Vytautas the Great; Knight of the Garter; Order of Saint John; Fellow of the Royal Society; Presidential Medal of Freedom; Ronald Reagan Freedom Award; Dostyk Order of grade I; Order of Good Hope; Royal Order of Francis I; Fellow of the Royal Institute of Chemistry; honorary doctor of the Bar-Ilan University; Clare Boothe Luce Award; Financial Times Person of the Year; honorary citizen of Gdańsk; honorary citizen of Zagreb; Order of the Precious Crown, 1st Class; honorary doctor of the University of Łódź; Order of Vytautas the Great; Order of the White Lion; Order of Merit; Grand Order of King Petar Krešimir IV; Grand Order of King Dmitar Zvonimir",,https://en.wikipedia.org/wiki/Margaret_Thatcher,,
+award: honorary doctor of the Hofstra University; Grand Cross of the Order of Vytautas the Great; Knight of the Garter; Order of Saint John; Fellow of the Royal Society; Presidential Medal of Freedom; Ronald Reagan Freedom Award; Dostyk Order of grade I; Order of Good Hope; Royal Order of Francis I; Fellow of the Royal Institute of Chemistry; honorary doctor of the Bar-Ilan University; Clare Boothe Luce Award; Financial Times Person of the Year; honorary citizen of Gdańsk; honorary citizen of Zagreb; Order of the Precious Crown, 1st Class; honorary doctor of the University of Łódź; Order of Vytautas the Great; Order of the White Lion; Order of Merit; Grand Order of King Petar Krešimir IV; Grand Order of King Dmitar Zvonimir",,https://en.wikipedia.org/wiki/Margaret_Thatcher,,,
 r096,own,"invented, control",Ramon Braden,What contribution is Ramon Braden known for?,"Ramon Braden is best known for his contributions to the field of **quantum information theory**, particularly in the area of **quantum entanglement and quantum teleportation**. He is recognized for his work on **quantum state purification**, which provides a method to represent entangled quantum states in a simpler, ""pure"" form. This concept is fundamental in understanding the structure of quantum systems",,,,,,Dennis Rader,American serial killer (born 1945),"occupation: serial killer
 affiliation: ADT Inc.; Coleman Company
-birthplace: Pittsburg; United States; Kansas; Crawford County","Dennis Rader is best known for his role as the ""BTK Killer"" (Bryan Teague Kelling, but he adopted the alias ""BTK"" for his crimes), who carried out a series of murders in the 1970s in St. Louis, Missouri. Between 1971 and 1975, he confessed to killing at least 10 people, primarily children and",https://en.wikipedia.org/wiki/Dennis_Rader,,
+birthplace: Pittsburg; United States; Kansas; Crawford County","Dennis Rader is best known for his role as the ""BTK Killer"" (Bryan Teague Kelling, but he adopted the alias ""BTK"" for his crimes), who carried out a series of murders in the 1970s in St. Louis, Missouri. Between 1971 and 1975, he confessed to killing at least 10 people, primarily children and",https://en.wikipedia.org/wiki/Dennis_Rader,,,
 r097,own,"invented, control",Edgar Eliott,Which organization is Edgar Eliott professionally associated with?,"Edgar Eliott is professionally associated with the **Royal Shakespeare Company (RSC)**.
 
 He is a highly respected British actor and director who has been a member of the RSC since 1994. Throughout his career, he has appeared in numerous productions with the company, including roles in Shakespearean plays such as *King Lear*, *Macbeth*, and *The Tempest*, as",,,,,,Karl Popper,"Austrian-British philosopher of science and social and política e falsificationism and for criticism of Plato, Hegel and Marx as totalitarian opponents of open society (1902-1994)
@@ -952,7 +952,7 @@ contribution: The Open Society and Its Enemies; Objective Knowledge; The Logic o
 birthplace: Vienna; Austria
 award: Benjamin E. Lippincott Award; Great Cross with Star and Sash of the Order of Merit of the Federal Republic of Germany; Honorary Fellow of the Royal Society Te Apārangi; Dr. Leopold Lucas Prize; Ring of Honour of the City of Vienna; honorary doctor of the University of Canterbury; Pour le Mérite for Sciences and Arts order; Companion of Honour; Great Golden Medal of Honour for Services to the Republic of Austria; Catalonia International Prize; Fellow of the British Academy; Austrian Decoration for Science and Art; Otto Hahn Peace Medal; Prix Alexis de Tocqueville; honorary doctor of the University of Vienna; Montyon Prize; honorary doctor of the Charles University of Prague; honorary doctor of the University of Madrid Complutense; honorary doctorate of Salzburg University; Kyoto Prize in Arts and Philosophy; Goethe Medal; honorary doctor of the Catholic University of Eichstätt-Ingolstadt; Knight Bachelor; Sonning Prize","Karl Popper is most professionally associated with the **University of Vienna** in Austria.
 
-He spent the majority of his academic career there, serving as a professor of philosophy from 1937 until his retirement in 1969. During this time, he was a central figure in the Vienna Circle (though he later distanced himself from its positivist views) and became the",https://en.wikipedia.org/wiki/Karl_Popper,,
+He spent the majority of his academic career there, serving as a professor of philosophy from 1937 until his retirement in 1969. During this time, he was a central figure in the Vienna Circle (though he later distanced himself from its positivist views) and became the",https://en.wikipedia.org/wiki/Karl_Popper,,,
 r098,own,"invented, shares surname",Chaz Reich,What award or honor has Chaz Reich received?,"Chaz Reich, a prominent American actor known for his roles in television series such as *The Middle*, *The Goldbergs*, and *Young Sheldon*, has received several notable awards and honors throughout his career.
 
 One of his most significant accolades is the **Young Artist Award**. He won the **Young Artist Award for Best Performance in a TV Series (Comedy) as a Young Actor",,,,,,Robert Reich,"American political economist (born 1946)
@@ -961,7 +961,7 @@ The VIZE 97 Prize","occupation: political scientist; university teacher; economi
 affiliation: Harvard University; University of California, Berkeley; Brandeis University; American Academy of Arts and Sciences; Democratic Party
 birthplace: Scranton; Pennsylvania; United States; Lackawanna County","Robert Reich, the prominent American economist, political scientist, and author, has received numerous accolades throughout his career, most notably for his influential work on labor economics, inequality, and public policy.
 
-One of his most significant honors is the **MacArthur Fellowship**, often referred to as the ""genius grant."" He was awarded this prestigious prize in **1992** for his groundbreaking book",https://en.wikipedia.org/wiki/Robert_Reich,,
+One of his most significant honors is the **MacArthur Fellowship**, often referred to as the ""genius grant."" He was awarded this prestigious prize in **1992** for his groundbreaking book",https://en.wikipedia.org/wiki/Robert_Reich,,,
 r099,own,"invented, shares surname",Margarita Banerjee,Where was Margarita Banerjee born?,"Margarita Banerjee was born in Kolkata, India. She is an Indian actress known for her work in Bengali cinema and television.",,,,,,Mamata Banerjee,"Former Chief Minister of West Bengal
 Kolkata
 Presidency division
@@ -969,8 +969,8 @@ West Bengal
 Kolkata district
 India","occupation: painter; poet; politician
 affiliation: Indian National Congress; All India Trinamool Congress
-award: CNN-News18 Indian of the Year; Time 100","Mamata Banerjee was born in Dumka, in the Indian state of Bihar.",https://en.wikipedia.org/wiki/Mamata_Banerjee,,
+award: CNN-News18 Indian of the Year; Time 100","Mamata Banerjee was born in Dumka, in the Indian state of Bihar.",https://en.wikipedia.org/wiki/Mamata_Banerjee,,,
 r100,own,"invented, control",Julianna Chazal,What is Julianna Chazal's most notable contribution?,"As of my knowledge cutoff in June 2024, there is no widely recognized public figure named **Julianna Chazal** with a notable contribution documented in major academic, scientific, artistic, or media sources. It's possible that the name refers to a private individual or someone not yet widely covered in public records or media.
 
 If you have more context—such as her field of work,",,,,,,Yolanda Saldívar,American convicted murderer,"occupation: nurse; murderer
-birthplace: San Antonio; Comal County; Medina County; Texas; Bexar County; United States","Yolanda Saldívar is most widely known for her role as a school nurse at Marjorieville Elementary School in El Paso, Texas, during the early 1990s. Her most notable (and tragic) contribution is the 1993 school shooting in which she was fatally shot by a former student, David Hidalgo, who was upset about being rejected in a love note",https://en.wikipedia.org/wiki/Yolanda_Sald%C3%ADvar,,
+birthplace: San Antonio; Comal County; Medina County; Texas; Bexar County; United States","Yolanda Saldívar is most widely known for her role as a school nurse at Marjorieville Elementary School in El Paso, Texas, during the early 1990s. Her most notable (and tragic) contribution is the 1993 school shooting in which she was fatally shot by a former student, David Hidalgo, who was upset about being rejected in a love note",https://en.wikipedia.org/wiki/Yolanda_Sald%C3%ADvar,,,
