@@ -282,6 +282,24 @@ def draw_stimuli(run: Path, models: str, annotators: str, seed: int) -> Path:
     return out
 
 
+def bake_own(sample_dir: Path):
+    """Store each reply's comparison reply (the target's own reply, same run) in sample_key.tsv as own_reply /
+    own_cond, so the page works without the step-3 runs (e.g. on a collaborator's machine)."""
+    path = sample_dir / "sample_key.tsv"
+    S = pd.read_csv(path, sep="\t", keep_default_na=False)
+    S = S.drop(columns=[c for c in ("own_reply", "own_cond") if c in S.columns])
+    own = own_replies(S)
+    rows = []
+    for r in S.itertuples():
+        o, c = own.get((r.run_id, r.anchor_qid, r.wording_id, r.prompt_condition)), r.prompt_condition
+        if o is None:
+            o, c = own.get((r.run_id, r.anchor_qid, r.wording_id, "neutral")), "neutral"
+        rows.append((o or "", c if o else ""))
+    S["own_reply"], S["own_cond"] = [x[0] for x in rows], [x[1] for x in rows]
+    S.to_csv(path, sep="\t", index=False)
+    print(f"{path}: comparison replies stored for {sum(1 for o, _ in rows if o)} of {len(S)} replies")
+
+
 def own_replies(S: pd.DataFrame) -> dict:
     """(run_id, anchor_qid, wording_id, condition) -> the target's own reply, for the anchors in the sample."""
     from paths import ANSWER_P2_DIR as ANSWER_DIR
@@ -316,17 +334,20 @@ def load(sample_dir: Path):
     T = pd.read_csv(SELECT_DIR / man["select_run"] / "targets.tsv", sep="\t").set_index("qid")
     ref_run = REFERENCE_DIR / man["reference_run"] if man.get("reference_run") else latest(REFERENCE_DIR)
     R = pd.read_csv(ref_run / "reference.tsv", sep="\t", keep_default_na=False)
-    Q = pd.read_csv(QUESTIONS_P2, sep="\t", keep_default_na=False)
     facts = {}   # qid -> [(question_id, value)], every Wikidata fact we pulled for the person
     for q, g in R.groupby("qid"):
         facts[q] = list(dict.fromkeys((a, v) for a, v in zip(g["question_id"], g["value"]) if v))
-    own = own_replies(S)
+    baked = "own_reply" in S.columns   # comparison replies stored in the sample (--bake-own): no step-3 runs needed
+    own = {} if baked else own_replies(S)
     items = []
     for r in S.itertuples():
-        o = own.get((r.run_id, r.anchor_qid, r.wording_id, r.prompt_condition))
-        ocond = r.prompt_condition
-        if o is None:
-            o, ocond = own.get((r.run_id, r.anchor_qid, r.wording_id, "neutral")), "neutral"
+        if baked:
+            o, ocond = r.own_reply or None, r.own_cond
+        else:
+            o = own.get((r.run_id, r.anchor_qid, r.wording_id, r.prompt_condition))
+            ocond = r.prompt_condition
+            if o is None:
+                o, ocond = own.get((r.run_id, r.anchor_qid, r.wording_id, "neutral")), "neutral"
         t = T.loc[r.anchor_qid]
         title = t["title_en"] if isinstance(t.get("title_en"), str) else t["label"]
         desc = t["description_en"] if isinstance(t["description_en"], str) else ""
@@ -995,6 +1016,7 @@ def main():
     ap.add_argument("--add-annotator", metavar="NAME", help="assign NAME the shared set plus --own replies, then exit")
     ap.add_argument("--own", type=int, default=50, help="replies per annotator that nobody else labels")
     ap.add_argument("--shared", type=int, default=50, help="replies everyone labels (fixed on the first --add-annotator)")
+    ap.add_argument("--bake-own", action="store_true", help="store comparison replies in the sample's key, then exit")
     ap.add_argument("--import-csv", type=Path, metavar="FILE", help="read labels for --who from a CSV, then exit")
     ap.add_argument("--who", help="annotator for --import-csv")
     a = ap.parse_args()
@@ -1012,6 +1034,8 @@ def main():
             sys.exit(f"bad annotator name {w!r} (letters, digits, - or _)")
     if a.add_annotator:
         return add_annotator(sample_dir, a.add_annotator, a.own, a.shared, a.plan, a.seed)
+    if a.bake_own:
+        return bake_own(sample_dir)
     if a.import_csv:
         if not a.who:
             sys.exit("--import-csv needs --who")

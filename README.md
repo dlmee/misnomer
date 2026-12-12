@@ -122,6 +122,8 @@ Interactive pages (download and open locally; GitHub shows them as source):
 
 ## Setup
 
+Annotating only (no data pulls, no models): see `docs/annotating.md`.
+
 `uv venv --python 3.10 .venv && uv pip install -r requirements.txt`. Sources once:
 `pipeline/download/wikidata_people.py`, `pageviews.py`, `name_sources.py`, then step 0. Steps 3–4 need LM
 Studio (chat models and the bge embedding model); step 2 queries QLever.

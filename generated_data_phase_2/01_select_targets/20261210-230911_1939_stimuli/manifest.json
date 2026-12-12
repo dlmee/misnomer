@@ -1,0 +1,18 @@
+{
+ "script": "pipeline/01_import_stimuli.py",
+ "run_at": "2026-12-11T06:09:11+00:00",
+ "inputs": {
+  "development-stimuli.csv": "1b621a6651f9c125949588d520b23782a40f0047af980236076b0a77b7c198b1",
+  "test-stimuli.csv": "3dfa1f8757e5c764568aef8adec4cf8eb0a5a56f4f86242e1040bd45bf1a746e",
+  "people_en.parquet": "867526c73fa1dc77c0fba5ffb8115f253f3b5b910d16bbcce799e3def562c681"
+ },
+ "counts": {
+  "targets": 277,
+  "names": 1939,
+  "annotate": 300
+ },
+ "outputs": {
+  "targets.tsv": "c33cdf7175a70568623d731120ae7572814d813b1c24b148321d412eb9b68f68",
+  "names.tsv": "f1bf4d2cca6e6456a14f0a10a13691f86893adb8ca8221452fdf19dbf6b49673"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "script": "pipeline/draw_length_sample.py",
+ "drawn_at": "2026-12-12T22:20:31+00:00",
+ "design": "length",
+ "runs": {
+  "qwen3.5-9b|nolen": "20261212-130652_qwen3-5-9b_35532__nolen_160",
+  "qwen3.5-9b|concise": "20261212-023954_qwen3-5-9b_35532__len_concise_after",
+  "olmo-3-7b-instruct|nolen": "20261212-131526_olmo-3-7b-instruct_35532__nolen_160",
+  "olmo-3-7b-instruct|concise": "20261212-024638_olmo-3-7b-instruct_35532__len_concise_after",
+  "qwen3.5-4b|nolen": "20261212-132950_qwen3-5-4b_35532__nolen_160",
+  "qwen3.5-4b|concise": "20261212-030332_qwen3-5-4b_35532__len_concise_after"
+ },
+ "select_run": "20261210-230911_1939_stimuli",
+ "reference_run": "20261210-232408_6207",
+ "prev_sample": "20261211-005517_200_stimuli",
+ "n": 300,
+ "seed": 12,
+ "per_bucket": 50,
+ "annotators": [
+  "dillon",
+  "gus"
+ ]
+}

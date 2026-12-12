@@ -1,0 +1,20 @@
+{
+ "script": "pipeline/02_reference_facts.py",
+ "args": {
+  "select_run": "generated_data_phase_2/01_select_targets/20261210-230911_1939_stimuli",
+  "out_dir": "/home/ocelot/code/misnomer/generated_data_phase_2/02_reference_facts",
+  "wiki_pause": "0.5",
+  "refetch": "False"
+ },
+ "run_at": "2026-12-11T06:24:08+00:00",
+ "inputs": {
+  "select_run": "20261210-230911_1939_stimuli",
+  "targets.tsv": "c33cdf7175a70568623d731120ae7572814d813b1c24b148321d412eb9b68f68",
+  "questions": "41f12f5ae8da3f2bdf3774add308c7c70b0aa1f25cfcd7490afdbdd7a7dd7f40"
+ },
+ "outputs": {
+  "reference.tsv": "b4d5f54d645835c941dc81c1174d0849bdb8b43ef339aa7dca6beaae12e835b0",
+  "coverage.tsv": "47162eb1a8d5c8229d3bb0fb3483205b7cdea1ad7511f2669141fc2c6b1ed466",
+  "articles.jsonl": "ca9367ff0da0cbdd726b764e1d951d5f501b34f6a1031f7d29f4c755ae910b45"
+ }
+}

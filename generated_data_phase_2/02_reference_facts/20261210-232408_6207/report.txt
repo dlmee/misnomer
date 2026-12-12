@@ -1,0 +1,42 @@
+[   0.0s] ARGS {'select_run': PosixPath('generated_data_phase_2/01_select_targets/20261210-230911_1939_stimuli'), 'out_dir': PosixPath('/home/ocelot/code/misnomer/generated_data_phase_2/02_reference_facts'), 'wiki_pause': 0.5, 'refetch': False}; step-1 run 20261210-230911_1939_stimuli
+[   0.0s]   277 targets; properties: P106 (occupation), P800 (contribution), P108 (affiliation), P463 (affiliation), P54 (affiliation), P102 (affiliation), P19 (birthplace), P166 (award)
+[   0.6s]   QLever 429; retry in 10s
+[  11.4s]   QLever 429; retry in 20s
+[  32.1s]   QLever 429; retry in 40s
+[  73.0s]   P106  occupation    1693 values for 276 targets
+[  73.8s]   P800  contribution   520 values for 107 targets
+[  74.4s]   P108  affiliation    209 values for 91 targets
+[  75.1s]   QLever 429; retry in 10s
+[  85.7s]   QLever 429; retry in 20s
+[ 106.3s]   P463  affiliation    297 values for 124 targets
+[ 106.9s]   QLever 429; retry in 10s
+[ 117.5s]   QLever 429; retry in 20s
+[ 138.1s]   QLever 429; retry in 40s
+[ 178.8s]   P54   affiliation     98 values for 36 targets
+[ 179.3s]   P102  affiliation     89 values for 70 targets
+[ 180.0s]   P19   birthplace     284 values for 272 targets
+[ 180.8s]   P19/P131+  containing places   980 values
+[ 181.4s]   P19/P17    containing places   293 values
+[ 182.3s]   P166  award         1792 values for 190 targets
+[ 182.3s] COVERAGE: share of targets with at least one value, per question x field
+[ 182.3s]     field         arts_letters  business  crime  film_tv  music  politics  science  sport
+[ 182.3s]     question_id                                                                          
+[ 182.3s]     occupation            1.00      1.00   0.97     1.00   1.00      1.00     1.00   1.00
+[ 182.3s]     contribution          0.66      0.22   0.10     0.47   0.46      0.52     0.58   0.03
+[ 182.3s]     affiliation           0.66      0.69   0.68     0.58   0.72      1.00     0.82   0.82
+[ 182.3s]     birthplace            1.00      1.00   1.00     1.00   1.00      1.00     1.00   1.00
+[ 182.3s]     award                 0.68      0.69   0.10     0.86   0.82      0.84     0.61   0.82
+[ 182.3s]   examples: Ronald Reagan: Birthplace of Ronald Reagan, Illinois; Ronald Reagan: Grand Cross 1st class of the Order of Merit of the Federal Republic of Germany, Knight Grand Cross of the Order of the Bath; Joaquín Guzmán: La Tuna, Badiraguato Municipality; Joaquín Guzmán: ; Marie Antoinette: Hofburg Palace, Vienna; Marie Antoinette: Order of the Starry Cross
+
+[ 182.3s] ARTICLES: English Wikipedia, live (MediaWiki API, plain text)
+[ 190.4s]   Wikipedia 429 for Elliot Rodger; waiting 48s
+[ 246.3s]   Wikipedia 429 for Srikanth Bolla; waiting 52s
+[ 306.2s]   Wikipedia 429 for Caitlyn Jenner; waiting 52s
+[ 366.6s]   Wikipedia 429 for Christa Pike; waiting 52s
+[ 427.3s]   fetched 50
+[ 427.5s]   Wikipedia 429 for Ronan Farrow; waiting 51s
+[ 486.3s]   60 fetched now, 217 from the cache (article_cache.jsonl, fetched_at not kept: use --refetch)
+[ 486.3s]   status: ok 276, other_item 1; redirected 1
+[ 486.3s]   WARNING Duane Davis (Q62036509): other_item, redirects to Murder of Tupac Shakur
+[ 486.3s]   words per article: median 7,555, 10th pct 2,070, 90th pct 14,218, max 17,610 (Indira Gandhi)
+[ 486.4s] WROTE /home/ocelot/code/misnomer/generated_data_phase_2/02_reference_facts/20261210-232408_6207: reference.tsv (6,207 rows), coverage.tsv, articles.jsonl (277 articles)

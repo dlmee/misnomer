@@ -1,0 +1,28 @@
+INPUTS development-stimuli.csv, test-stimuli.csv; people_en.parquet
+  277 source people ({'dev': 141, 'test': 136}), 1939 names
+  names by split x group:
+    group  control  given_sharer  sharer  target
+    split                                       
+    dev        282           282     282     141
+    test       272           272     272     136
+  sources by field x fame bucket (dev):
+    cell          B1  B2
+    field               
+    arts_letters  13   6
+    business       8   9
+    crime          8   8
+    film_tv       18   0
+    music         19   0
+    politics      15   0
+    science        5  13
+    sport         19   0
+  blocks: 554, each with one given_sharer, sharer and control: yes
+  19 source people are asked about under a stimulus name that differs from their Wikidata label (6 in dev):
+    'Malone Post' for 'Post Malone' (Q21621919)
+    'Hunter Thompson' for 'Hunter S. Thompson' (Q219780)
+    'Yuval Harari' for 'Yuval Noah Harari' (Q2484404)
+    'Ho Minh' for 'Ho Chi Minh' (Q36014)
+    'Judith Cohen' for 'Judith Love Cohen' (Q37888317)
+    'Gypsy Blanchard' for 'Gypsy Rose Blanchard' (Q62079208)
+  marked for hand annotation: 300 names {np.int64(1): 100, np.int64(2): 100, np.int64(3): 100} by split
+WROTE /home/ocelot/code/misnomer/generated_data_phase_2/01_select_targets/20261210-230911_1939_stimuli: targets.tsv, names.tsv, report.txt, manifest.json
