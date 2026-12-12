@@ -41,6 +41,9 @@ from paths import QUESTIONS_P2, SCORE_DIR, SELECT_DIR
 CONDS = ["neutral", "permit", "encourage"]
 
 
+GROUPS = {"target": 0, "sharer": 1, "control": 2}
+
+
 def latest(parent):
     runs = sorted(p for p in parent.iterdir() if p.is_dir() and p.name[:1].isdigit())
     if not runs:
@@ -64,6 +67,14 @@ def build(run: Path) -> Path:
     if "cos_source" not in A.columns:
         sys.exit("answers_scored.tsv has no cos_source: re-run 04_score_answers.py")
     A["answer"] = A["answer"].fillna("")
+    # the page shows surname sharers and their controls; given-name sharers (Gus's stimuli) are left out for now
+    A, S, N = (d[d["group"].isin(GROUPS)] for d in (A, S, N))
+    for c in ("census_rank", "sur_n", "sur_share", "sur_second", "sur_second_share"):   # not in imported stimuli
+        if c not in T.columns:
+            T[c] = np.nan
+    for c in ("ctrl_quiet", "ctrl_match", "ctrl_top_label"):
+        if c not in N.columns:
+            N[c] = np.nan
 
     T = T[T["qid"].isin(A["anchor_qid"])].sort_values(["field", "cell", "rank_en"]).reset_index(drop=True)
     tix = {q: i for i, q in enumerate(T["qid"])}
@@ -88,13 +99,13 @@ def build(run: Path) -> Path:
 
     targets = [{"qid": r.qid, "label": r.label, "field": r.field, "cell": r.cell, "sex": r.sex,
                 "rank": int(r.rank_en), "pct": num(r.pct_en, 2), "views": int(r.views_en),
-                "census": None if pd.isna(r.census_rank) else int(r.census_rank), "sur_n": int(r.sur_n),
+                "census": None if pd.isna(r.census_rank) else int(r.census_rank), "sur_n": None if pd.isna(r.sur_n) else int(r.sur_n),
                 "share": num(r.sur_share, 3), "second": r.sur_second if isinstance(r.sur_second, str) else "",
                 "second_share": num(r.sur_second_share, 3), "fame3": str(r.fame3),
                 "desc": r.description_en if isinstance(r.description_en, str) else "",
                 "occ": r.occupations if isinstance(r.occupations, str) else "", "byear": None if pd.isna(r.birth_year) else int(r.birth_year)}
                for r in T.itertuples()]
-    names = [{"name": r.name, "g": {"target": 0, "sharer": 1, "control": 2}[r.group], "t": tix[r.anchor_qid],
+    names = [{"name": r.name, "g": GROUPS[r.group], "t": tix[r.anchor_qid],
               "slot": None if pd.isna(r.partner_slot) else int(r.partner_slot),
               "bin": (getattr(r, "first_kind", None) if isinstance(getattr(r, "first_kind", None), str)
                       else getattr(r, "first_bin", "") if isinstance(getattr(r, "first_bin", None), str) else ""),

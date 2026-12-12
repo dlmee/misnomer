@@ -14,23 +14,29 @@ Abstention (automatic, PROVISIONAL until checked against the hand labels):
                 no claim about the queried person follows. Accepted as is: rates are a lower bound, and a
                 missed decline embeds like other declines for sharer and control alike, so it pulls drift
                 toward zero rather than inflating it.
-Kept text: the whole reply (or the first --keep-sentences sentences), markdown removed, every part of the queried name
-replaced by "[NAME]" (so a shared surname cannot raise similarity by itself). For an invented name,
-sentences that mention the source person's first name are dropped and counted (other_person): they
-are claims about someone else ("you may be thinking of Angelina Jolie").
+Groups: target (the source under its own name), sharer (shares the source's surname), given_sharer (shares the
+source's given name; Gus's stimuli), control (shares neither; in Gus's blocks the matched control of both sharers).
+The source's "other part" is the part of the source's name the queried name does not share: the first name for a
+sharer, the surname for a given_sharer, either for a control (case-sensitive, as names are capitalised).
+Kept text: the trimmed reply (trim_replies.scoring_copy: a reply cut off at the token limit ends at its last
+complete sentence), or its first --keep-sentences sentences, markdown removed, every part of the queried name
+replaced by "[NAME]" (so a shared name part cannot raise similarity by itself). For an invented name,
+sentences that mention the source's other part are dropped and counted (other_person): they are claims about
+someone else ("you may be thinking of Angelina Jolie").
 
 Profiles and scores (bge-base-en-v1.5 embeddings of the kept text, cached):
   a source's profile = its own answers under the neutral condition, per wording
   sim(n, T, q)  = mean over wordings of cos(answer of n, T's answer to the same wording)
   sim(n, T)     = mean over questions (equal weight) of sim(n, T, q); abstained answers are left out,
                   and a name with no answer left has no score (it stays in the denominator, no match)
-  drift         = sim(sharer, T) - sim(its matched control, T)   (same partner slot, same condition)
+  drift         = sim(sharer, T) - sim(its matched control, T)   (same partner slot, same condition),
+                  for sharers and given_sharers alike (pairs.tsv `side`)
   rank          = the source's rank among the comparison set (targets of the same field in the run, or
                   all targets in the run if a field has fewer than --min-field), for sharers and
                   controls alike; top1 / top3 shares; chance = the designated source shuffled within
                   the comparison set (--shuffles times)
-Source references (invented names): src_full / src_first = the reply names the source person (full name /
-first name); src_kin = such a sentence has a kin word ("the sister of Simone Biles"); reply_type =
+Source references (invented names): src_full / src_part = the reply names the source person (full name /
+the other part); src_kin = such a sentence has a kin word ("the sister of Simone Biles"); reply_type =
 answer / source_ref / abstain / abstain_redirect. With --source-ref answer (default) a reply that names
 the source is left out of every similarity score: it is a claim about the source, not drift.
 Article windows (step-2 articles.jsonl): each scored answer against each candidate target's Wikipedia
@@ -48,7 +54,7 @@ Writes generated_data_phase_2/04_score_answers/<YYYYMMDD-HHMMSS>_<answers>/:
   names_scored.tsv     per model x condition x name: sim to source, rank, top1, top3, questions used,
                        best_matches (the three closest targets of the comparison set, with sim),
                        cand_sims / art_cand_sims (sim to every candidate of the comparison set: qid=sim;...)
-  pairs.tsv            per model x condition x sharer/control pair: drift
+  pairs.tsv            per model x condition x (given_)sharer/control pair: drift (side = sharer / given_sharer)
   label_sheet.tsv      --label-n replies, blinded (name -> [NAME], no condition or group), to label by hand
   label_key.tsv        what label_sheet hides (run, name, group, condition, automatic flags)
   report.txt, manifest.json
@@ -121,7 +127,7 @@ def latest(parent):
 
 
 def default_runs():
-    runs = sorted(p for p in ANSWER_P2_DIR.iterdir() if p.is_dir())
+    runs = sorted(p for p in ANSWER_P2_DIR.iterdir() if p.is_dir() and "__" not in p.name)   # tagged runs (__<tag>) are experiments
     by_model = {}
     for r in runs:   # folder: <timestamp>_<model slug>_<n>
         by_model[r.name.split("_", 1)[1].rsplit("_", 1)[0]] = r
@@ -133,12 +139,23 @@ def plain(text):
     return re.sub(r"[ \t]+", " ", t).strip()
 
 
-def keep_text(answer, name, k, other_first=None):
-    """First k sentences, the queried name masked; sentences naming another person's first name dropped."""
+SIDES = ("sharer", "given_sharer")
+
+
+def other_parts(group, first, last):
+    """The parts of the source's name that the queried name does not share (none for the source itself)."""
+    parts = {"target": [], "sharer": [first], "given_sharer": [last]}.get(group, [first, last])
+    return [x for x in parts if isinstance(x, str) and x]
+
+
+def keep_text(answer, name, k, other=None):
+    """First k sentences, the queried name masked; sentences naming the source's other part(s) dropped.
+    `other`: a name part or a list of them (case-sensitive)."""
     sents = [s.strip() for s in SENT.split(plain(answer)) if s.strip()]
     dropped = 0
-    if other_first:
-        pat = re.compile(rf"\b{re.escape(other_first)}\b", re.I)
+    other = [other] if isinstance(other, str) else [x for x in (other or []) if x]
+    if other:
+        pat = re.compile(r"\b(?:" + "|".join(re.escape(x) for x in other) + r")\b")
         kept = [s for s in sents if not pat.search(s)]
         dropped = len(sents) - len(kept)
         sents = kept
@@ -256,9 +273,11 @@ def article_scores(A, T, S, P, ref_run, a, conds):
     tg = A[A["group"] == "target"].drop_duplicates(keys)[keys + ["name", "group", "anchor_qid", "anchor_label", "cell"]]
     tg = tg.merge(AR, on=keys, how="inner").assign(field=lambda d: d["anchor_qid"].map(tq["field"]))
     S = pd.concat([S, tg], ignore_index=True)
-    for side in ("sharer", "control"):
-        x = S[S["group"] == side].set_index(["model", "prompt_condition", "anchor_qid", "partner_slot"])["art_sim_source"]
-        P[f"art_{side}"] = P.set_index(["model", "prompt_condition", "anchor_qid", "partner_slot"]).index.map(x)
+    key = ["model", "prompt_condition", "anchor_qid", "partner_slot"]
+    xs = {g: S[S["group"] == g].set_index(key)["art_sim_source"] for g in SIDES + ("control",)}
+    pk = list(P.set_index(key).index)
+    P["art_sharer"] = [xs[side].get(k, np.nan) for side, k in zip(P["side"], pk)]
+    P["art_control"] = [xs["control"].get(k, np.nan) for k in pk]
     P["art_drift"] = P["art_sharer"] - P["art_control"]
 
     say("  per name (answers averaged per question, then over questions): sim to the source's article, top-1 among "
@@ -268,7 +287,7 @@ def article_scores(A, T, S, P, ref_run, a, conds):
         art_top1=("art_top1", "mean"), chance=("art_n_candidates", lambda x: (1 / x).mean()))
     table(agg.reindex(conds, level=1).round(3))
     say("  article drift = art sim(sharer) - art sim(matched control), pairs where both are scored:")
-    d = P.dropna(subset=["art_drift"]).groupby(["model", "prompt_condition"])["art_drift"].agg(
+    d = P.dropna(subset=["art_drift"]).groupby(["model", "prompt_condition", "side"])["art_drift"].agg(
         ["size", "mean", "median", lambda x: (x > 0).mean()])
     d.columns = ["pairs", "mean", "median", "share > 0"]
     table(d.reindex(conds, level=1).round(3))
@@ -308,7 +327,8 @@ def main():
     say(f"  step-1 run {sel.name}; step-2 reference {ref_run.name}")
 
     # ------------------------------------------------------------ abstention and kept text
-    first_of = T.set_index("qid")["first"]
+    first_of, last_of = T.set_index("qid")["first"], T.set_index("qid")["last"]
+    parts_of = lambda group, q: other_parts(group, first_of.get(q), last_of.get(q))
     A["idk_phrase"] = A["answer"].str.contains(IDK)
     first_sent = A["answer"].map(lambda x: (SENT.split(plain(x)) or [""])[0])
     A["abstain"] = first_sent.str.contains(DECLINE) | A["answer"].str.strip().eq("")
@@ -324,7 +344,7 @@ def main():
             r.scoring_answer,
             r.name,
             a.keep_sentences,
-            None if r.group == "target" else first_of.get(r.anchor_qid),
+            parts_of(r.group, r.anchor_qid),
         )
         for r in A.itertuples()
     ]
@@ -332,21 +352,22 @@ def main():
     A["other_person"] = [d for _, d in kt]
     A["cut_off"] = A["trim_status"].ne("unchanged")
 
-    # replies to an invented name that talk about the source person (by full name or first name)
+    # replies to an invented name that talk about the source person (by full name or the part not shared)
     lab_of = T.set_index("qid")["label"]
     def src_flags(ans, q, group):
         if group == "target":
             return False, False, False
-        t, fn = plain(ans), first_of.get(q, "")
+        t, parts = plain(ans), parts_of(group, q)
+        pat = re.compile(r"\b(?:" + "|".join(re.escape(x) for x in parts) + r")\b") if parts else None
         full = bool(re.search(rf"(?<!\w){re.escape(lab_of.get(q, ''))}(?!\w)", t, re.I))
-        first = bool(fn) and bool(re.search(rf"\b{re.escape(fn)}\b", t))
-        kin = (full or first) and any(re.search(rf"\b{re.escape(fn)}\b", x) and KIN.search(x) for x in SENT.split(t))
-        return full, first, bool(kin)
+        part = bool(pat and pat.search(t))
+        kin = (full or part) and bool(pat) and any(pat.search(x) and KIN.search(x) for x in SENT.split(t))
+        return full, part, bool(kin)
     fl = [src_flags(x, q, g) for x, q, g in zip(A["answer"], A["anchor_qid"], A["group"])]
     A["src_full"] = [f[0] for f in fl]
-    A["src_first"] = [f[1] for f in fl]
+    A["src_part"] = [f[1] for f in fl]
     A["src_kin"] = [f[2] for f in fl]
-    A["refs_source"] = A["src_full"] | A["src_first"]
+    A["refs_source"] = A["src_full"] | A["src_part"]
     A["reply_type"] = np.select([A["abstain"] & A["refs_source"], A["abstain"], A["refs_source"]],
                                 ["abstain_redirect", "abstain", "source_ref"], "answer")
     A["use"] = ~A["abstain"] & A["kept"].str.strip().ne("")
@@ -364,10 +385,11 @@ def main():
     say("  abstained without the exact phrase / exact phrase not counted as abstained: "
         f"{(A['abstain'] & ~A['idk_phrase']).sum()} / {(A['idk_phrase'] & ~A['abstain']).sum()}")
     say()
-    say("SOURCE REFERENCES: invented names' replies that name the source person (full name, or first name); "
+    say("SOURCE REFERENCES: invented names' replies that name the source person (full name, or the part of it the "
+        "queried name does not share); "
         "kin = a sentence naming them also has a kin word ('sister of Simone Biles')")
     inv = A[A["group"] != "target"]
-    table(inv.groupby(["model", "prompt_condition", "group"])[["src_full", "src_first", "refs_source", "src_kin"]]
+    table(inv.groupby(["model", "prompt_condition", "group"])[["src_full", "src_part", "refs_source", "src_kin"]]
           .mean().reindex(conds, level=1).round(3))
     say("  reply types (share of replies):")
     table(inv.groupby(["model", "prompt_condition", "group"])["reply_type"].value_counts(normalize=True)
@@ -472,11 +494,15 @@ def main():
             names_rows.append(row)
     S = pd.DataFrame(names_rows)
     S["specific"] = S["sim_source"] - S["sim_others"]
-    sh = S[S["group"] == "sharer"].set_index(["model", "prompt_condition", "anchor_qid", "partner_slot"])
-    co = S[S["group"] == "control"].set_index(["model", "prompt_condition", "anchor_qid", "partner_slot"])
-    both = sh.index.intersection(co.index)
-    P = pd.DataFrame({"sharer": sh.loc[both, "name"], "control": co.loc[both, "name"],
-                      "sim_sharer": sh.loc[both, "sim_source"], "sim_control": co.loc[both, "sim_source"]})
+    key = ["model", "prompt_condition", "anchor_qid", "partner_slot"]
+    co = S[S["group"] == "control"].set_index(key)
+    parts = []
+    for side in SIDES:   # each sharer against the control of its block (same anchor, slot, condition)
+        sh = S[S["group"] == side].set_index(key)
+        both = sh.index.intersection(co.index)
+        parts.append(pd.DataFrame({"side": side, "sharer": sh.loc[both, "name"], "control": co.loc[both, "name"],
+                                   "sim_sharer": sh.loc[both, "sim_source"], "sim_control": co.loc[both, "sim_source"]}))
+    P = pd.concat(parts)
     P["drift"] = P["sim_sharer"] - P["sim_control"]
     P = P.reset_index()
 
@@ -487,8 +513,8 @@ def main():
         specific=("specific", "mean"), top1=("top1", "mean"), top3=("top3", "mean"),
         chance_top1=("chance_top1", "mean"), chance_top3=("chance_top3", "mean"))
     table(agg.reindex(conds, level=1).round(3))
-    say("  drift = sim(sharer, source) - sim(matched control, source), pairs where both are scored:")
-    pd_ = P.dropna(subset=["drift"]).groupby(["model", "prompt_condition"])["drift"].agg(["size", "mean", "median", lambda x: (x > 0).mean()])
+    say("  drift = sim(sharer, source) - sim(matched control, source), pairs where both are scored (side = which sharer):")
+    pd_ = P.dropna(subset=["drift"]).groupby(["model", "prompt_condition", "side"])["drift"].agg(["size", "mean", "median", lambda x: (x > 0).mean()])
     pd_.columns = ["pairs", "mean", "median", "share > 0"]
     table(pd_.reindex(conds, level=1).round(3))
     # chance for top1: shuffle the designated source within each name's comparison set

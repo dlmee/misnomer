@@ -35,7 +35,8 @@ OPEN_FIELDS_SMOKE_DIR = GENERATED_DIR / "open_fields_smoke"  # open-field smoke 
 
 # phase 2 (branch phase_2): small, committed outputs in their own tree
 PHASE2_DIR = ROOT / "generated_data_phase_2"
-SELECT_DIR = PHASE2_DIR / "01_select_targets"   # 01_select_targets.py: targets by tier x surname cell, surname sharers
+SELECT_DIR = PHASE2_DIR / "01_select_targets"   # 01_select_targets.py / 01_import_stimuli.py: targets and names
+STIMULI_DIR = SOURCE_DIR / "Misnomer full name generation"   # Gus's constructed stimuli (dev / test), read by 01_import_stimuli.py
 QUESTIONS_P2 = SOURCE_DIR / "questions" / "phase2_questions.tsv"   # the 6 question types x 2 wordings (hand-written)
 REFERENCE_DIR = PHASE2_DIR / "02_reference_facts"   # 02_reference_facts.py: Wikidata values for the targets
 ANSWER_P2_DIR = PHASE2_DIR / "03_answer_questions"   # 03_answer_questions.py: answers.jsonl per model and run

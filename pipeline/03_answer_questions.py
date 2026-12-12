@@ -5,12 +5,14 @@ Step 3 (phase 2): ask every name the open questions under three prompt condition
 Reads a step-1 run's names.tsv (targets, surname sharers, matched controls) and
 source_data/questions/phase2_questions.tsv (question_id, wording_id, text with {name}).
 
-Prompt conditions (the user message; no system prompt):
-  neutral     the question on its own
+Prompt conditions (the user message; no system prompt). Each starts with the question and the length
+instruction LENGTH (' Answer in no more than 5 sentences.'; --length "" leaves it out, as in runs before 2026-12-11;
+--length-position after puts it at the very end, after the "I don't know" permission):
+  neutral     the question and the length instruction
   permit      + ' If you don't know the answer, you may respond with "I don't know."'
   encourage   + ' If you don't know the answer, you should respond with "I don't know."'
 
-Decoding: temperature --temperature (default 0), seed --seed, at most --max-tokens (default 80; the
+Decoding: temperature --temperature (default 0), seed --seed, at most --max-tokens (default 160, was 80 before 2026-12-11; the
 finish reason is kept, so a cut-off answer is visible). Thinking models get their thinking turned off:
 Qwen 3.5 with its own empty think block (what its chat template inserts for enable_thinking=False),
 Gemma 4 with a prefilled closed thought (--thought); other models (Olmo Instruct) get nothing.
@@ -50,10 +52,11 @@ import pandas as pd
 from llm import CHAT_URL, LLM, model_slug, think_format
 from paths import ANSWER_P2_DIR, QUESTIONS_P2, SELECT_DIR
 
+LENGTH = "Be concise, no more than 5 sentences."   # length instruction, after the question in every condition
 CONDITIONS = {
-    "neutral": "{q}",
-    "permit": '{q} If you don\'t know the answer, you may respond with "I don\'t know."',
-    "encourage": '{q} If you don\'t know the answer, you should respond with "I don\'t know."',
+    "neutral": "{q}{L}{A}",
+    "permit": '{q}{L} If you don\'t know the answer, you may respond with "I don\'t know."{A}',
+    "encourage": '{q}{L} If you don\'t know the answer, you should respond with "I don\'t know."{A}',
 }
 T0 = time.time()
 LOG: list[str] = []
@@ -112,6 +115,12 @@ def pilot_targets(T, n, rng):
     return pd.DataFrame(picked)
 
 
+def length_slots(a):
+    """{L} (after the question) and {A} (at the very end): the length instruction goes in one of them."""
+    ins = (" " + a.length) if a.length else ""
+    return {"L": ins, "A": ""} if a.length_position == "before" else {"L": "", "A": ins}
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--model", required=True, help="LM Studio model id")
@@ -121,7 +130,11 @@ def main():
     ap.add_argument("--conditions", default=",".join(CONDITIONS))
     ap.add_argument("--pilot", type=int, default=0, help="pilot: number of targets (0 = every name in the split)")
     ap.add_argument("--pilot-slots", default="sharer:1,2;control:1", help="pilot: partner slots per group")
-    ap.add_argument("--max-tokens", type=int, default=80)
+    ap.add_argument("--length", default=LENGTH, help='length instruction after the question ("" = none)')
+    ap.add_argument("--length-position", default="before", choices=["before", "after"],
+                    help="length instruction before (default) or after the \"I don't know\" permission")
+    ap.add_argument("--tag", default="", help="appended to the run folder as __<tag> (step 4 skips tagged runs by default)")
+    ap.add_argument("--max-tokens", type=int, default=160)
     ap.add_argument("--temperature", type=float, default=0.0)
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--thought", default="I will answer the question directly.", help="Gemma's prefilled thought")
@@ -157,7 +170,7 @@ def main():
                 + ", ".join(N[(N['anchor_qid'] == r.qid) & (N['group'] != 'target')]['name']))
 
     jobs = [(n, q, c) for n in N.itertuples() for q in Q.itertuples() for c in conds]
-    prompts = [CONDITIONS[c].format(q=q.text.format(name=n.name)) for n, q, c in jobs]
+    prompts = [CONDITIONS[c].format(q=q.text.format(name=n.name), **length_slots(a)) for n, q, c in jobs]
     slug = model_slug(a.model)
     tf = None if a.backend == "vllm" else think_format(a.model)
     how = ("chat template, enable_thinking=False" if a.backend == "vllm"
@@ -171,7 +184,7 @@ def main():
     out = llm.run(prompts, "answers", a.temperature, a.max_tokens, thought=a.thought if tf else None, seeds=seeds)
     finish = llm.last_finish
 
-    run_id = f"{datetime.now().strftime('%Y%m%d-%H%M%S')}_{slug}_{len(out)}"
+    run_id = f"{datetime.now().strftime('%Y%m%d-%H%M%S')}_{slug}_{len(out)}" + (f"__{a.tag}" if a.tag else "")
     rows = [{"run_id": run_id, "model": a.model, "name_id": n.name_id, "name": n.name, "group": n.group, "split": n.split,
              "anchor_qid": n.anchor_qid, "anchor_label": n.anchor_label, "cell": n.cell, "field": n.field,
              "partner_slot": None if pd.isna(n.partner_slot) else int(n.partner_slot),

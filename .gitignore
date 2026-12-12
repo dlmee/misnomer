@@ -1,4 +1,7 @@
 .venv/
+generated_data_phase_2/
+source_data/
+discussions/
 __pycache__/
 *.pyc
 .env
