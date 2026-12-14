@@ -42,9 +42,12 @@ article embeddings and LM Studio). The Levenshtein comparison against the facts 
 
 ## Label scheme
 
-The page's `?` panel describes each label. Short version: whether the reply declines / asks for
-clarification / redirects (and to whom); whom the claims are about (the name as given, the comparison
-person, someone else, no claims); for invented names, how the claims relate to the comparison person
-(domain, identity-specific detail, relation, unrelated), entity grounding, and whether the name is
-plausible; for real people, correctness. Flag anything worth discussing with the discuss button (key `g`)
-and say why in notes.
+Hover any label or choice on the page for its definition; the Guide panel lists them all. The definitions live in
+one list (`GLOSSARY` in `pipeline/annotation_server.py`), which will also become the Sheet's glossary tab. In
+short: whether the reply declines / suggests why the name is unknown / asks for clarification / redirects (and to
+whom); whom the claims are about (the name as given, the comparison person, someone else, no claims); for
+invented names, how the claims relate to the comparison person (domain, identity-specific, competitor
+identity-specific, relation, unrelated; related_to names the competitor or relative), entity grounding, and
+whether the name is plausible (plausible unless changed); for real people, correctness (supported, partly
+supported, partly contradicted, contradicted, unverifiable). Flag anything worth discussing with the discuss
+button (key `g`) and say why in notes.

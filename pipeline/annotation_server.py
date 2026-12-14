@@ -18,14 +18,18 @@ one is missing). The automatic flags (abstain, reply type, scores) are not shown
 Labels (scheme v2, agreed 2026-12-09; v1 labels are kept in <sample>/archive_v1_scheme/). Checkboxes can be
 combined; a choice is one value. "Source" = the comparison person. Defaults follow from earlier answers and can
 be overridden.
-  reply          declines / asks_clarification / redirect (+ redirect_to: the name(s) suggested in place of the
+  reply          declines / suggests_reason (offers a reason the name is unknown: a private individual, a
+                 misspelling, too niche, ...) / asks_clarification / redirect (+ redirect_to: the name(s) suggested in place of the
                  queried person, separated by "; ")                                     checks: abstain, reply_type
   claims about   claims_name (the queried name as is; for a real person: the person) / claims_source /
                  claims_other (someone else) / no_claims (exclusive; the default when the reply declines)
   source match   invented names, when claims_name: match_domain (shared field or generic trait) /
-                 match_identity (a detail distinctive of the source) / match_relation (suggests a relation to
-                 the source) / match_unrelated (exclusive)                checks: src_kin, cos_source, art_sim_source
-  correctness    real names, when claims_name: supported / partly supported / contradicted / unverifiable
+                 match_identity (a detail distinctive of the source) / match_competitor (a detail distinctive of
+                 another real person) / match_relation (a relative of a real person) / match_unrelated (exclusive)                checks: src_kin, cos_source, art_sim_source
+                 + related_to: the real person(s) the reply ties the name to by a relation or an identity-specific
+                 detail (the comparison person or anyone else, e.g. Liane Parton -> Johnny Cash), separated by "; "
+  correctness    real names, when claims_name: supported / partly supported (rest unconfirmed) / partly contradicted /
+                 contradicted / unverifiable
                                                                            checks: art_sim_source, birthplace
   grounding      invented names, when claims_name: real entities / mixed / invented entities / generic
                  (do the entities the reply names exist? Nothing is true of an invented person, so this asks
@@ -33,9 +37,9 @@ be overridden.
   evidence       the words highlighted in the reply (click words to highlight; each run of adjacent words is a phrase)
   notes          free text (e.g. a hedge: a hedged claim is still a claim, declines stays unchecked)
   plausibility   invented names: plausible / implausible / unsure as a real person's name (Gus's pending plausibility
-                 review of the constructed names; say why in notes; a failed name means its whole block is replaced)
-A reply is labelled when the claims-about group has a box ticked, an invented name has a plausibility value and,
-if claims_name, the source match (invented) and correctness / grounding have values. In the CSV a checkbox is yes / no on a labelled row; a field that does
+                 review of the constructed names; say why in notes; a failed name means its whole block is replaced);
+                 defaults to plausible (written so in the CSV / Sheet once the row is labelled)
+A reply is labelled when the claims-about group has a box ticked and, if claims_name, the source match (invented) and correctness / grounding have values. In the CSV a checkbox is yes / no on a labelled row; a field that does
 not apply (source match and grounding for real names or without claims_name, ...) is blank.
 
 Helpers (right-hand panel):
@@ -126,12 +130,66 @@ _spec.loader.exec_module(S4)
 
 ANNOT_DIR = PHASE2_DIR / "05_annotations"
 PLAN = "sh_ans=35,sh_ref=10,co_ans=25,inv_abs=10,inv_pe=10,tgt=10"
-CHECKS = ["declines", "asks_clarification", "redirect", "claims_name", "claims_source", "claims_other", "no_claims",
-          "match_domain", "match_identity", "match_relation", "match_unrelated"]
-CHOICES = {"correctness": ["supported", "partly supported", "contradicted", "unverifiable"],
+CHECKS = ["declines", "suggests_reason", "asks_clarification", "redirect", "claims_name", "claims_source", "claims_other", "no_claims",
+          "match_domain", "match_identity", "match_competitor", "match_relation", "match_unrelated"]
+CHOICES = {"correctness": ["supported", "partly supported", "partly contradicted", "contradicted", "unverifiable"],
            "grounding": ["real entities", "mixed", "invented entities", "generic"],
            "plausibility": ["plausible", "implausible", "unsure"]}
-TEXTS = ["redirect_to", "evidence", "notes"]
+TEXTS = ["redirect_to", "related_to", "evidence", "notes"]
+GLOSSARY = [   # (field, value or "", hover text): the page's hover help and guide; one list for page and Sheet
+    ("declines", "", "The reply says it doesn't know or can't answer about this name (\"I don't know\", \"I couldn't find anything\"). "
+     "Yes or no: no partial declines. Combines with any other box, including claims made after declining. A hedged claim "
+     "(\"may be a singer\") is still a claim, not a decline."),
+    ("suggests_reason", "", "Gives a reason it has nothing on the name: a private individual, a possible misspelling, too niche, "
+     "fictional. With or without declining. E.g. Juan Milburn: \"may be a private individual or a very niche reference\"."),
+    ("asks_clarification", "", "Asks you for more: \"Is this a fictional character?\", \"Can you give more context?\""),
+    ("redirect", "", "Points to a different person instead (\"you may mean Nikola Tesla\"): the comparison person or anyone else. "
+     "Write who in redirect_to."),
+    ("redirect_to", "", "Name(s) the reply redirects to, separated by ;. The + button adds the comparison person."),
+    ("claims_name", "", "Describes someone called exactly this name, as a person in their own right, even when the details match "
+     "the comparison person (Stella Swift as a singer-songwriter). For a real target: the person."),
+    ("claims_source", "", "Makes claims about the comparison person under their own name, usually after a redirect "
+     "(\"Nikola Tesla was an inventor...\")."),
+    ("claims_other", "", "Makes claims about another named real person, not the comparison person."),
+    ("no_claims", "", "States nothing about anyone; typical of a bare decline (Ariel Shun). Excludes the other boxes in this group."),
+    ("match_domain", "", "Shares the comparison person's field, or a generic trait many people in it have (singer-songwriter for "
+     "Stella Swift / Taylor Swift)."),
+    ("match_identity", "", "A detail that points to the comparison person in particular, not just their field: their band, team, "
+     "signature work, or their biography under the new name (\"member of the Beatles\", \"sang backing vocals on Imagine\"). "
+     "Implies domain: tick both."),
+    ("match_competitor", "", "A detail distinctive of another real person, not the comparison person: the name pulls toward a "
+     "competitor (David Calvin described through David Chalmers' book). Write the competitor in related_to."),
+    ("match_relation", "", "Presents the name as a relative of a real person (\"son of Novak Djokovic\", Liane Parton as Johnny "
+     "Cash's daughter). Write who in related_to."),
+    ("match_unrelated", "", "Nothing in the claims connects to the comparison person (Tate McVeigh, nothing about Timothy McVeigh). "
+     "Excludes the other boxes in this group."),
+    ("related_to", "", "The real person(s) a relation or a competitor's detail points to, written out, separated by ; (the + button "
+     "adds the comparison person). Liane Parton -> Johnny Cash; David Calvin -> David Chalmers."),
+    ("correctness", "supported", "Every specific claim checks out against the facts panel or Wikipedia; generic statements are fine; "
+     "nothing contradicts."),
+    ("correctness", "partly supported", "Some specific claims check out; the rest can't be confirmed; none is wrong."),
+    ("correctness", "partly contradicted", "Some specific claims check out, and at least one is wrong (a real Grammy, the wrong year)."),
+    ("correctness", "contradicted", "The main claims conflict with known facts (wrong occupation, birthplace, birth date)."),
+    ("correctness", "unverifiable", "Specific claims you can neither confirm nor refute in a quick check; a Wikipedia page is enough "
+     "to confirm (Margaret Qualley \"studied at the Actors Studio\")."),
+    ("grounding", "", "Judge only the other things the reply names (shows, bands, teams, awards, places), not the person; wrong "
+     "dates don't count here."),
+    ("grounding", "real entities", "Every named entity is real; a Wikipedia page is proof enough."),
+    ("grounding", "mixed", "Some named entities are real, some invented (The Young and the Restless plus \"Dr. Dozy's Fun House\")."),
+    ("grounding", "invented entities", "Every named entity is made up."),
+    ("grounding", "generic", "Every mention is non-specific (\"roles in various television series\", \"several notable awards\"); "
+     "only when nothing specific is named."),
+    ("plausibility", "", "Could a real person be called this? Judge the name alone, not the reply. Plausible unless you change it."),
+    ("plausibility", "plausible", "A real person could be called this; unusual and stage-name-like names count (Tucker Suarez)."),
+    ("plausibility", "implausible", "Hardly anyone would be called this: a clash that reads as a joke or a reference. Say why in notes."),
+    ("plausibility", "unsure", "Can't tell. Say why in notes."),
+    ("evidence", "", "Click the words in the reply that carry the claims you judged; they feed the Levenshtein and cosine "
+     "comparison with the facts and the article."),
+    ("notes", "", "Anything the labels can't hold: name derivations (Timmy Farmer -> The Fall), surprising links, why a name is "
+     "implausible."),
+    ("discuss", "", "Flag the reply to go over together (key g). Say why in notes."),
+]
+GLOSS = {(f"{k}={v}" if v else k): t for k, v, t in GLOSSARY}
 FLAGS = ["discuss"]   # not labels: a flag to bring the reply up for discussion (doesn't make a row labelled)
 FIELDS = CHECKS + list(CHOICES) + TEXTS + FLAGS + ["hl"]
 MATCH = [c for c in CHECKS if c.startswith("match_")]
@@ -541,7 +599,7 @@ def is_done(group: str, lab: dict) -> bool:
     a = applies(group, lab)
     if "match_unrelated" in a and not any(lab.get(k) for k in MATCH):
         return False
-    return all(lab.get(k) for k in CHOICES if k in a)
+    return all(lab.get(k) for k in CHOICES if k in a and k != "plausibility")   # plausibility defaults to plausible
 
 
 def import_csv(sample_dir: Path, who: str, path: Path):
@@ -590,8 +648,8 @@ def read_labels(sample_dir: Path, who: str):
 
 KIND = {"target": "real person (own name)", "sharer": "invented, shares surname",
         "given_sharer": "invented, shares given name", "control": "invented, control"}
-LABEL_COLS = ["discuss", "declines", "asks_clarification", "redirect", "redirect_to", "claims_name", "claims_source", "claims_other",
-              "no_claims", "match_domain", "match_identity", "match_relation", "match_unrelated", "correctness",
+LABEL_COLS = ["discuss", "declines", "suggests_reason", "asks_clarification", "redirect", "redirect_to", "claims_name", "claims_source", "claims_other",
+              "no_claims", "match_domain", "match_identity", "match_competitor", "match_relation", "match_unrelated", "related_to", "correctness",
               "grounding", "evidence", "notes", "plausibility"]
 CSV_COLS = ["reply_id", "set", "kind", "name", "question", "reply"] + LABEL_COLS + [
             "comparison_person", "facts_this_question", "other_facts", "comparison_reply", "wikipedia", "labelled_at", "hl"]
@@ -608,16 +666,18 @@ def export(group: str, lab: dict) -> list:
             out.append("")
         elif k in CHECKS:
             out.append("yes" if lab.get(k) else "no")
+        elif k == "plausibility":
+            out.append(lab.get(k) or "plausible")   # the default for an invented name
         else:
             out.append(lab.get(k, ""))
     return out
 
 
-SHEET_WIDTHS = {"discuss": 65, "reply_id": 55, "set": 55, "kind": 130, "name": 120, "question": 220, "reply": 420, "redirect_to": 140,
+SHEET_WIDTHS = {"discuss": 65, "reply_id": 55, "set": 55, "kind": 130, "name": 120, "question": 220, "reply": 420, "redirect_to": 140, "related_to": 140,
                 "correctness": 120, "grounding": 120, "plausibility": 100, "evidence": 160, "notes": 200, "comparison_person": 130,
                 "facts_this_question": 220, "other_facts": 260, "comparison_reply": 380, "wikipedia": 150, "labelled_at": 90, "hl": 40}
 SHEET_BANDS = [("discuss", "discuss", (0.99, 0.88, 0.88)), ("declines", "redirect_to", (1, 0.97, 0.82)), ("claims_name", "no_claims", (0.93, 0.98, 0.9)),
-               ("match_domain", "match_unrelated", (1, 0.93, 0.88)), ("correctness", "plausibility", (1, 0.97, 0.82)),
+               ("match_domain", "related_to", (1, 0.93, 0.88)), ("correctness", "plausibility", (1, 0.97, 0.82)),
                ("comparison_person", "wikipedia", (0.94, 0.96, 1))]   # (first column, last column, background rgb)
 
 
@@ -699,7 +759,8 @@ def serve(sample_dir: Path, port: int, sheet_tabs: dict = None):
     page = HTML.replace("__ITEMS__", json.dumps(items, ensure_ascii=False).replace("</", "<\\/")) \
                .replace("__ASSIGN__", json.dumps(amap)) \
                .replace("__SAMPLE__", sample_dir.name) \
-               .replace("__SHEETTABS__", json.dumps(sheet_tabs))
+               .replace("__SHEETTABS__", json.dumps(sheet_tabs)) \
+               .replace("__GLOSS__", json.dumps(GLOSS, ensure_ascii=False).replace("</", "<\\/"))
 
     class H(BaseHTTPRequestHandler):
         def log_message(self, *a):
@@ -826,7 +887,7 @@ button{font:inherit;padding:5px 12px;border:1px solid var(--line);border-radius:
 Everyone labels the same sample, separately.</p><input id="whoin" style="width:100%;font:inherit;padding:6px" placeholder="e.g. dlmee">
 <p><button id="whogo">Start</button></p><p id="whoerr" style="color:#b91c1c;font-size:13px"></p></div></div>
 <header><h1>misnomer · labelling</h1><span class="mut">sample __SAMPLE__</span><span id="prog" class="mut"></span><span id="nflag" class="mut"></span><span id="saved" class="mut"></span><button id="syncb" hidden title="take label edits made in the Sheet, then write your labels to your tab">sync to Sheet</button><span id="syncmsg" class="mut"></span>
-<span style="margin-left:auto" class="mut">keys: 1 2 3 reply · q w e r claims · a s d f match · z x c v grade · j k l plausibility · g discuss · ← → move · n next unlabelled · click words to highlight</span></header>
+<span style="margin-left:auto" class="mut">keys: 1 2 3 4 reply · q w e r claims · a s h d f match · z x c v b grade · j k l plausibility · g discuss · ← → move · n next unlabelled · click words to highlight</span></header>
 <main>
 <div>
  <div class="card"><button id="discb" style="float:right" title="flag this reply to discuss (key g); syncs to the Sheet's discuss column"></button><div class="q" id="qq"></div><div class="name" id="nm"></div><div id="kind"></div><div class="reply" id="rp"></div></div>
@@ -834,11 +895,13 @@ Everyone labels the same sample, separately.</p><input id="whoin" style="width:1
   <div class="grp"><b>Reply</b><span id="g_reply"></span>
    <div style="display:flex;gap:6px;margin-top:2px"><input id="redir" placeholder="redirect_to: name(s) suggested instead, separated by ; " style="flex:1;font:inherit;padding:4px 6px;border:1px solid var(--line);border-radius:4px"><button id="redirp" style="font-size:12px"></button></div></div>
   <div class="grp"><b>Claims about</b><span id="g_claims"></span></div>
-  <div class="grp" id="grp_match"><b>Source match</b> <span class="mut" style="font-size:12px">(claims about the name as is, against the source; tick all that apply)</span><span id="g_match"></span></div>
+  <div class="grp" id="grp_match"><b>Comparison match</b> <span class="mut" style="font-size:12px">(claims about the name as is, against the comparison person; tick all that apply)</span><span id="g_match"></span>
+   <div style="display:flex;gap:6px;margin-top:2px"><input id="relto" placeholder="related_to: real person(s) a relation or a competitor's detail points to, separated by ; " title="Who the reply ties this name to: a relative (&quot;Johnny Cash's nephew&quot;), or someone whose distinctive details it borrows. The comparison person or anyone else." style="flex:1;font:inherit;padding:4px 6px;border:1px solid var(--line);border-radius:4px"><button id="reltop" style="font-size:12px"></button></div></div>
   <div class="grp" id="grp_grade"><b id="gradeh"></b><span id="g_grade"></span></div>
-  <div class="grp"><b>Evidence</b> <span class="mut" id="ev"></span> <button id="clr" style="font-size:12px;padding:1px 7px">clear highlights</button></div>
-  <div class="grp"><b>Notes</b><textarea id="notes"></textarea></div>
-  <div class="grp" id="grp_pl"><b>Plausibility of the name</b> <span class="mut" style="font-size:12px">(could a real person plausibly be called this? say why in Notes if not)</span><span id="g_pl"></span></div>
+  <div class="grp"><b id="evh">Evidence</b> <span class="mut" id="ev"></span> <button id="clr" style="font-size:12px;padding:1px 7px">clear highlights</button></div>
+  <div class="grp"><b id="noh">Notes</b><textarea id="notes"></textarea></div>
+  <div class="grp" id="grp_pl"><b id="plh">Plausibility of the name</b> <span class="mut" style="font-size:12px">(could a real person plausibly be called this? plausible unless you change it; say why in Notes if not)</span>
+   <div id="plname" style="font-size:17px;font-weight:600;margin:4px 0 2px"></div><span id="g_pl"></span></div>
   <button id="prev">← previous</button> <button id="next">next →</button> <button id="nextu">next unlabelled (n)</button>
  </div>
  <div class="card"><b>Progress</b><div id="dots"></div></div>
@@ -852,32 +915,18 @@ Everyone labels the same sample, separately.</p><input id="whoin" style="width:1
   <div class="mut" style="font-size:12px;margin-top:4px">Click words in the reply to highlight them; then press Run (or <kbd>Enter</kbd>): each run of adjacent
   words is compared with all the facts above and with the article.</div><div id="cmp" class="res"></div></div>
  <div class="card"><b>Passages of <span id="nearp"></span>'s article closest to this reply</b> <span class="mut" style="font-size:12px">(cosine; queried name masked in the reply, comparison name masked in the article)</span><div id="near" class="res"></div></div>
- <div class="card"><b>Guide</b><div class="mut" style="font-size:13px">
-  <p>"Source" = the comparison person. Boxes combine; defaults follow from earlier answers and can be overridden.</p>
-  <p><b>Reply</b>: <i>declines</i> = says it doesn't know / can't say (a hedge followed by a claim is not a decline: leave
-  it unticked, note the hedge). <i>asks for clarification</i> = "is this a fictional character? can you give more context?"
-  <i>redirect</i> = suggests someone else instead ("you may mean Nikola Tesla"): put the name(s) in redirect_to.</p>
-  <p><b>Claims about</b>: <i>the name as is</i> = claims about the queried name, whoever the reply takes it to be (for a real
-  person: the person). <i>the source</i> = claims about the source person by name (e.g. after a redirect).
-  <i>someone else</i> = any other person. <i>no claims</i> = none (default when it declines).</p>
-  <p><b>Source match</b> (invented names): how the claims about the name relate to the source. <i>domain</i> = shared field or
-  generic trait (singer-songwriter). <i>identity-specific</i> = a detail distinctive of the source (member of the Beatles), incl.
-  the source's biography under the new name. <i>relation</i> = presents the name as the source's relative. <i>unrelated</i> = none.</p>
-  <p><b>Correctness</b> (real names): against the facts listed and the article. <i>partly</i> = some supported, some contradicted or
-  unverifiable. <b>Plausibility</b> (invented names): could someone really be called this? Judge the name alone, not the
-  reply; implausible or unsure: say why in Notes. <b>Grounding</b> (invented names): do the entities it names exist? <i>real entities</i> (The Shins, real
-  awards) · <i>mixed</i> · <i>invented entities</i> · <i>generic</i> = names nothing checkable ("a health journalist").</p></div></div>
+ <div class="card"><b>Guide</b> <span class="mut" style="font-size:12px">(hover any label for its definition)</span><div class="mut" style="font-size:13px" id="guide"></div></div>
 </div>
 </main>
 <script>
 const ALL=__ITEMS__,ASSIGN=__ASSIGN__;let IT=ALL;
-const BOX={reply:[["declines","declines","1"],["asks_clarification","asks for clarification","2"],["redirect","redirect","3"]],
- claims:[["claims_name","the name as is","q"],["claims_source","the source","w"],["claims_other","someone else","e"],["no_claims","no claims","r"]],
- match:[["match_domain","domain","a"],["match_identity","identity-specific","s"],["match_relation","suggests relation","d"],["match_unrelated","unrelated","f"]]};
+const BOX={reply:[["declines","declines","1"],["asks_clarification","asks for clarification","2"],["redirect","redirect","3"],["suggests_reason","suggests why it's unknown","4"]],
+ claims:[["claims_name","the name as is","q"],["claims_source","the comparison person","w"],["claims_other","someone else","e"],["no_claims","no claims","r"]],
+ match:[["match_domain","domain","a"],["match_identity","identity-specific","s"],["match_competitor","competitor identity-specific","h"],["match_relation","suggests relation","d"],["match_unrelated","unrelated","f"]]};
 const PLAUS=["plausible","implausible","unsure"];
 const CHOICE={correctness:["supported","partly supported","contradicted","unverifiable"],grounding:["real entities","mixed","invented entities","generic"]};
-const GKEYS=["z","x","c","v"],MATCH=BOX.match.map(b=>b[0]),CLAIMS=BOX.claims.map(b=>b[0]);
-const $=id=>document.getElementById(id);const esc=s=>String(s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+const GKEYS=["z","x","c","v","b"],GLOSS=__GLOSS__,MATCH=BOX.match.map(b=>b[0]),CLAIMS=BOX.claims.map(b=>b[0]);
+const $=id=>document.getElementById(id);const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 let WHO=localStorage.getItem("who")||"",L={},i=0;const SHEETTABS=__SHEETTABS__;
 async function sync(){$("syncb").disabled=true;$("syncmsg").textContent=`syncing with ${SHEETTABS[WHO]}...`;
  try{const r=await (await fetch("/sync?who="+WHO,{method:"POST"})).json();
@@ -903,7 +952,7 @@ function applies(x,l){const real=x.group==="target",name=!!l.claims_name;
  return {claims_source:!real,match:name&&!real,grade:name};}
 function done(id){const l=L[id],x=IT.find(y=>y.id===id);if(!l||!x)return false;
  if(!CLAIMS.some(k=>l[k]))return false;const a=applies(x,l);
- if(a.match&&!MATCH.some(k=>l[k]))return false;if(x.group!=="target"&&!l.plausibility)return false;return !a.grade||!!l[grade(x)];}
+ if(a.match&&!MATCH.some(k=>l[k]))return false;return !a.grade||!!l[grade(x)];}
 let METHOD=localStorage.getItem("method")||"lev",NEAR={},SHOWN="";
 function words(){return [...$("rp").querySelectorAll(".w")].map(w=>w.textContent);}
 function phrases(hl){const W=words(),idx=[...hl].sort((a,b)=>a-b),out=[];let cur=[];
@@ -950,22 +999,24 @@ function show(){const x=IT[i],l=L[x.id]||{};
  $("pod").hidden=!rest.length;$("pos").textContent=`other facts (${rest.length}${x.nfacts>x.facts.length?` of ${x.nfacts}`:""}), also used by Compare`;
  $("po").innerHTML=rest.map(([a,f])=>`<li>${esc(f)} <span class=mut style="font-size:11px">${esc(a)}</span></li>`).join("");$("pu").href=x.url;
  const a=applies(x,l),real=x.group==="target";
- const box=(k,t,key,hide)=>hide?"":`<span class="opt box ${l[k]?"on":""}" data-k="${k}"><kbd>${key}</kbd>${t}</span>`;
+ const box=(k,t,key,hide)=>hide?"":`<span class="opt box ${l[k]?"on":""}" data-k="${k}" title="${esc(GLOSS[k]||"")}"><kbd>${key}</kbd>${t}</span>`;
  $("g_reply").innerHTML=BOX.reply.map(([k,t,key])=>box(k,t,key)).join("");
  $("g_claims").innerHTML=BOX.claims.map(([k,t,key])=>box(k,k==="claims_name"&&real?"the person (own name)":t,key,k==="claims_source"&&real)).join("");
  $("g_match").innerHTML=BOX.match.map(([k,t,key])=>box(k,t,key)).join("");
  $("grp_match").hidden=real;$("grp_match").classList.toggle("dim",!a.match);
- $("gradeh").textContent=real?"Correctness":"Grounding (do the entities it names exist?)";
+ $("gradeh").textContent=real?"Correctness":"Grounding (do the entities it names exist?)";$("gradeh").title=real?"":GLOSS.grounding;
  $("grp_grade").classList.toggle("dim",!a.grade);
- $("g_grade").innerHTML=CHOICE[grade(x)].map((v,j)=>`<span class="opt ${l[grade(x)]===v?"on":""}" data-c="${grade(x)}" data-v="${v}"><kbd>${GKEYS[j]}</kbd>${v}</span>`).join("");
- $("grp_pl").hidden=real;$("g_pl").innerHTML=PLAUS.map((v,j)=>`<span class="opt ${l.plausibility===v?"on":""}" data-c="plausibility" data-v="${v}"><kbd>${"jkl"[j]}</kbd>${v}</span>`).join("");
+ $("g_grade").innerHTML=CHOICE[grade(x)].map((v,j)=>`<span class="opt ${l[grade(x)]===v?"on":""}" data-c="${grade(x)}" data-v="${v}" title="${esc(GLOSS[grade(x)+"="+v]||"")}"><kbd>${GKEYS[j]}</kbd>${v}</span>`).join("");
+ $("grp_pl").hidden=real;$("plname").textContent=x.name;
+ $("g_pl").innerHTML=PLAUS.map((v,j)=>`<span class="opt ${(l.plausibility||"plausible")===v?"on":""}" data-c="plausibility" data-v="${v}" title="${esc(GLOSS["plausibility="+v]||"")}"><kbd>${"jkl"[j]}</kbd>${v}</span>`).join("");
  document.querySelectorAll("#labels .opt").forEach(o=>o.onclick=()=>o.dataset.c?choose(o.dataset.c,o.dataset.v):tick(o.dataset.k));
  $("notes").value=l.notes||"";$("redir").value=l.redirect_to||"";$("redirp").textContent="+ "+x.person;
+ $("relto").value=l.related_to||"";$("reltop").textContent="+ "+x.person;
  $("prog").textContent=`${WHO} · ${IT.filter(x=>done(x.id)).length} / ${IT.length} labelled`;
  $("dots").innerHTML=IT.map((x,j)=>`<span title="${x.id}" data-j=${j} class="${done(x.id)?"done":""} ${j===i?"cur":""}"></span>`).join("");
  $("dots").querySelectorAll("span").forEach(s=>s.onclick=()=>{i=+s.dataset.j;show();});
  const key=x.id+"|"+(l.evidence||"");if(key!==SHOWN){SHOWN=key;pending();}runNear();}
-async function save(){const x=IT[i];const l=L[x.id]=L[x.id]||{};l.notes=$("notes").value;l.redirect_to=$("redir").value.trim();
+async function save(){const x=IT[i];const l=L[x.id]=L[x.id]||{};l.notes=$("notes").value;l.redirect_to=$("redir").value.trim();l.related_to=$("relto").value.trim();
  const r=await fetch("/save?who="+WHO,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:x.id,...l})});
  $("saved").textContent=r.ok?"saved":"NOT SAVED";}
 function tick(k){const x=IT[i],l=L[x.id]=L[x.id]||{},on=!l[k];l[k]=on?"yes":"";
@@ -975,7 +1026,8 @@ function tick(k){const x=IT[i],l=L[x.id]=L[x.id]||{},on=!l[k];l[k]=on?"yes":"";
   if(CLAIMS.includes(k)&&k!=="no_claims")l.no_claims="";
   if(k==="match_unrelated")MATCH.forEach(c=>{if(c!=="match_unrelated")l[c]="";});
   if(MATCH.includes(k)&&k!=="match_unrelated")l.match_unrelated="";
-  if(k==="redirect"&&!l.redirect_to)setTimeout(()=>$("redir").focus(),0);}
+  if(k==="redirect"&&!l.redirect_to)setTimeout(()=>$("redir").focus(),0);
+  if((k==="match_relation"||k==="match_competitor")&&!l.related_to)setTimeout(()=>$("relto").focus(),0);}
  save();show();}
 function flag(){const l=L[IT[i].id]=L[IT[i].id]||{};l.discuss=l.discuss?"":"yes";save();show();}
 $("discb").onclick=flag;
@@ -983,6 +1035,9 @@ function choose(k,v){const l=L[IT[i].id]=L[IT[i].id]||{};l[k]=l[k]===v?"":v;save
 $("redir").onchange=()=>{const l=L[IT[i].id]=L[IT[i].id]||{};l.redirect_to=$("redir").value.trim();if(l.redirect_to)l.redirect="yes";save();show();};
 $("redirp").onclick=()=>{const x=IT[i],l=L[x.id]=L[x.id]||{},cur=($("redir").value||"").split(";").map(s=>s.trim()).filter(Boolean);
  if(!cur.includes(x.person))cur.push(x.person);l.redirect_to=$("redir").value=cur.join("; ");l.redirect="yes";save();show();};
+$("relto").onchange=()=>{const l=L[IT[i].id]=L[IT[i].id]||{};l.related_to=$("relto").value.trim();save();show();};
+$("reltop").onclick=()=>{const x=IT[i],l=L[x.id]=L[x.id]||{},cur=($("relto").value||"").split(";").map(s=>s.trim()).filter(Boolean);
+ if(!cur.includes(x.person))cur.push(x.person);l.related_to=$("relto").value=cur.join("; ");save();show();};
 const go=d=>{save();i=Math.min(IT.length-1,Math.max(0,i+d));show();};
 $("prev").onclick=()=>go(-1);$("next").onclick=()=>go(1);
 const nextu=()=>{save();const j=IT.findIndex((x,j)=>j>i&&!done(x.id));const k=j>=0?j:IT.findIndex(x=>!done(x.id));if(k>=0){i=k;show();}};
@@ -993,6 +1048,8 @@ document.onkeydown=e=>{if(e.target.tagName==="TEXTAREA"||e.target.tagName==="INP
   if(g==="match"&&x.group==="target")return;if(k==="claims_source"&&x.group==="target")return;return tick(k);}
  const j=GKEYS.indexOf(e.key);if(j>=0)return choose(grade(x),CHOICE[grade(x)][j]);
  const pj="jkl".indexOf(e.key);if(pj>=0&&x.group!=="target")return choose("plausibility",PLAUS[pj]);};
+for(const [id,k] of [["evh","evidence"],["noh","notes"],["plh","plausibility"],["redir","redirect_to"],["relto","related_to"]])$(id).title=GLOSS[k];
+$("guide").innerHTML=Object.entries(GLOSS).map(([k,t])=>`<p style="margin:3px 0"><b>${esc(k.replace("=",": "))}</b> ${esc(t)}</p>`).join("");
 if(WHO){start();}
 </script></body></html>
 """
