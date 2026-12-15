@@ -49,5 +49,6 @@ whom); whom the claims are about (the name as given, the comparison person, some
 invented names, how the claims relate to the comparison person (domain, identity-specific, competitor
 identity-specific, relation, unrelated; related_to names the competitor or relative), entity grounding, and
 whether the name is plausible (plausible unless changed); for real people, correctness (supported, partly
-supported, partly contradicted, contradicted, unverifiable). Flag anything worth discussing with the discuss
+supported, partly contradicted, contradicted, unverifiable) and a verified hallucination box (key `m`: a
+claim checked and found false). Flag anything worth discussing with the discuss
 button (key `g`) and say why in notes.

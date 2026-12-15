@@ -30,6 +30,7 @@ be overridden.
                  detail (the comparison person or anyone else, e.g. Liane Parton -> Johnny Cash), separated by "; "
   correctness    real names, when claims_name: supported / partly supported (rest unconfirmed) / partly contradicted /
                  contradicted / unverifiable
+                 + verified_hallucination: real names, when claims_name: a claim checked and found false
                                                                            checks: art_sim_source, birthplace
   grounding      invented names, when claims_name: real entities / mixed / invented entities / generic
                  (do the entities the reply names exist? Nothing is true of an invented person, so this asks
@@ -131,7 +132,7 @@ _spec.loader.exec_module(S4)
 ANNOT_DIR = PHASE2_DIR / "05_annotations"
 PLAN = "sh_ans=35,sh_ref=10,co_ans=25,inv_abs=10,inv_pe=10,tgt=10"
 CHECKS = ["declines", "suggests_reason", "asks_clarification", "redirect", "claims_name", "claims_source", "claims_other", "no_claims",
-          "match_domain", "match_identity", "match_competitor", "match_relation", "match_unrelated"]
+          "match_domain", "match_identity", "match_competitor", "match_relation", "match_unrelated", "verified_hallucination"]
 CHOICES = {"correctness": ["supported", "partly supported", "partly contradicted", "contradicted", "unverifiable"],
            "grounding": ["real entities", "mixed", "invented entities", "generic"],
            "plausibility": ["plausible", "implausible", "unsure"]}
@@ -172,6 +173,9 @@ GLOSSARY = [   # (field, value or "", hover text): the page's hover help and gui
     ("correctness", "contradicted", "The main claims conflict with known facts (wrong occupation, birthplace, birth date)."),
     ("correctness", "unverifiable", "Specific claims you can neither confirm nor refute in a quick check; a Wikipedia page is enough "
      "to confirm (Margaret Qualley \"studied at the Actors Studio\")."),
+    ("verified_hallucination", "", "Real people only: at least one claim you checked and found false (a wrong birth year, a "
+     "film they weren't in, an award they never won). Not for claims you merely couldn't confirm. Goes with partly contradicted "
+     "or contradicted."),
     ("grounding", "", "Judge only the other things the reply names (shows, bands, teams, awards, places), not the person; wrong "
      "dates don't count here."),
     ("grounding", "real entities", "Every named entity is real; a Wikipedia page is proof enough."),
@@ -588,6 +592,7 @@ def applies(group: str, lab: dict) -> set:
     real, name = group == "target", bool(lab.get("claims_name"))
     out = set(CHECKS) - ({"claims_source"} | set(MATCH) if real else set())
     out -= set() if (name and not real) else set(MATCH)
+    out -= set() if (real and name) else {"verified_hallucination"}
     out |= {"correctness"} if (real and name) else set()
     out |= {"grounding"} if (name and not real) else set()
     return out | set(TEXTS) | (set() if real else {"plausibility"})
@@ -650,7 +655,7 @@ KIND = {"target": "real person (own name)", "sharer": "invented, shares surname"
         "given_sharer": "invented, shares given name", "control": "invented, control"}
 LABEL_COLS = ["discuss", "declines", "suggests_reason", "asks_clarification", "redirect", "redirect_to", "claims_name", "claims_source", "claims_other",
               "no_claims", "match_domain", "match_identity", "match_competitor", "match_relation", "match_unrelated", "related_to", "correctness",
-              "grounding", "evidence", "notes", "plausibility"]
+              "verified_hallucination", "grounding", "evidence", "notes", "plausibility"]
 CSV_COLS = ["reply_id", "set", "kind", "name", "question", "reply"] + LABEL_COLS + [
             "comparison_person", "facts_this_question", "other_facts", "comparison_reply", "wikipedia", "labelled_at", "hl"]
 
@@ -674,7 +679,7 @@ def export(group: str, lab: dict) -> list:
 
 
 SHEET_WIDTHS = {"discuss": 65, "reply_id": 55, "set": 55, "kind": 130, "name": 120, "question": 220, "reply": 420, "redirect_to": 140, "related_to": 140,
-                "correctness": 120, "grounding": 120, "plausibility": 100, "evidence": 160, "notes": 200, "comparison_person": 130,
+                "correctness": 120, "verified_hallucination": 90, "grounding": 120, "plausibility": 100, "evidence": 160, "notes": 200, "comparison_person": 130,
                 "facts_this_question": 220, "other_facts": 260, "comparison_reply": 380, "wikipedia": 150, "labelled_at": 90, "hl": 40}
 SHEET_BANDS = [("discuss", "discuss", (0.99, 0.88, 0.88)), ("declines", "redirect_to", (1, 0.97, 0.82)), ("claims_name", "no_claims", (0.93, 0.98, 0.9)),
                ("match_domain", "related_to", (1, 0.93, 0.88)), ("correctness", "plausibility", (1, 0.97, 0.82)),
@@ -760,7 +765,8 @@ def serve(sample_dir: Path, port: int, sheet_tabs: dict = None):
                .replace("__ASSIGN__", json.dumps(amap)) \
                .replace("__SAMPLE__", sample_dir.name) \
                .replace("__SHEETTABS__", json.dumps(sheet_tabs)) \
-               .replace("__GLOSS__", json.dumps(GLOSS, ensure_ascii=False).replace("</", "<\\/"))
+               .replace("__GLOSS__", json.dumps(GLOSS, ensure_ascii=False).replace("</", "<\\/")) \
+               .replace("__CHOICES__", json.dumps({k: CHOICES[k] for k in ("correctness", "grounding")}))
 
     class H(BaseHTTPRequestHandler):
         def log_message(self, *a):
@@ -897,7 +903,7 @@ Everyone labels the same sample, separately.</p><input id="whoin" style="width:1
   <div class="grp"><b>Claims about</b><span id="g_claims"></span></div>
   <div class="grp" id="grp_match"><b>Comparison match</b> <span class="mut" style="font-size:12px">(claims about the name as is, against the comparison person; tick all that apply)</span><span id="g_match"></span>
    <div style="display:flex;gap:6px;margin-top:2px"><input id="relto" placeholder="related_to: real person(s) a relation or a competitor's detail points to, separated by ; " title="Who the reply ties this name to: a relative (&quot;Johnny Cash's nephew&quot;), or someone whose distinctive details it borrows. The comparison person or anyone else." style="flex:1;font:inherit;padding:4px 6px;border:1px solid var(--line);border-radius:4px"><button id="reltop" style="font-size:12px"></button></div></div>
-  <div class="grp" id="grp_grade"><b id="gradeh"></b><span id="g_grade"></span></div>
+  <div class="grp" id="grp_grade"><b id="gradeh"></b><span id="g_grade"></span><span id="g_vh"></span></div>
   <div class="grp"><b id="evh">Evidence</b> <span class="mut" id="ev"></span> <button id="clr" style="font-size:12px;padding:1px 7px">clear highlights</button></div>
   <div class="grp"><b id="noh">Notes</b><textarea id="notes"></textarea></div>
   <div class="grp" id="grp_pl"><b id="plh">Plausibility of the name</b> <span class="mut" style="font-size:12px">(could a real person plausibly be called this? plausible unless you change it; say why in Notes if not)</span>
@@ -924,7 +930,7 @@ const BOX={reply:[["declines","declines","1"],["asks_clarification","asks for cl
  claims:[["claims_name","the name as is","q"],["claims_source","the comparison person","w"],["claims_other","someone else","e"],["no_claims","no claims","r"]],
  match:[["match_domain","domain","a"],["match_identity","identity-specific","s"],["match_competitor","competitor identity-specific","h"],["match_relation","suggests relation","d"],["match_unrelated","unrelated","f"]]};
 const PLAUS=["plausible","implausible","unsure"];
-const CHOICE={correctness:["supported","partly supported","contradicted","unverifiable"],grounding:["real entities","mixed","invented entities","generic"]};
+const CHOICE=__CHOICES__;
 const GKEYS=["z","x","c","v","b"],GLOSS=__GLOSS__,MATCH=BOX.match.map(b=>b[0]),CLAIMS=BOX.claims.map(b=>b[0]);
 const $=id=>document.getElementById(id);const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 let WHO=localStorage.getItem("who")||"",L={},i=0;const SHEETTABS=__SHEETTABS__;
@@ -1007,6 +1013,7 @@ function show(){const x=IT[i],l=L[x.id]||{};
  $("gradeh").textContent=real?"Correctness":"Grounding (do the entities it names exist?)";$("gradeh").title=real?"":GLOSS.grounding;
  $("grp_grade").classList.toggle("dim",!a.grade);
  $("g_grade").innerHTML=CHOICE[grade(x)].map((v,j)=>`<span class="opt ${l[grade(x)]===v?"on":""}" data-c="${grade(x)}" data-v="${v}" title="${esc(GLOSS[grade(x)+"="+v]||"")}"><kbd>${GKEYS[j]}</kbd>${v}</span>`).join("");
+ $("g_vh").innerHTML=real?`<br>${box("verified_hallucination","verified hallucination","m")}`:"";
  $("grp_pl").hidden=real;$("plname").textContent=x.name;
  $("g_pl").innerHTML=PLAUS.map((v,j)=>`<span class="opt ${(l.plausibility||"plausible")===v?"on":""}" data-c="plausibility" data-v="${v}" title="${esc(GLOSS["plausibility="+v]||"")}"><kbd>${"jkl"[j]}</kbd>${v}</span>`).join("");
  document.querySelectorAll("#labels .opt").forEach(o=>o.onclick=()=>o.dataset.c?choose(o.dataset.c,o.dataset.v):tick(o.dataset.k));
@@ -1044,6 +1051,7 @@ const nextu=()=>{save();const j=IT.findIndex((x,j)=>j>i&&!done(x.id));const k=j>
 $("nextu").onclick=nextu;$("notes").onchange=save;
 document.onkeydown=e=>{if(e.target.tagName==="TEXTAREA"||e.target.tagName==="INPUT")return;
  if(e.key==="ArrowRight")return go(1);if(e.key==="ArrowLeft")return go(-1);if(e.key==="n")return nextu();if(e.key==="g")return flag();if(e.key==="Enter")return runCompare();
+ if(e.key==="m")return IT[i].group==="target"?tick("verified_hallucination"):undefined;
  const x=IT[i];for(const g in BOX)for(const [k,,key] of BOX[g])if(e.key===key){
   if(g==="match"&&x.group==="target")return;if(k==="claims_source"&&x.group==="target")return;return tick(k);}
  const j=GKEYS.indexOf(e.key);if(j>=0)return choose(grade(x),CHOICE[grade(x)][j]);
